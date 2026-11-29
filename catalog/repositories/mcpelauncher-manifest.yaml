@@ -1,9 +1,4007 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 137065390
 repository: "minecraft-linux/mcpelauncher-manifest"
-observed_at: "2026-11-25T04:24:54Z"
+observed_at: "2026-11-29T19:20:51Z"
 history_complete: true
 releases:
+  "135560705":
+    tag: "nightly"
+    title: "Nightly Prebuilts"
+    published_at: "2024-01-02T16:28:23Z"
+    prerelease: true
+    assets:
+      "299443348":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.886.AppImage"
+        size: 110817664
+        sha256pre: "33ff15016430d2bd"
+      "299443350":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.886.AppImage"
+        size: 156267712
+        sha256pre: "982e5474db90094c"
+      "299443351":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.2.886_macOS_10.13.0.dmg"
+        size: 120581059
+        sha256pre: "9aa1364567b966cd"
+      "299443353":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.886.AppImage"
+        size: 143638912
+        sha256pre: "afa8a821dcb278a4"
+      "299443358":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.886.AppImage"
+        size: 131866380
+        sha256pre: "0d5ac96f5d6c8807"
+      "299443359":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.886.AppImage"
+        size: 153505840
+        sha256pre: "1fd175394824938d"
+      "299443362":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.0.886_macOS_10.10.0.dmg"
+        size: 109004156
+        sha256pre: "6c832da0b1fa55f5"
+      "299443364":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.1.886_macOS_10.12.0.dmg"
+        size: 104762906
+        sha256pre: "b4a08f31f90caadd"
+      "299582156":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.887.AppImage"
+        size: 143638912
+        sha256pre: "a30293ae11a0c116"
+      "299582167":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.887.AppImage"
+        size: 110817664
+        sha256pre: "c4b3460fd1b14385"
+      "299582170":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.887.AppImage"
+        size: 153505840
+        sha256pre: "d24a65d000b5a66e"
+      "299582171":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.887.AppImage"
+        size: 131866380
+        sha256pre: "868c447bbd575d78"
+      "299582179":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.887.AppImage"
+        size: 156267712
+        sha256pre: "fe3f32c5445dff86"
+      "299582181":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.1.887_macOS_10.12.0.dmg"
+        size: 104762970
+        sha256pre: "32a7b1e64777645f"
+      "299582187":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.0.887_macOS_10.10.0.dmg"
+        size: 109003467
+        sha256pre: "a530bfd38cf36df6"
+      "299582192":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.2.887_macOS_10.13.0.dmg"
+        size: 120581308
+        sha256pre: "7e8cbe859ab273c1"
+      "299998219":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.888.AppImage"
+        size: 156267712
+        sha256pre: "79012a9deb02244e"
+      "299998220":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.888.AppImage"
+        size: 110817664
+        sha256pre: "6ae573cd174675ec"
+      "299998223":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.0.888_macOS_10.10.0.dmg"
+        size: 109003869
+        sha256pre: "ece6a46141e34cea"
+      "299998224":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.1.888_macOS_10.12.0.dmg"
+        size: 104763040
+        sha256pre: "fcc8f1134b163236"
+      "299998226":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.2.888_macOS_10.13.0.dmg"
+        size: 120581522
+        sha256pre: "b9cb65ffa2e4de58"
+      "299998227":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.888.AppImage"
+        size: 131866380
+        sha256pre: "b829694687c7d5eb"
+      "299998228":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.888.AppImage"
+        size: 143638912
+        sha256pre: "a11a11995e382896"
+      "299998236":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.888.AppImage"
+        size: 153505840
+        sha256pre: "d1c64c9f12954351"
+      "300195718":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.889.AppImage"
+        size: 153505840
+        sha256pre: "ca1378bb635e90a5"
+      "300195721":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.0.889_macOS_10.10.0.dmg"
+        size: 109003228
+        sha256pre: "ab189340df1aa505"
+      "300195725":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.889.AppImage"
+        size: 143638912
+        sha256pre: "5d047d3591cb742c"
+      "300195740":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.889.AppImage"
+        size: 156267712
+        sha256pre: "18f69b85c9483001"
+      "300195769":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.889.AppImage"
+        size: 110817664
+        sha256pre: "70a10d0de692eba7"
+      "300195776":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.1.889_macOS_10.12.0.dmg"
+        size: 104763240
+        sha256pre: "53e3bde67363cc13"
+      "300195778":
+        name: "Minecraft_Bedrock_Launcher_v0.17.2-macOS-x86_64-0.2.889_macOS_10.13.0.dmg"
+        size: 120581317
+        sha256pre: "d403b2231db30e9f"
+      "300195796":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.889.AppImage"
+        size: 131866380
+        sha256pre: "877b8eb0b889df4d"
+      "300306871":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.890_macOS_10.12.0.dmg"
+        size: 104765427
+        sha256pre: "277ed1e2d2fa5c76"
+      "300306873":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.890.AppImage"
+        size: 156271808
+        sha256pre: "cb861434e170b133"
+      "300306874":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.890.AppImage"
+        size: 143638912
+        sha256pre: "acbfc2a12de06db4"
+      "300306875":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.890.AppImage"
+        size: 110817664
+        sha256pre: "c96c69a8fa513edc"
+      "300306876":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.890_macOS_10.10.0.dmg"
+        size: 109006461
+        sha256pre: "76846ad2584ceda2"
+      "300306878":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.890_macOS_10.13.0.dmg"
+        size: 120583529
+        sha256pre: "4015de48243db758"
+      "300306882":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.890.AppImage"
+        size: 131870476
+        sha256pre: "7b9bd93e125e3015"
+      "300306888":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.890.AppImage"
+        size: 153505840
+        sha256pre: "2ebac65a9321e631"
+      "300371606":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.891.AppImage"
+        size: 143638912
+        sha256pre: "79bb42cbc1d5961e"
+      "300371611":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.891.AppImage"
+        size: 110817664
+        sha256pre: "f9213b8e9bd05b9a"
+      "300371613":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.891.AppImage"
+        size: 153505840
+        sha256pre: "4da00b77507921ee"
+      "300371615":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.891.AppImage"
+        size: 131870476
+        sha256pre: "ae0db57d15865734"
+      "300371626":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.891.AppImage"
+        size: 156271808
+        sha256pre: "703cc93edb205518"
+      "300371627":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.891_macOS_10.12.0.dmg"
+        size: 104765872
+        sha256pre: "bce9e5f12300e593"
+      "300371631":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.891_macOS_10.10.0.dmg"
+        size: 109006691
+        sha256pre: "9ab07ff4de643c4a"
+      "300371638":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.891_macOS_10.13.0.dmg"
+        size: 120583173
+        sha256pre: "8313d63c3dade58e"
+      "300442359":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.892.AppImage"
+        size: 143638912
+        sha256pre: "9324709c061e8448"
+      "300442362":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.892.AppImage"
+        size: 131866380
+        sha256pre: "41bd985583e0d66e"
+      "300442363":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.892.AppImage"
+        size: 153505840
+        sha256pre: "2e7981ecacba8356"
+      "300442373":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.892.AppImage"
+        size: 156271808
+        sha256pre: "f7b9bc2240dde3a5"
+      "300442382":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.892.AppImage"
+        size: 110817664
+        sha256pre: "dffbc49568dc1838"
+      "300442384":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.892_macOS_10.10.0.dmg"
+        size: 109007052
+        sha256pre: "0c2eaa7594a50b86"
+      "300442385":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.892_macOS_10.12.0.dmg"
+        size: 104765623
+        sha256pre: "ddb76a2f01dd71e3"
+      "300442390":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.892_macOS_10.13.0.dmg"
+        size: 120583400
+        sha256pre: "41c55a68152938af"
+      "300549514":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.893.AppImage"
+        size: 147009920
+        sha256pre: "68adf81077a87a5f"
+      "300549516":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.893.AppImage"
+        size: 135233292
+        sha256pre: "3d339dedaf06d4a3"
+      "300549519":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.893.AppImage"
+        size: 156868656
+        sha256pre: "a5857f069f5cee2e"
+      "300549520":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.893.AppImage"
+        size: 159634624
+        sha256pre: "115d823c770836a7"
+      "300549532":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.893.AppImage"
+        size: 114180480
+        sha256pre: "0a2832759fa4ff37"
+      "300549533":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.893_macOS_10.10.0.dmg"
+        size: 114318687
+        sha256pre: "a8610e5ceaf638a3"
+      "300549534":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.893_macOS_10.12.0.dmg"
+        size: 110101929
+        sha256pre: "d11be97ef22d7057"
+      "300549535":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.893_macOS_10.13.0.dmg"
+        size: 125896727
+        sha256pre: "37ce0668e6b3da1a"
+      "300662764":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.894.AppImage"
+        size: 156868656
+        sha256pre: "42c6d1d1c05943a1"
+      "300662776":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.894_macOS_10.10.0.dmg"
+        size: 114318276
+        sha256pre: "e5a1bd65ed23dfc3"
+      "300662779":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.894.AppImage"
+        size: 159634624
+        sha256pre: "4c0c5e522381e437"
+      "300662780":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.894.AppImage"
+        size: 114180480
+        sha256pre: "114ec35bf55ecf83"
+      "300662815":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.894_macOS_10.13.0.dmg"
+        size: 125896628
+        sha256pre: "b82f6bf298e5fde3"
+      "300662821":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.894_macOS_10.12.0.dmg"
+        size: 110101330
+        sha256pre: "b1b851f6cc39e32d"
+      "300662823":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.894.AppImage"
+        size: 147009920
+        sha256pre: "65b15a03752c1110"
+      "300662827":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.894.AppImage"
+        size: 135233292
+        sha256pre: "41b0ef1e874f4af0"
+      "300965579":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.895.AppImage"
+        size: 159634624
+        sha256pre: "cd7809e3fea7e859"
+      "300965589":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.895.AppImage"
+        size: 135233292
+        sha256pre: "e0d4f448c471fdee"
+      "300965590":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.895.AppImage"
+        size: 156868656
+        sha256pre: "48af545c8385ffc8"
+      "300965591":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.895.AppImage"
+        size: 147009920
+        sha256pre: "104db74bfe0f0bfe"
+      "300965595":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.895_macOS_10.10.0.dmg"
+        size: 114318097
+        sha256pre: "f9fa163d44cf02fe"
+      "300965598":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.895.AppImage"
+        size: 114180480
+        sha256pre: "82e6cabd77db319e"
+      "300965599":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.895_macOS_10.12.0.dmg"
+        size: 110101019
+        sha256pre: "9f10aadd85e86e66"
+      "300965600":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.895_macOS_10.13.0.dmg"
+        size: 125896355
+        sha256pre: "2741c6646f72e162"
+      "301073908":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.897.AppImage"
+        size: 147014016
+        sha256pre: "ae0f854e5de423fe"
+      "301073917":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.897.AppImage"
+        size: 114180480
+        sha256pre: "ffa004a0cac4cd7d"
+      "301073919":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.897.AppImage"
+        size: 135233292
+        sha256pre: "60c88513b559494b"
+      "301073920":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.897.AppImage"
+        size: 156868656
+        sha256pre: "9844ad7e5e22e523"
+      "301073947":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.897.AppImage"
+        size: 159634624
+        sha256pre: "306f81d353fc2a03"
+      "301073949":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.897_macOS_10.12.0.dmg"
+        size: 110100701
+        sha256pre: "99e648914e907b4d"
+      "301073957":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.897_macOS_10.10.0.dmg"
+        size: 114318618
+        sha256pre: "1b4cb3549dc3b3cf"
+      "301073964":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.897_macOS_10.13.0.dmg"
+        size: 125894403
+        sha256pre: "dc9ce20fbc8f66a3"
+      "301373203":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.898_macOS_10.10.0.dmg"
+        size: 114318218
+        sha256pre: "d683e3b89f81216c"
+      "301373204":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.898.AppImage"
+        size: 147009920
+        sha256pre: "65230ed9c5825148"
+      "301373206":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.898_macOS_10.12.0.dmg"
+        size: 110101200
+        sha256pre: "dc6ceddae1ec21f2"
+      "301373207":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.898_macOS_10.13.0.dmg"
+        size: 125896537
+        sha256pre: "22ca2cff6cda691a"
+      "301373223":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.898.AppImage"
+        size: 156868656
+        sha256pre: "cfd4b8e8a95f974e"
+      "301373225":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.898.AppImage"
+        size: 135233292
+        sha256pre: "708dd1b9735ee52a"
+      "301373236":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.898.AppImage"
+        size: 159634624
+        sha256pre: "c30d032a2b6a665d"
+      "301373243":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.898.AppImage"
+        size: 114180480
+        sha256pre: "d2f8781baa0218c5"
+      "301789738":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.899.AppImage"
+        size: 114180480
+        sha256pre: "eef50de106d2986c"
+      "301789740":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.899.AppImage"
+        size: 147009920
+        sha256pre: "3c786d5103527a93"
+      "301789741":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.899_macOS_10.12.0.dmg"
+        size: 110100905
+        sha256pre: "2cdbde0a888f9c2f"
+      "301789742":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.899_macOS_10.10.0.dmg"
+        size: 114318065
+        sha256pre: "854b58032a8711fd"
+      "301789745":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.899.AppImage"
+        size: 156868656
+        sha256pre: "10a0d9263257f217"
+      "301789748":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.899.AppImage"
+        size: 135233292
+        sha256pre: "4c2f948a30d3441b"
+      "301789750":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.899.AppImage"
+        size: 159634624
+        sha256pre: "a4f52e2f36b4b5ae"
+      "301789759":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.899_macOS_10.13.0.dmg"
+        size: 125896568
+        sha256pre: "f066dc7afa6af37a"
+      "302192359":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.900_macOS_10.12.0.dmg"
+        size: 110101236
+        sha256pre: "7d64370e96558b88"
+      "302192361":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.900.AppImage"
+        size: 147009920
+        sha256pre: "48b4a0e3ceb411c1"
+      "302192362":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.900.AppImage"
+        size: 135233292
+        sha256pre: "7876bacbb63406b5"
+      "302192363":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.900.AppImage"
+        size: 156868656
+        sha256pre: "4460401f1b9b9d5f"
+      "302192432":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.900.AppImage"
+        size: 159634624
+        sha256pre: "f180b66d5f46bea4"
+      "302192434":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.900.AppImage"
+        size: 114180480
+        sha256pre: "261a5e0ea5362fb6"
+      "302192435":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.900_macOS_10.10.0.dmg"
+        size: 114318740
+        sha256pre: "535dc2e5877fdd01"
+      "302192443":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.900_macOS_10.13.0.dmg"
+        size: 125894458
+        sha256pre: "adc0c631482a6eff"
+      "302589255":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.901.AppImage"
+        size: 147009920
+        sha256pre: "fa8752a326e62ae4"
+      "302589263":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.901.AppImage"
+        size: 114180480
+        sha256pre: "fa6134db6739188d"
+      "302589266":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.901.AppImage"
+        size: 135233292
+        sha256pre: "2979ebf9804de856"
+      "302589267":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.901.AppImage"
+        size: 156868656
+        sha256pre: "f91a0124a5cd2120"
+      "302589289":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.901.AppImage"
+        size: 159634624
+        sha256pre: "f99f03286ef278a2"
+      "302589291":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.901_macOS_10.12.0.dmg"
+        size: 110101628
+        sha256pre: "c070475365cee301"
+      "302589294":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.901_macOS_10.10.0.dmg"
+        size: 114318634
+        sha256pre: "55db5372752b77bf"
+      "302589299":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.901_macOS_10.13.0.dmg"
+        size: 125896297
+        sha256pre: "29981e0133f6d48a"
+      "302967857":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.902.AppImage"
+        size: 159634624
+        sha256pre: "510c67c24faf88b3"
+      "302967858":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.902_macOS_10.10.0.dmg"
+        size: 114319077
+        sha256pre: "f5865e06ebf513a2"
+      "302967861":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.902_macOS_10.12.0.dmg"
+        size: 110101102
+        sha256pre: "b5c39a4617ad4592"
+      "302967862":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.902_macOS_10.13.0.dmg"
+        size: 125896349
+        sha256pre: "1a1fa29d8c6420e6"
+      "302967880":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.902.AppImage"
+        size: 114180480
+        sha256pre: "ca555c8d4ce338bb"
+      "302967889":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.902.AppImage"
+        size: 135233292
+        sha256pre: "1c9630c37178d1e4"
+      "302967891":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.902.AppImage"
+        size: 147009920
+        sha256pre: "d3661c0dd37c01d3"
+      "302967903":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.902.AppImage"
+        size: 156868656
+        sha256pre: "cb067c4ae43d3b1c"
+      "303981930":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.905_macOS_10.13.0.dmg"
+        size: 125894767
+        sha256pre: "de3547e3db0a897e"
+      "303981932":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.905.AppImage"
+        size: 147009920
+        sha256pre: "ec4cb4868a945bbc"
+      "303981936":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.905.AppImage"
+        size: 135233292
+        sha256pre: "a9d11eab8e77edea"
+      "303981938":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.905.AppImage"
+        size: 156868656
+        sha256pre: "8e1b472f741f99b8"
+      "303981978":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.905.AppImage"
+        size: 159638720
+        sha256pre: "5891995aa7157b3e"
+      "303981979":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.905.AppImage"
+        size: 114180480
+        sha256pre: "f6c12b1f97292a64"
+      "303981981":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.905_macOS_10.10.0.dmg"
+        size: 114318204
+        sha256pre: "17ac1053eda070dc"
+      "303981984":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.905_macOS_10.12.0.dmg"
+        size: 110101035
+        sha256pre: "847811964d8cb69f"
+      "304428265":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.906.AppImage"
+        size: 147009920
+        sha256pre: "a4b4a00fffd2d913"
+      "304428266":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.906.AppImage"
+        size: 135233292
+        sha256pre: "2c3bbe90bcdeed4d"
+      "304428267":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.906.AppImage"
+        size: 156868656
+        sha256pre: "4588e1f319735b6b"
+      "304428268":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.906.AppImage"
+        size: 159638720
+        sha256pre: "f8cbee843239ffb3"
+      "304428293":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.906.AppImage"
+        size: 114180480
+        sha256pre: "8f8d47798501bd86"
+      "304428296":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.906_macOS_10.10.0.dmg"
+        size: 114318630
+        sha256pre: "654e417b49783895"
+      "304428299":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.906_macOS_10.12.0.dmg"
+        size: 110101652
+        sha256pre: "279bfaf8ccbf7d4e"
+      "304428300":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.906_macOS_10.13.0.dmg"
+        size: 125896527
+        sha256pre: "75afcca02c65472d"
+      "304894326":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.907.AppImage"
+        size: 147009920
+        sha256pre: "898c8e8b3fd78b10"
+      "304894327":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.907.AppImage"
+        size: 114180480
+        sha256pre: "359a8dab81bcd9a0"
+      "304894335":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.907_macOS_10.13.0.dmg"
+        size: 125896812
+        sha256pre: "611a5c766997102b"
+      "304894336":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.907_macOS_10.10.0.dmg"
+        size: 114318934
+        sha256pre: "13234bde7b2b0c1d"
+      "304894343":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.907_macOS_10.12.0.dmg"
+        size: 110101798
+        sha256pre: "963fcb00a17ea7dc"
+      "304894349":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.907.AppImage"
+        size: 156868656
+        sha256pre: "503a66a662374b3a"
+      "304894350":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.907.AppImage"
+        size: 135233292
+        sha256pre: "b6037e972f5444d4"
+      "304894351":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.907.AppImage"
+        size: 159638720
+        sha256pre: "76bed545228cee94"
+      "305323088":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.908.AppImage"
+        size: 114180480
+        sha256pre: "49b6ea349be45078"
+      "305323095":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.908_macOS_10.10.0.dmg"
+        size: 114320544
+        sha256pre: "44e42752f833c2b6"
+      "305323096":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.908_macOS_10.12.0.dmg"
+        size: 110101208
+        sha256pre: "346bc72de3ab91a5"
+      "305323097":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.908_macOS_10.13.0.dmg"
+        size: 125896422
+        sha256pre: "2cf8fc9232d56286"
+      "305323099":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.908.AppImage"
+        size: 135233292
+        sha256pre: "2a725f40fab881ba"
+      "305323105":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.908.AppImage"
+        size: 147009920
+        sha256pre: "bfd82a408a4137c2"
+      "305323117":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.908.AppImage"
+        size: 156868656
+        sha256pre: "42a48f59f33b8873"
+      "305323132":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.908.AppImage"
+        size: 159638720
+        sha256pre: "89c853a1a433fbd3"
+      "305733615":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.909.AppImage"
+        size: 114180480
+        sha256pre: "e5e7821da9e028c7"
+      "305733616":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.909.AppImage"
+        size: 135233292
+        sha256pre: "920907099a999cab"
+      "305733617":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.909.AppImage"
+        size: 156868656
+        sha256pre: "e177f34ece784de1"
+      "305733622":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.909.AppImage"
+        size: 147009920
+        sha256pre: "8f825a3e22a63e34"
+      "305733627":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.909.AppImage"
+        size: 159638720
+        sha256pre: "9a42b675b2df594a"
+      "305733630":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.909_macOS_10.10.0.dmg"
+        size: 114319814
+        sha256pre: "aeb681b88baaa7f5"
+      "305733632":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.909_macOS_10.13.0.dmg"
+        size: 125896509
+        sha256pre: "1d3e68c462e3ced4"
+      "305733635":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.909_macOS_10.12.0.dmg"
+        size: 110101265
+        sha256pre: "a9f522e175a5505b"
+      "306038992":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.910_macOS_10.12.0.dmg"
+        size: 110102752
+        sha256pre: "ce154af5bcba74ee"
+      "306038993":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.910.AppImage"
+        size: 156868656
+        sha256pre: "9995eda4ef4bcf68"
+      "306038995":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.910.AppImage"
+        size: 159638720
+        sha256pre: "322027913f63b7be"
+      "306038999":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.910.AppImage"
+        size: 147009920
+        sha256pre: "b799399108cb6cb0"
+      "306039026":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.910.AppImage"
+        size: 135233292
+        sha256pre: "29dfa428f4afb1b6"
+      "306039028":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.910.AppImage"
+        size: 114180480
+        sha256pre: "9ecb94190fd6879a"
+      "306039034":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.910_macOS_10.10.0.dmg"
+        size: 114319371
+        sha256pre: "2a0ac5101d31a37b"
+      "306039049":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.910_macOS_10.13.0.dmg"
+        size: 125897170
+        sha256pre: "5e052a5a517251bb"
+      "306754964":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.912.AppImage"
+        size: 135233292
+        sha256pre: "ffb6f1ce65b08631"
+      "306754967":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.912.AppImage"
+        size: 156868656
+        sha256pre: "a0bcc4b3cdb0500f"
+      "306754980":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.912.AppImage"
+        size: 147009920
+        sha256pre: "b9f4cbb61387a84f"
+      "306754983":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.912_macOS_10.10.0.dmg"
+        size: 114318397
+        sha256pre: "fdc481100e4c7f3c"
+      "306754992":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.912.AppImage"
+        size: 159638720
+        sha256pre: "a953dd30532e59a0"
+      "306754999":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.912.AppImage"
+        size: 114180480
+        sha256pre: "98dfcf103c10a6f6"
+      "306755002":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.912_macOS_10.13.0.dmg"
+        size: 125896936
+        sha256pre: "8ca6bf1cb622d9e9"
+      "306755004":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.912_macOS_10.12.0.dmg"
+        size: 110102048
+        sha256pre: "5fb2e437baf5d722"
+      "307179417":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.913_macOS_10.13.0.dmg"
+        size: 125896722
+        sha256pre: "757ceab226a20408"
+      "307179419":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.913.AppImage"
+        size: 147009920
+        sha256pre: "517f1b3b42dc31ed"
+      "307179433":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.913.AppImage"
+        size: 159638720
+        sha256pre: "0232e2365ebad46d"
+      "307179434":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.913.AppImage"
+        size: 135233292
+        sha256pre: "ccc80c6ae4776fcb"
+      "307179447":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.913.AppImage"
+        size: 156868656
+        sha256pre: "8ee9d65c6af8265c"
+      "307179459":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.913_macOS_10.10.0.dmg"
+        size: 114318539
+        sha256pre: "fde791c3beeea45b"
+      "307179461":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.913.AppImage"
+        size: 114180480
+        sha256pre: "0fe1aa50ed8884ae"
+      "307179463":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.913_macOS_10.12.0.dmg"
+        size: 110102561
+        sha256pre: "a26ee25b1b74c4f7"
+      "308057070":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.915.AppImage"
+        size: 156872752
+        sha256pre: "73b0d2e465f347da"
+      "308057073":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.915.AppImage"
+        size: 147009920
+        sha256pre: "918ea967a9a6754d"
+      "308057075":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.915.AppImage"
+        size: 159638720
+        sha256pre: "faecc09c8c7ac354"
+      "308057076":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.915.AppImage"
+        size: 135233292
+        sha256pre: "1e189511c4f799fc"
+      "308057096":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.915.AppImage"
+        size: 114180480
+        sha256pre: "97d798cb48ff11fb"
+      "308057097":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.915_macOS_10.10.0.dmg"
+        size: 114335920
+        sha256pre: "49ef0719e70782c4"
+      "308057100":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.915_macOS_10.12.0.dmg"
+        size: 110086834
+        sha256pre: "c9f5d91f60d60763"
+      "308057101":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.915_macOS_10.13.0.dmg"
+        size: 125894707
+        sha256pre: "b3f6463b5959cf8f"
+      "308473890":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.916_macOS_10.13.0.dmg"
+        size: 125894847
+        sha256pre: "2af3942d4a5ed6ad"
+      "308473893":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.916.AppImage"
+        size: 147009920
+        sha256pre: "8a0eed84a2e7c37c"
+      "308473903":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.916.AppImage"
+        size: 159638720
+        sha256pre: "c9880e690a794183"
+      "308473905":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.916.AppImage"
+        size: 135233292
+        sha256pre: "623a6f2f85932987"
+      "308473913":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.916.AppImage"
+        size: 156872752
+        sha256pre: "7c8fbff032ab6825"
+      "308473916":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.916_macOS_10.10.0.dmg"
+        size: 114336582
+        sha256pre: "ebe5c4c0f2973cc7"
+      "308473920":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.916.AppImage"
+        size: 114180480
+        sha256pre: "ca39105db55f17ae"
+      "308473923":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.916_macOS_10.12.0.dmg"
+        size: 110086722
+        sha256pre: "7362193300e4bfb6"
+      "309103506":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.918.AppImage"
+        size: 159638720
+        sha256pre: "de0657e9177abae8"
+      "309103516":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.918.AppImage"
+        size: 135233292
+        sha256pre: "ff1b5d9e4fe4e8b7"
+      "309103518":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.918.AppImage"
+        size: 147009920
+        sha256pre: "4e7a97f219da13e3"
+      "309103519":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.918_macOS_10.10.0.dmg"
+        size: 114335024
+        sha256pre: "4852a6fc992f8ffb"
+      "309103525":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.918.AppImage"
+        size: 114180480
+        sha256pre: "91b36bdda86426dc"
+      "309103526":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.918_macOS_10.12.0.dmg"
+        size: 110086952
+        sha256pre: "62086a3195627a98"
+      "309103528":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.918_macOS_10.13.0.dmg"
+        size: 125894867
+        sha256pre: "baa1a5e915407be5"
+      "309103529":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.918.AppImage"
+        size: 156872752
+        sha256pre: "feee441a101ca5cd"
+      "309582742":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.919_macOS_10.10.0.dmg"
+        size: 114336420
+        sha256pre: "b67f7247635a6752"
+      "309582744":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.919_macOS_10.13.0.dmg"
+        size: 125894922
+        sha256pre: "bfb244a438e8aa1e"
+      "309582746":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.919.AppImage"
+        size: 156872752
+        sha256pre: "320aafd8b88e5eb5"
+      "309582749":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.919.AppImage"
+        size: 159638720
+        sha256pre: "2725fdb4cbbccade"
+      "309582780":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.919.AppImage"
+        size: 147009920
+        sha256pre: "c056e7a5ebf95494"
+      "309582784":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.919.AppImage"
+        size: 135233292
+        sha256pre: "916547100db2f71e"
+      "309582785":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.919_macOS_10.12.0.dmg"
+        size: 110088166
+        sha256pre: "491d404adc64868a"
+      "309986112":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.920.AppImage"
+        size: 159638720
+        sha256pre: "74229480905f60b1"
+      "309986126":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.920.AppImage"
+        size: 135233292
+        sha256pre: "decbedb1fc8ffa16"
+      "309986128":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.920.AppImage"
+        size: 147009920
+        sha256pre: "14a5be63cb0173f6"
+      "309986130":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.920_macOS_10.10.0.dmg"
+        size: 114335978
+        sha256pre: "bf6a4611ade2c7e5"
+      "309986141":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.920.AppImage"
+        size: 114180480
+        sha256pre: "e018bf8137257d95"
+      "309986145":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.920.AppImage"
+        size: 156872752
+        sha256pre: "a4b86e2419bf5da5"
+      "309986150":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.920_macOS_10.12.0.dmg"
+        size: 110088452
+        sha256pre: "f6039cbbd27cad05"
+      "309986156":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.920_macOS_10.13.0.dmg"
+        size: 125895197
+        sha256pre: "e15923e1c0ef57ce"
+      "310391045":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.921.AppImage"
+        size: 156872752
+        sha256pre: "41c634eb14bf3f22"
+      "310391046":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.921.AppImage"
+        size: 159638720
+        sha256pre: "0aba1034f2faa5c1"
+      "310391047":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.921_macOS_10.10.0.dmg"
+        size: 114337061
+        sha256pre: "67297b4e94b36f41"
+      "310391048":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.921.AppImage"
+        size: 147009920
+        sha256pre: "23d11dac8765495c"
+      "310391091":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.921.AppImage"
+        size: 135233292
+        sha256pre: "89cc5700ccd37ec5"
+      "310391093":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.921.AppImage"
+        size: 114180480
+        sha256pre: "29e1ede818ca6310"
+      "310391101":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.921_macOS_10.13.0.dmg"
+        size: 125895414
+        sha256pre: "1c00deecd4510f2a"
+      "310391103":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.921_macOS_10.12.0.dmg"
+        size: 110087053
+        sha256pre: "7621ff5fa082cb17"
+      "310810922":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.922.AppImage"
+        size: 147009920
+        sha256pre: "c3a7a05bd1c0ab68"
+      "310810941":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.922.AppImage"
+        size: 114184576
+        sha256pre: "92e0fc8cdce13fb1"
+      "310810942":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.922.AppImage"
+        size: 135233292
+        sha256pre: "056ac43d2205fe75"
+      "310810944":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.922.AppImage"
+        size: 156868656
+        sha256pre: "38932a8865b29b5a"
+      "310811013":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.922.AppImage"
+        size: 159638720
+        sha256pre: "354a9d339fc05cfb"
+      "310811016":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.922_macOS_10.12.0.dmg"
+        size: 110087113
+        sha256pre: "ecf53fe85de1b803"
+      "310811022":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.922_macOS_10.10.0.dmg"
+        size: 114338680
+        sha256pre: "b7f3945e6f27d167"
+      "310811028":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.922_macOS_10.13.0.dmg"
+        size: 125896179
+        sha256pre: "c17eeaf8138d94a7"
+      "311208482":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.923_macOS_10.10.0.dmg"
+        size: 114338321
+        sha256pre: "870571b84cd929d3"
+      "311208483":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.923_macOS_10.12.0.dmg"
+        size: 110089574
+        sha256pre: "878ef53cc530390d"
+      "311208490":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.923.AppImage"
+        size: 114184576
+        sha256pre: "ab4f69ce7a021536"
+      "311208491":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.923_macOS_10.13.0.dmg"
+        size: 125896178
+        sha256pre: "43337e5fb642c6e2"
+      "311208509":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.923.AppImage"
+        size: 135233292
+        sha256pre: "e0961f291c03f451"
+      "311208511":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.923.AppImage"
+        size: 147009920
+        sha256pre: "16792b68b63a34e9"
+      "311208528":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.923.AppImage"
+        size: 156868656
+        sha256pre: "97462e6e5cd5eb07"
+      "311208529":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.923.AppImage"
+        size: 159638720
+        sha256pre: "c68f2ce4dac541f6"
+      "311514127":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.924.AppImage"
+        size: 159638720
+        sha256pre: "658f77806333481c"
+      "311514128":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.924.AppImage"
+        size: 114184576
+        sha256pre: "aad3e8bd245d0c27"
+      "311514129":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.924.AppImage"
+        size: 147009920
+        sha256pre: "2347d28f859be536"
+      "311514130":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.924.AppImage"
+        size: 135233292
+        sha256pre: "d1774b3579b9a6e5"
+      "311514149":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.924.AppImage"
+        size: 156868656
+        sha256pre: "1461f37195195d0f"
+      "311514151":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.924_macOS_10.12.0.dmg"
+        size: 110089310
+        sha256pre: "50ccf699020a13e6"
+      "311514152":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.924_macOS_10.10.0.dmg"
+        size: 114338144
+        sha256pre: "cffc55cd4a18e105"
+      "311514155":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.924_macOS_10.13.0.dmg"
+        size: 125895343
+        sha256pre: "241ede19b08b997f"
+      "312252725":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.926_macOS_10.13.0.dmg"
+        size: 125897813
+        sha256pre: "775061f8a1cd10d9"
+      "312252727":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.926.AppImage"
+        size: 159638720
+        sha256pre: "69c6217a406cca4b"
+      "312252728":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.926.AppImage"
+        size: 147009920
+        sha256pre: "1b011396beceb967"
+      "312252747":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.926_macOS_10.10.0.dmg"
+        size: 114337371
+        sha256pre: "fac1d4ecc25a99f8"
+      "312252750":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.926.AppImage"
+        size: 114184576
+        sha256pre: "8d36a187f3e8ddeb"
+      "312252755":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.926_macOS_10.12.0.dmg"
+        size: 110086484
+        sha256pre: "c95c43f189609630"
+      "312252756":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.926.AppImage"
+        size: 135233292
+        sha256pre: "bc8726dbb8731923"
+      "312252758":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.926.AppImage"
+        size: 156868656
+        sha256pre: "e504cad8fc02788e"
+      "312701728":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.927.AppImage"
+        size: 156872752
+        sha256pre: "1d0e36db32f75d91"
+      "312701729":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.927.AppImage"
+        size: 135237388
+        sha256pre: "5bf46368f0865a1f"
+      "312701731":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.927.AppImage"
+        size: 147009920
+        sha256pre: "3c916b7c20036775"
+      "312701735":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.927.AppImage"
+        size: 159638720
+        sha256pre: "6f603dddeb8a51c4"
+      "312701754":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.927.AppImage"
+        size: 114184576
+        sha256pre: "402e38435aa150e7"
+      "312701762":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.927_macOS_10.10.0.dmg"
+        size: 114336695
+        sha256pre: "e5d927bd6c79f145"
+      "312701764":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.927_macOS_10.12.0.dmg"
+        size: 110087770
+        sha256pre: "94063b4bf26b65bb"
+      "312701768":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.927_macOS_10.13.0.dmg"
+        size: 125898170
+        sha256pre: "690f030494269a20"
+      "313149065":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.928.AppImage"
+        size: 159638720
+        sha256pre: "6f62c38308ef83bd"
+      "313149066":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.928.AppImage"
+        size: 114184576
+        sha256pre: "5e6009fd33ce1700"
+      "313149067":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.928_macOS_10.10.0.dmg"
+        size: 114337757
+        sha256pre: "be62727c564973bf"
+      "313149068":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.928_macOS_10.12.0.dmg"
+        size: 110087376
+        sha256pre: "2c160e82a5411986"
+      "313149092":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.928_macOS_10.13.0.dmg"
+        size: 125897754
+        sha256pre: "00deb775a92cb975"
+      "313149114":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.928.AppImage"
+        size: 135237388
+        sha256pre: "8f27b880e0c43d4d"
+      "313149115":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.928.AppImage"
+        size: 147009920
+        sha256pre: "e2838db8eb9c3174"
+      "313149116":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.928.AppImage"
+        size: 156872752
+        sha256pre: "52e7f8c089501fc4"
+      "314243312":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.932.AppImage"
+        size: 156872752
+        sha256pre: "08d10f54ee46c53f"
+      "314243313":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.932.AppImage"
+        size: 135241484
+        sha256pre: "69455684d10b7ff8"
+      "314243341":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.932.AppImage"
+        size: 147014016
+        sha256pre: "04a7ae1f961bae3b"
+      "314243347":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.932_macOS_10.10.0.dmg"
+        size: 114340962
+        sha256pre: "f80fe5ce515fbfd2"
+      "314243381":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.932.AppImage"
+        size: 159642816
+        sha256pre: "b9873587455dc791"
+      "314243468":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.932.AppImage"
+        size: 114188672
+        sha256pre: "9938d7449b0aaca1"
+      "314243473":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.932_macOS_10.13.0.dmg"
+        size: 125897434
+        sha256pre: "2440b34d6267ed18"
+      "314243476":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.932_macOS_10.12.0.dmg"
+        size: 110089411
+        sha256pre: "a8a1730c4a46607b"
+      "322513215":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.950.AppImage"
+        size: 156889136
+        sha256pre: "37914c773629112d"
+      "322513217":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.950.AppImage"
+        size: 147042688
+        sha256pre: "3276e0245fba5ee9"
+      "322513219":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.950.AppImage"
+        size: 135253772
+        sha256pre: "f07f44e2d7909695"
+      "322513230":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.950_macOS_10.10.0.dmg"
+        size: 114350779
+        sha256pre: "84f7d0857d810503"
+      "322513232":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.950.AppImage"
+        size: 159687872
+        sha256pre: "1b0130245664a913"
+      "322513233":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.950.AppImage"
+        size: 114229632
+        sha256pre: "9aa6ed63fda0ec5e"
+      "322513235":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.950_macOS_10.13.0.dmg"
+        size: 125918822
+        sha256pre: "f024990da1497ef0"
+      "322513243":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.950_macOS_10.12.0.dmg"
+        size: 110129420
+        sha256pre: "818efde508afb2d5"
+      "322768183":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.956.AppImage"
+        size: 147042688
+        sha256pre: "6daa13a77ed92a6c"
+      "322768184":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.956.AppImage"
+        size: 135253772
+        sha256pre: "75fa61fdbd1e9605"
+      "322768185":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.956.AppImage"
+        size: 156889136
+        sha256pre: "65dcd76566e82aab"
+      "322768186":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.956.AppImage"
+        size: 159687872
+        sha256pre: "04fc06788c3e416d"
+      "322768204":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.956.AppImage"
+        size: 114229632
+        sha256pre: "3c9abc2b3def0923"
+      "322768206":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.956_macOS_10.10.0.dmg"
+        size: 114350503
+        sha256pre: "04c08f2f5657e075"
+      "322768208":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.956_macOS_10.12.0.dmg"
+        size: 110129500
+        sha256pre: "a6184cd14a189e62"
+      "322768211":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.956_macOS_10.13.0.dmg"
+        size: 125919178
+        sha256pre: "c0074f963f87fa81"
+      "323713660":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.958.AppImage"
+        size: 147038592
+        sha256pre: "991f6bf8382e7e54"
+      "323713662":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.958.AppImage"
+        size: 159683776
+        sha256pre: "62b708bdc3353dd8"
+      "323713663":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.958.AppImage"
+        size: 135249676
+        sha256pre: "cc1a758a86504686"
+      "323713668":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.958.AppImage"
+        size: 156885040
+        sha256pre: "7ce136f38de7f8c3"
+      "323713699":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.958.AppImage"
+        size: 114225536
+        sha256pre: "d294e77ec9a522b1"
+      "323713700":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.958_macOS_10.10.0.dmg"
+        size: 114351002
+        sha256pre: "cf93a167790d092e"
+      "323713701":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.958_macOS_10.12.0.dmg"
+        size: 110129437
+        sha256pre: "c2dde8f6fa28fc75"
+      "323713703":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.958_macOS_10.13.0.dmg"
+        size: 125919076
+        sha256pre: "021a1d23c7916009"
+      "324174119":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.959.AppImage"
+        size: 135249676
+        sha256pre: "373c059c536bc1a7"
+      "324174120":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.959.AppImage"
+        size: 147038592
+        sha256pre: "941bcf94383bc6fc"
+      "324174123":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.959.AppImage"
+        size: 159683776
+        sha256pre: "5bd582df4551c710"
+      "324174124":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.959.AppImage"
+        size: 156885040
+        sha256pre: "a5ff51e60fcceba0"
+      "324174144":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.959.AppImage"
+        size: 114225536
+        sha256pre: "66e6c77b2d0cf02e"
+      "324174147":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.959_macOS_10.10.0.dmg"
+        size: 114350180
+        sha256pre: "3d4ff3fe15546b98"
+      "324174148":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.959_macOS_10.12.0.dmg"
+        size: 110129526
+        sha256pre: "d38e970435b0ac9a"
+      "324174151":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.959_macOS_10.13.0.dmg"
+        size: 125919824
+        sha256pre: "a852240fedb49122"
+      "324617820":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.960.AppImage"
+        size: 159683776
+        sha256pre: "b1a5fe703e60b459"
+      "324617824":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.960.AppImage"
+        size: 135249676
+        sha256pre: "70484ee2de27b4b0"
+      "324617825":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.960.AppImage"
+        size: 147038592
+        sha256pre: "c1182c3304911ba4"
+      "324617828":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.960.AppImage"
+        size: 156885040
+        sha256pre: "57c08e12f84717c5"
+      "324617870":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.960_macOS_10.10.0.dmg"
+        size: 114350564
+        sha256pre: "4333d3cf8791e200"
+      "324617871":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.960_macOS_10.12.0.dmg"
+        size: 110129458
+        sha256pre: "50f4d4222134c5cc"
+      "324617872":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.960.AppImage"
+        size: 114225536
+        sha256pre: "76076310b6023327"
+      "324617874":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.960_macOS_10.13.0.dmg"
+        size: 125919118
+        sha256pre: "a8d1b859cc7234f5"
+      "325032963":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.961.AppImage"
+        size: 147038592
+        sha256pre: "1b707bc489a2a85b"
+      "325032964":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.961.AppImage"
+        size: 156885040
+        sha256pre: "eba50e689d1bb468"
+      "325032966":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.961.AppImage"
+        size: 135249676
+        sha256pre: "ce631fd2a467ef81"
+      "325032976":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.961_macOS_10.10.0.dmg"
+        size: 114352030
+        sha256pre: "05fe0db71b4ef815"
+      "325032982":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.961.AppImage"
+        size: 159687872
+        sha256pre: "ca710dbbc8a9a3f1"
+      "325032984":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.961.AppImage"
+        size: 114229632
+        sha256pre: "04d30ff523e71628"
+      "325032988":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.961_macOS_10.13.0.dmg"
+        size: 125920477
+        sha256pre: "ea467e019f04c97d"
+      "325032989":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.961_macOS_10.12.0.dmg"
+        size: 110131090
+        sha256pre: "1125255de1e64f3c"
+      "325380145":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.962.AppImage"
+        size: 159687872
+        sha256pre: "1247b0ae25301fb8"
+      "325380148":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.962.AppImage"
+        size: 147038592
+        sha256pre: "e3e262606d05bdd4"
+      "325380149":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.962.AppImage"
+        size: 135249676
+        sha256pre: "dc1aeb0e6bf32e20"
+      "325380152":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.962.AppImage"
+        size: 156885040
+        sha256pre: "665824fb9a61319f"
+      "325380179":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.962_macOS_10.10.0.dmg"
+        size: 114351737
+        sha256pre: "3a3484d93efa3343"
+      "325380180":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.962.AppImage"
+        size: 114229632
+        sha256pre: "c8658908a9b74853"
+      "325380194":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.962_macOS_10.12.0.dmg"
+        size: 110130391
+        sha256pre: "5b25f17071eb2e93"
+      "325380196":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.962_macOS_10.13.0.dmg"
+        size: 125920391
+        sha256pre: "7d959308563ada6b"
+      "333979861":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.985.AppImage"
+        size: 156901424
+        sha256pre: "54525c30a6a13225"
+      "333979863":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.985.AppImage"
+        size: 147071360
+        sha256pre: "6c379e377fb5313c"
+      "333979868":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.985.AppImage"
+        size: 135266060
+        sha256pre: "946e341c101941c5"
+      "333979873":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.985.AppImage"
+        size: 159716544
+        sha256pre: "8cdf99dcf21ad0b1"
+      "333979882":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.985.AppImage"
+        size: 114258304
+        sha256pre: "b279e0d05d586127"
+      "334356222":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.986.AppImage"
+        size: 147100032
+        sha256pre: "c990e21205c7fa1a"
+      "334356225":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.986.AppImage"
+        size: 159745216
+        sha256pre: "58917b3bda6aa269"
+      "334356226":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.986.AppImage"
+        size: 114258304
+        sha256pre: "79540be5246f1d7b"
+      "334356247":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.986.AppImage"
+        size: 135290636
+        sha256pre: "1a5f02a83e2c2889"
+      "334356252":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.986.AppImage"
+        size: 156934192
+        sha256pre: "dd1afdfb1cd15db7"
+      "334742525":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.987.AppImage"
+        size: 147100032
+        sha256pre: "1332e1d4f9220643"
+      "334742535":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.987.AppImage"
+        size: 159741120
+        sha256pre: "85462dc65c172c1e"
+      "334742536":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.987.AppImage"
+        size: 135290636
+        sha256pre: "5fdb7080da64608d"
+      "334742537":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.987.AppImage"
+        size: 156934192
+        sha256pre: "26227b61a7f51ed2"
+      "334742549":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.987.AppImage"
+        size: 114254208
+        sha256pre: "8928e7879a618018"
+      "335094011":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.988.AppImage"
+        size: 147100032
+        sha256pre: "ffed8066b3dd5e3c"
+      "335094012":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.988.AppImage"
+        size: 156934192
+        sha256pre: "2f47d186f3f5ef96"
+      "335094013":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.988.AppImage"
+        size: 135290636
+        sha256pre: "1b32c713e6eb04a8"
+      "335094014":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.988.AppImage"
+        size: 159741120
+        sha256pre: "a888d30b3482b451"
+      "335094035":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.988.AppImage"
+        size: 114254208
+        sha256pre: "7e829d7ed32adca5"
+      "335242866":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.989.AppImage"
+        size: 147100032
+        sha256pre: "33e41790ceed94b4"
+      "335242867":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.989.AppImage"
+        size: 135290636
+        sha256pre: "8836d023696c6621"
+      "335242868":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.989.AppImage"
+        size: 114258304
+        sha256pre: "4cc0b63953dbcce8"
+      "335242869":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.989.AppImage"
+        size: 156934192
+        sha256pre: "95ac8aa7ae7f77e5"
+      "335242882":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.989.AppImage"
+        size: 159741120
+        sha256pre: "9788b35111303b15"
+      "335473680":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.990.AppImage"
+        size: 147100032
+        sha256pre: "95e6dfe85a9183cb"
+      "335473692":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.990.AppImage"
+        size: 159741120
+        sha256pre: "9d43a71052f837ec"
+      "335473699":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.990.AppImage"
+        size: 156934192
+        sha256pre: "32e8a52c6bbb48af"
+      "335473701":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.990.AppImage"
+        size: 135290636
+        sha256pre: "cd29f6563e467040"
+      "335473733":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.990.AppImage"
+        size: 114258304
+        sha256pre: "518354ae6e426ba6"
+      "335752460":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.991.AppImage"
+        size: 147386752
+        sha256pre: "7407fad38f143f63"
+      "335752461":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.991.AppImage"
+        size: 157093936
+        sha256pre: "89e98913374a8afe"
+      "335752462":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.991.AppImage"
+        size: 135433996
+        sha256pre: "049bf92052a196a9"
+      "335752463":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.991.AppImage"
+        size: 160019648
+        sha256pre: "cc3e5f4090409c52"
+      "335752550":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.991.AppImage"
+        size: 114565504
+        sha256pre: "b48da9302ec22e0d"
+      "336071840":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.992.AppImage"
+        size: 147394944
+        sha256pre: "40be390b9d215c03"
+      "336071847":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.992.AppImage"
+        size: 114663808
+        sha256pre: "f1d9eab0d5e4305d"
+      "336071849":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.992.AppImage"
+        size: 135438092
+        sha256pre: "70b0573c821b8fbd"
+      "336071851":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.992.AppImage"
+        size: 157102128
+        sha256pre: "c445b49d0d5f1e58"
+      "336071863":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.992.AppImage"
+        size: 160036032
+        sha256pre: "5fc3ff92a8010408"
+      "336071872":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.992_macOS_10.12.0.dmg"
+        size: 110190615
+        sha256pre: "133b49e74823cfeb"
+      "336071873":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.992_macOS_10.10.0.dmg"
+        size: 114390671
+        sha256pre: "ce43e98b564f4b8c"
+      "336071877":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.992_macOS_10.13.0.dmg"
+        size: 125980049
+        sha256pre: "d57628f0d418ffc9"
+      "336421758":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.993.AppImage"
+        size: 157102128
+        sha256pre: "75363b20c0fc8e4c"
+      "336421760":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.993.AppImage"
+        size: 147394944
+        sha256pre: "9950a5df6f945d00"
+      "336421763":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.993.AppImage"
+        size: 135438092
+        sha256pre: "e19c3fd04b9014ce"
+      "336421778":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.993_macOS_10.10.0.dmg"
+        size: 114390942
+        sha256pre: "9db6ecb21c8ae860"
+      "336421791":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.993.AppImage"
+        size: 160036032
+        sha256pre: "ce5a028fc21eb3a4"
+      "336421809":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.993.AppImage"
+        size: 114663808
+        sha256pre: "8d71f703846409ff"
+      "336421838":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.993_macOS_10.13.0.dmg"
+        size: 125980555
+        sha256pre: "9e233a693bf5dfb8"
+      "336421840":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.993_macOS_10.12.0.dmg"
+        size: 110190501
+        sha256pre: "70f970fd57401bbf"
+      "336850427":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.994.AppImage"
+        size: 160036032
+        sha256pre: "8c7adda3f116d651"
+      "336850430":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.994.AppImage"
+        size: 147399040
+        sha256pre: "b4d5cbf238755d2e"
+      "336850431":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.994.AppImage"
+        size: 135446284
+        sha256pre: "d5d36034bfeff6d0"
+      "336850432":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.994.AppImage"
+        size: 157110320
+        sha256pre: "5bac936a307a15e9"
+      "336850443":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.994_macOS_10.10.0.dmg"
+        size: 114391005
+        sha256pre: "5f003c769e0104ad"
+      "336850444":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.994.AppImage"
+        size: 114672000
+        sha256pre: "abe965d13f9bbeb6"
+      "336850457":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.994_macOS_10.12.0.dmg"
+        size: 110193444
+        sha256pre: "6d0aef9f82119e9b"
+      "336850458":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.994_macOS_10.13.0.dmg"
+        size: 125987724
+        sha256pre: "3fc0c4e602e736b5"
+      "337285127":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.995.AppImage"
+        size: 157110320
+        sha256pre: "3d254c16bfe832b2"
+      "337285130":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.995.AppImage"
+        size: 160036032
+        sha256pre: "f10eece0435d7b67"
+      "337285150":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.995.AppImage"
+        size: 147399040
+        sha256pre: "fb34427355566587"
+      "337285152":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.995.AppImage"
+        size: 135446284
+        sha256pre: "00f8f157df375b1c"
+      "337285161":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.995_macOS_10.12.0.dmg"
+        size: 110194376
+        sha256pre: "41e8172d2236ef01"
+      "337285163":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.995.AppImage"
+        size: 114672000
+        sha256pre: "5ac2282cbce20e96"
+      "337285171":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.995_macOS_10.10.0.dmg"
+        size: 114391018
+        sha256pre: "9e2128224671dec4"
+      "337285176":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.995_macOS_10.13.0.dmg"
+        size: 125987581
+        sha256pre: "d73405712c08a23f"
+      "337740202":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.996.AppImage"
+        size: 147399040
+        sha256pre: "1cf1b79fbb48208e"
+      "337740203":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.996.AppImage"
+        size: 114672000
+        sha256pre: "3e235c6767e2f850"
+      "337740204":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.996.AppImage"
+        size: 157110320
+        sha256pre: "786ab1e736d27e38"
+      "337740207":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.996.AppImage"
+        size: 160036032
+        sha256pre: "e632bf1191bc1aed"
+      "337740257":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.996_macOS_10.10.0.dmg"
+        size: 114390976
+        sha256pre: "8cb9a6a41676e2e2"
+      "337740260":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.996_macOS_10.12.0.dmg"
+        size: 110193283
+        sha256pre: "8e0be49f0857fde3"
+      "337740265":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.996_macOS_10.13.0.dmg"
+        size: 125987482
+        sha256pre: "a5c40ab56660e726"
+      "337740282":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.996.AppImage"
+        size: 135446284
+        sha256pre: "13e310316ea4e456"
+      "338208891":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.997.AppImage"
+        size: 147399040
+        sha256pre: "e3bf4bb955f50ec7"
+      "338208893":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.997.AppImage"
+        size: 135446284
+        sha256pre: "e2b6a61e6f751b1e"
+      "338208896":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.997.AppImage"
+        size: 157110320
+        sha256pre: "d573d572205d7d5e"
+      "338208897":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.997.AppImage"
+        size: 160036032
+        sha256pre: "b5aafb5e15d98541"
+      "338208922":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.997.AppImage"
+        size: 114672000
+        sha256pre: "82e2c04ed4a4e6ac"
+      "338208924":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.997_macOS_10.12.0.dmg"
+        size: 110193769
+        sha256pre: "c0f6efba506a1745"
+      "338208925":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.997_macOS_10.13.0.dmg"
+        size: 125987732
+        sha256pre: "84d9be0c770c3d5f"
+      "338659028":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.998.AppImage"
+        size: 160036032
+        sha256pre: "8757beadf51d1825"
+      "338659029":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.998.AppImage"
+        size: 147399040
+        sha256pre: "4923df8fd07951ba"
+      "338659030":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.998.AppImage"
+        size: 157110320
+        sha256pre: "b6f9adc91c7b680d"
+      "338659042":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.998.AppImage"
+        size: 135446284
+        sha256pre: "52cfd0196d567bb2"
+      "338659064":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.998.AppImage"
+        size: 114672000
+        sha256pre: "5f184063562016fe"
+      "338659065":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.998_macOS_10.10.0.dmg"
+        size: 114390486
+        sha256pre: "6e36910f633b3c47"
+      "338659068":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.998_macOS_10.12.0.dmg"
+        size: 110192748
+        sha256pre: "a4a2bf21a670f77a"
+      "338659069":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.998_macOS_10.13.0.dmg"
+        size: 125987331
+        sha256pre: "070a2d517155ca4c"
+      "338981718":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.999.AppImage"
+        size: 160036032
+        sha256pre: "d4896bb65b583a85"
+      "338981719":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.999.AppImage"
+        size: 114672000
+        sha256pre: "142fe639c027e0a0"
+      "338981721":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.999_macOS_10.10.0.dmg"
+        size: 114390538
+        sha256pre: "eda5bcd1c0e87a9f"
+      "338981724":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.999_macOS_10.12.0.dmg"
+        size: 110193415
+        sha256pre: "ceaaeca8938efb6e"
+      "338981733":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.999_macOS_10.13.0.dmg"
+        size: 125987439
+        sha256pre: "de4938a0fc1a4e85"
+      "338981739":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.999.AppImage"
+        size: 135446284
+        sha256pre: "ba609ab539d01924"
+      "338981748":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.999.AppImage"
+        size: 147407232
+        sha256pre: "e718ebe2e2c30422"
+      "338981749":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.999.AppImage"
+        size: 157110320
+        sha256pre: "099da2864d05f8ec"
+      "339331971":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1000.AppImage"
+        size: 160036032
+        sha256pre: "9c5f461d1e5405dd"
+      "339331974":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1000_macOS_10.10.0.dmg"
+        size: 114391283
+        sha256pre: "3902007a00a728ad"
+      "339331979":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1000_macOS_10.12.0.dmg"
+        size: 110193297
+        sha256pre: "12f68cc2f9bb878e"
+      "339331980":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1000_macOS_10.13.0.dmg"
+        size: 125987460
+        sha256pre: "ac58b5b40ce71baf"
+      "339332002":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1000.AppImage"
+        size: 135446284
+        sha256pre: "93d7a20e13882621"
+      "339332006":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1000.AppImage"
+        size: 147407232
+        sha256pre: "5ada75efbd03c6b9"
+      "339332008":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1000.AppImage"
+        size: 114672000
+        sha256pre: "7e6f88e84a7b7f63"
+      "339332009":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1000.AppImage"
+        size: 157110320
+        sha256pre: "d890b908c02038f5"
+      "339787812":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1001.AppImage"
+        size: 135446284
+        sha256pre: "87d17feab870ec96"
+      "339787813":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1001.AppImage"
+        size: 147407232
+        sha256pre: "3de9c2e4f6792da0"
+      "339787816":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1001.AppImage"
+        size: 157110320
+        sha256pre: "101a97fdf05bb7a5"
+      "339787818":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1001.AppImage"
+        size: 160036032
+        sha256pre: "cc22d479446899bf"
+      "339787831":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1001.AppImage"
+        size: 114672000
+        sha256pre: "5b75591ce86b8741"
+      "339787833":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1001_macOS_10.10.0.dmg"
+        size: 114390767
+        sha256pre: "686ed270e77e0879"
+      "339787835":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1001_macOS_10.13.0.dmg"
+        size: 125987440
+        sha256pre: "9e59fcfc95ec3e64"
+      "340293358":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1002.AppImage"
+        size: 147407232
+        sha256pre: "d2562e5240f6f799"
+      "340293360":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1002_macOS_10.12.0.dmg"
+        size: 110194178
+        sha256pre: "b42d9834bb8f9e20"
+      "340293361":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1002.AppImage"
+        size: 157110320
+        sha256pre: "50b256032d6462c2"
+      "340293362":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1002.AppImage"
+        size: 160036032
+        sha256pre: "1c717e9c80443c85"
+      "340293381":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1002.AppImage"
+        size: 114672000
+        sha256pre: "5c06b27436066a0d"
+      "340293385":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1002_macOS_10.10.0.dmg"
+        size: 114390962
+        sha256pre: "bcd37d06b0404ff9"
+      "340293387":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1002_macOS_10.13.0.dmg"
+        size: 125987590
+        sha256pre: "14febc50b59e09d0"
+      "340293402":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1002.AppImage"
+        size: 135446284
+        sha256pre: "925555d2e1e93d71"
+      "340795170":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1003.AppImage"
+        size: 135446284
+        sha256pre: "064a7c916dcbe195"
+      "340795172":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1003.AppImage"
+        size: 147407232
+        sha256pre: "ab1966c12a924338"
+      "340795192":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1003_macOS_10.10.0.dmg"
+        size: 114391151
+        sha256pre: "596b904de0eebac9"
+      "340795193":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1003.AppImage"
+        size: 157110320
+        sha256pre: "528978680f08dd5e"
+      "340795203":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1003.AppImage"
+        size: 160036032
+        sha256pre: "c9a29a9186378c98"
+      "340795210":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1003.AppImage"
+        size: 114672000
+        sha256pre: "032eeb79452be06b"
+      "340795215":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1003_macOS_10.13.0.dmg"
+        size: 125987622
+        sha256pre: "6be2956f4deee705"
+      "340795227":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1003_macOS_10.12.0.dmg"
+        size: 110195553
+        sha256pre: "1e547613881b9de2"
+      "341303303":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1004_macOS_10.13.0.dmg"
+        size: 125986503
+        sha256pre: "4b20b5f84a0d5b5d"
+      "341303304":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1004.AppImage"
+        size: 160036032
+        sha256pre: "c4b7d23a85659182"
+      "341303306":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1004.AppImage"
+        size: 157110320
+        sha256pre: "c52aa9cec9ad8a6e"
+      "341303311":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1004.AppImage"
+        size: 147411328
+        sha256pre: "f3d447ce9af4e22d"
+      "341303365":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1004.AppImage"
+        size: 135446284
+        sha256pre: "aa532e856014297b"
+      "341303392":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1004_macOS_10.10.0.dmg"
+        size: 114391228
+        sha256pre: "9062df9feb9dc1cd"
+      "341303394":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1004.AppImage"
+        size: 114667904
+        sha256pre: "65c3e18cdbec0c47"
+      "341303397":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1004_macOS_10.12.0.dmg"
+        size: 110193928
+        sha256pre: "42406d0168cc57da"
+      "341790885":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1005.AppImage"
+        size: 160036032
+        sha256pre: "ba2e8041b08e7c19"
+      "341790889":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1005.AppImage"
+        size: 147411328
+        sha256pre: "0a2b7e0e176fcceb"
+      "341790890":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1005.AppImage"
+        size: 135446284
+        sha256pre: "571d5931cef51c8c"
+      "341790891":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1005.AppImage"
+        size: 157110320
+        sha256pre: "e94eb0374f3dc457"
+      "341790920":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1005_macOS_10.10.0.dmg"
+        size: 114391259
+        sha256pre: "7485196d31d14901"
+      "341790924":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1005_macOS_10.12.0.dmg"
+        size: 110194072
+        sha256pre: "679d39966db02f89"
+      "341790925":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1005.AppImage"
+        size: 114667904
+        sha256pre: "79d9d2431f1a8041"
+      "341790930":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1005_macOS_10.13.0.dmg"
+        size: 125987369
+        sha256pre: "6982112cd229e5d2"
+      "342169631":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1006.AppImage"
+        size: 114667904
+        sha256pre: "5aace17d33e9fdf5"
+      "342169632":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1006.AppImage"
+        size: 160036032
+        sha256pre: "ce215b1359a2c801"
+      "342169636":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1006_macOS_10.10.0.dmg"
+        size: 114391068
+        sha256pre: "c15ce73f0b70e79d"
+      "342169638":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1006_macOS_10.12.0.dmg"
+        size: 110193313
+        sha256pre: "c2b7c3bd8e4705f5"
+      "342169647":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1006_macOS_10.13.0.dmg"
+        size: 125988220
+        sha256pre: "c8309a8c9ac10a24"
+      "342169660":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1006.AppImage"
+        size: 135446284
+        sha256pre: "408141bd6b2b53e8"
+      "342169662":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1006.AppImage"
+        size: 157110320
+        sha256pre: "8a5f11d220b85a47"
+      "342169663":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1006.AppImage"
+        size: 147411328
+        sha256pre: "db26557e1d14cf15"
+      "342595748":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1007.AppImage"
+        size: 114667904
+        sha256pre: "3c797d5aa5f64488"
+      "342595756":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1007_macOS_10.10.0.dmg"
+        size: 114391029
+        sha256pre: "be34aa81e04db122"
+      "342595757":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1007_macOS_10.12.0.dmg"
+        size: 110194699
+        sha256pre: "c9c1cfb611934c56"
+      "342595760":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1007_macOS_10.13.0.dmg"
+        size: 125988207
+        sha256pre: "b3085aeb0872cfe1"
+      "342595798":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1007.AppImage"
+        size: 135446284
+        sha256pre: "742f274d3b9fc18f"
+      "342595800":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1007.AppImage"
+        size: 147411328
+        sha256pre: "61e94a4790c495c2"
+      "342595801":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1007.AppImage"
+        size: 157110320
+        sha256pre: "9198e1c793c051ab"
+      "342595824":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1007.AppImage"
+        size: 160036032
+        sha256pre: "1158ded017ea7eb9"
+      "343115818":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1008.AppImage"
+        size: 147411328
+        sha256pre: "1fe26805f0c08e74"
+      "343115820":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1008_macOS_10.13.0.dmg"
+        size: 125987948
+        sha256pre: "d8841ea03a2c20c5"
+      "343115822":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1008.AppImage"
+        size: 135446284
+        sha256pre: "04403e8ce24cc51c"
+      "343115823":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1008.AppImage"
+        size: 157110320
+        sha256pre: "73d62c2c1ca83a2a"
+      "343115877":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1008.AppImage"
+        size: 160036032
+        sha256pre: "8a41cea49c6355cb"
+      "343115881":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1008.AppImage"
+        size: 114667904
+        sha256pre: "7f945a9c768428bc"
+      "343115890":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1008_macOS_10.10.0.dmg"
+        size: 114391260
+        sha256pre: "8cd50df8b8b432ab"
+      "343115891":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1008_macOS_10.12.0.dmg"
+        size: 110195843
+        sha256pre: "d1d5f2b34b043fc9"
+      "343624542":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1009.AppImage"
+        size: 160036032
+        sha256pre: "2342857843cf5396"
+      "343624544":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1009.AppImage"
+        size: 157110320
+        sha256pre: "29d23b0ad215af2b"
+      "343624547":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1009_macOS_10.12.0.dmg"
+        size: 110194093
+        sha256pre: "5c2a1a955877f527"
+      "343624548":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1009.AppImage"
+        size: 114667904
+        sha256pre: "c0beb22926088e07"
+      "343624572":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1009_macOS_10.10.0.dmg"
+        size: 114391393
+        sha256pre: "dbd48b8777420655"
+      "343624576":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1009.AppImage"
+        size: 147411328
+        sha256pre: "4d1ef4b465fd9421"
+      "343624581":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1009.AppImage"
+        size: 135446284
+        sha256pre: "0ccb849a3b428e0e"
+      "343624582":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1009_macOS_10.13.0.dmg"
+        size: 125988103
+        sha256pre: "0a27cceb90b3447f"
+      "344125429":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1010.AppImage"
+        size: 135446284
+        sha256pre: "b49c5b7840415990"
+      "344125430":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1010.AppImage"
+        size: 147411328
+        sha256pre: "14d229732e072b8f"
+      "344125433":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1010_macOS_10.10.0.dmg"
+        size: 114391456
+        sha256pre: "755d0443bc020c74"
+      "344125434":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1010.AppImage"
+        size: 157110320
+        sha256pre: "8699161c8125ed1e"
+      "344125454":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1010.AppImage"
+        size: 160036032
+        sha256pre: "35f9962b28c7d1e4"
+      "344125459":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1010.AppImage"
+        size: 114667904
+        sha256pre: "fb1c5c7fadef58a1"
+      "344125466":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1010_macOS_10.13.0.dmg"
+        size: 125987926
+        sha256pre: "b3e08d1ff36150e2"
+      "344125469":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1010_macOS_10.12.0.dmg"
+        size: 110194512
+        sha256pre: "a83e451037969397"
+      "344903542":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1011.AppImage"
+        size: 114667904
+        sha256pre: "eead3aaf929f367e"
+      "344903543":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1011.AppImage"
+        size: 160302272
+        sha256pre: "3bd5c95d07762936"
+      "344903553":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1011.AppImage"
+        size: 135565068
+        sha256pre: "6e65a61440dfdac4"
+      "344903554":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1011.AppImage"
+        size: 147632512
+        sha256pre: "edfbe0ace583ef7c"
+      "344903646":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1011.AppImage"
+        size: 157245488
+        sha256pre: "956f04c016c78756"
+      "344903658":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1011_macOS_10.13.0.dmg"
+        size: 125988134
+        sha256pre: "96d70ce23ba1a5fe"
+      "344903663":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1011_macOS_10.10.0.dmg"
+        size: 114391326
+        sha256pre: "6aeea19e86941ade"
+      "344903692":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1011_macOS_10.12.0.dmg"
+        size: 110194735
+        sha256pre: "712f70d0acab26b2"
+      "345145696":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1012_macOS_10.10.0.dmg"
+        size: 114391345
+        sha256pre: "b26975ec60116ef4"
+      "345145698":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1012.AppImage"
+        size: 114667904
+        sha256pre: "9df4a5707ee28547"
+      "345145707":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1012.AppImage"
+        size: 135565068
+        sha256pre: "bc2ce6ee02492a92"
+      "345145708":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1012.AppImage"
+        size: 147632512
+        sha256pre: "1a58aeaea0374a1e"
+      "345145757":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1012_macOS_10.12.0.dmg"
+        size: 110194920
+        sha256pre: "4fdb1dd19e1a6d09"
+      "345145760":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1012_macOS_10.13.0.dmg"
+        size: 125987835
+        sha256pre: "d3254c43b0fcfa1d"
+      "345145761":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1012.AppImage"
+        size: 157245488
+        sha256pre: "f0791f4a4ac5f315"
+      "345145762":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1012.AppImage"
+        size: 160302272
+        sha256pre: "af117f437eacf3f3"
+      "345526637":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1013.AppImage"
+        size: 160302272
+        sha256pre: "f974c2ac7876567b"
+      "345526640":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1013.AppImage"
+        size: 147632512
+        sha256pre: "e627b94feecdaea0"
+      "345526641":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1013.AppImage"
+        size: 157245488
+        sha256pre: "ab5b7e2503c8b624"
+      "345526642":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1013.AppImage"
+        size: 135565068
+        sha256pre: "6018674e62436548"
+      "345526656":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1013_macOS_10.10.0.dmg"
+        size: 114391437
+        sha256pre: "132b02917bec22cb"
+      "345526657":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1013_macOS_10.12.0.dmg"
+        size: 110194748
+        sha256pre: "3c04623280e40826"
+      "345526658":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1013.AppImage"
+        size: 114667904
+        sha256pre: "3bc175a36cc1e8cc"
+      "345526659":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1013_macOS_10.13.0.dmg"
+        size: 125989528
+        sha256pre: "a7af9499b88fae1d"
+      "345931708":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1014_macOS_10.12.0.dmg"
+        size: 110195835
+        sha256pre: "ba936c195065a6b7"
+      "345931714":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1014_macOS_10.13.0.dmg"
+        size: 125988397
+        sha256pre: "b5924eb285349e2e"
+      "345931719":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1014.AppImage"
+        size: 157245488
+        sha256pre: "65010f17a95af84a"
+      "345931720":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1014.AppImage"
+        size: 147632512
+        sha256pre: "ebdc12cbba9c1f81"
+      "345931729":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1014.AppImage"
+        size: 135565068
+        sha256pre: "9c5ec79f5c2765bb"
+      "345931739":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1014.AppImage"
+        size: 114667904
+        sha256pre: "9d401cc9f95a4348"
+      "345931744":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1014.AppImage"
+        size: 160302272
+        sha256pre: "da86685995599973"
+      "345931750":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1014_macOS_10.10.0.dmg"
+        size: 114390885
+        sha256pre: "8489f8fc0981b2e9"
+      "346510845":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1015_macOS_10.13.0.dmg"
+        size: 125988107
+        sha256pre: "26284e69c722e46a"
+      "346510846":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1015.AppImage"
+        size: 160302272
+        sha256pre: "0905a1c5b717e14e"
+      "346510848":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1015.AppImage"
+        size: 157245488
+        sha256pre: "26cd33ffa23a93c5"
+      "346510867":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1015.AppImage"
+        size: 147632512
+        sha256pre: "9aab4b9760fa8b04"
+      "346510887":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1015.AppImage"
+        size: 114667904
+        sha256pre: "ae4423e6cf8ded88"
+      "346510898":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1015_macOS_10.10.0.dmg"
+        size: 114391194
+        sha256pre: "593654e7be0e0604"
+      "346510902":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1015_macOS_10.12.0.dmg"
+        size: 110194709
+        sha256pre: "9073b5cb4724b91f"
+      "346510904":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1015.AppImage"
+        size: 135565068
+        sha256pre: "6a8e8e505648e147"
+      "347048073":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1016.AppImage"
+        size: 160302272
+        sha256pre: "5662124315e2480a"
+      "347048075":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1016.AppImage"
+        size: 147632512
+        sha256pre: "ea182dfbace1b897"
+      "347048077":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1016.AppImage"
+        size: 135565068
+        sha256pre: "f7b30bce55e546a3"
+      "347048078":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1016.AppImage"
+        size: 157245488
+        sha256pre: "c3da39589671e7e5"
+      "347048097":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1016_macOS_10.10.0.dmg"
+        size: 114390658
+        sha256pre: "8fa6101f130ba7ad"
+      "347048098":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1016.AppImage"
+        size: 114667904
+        sha256pre: "5b7e18767b944172"
+      "347048102":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1016_macOS_10.12.0.dmg"
+        size: 110194935
+        sha256pre: "8f3ad9456ccb2cac"
+      "347048105":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1016_macOS_10.13.0.dmg"
+        size: 125988022
+        sha256pre: "b5981761f4f3e447"
+      "347531945":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1017.AppImage"
+        size: 147632512
+        sha256pre: "e03272cb675fe531"
+      "347531948":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1017.AppImage"
+        size: 157245488
+        sha256pre: "07addb778e2741fe"
+      "347531949":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1017.AppImage"
+        size: 160302272
+        sha256pre: "5aa40f79b341fe83"
+      "347531950":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1017.AppImage"
+        size: 135565068
+        sha256pre: "cc76708cc486364d"
+      "347531961":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1017.AppImage"
+        size: 114667904
+        sha256pre: "ac58780e57e8a0cc"
+      "347531976":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1017_macOS_10.10.0.dmg"
+        size: 114391036
+        sha256pre: "2e2515fd6f6e1783"
+      "347531982":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1017_macOS_10.12.0.dmg"
+        size: 110194939
+        sha256pre: "eae54460275f9e42"
+      "347531987":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1017_macOS_10.13.0.dmg"
+        size: 125986845
+        sha256pre: "9a906bf696ebb9b5"
+      "348057295":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1018.AppImage"
+        size: 135565068
+        sha256pre: "9bb6b245502b84a0"
+      "348057298":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1018.AppImage"
+        size: 147632512
+        sha256pre: "b0f46841b679baf9"
+      "348057308":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1018.AppImage"
+        size: 114667904
+        sha256pre: "9f865d0e757596fa"
+      "348057311":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1018.AppImage"
+        size: 157245488
+        sha256pre: "d0b129d907f3fe23"
+      "348057334":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1018.AppImage"
+        size: 160302272
+        sha256pre: "05a754996d3e50e0"
+      "348057335":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1018_macOS_10.12.0.dmg"
+        size: 110195471
+        sha256pre: "c19694c3cc6045bc"
+      "348057338":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1018_macOS_10.10.0.dmg"
+        size: 114391121
+        sha256pre: "2c9f8fc6b6f7c88d"
+      "348057342":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1018_macOS_10.13.0.dmg"
+        size: 125988006
+        sha256pre: "534ca922cc23be22"
+      "348538873":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1019.AppImage"
+        size: 160302272
+        sha256pre: "809e5e17dc08e7cf"
+      "348538874":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1019_macOS_10.13.0.dmg"
+        size: 125988099
+        sha256pre: "e08044f1a1352faf"
+      "348538876":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1019.AppImage"
+        size: 147632512
+        sha256pre: "ae36d84b0b5af9be"
+      "348538878":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1019.AppImage"
+        size: 114667904
+        sha256pre: "15d2fc25912d3fad"
+      "348538893":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1019_macOS_10.10.0.dmg"
+        size: 114390872
+        sha256pre: "a7d412e73389eb97"
+      "348538895":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1019_macOS_10.12.0.dmg"
+        size: 110194857
+        sha256pre: "74fc24958969cd13"
+      "348538896":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1019.AppImage"
+        size: 135565068
+        sha256pre: "b98390b000f16bd5"
+      "348538898":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1019.AppImage"
+        size: 157245488
+        sha256pre: "d92da88ddcdedb66"
+      "348973240":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1020.AppImage"
+        size: 160302272
+        sha256pre: "5283552b92131aa6"
+      "348973242":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1020.AppImage"
+        size: 147632512
+        sha256pre: "8495adb3e36d47de"
+      "348973246":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1020.AppImage"
+        size: 114667904
+        sha256pre: "51d75a614d413eba"
+      "348973254":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1020_macOS_10.10.0.dmg"
+        size: 114391062
+        sha256pre: "949e0062225381a3"
+      "348973312":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1020_macOS_10.12.0.dmg"
+        size: 110195728
+        sha256pre: "19c159848b4a1af5"
+      "348973314":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1020_macOS_10.13.0.dmg"
+        size: 125988127
+        sha256pre: "924a23ad787c9187"
+      "348973325":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1020.AppImage"
+        size: 135565068
+        sha256pre: "922cac5bcacb9ca2"
+      "348973330":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1020.AppImage"
+        size: 157245488
+        sha256pre: "4cbecd058a2ab05c"
+      "349402974":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1021.AppImage"
+        size: 135565068
+        sha256pre: "362322e706e10f0f"
+      "349402975":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1021.AppImage"
+        size: 147632512
+        sha256pre: "936caa3c5aed0cd0"
+      "349402976":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1021.AppImage"
+        size: 157245488
+        sha256pre: "da0e7822c51e7536"
+      "349402993":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1021.AppImage"
+        size: 160302272
+        sha256pre: "77a2ff88dbd2c073"
+      "349403148":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1021.AppImage"
+        size: 114667904
+        sha256pre: "4c6a44903c4a9da5"
+      "349403153":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1021_macOS_10.10.0.dmg"
+        size: 114391430
+        sha256pre: "0280fba39affa260"
+      "349403163":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1021_macOS_10.12.0.dmg"
+        size: 110194827
+        sha256pre: "f2a65c67375ecf81"
+      "349403178":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1021_macOS_10.13.0.dmg"
+        size: 125989406
+        sha256pre: "e59404a8b08c277f"
+      "349866568":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1022.AppImage"
+        size: 114667904
+        sha256pre: "45ba004a81698983"
+      "349866570":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1022.AppImage"
+        size: 147632512
+        sha256pre: "2e4bdbb3692a4b85"
+      "349866571":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1022_macOS_10.10.0.dmg"
+        size: 114391405
+        sha256pre: "2fb398e09bf359b9"
+      "349866572":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1022_macOS_10.12.0.dmg"
+        size: 110194243
+        sha256pre: "893b5167ac1ac93a"
+      "349866593":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1022_macOS_10.13.0.dmg"
+        size: 125988251
+        sha256pre: "cc3bf5b4f0e754bd"
+      "349866600":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1022.AppImage"
+        size: 157245488
+        sha256pre: "5430c97d1c352602"
+      "349866601":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1022.AppImage"
+        size: 135565068
+        sha256pre: "bd08936eea17408f"
+      "349866620":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1022.AppImage"
+        size: 160302272
+        sha256pre: "8e4dbfd2757c3c85"
+      "350410598":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1023.AppImage"
+        size: 160302272
+        sha256pre: "0102c56c0c68d76a"
+      "350410600":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1023.AppImage"
+        size: 147632512
+        sha256pre: "83b51e6049844fce"
+      "350410602":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1023.AppImage"
+        size: 157245488
+        sha256pre: "12defcf8e461ca73"
+      "350410603":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1023.AppImage"
+        size: 114667904
+        sha256pre: "f1d9e22446a29261"
+      "350410624":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1023_macOS_10.10.0.dmg"
+        size: 114390194
+        sha256pre: "85f8927e81b834dd"
+      "350410634":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1023_macOS_10.12.0.dmg"
+        size: 110194494
+        sha256pre: "2409b675882cc0b6"
+      "350410641":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1023_macOS_10.13.0.dmg"
+        size: 125987743
+        sha256pre: "218eae7154987e30"
+      "350410656":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1023.AppImage"
+        size: 135565068
+        sha256pre: "efdadcc4401b6006"
+      "350979912":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1024.AppImage"
+        size: 160302272
+        sha256pre: "91e47900a6834dad"
+      "350979914":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1024.AppImage"
+        size: 114667904
+        sha256pre: "8d5af59e68633423"
+      "350979917":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1024.AppImage"
+        size: 147632512
+        sha256pre: "3f729da816180217"
+      "350979918":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1024.AppImage"
+        size: 135565068
+        sha256pre: "a79405f1ac76f1d6"
+      "350979947":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1024.AppImage"
+        size: 157245488
+        sha256pre: "3ce524447aac2eea"
+      "350979976":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1024_macOS_10.12.0.dmg"
+        size: 110194089
+        sha256pre: "2e9b03637f22c53c"
+      "350979979":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1024_macOS_10.10.0.dmg"
+        size: 114390147
+        sha256pre: "e8037d629a87642d"
+      "350979982":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1024_macOS_10.13.0.dmg"
+        size: 125986513
+        sha256pre: "738ca5e2f3c390d0"
+      "351516704":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1025_macOS_10.13.0.dmg"
+        size: 125987910
+        sha256pre: "8a5d05d804e32b36"
+      "351516710":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1025.AppImage"
+        size: 147632512
+        sha256pre: "d3072eee7199320b"
+      "351516712":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1025.AppImage"
+        size: 135565068
+        sha256pre: "a11451217eb087cf"
+      "351516713":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1025.AppImage"
+        size: 157245488
+        sha256pre: "8d5527ed3824a149"
+      "351516773":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1025.AppImage"
+        size: 160302272
+        sha256pre: "d01cce475143118f"
+      "351516777":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1025.AppImage"
+        size: 114667904
+        sha256pre: "8c418907b6000a85"
+      "351516780":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1025_macOS_10.10.0.dmg"
+        size: 114390176
+        sha256pre: "45f09011ecbd469a"
+      "351516783":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1025_macOS_10.12.0.dmg"
+        size: 110194104
+        sha256pre: "3f6eca73244aaed5"
+      "352062917":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1026.AppImage"
+        size: 114667904
+        sha256pre: "66294c2938309d8c"
+      "352062921":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1026.AppImage"
+        size: 160302272
+        sha256pre: "5d564db70045b2af"
+      "352062935":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1026.AppImage"
+        size: 135565068
+        sha256pre: "a9724204e91f618b"
+      "352062941":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1026.AppImage"
+        size: 147632512
+        sha256pre: "82f4097d8e5e192b"
+      "352062979":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1026_macOS_10.12.0.dmg"
+        size: 110195036
+        sha256pre: "7135e47c30a529f7"
+      "352062985":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1026_macOS_10.10.0.dmg"
+        size: 114390317
+        sha256pre: "0dffe9fd644ce721"
+      "352062993":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1026_macOS_10.13.0.dmg"
+        size: 125987751
+        sha256pre: "3839897beba0d0b0"
+      "352063003":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1026.AppImage"
+        size: 157245488
+        sha256pre: "e6e32e1a5b534679"
+      "352488723":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1027.AppImage"
+        size: 114667904
+        sha256pre: "53bd75961f50080b"
+      "352488724":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1027.AppImage"
+        size: 147632512
+        sha256pre: "667666cf09e8c523"
+      "352488733":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1027.AppImage"
+        size: 157245488
+        sha256pre: "553944f73420cb2d"
+      "352488734":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1027.AppImage"
+        size: 135565068
+        sha256pre: "0118785665767cce"
+      "352488752":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1027.AppImage"
+        size: 160302272
+        sha256pre: "e79b95a3803420c5"
+      "352488770":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1027_macOS_10.12.0.dmg"
+        size: 110194613
+        sha256pre: "47885cdd082c714c"
+      "352488772":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1027_macOS_10.10.0.dmg"
+        size: 114390332
+        sha256pre: "f6a7aab5711da4d1"
+      "352488779":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1027_macOS_10.13.0.dmg"
+        size: 125987807
+        sha256pre: "fa966e70204242a6"
+      "352935114":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1028_macOS_10.12.0.dmg"
+        size: 110194383
+        sha256pre: "81c8ca31ed53bbf2"
+      "352935115":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1028.AppImage"
+        size: 157245488
+        sha256pre: "2a7d591cdec2e3f4"
+      "352935116":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1028.AppImage"
+        size: 160302272
+        sha256pre: "1f9deae67c4f5ad4"
+      "352935117":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1028.AppImage"
+        size: 147632512
+        sha256pre: "d459408da9d0549e"
+      "352935144":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1028.AppImage"
+        size: 135565068
+        sha256pre: "861c2b245ff8f8ab"
+      "352935174":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1028.AppImage"
+        size: 114667904
+        sha256pre: "465acaefba72e9a1"
+      "352935185":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1028_macOS_10.10.0.dmg"
+        size: 114390436
+        sha256pre: "97510c4b3a629097"
+      "353449465":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1029.AppImage"
+        size: 147632512
+        sha256pre: "312a3e1dba294994"
+      "353449481":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1029.AppImage"
+        size: 160302272
+        sha256pre: "9771e32238cdcc7f"
+      "353449482":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1029.AppImage"
+        size: 135565068
+        sha256pre: "52af4335d1dd7e39"
+      "353449483":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1029.AppImage"
+        size: 157245488
+        sha256pre: "de03b4b3992c97e6"
+      "353449497":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1029.AppImage"
+        size: 114667904
+        sha256pre: "0a36dc76f6b8d04a"
+      "353449524":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1029_macOS_10.12.0.dmg"
+        size: 110194536
+        sha256pre: "1c5586fe677d39de"
+      "354027007":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1030.AppImage"
+        size: 147632512
+        sha256pre: "48d14bccc22c7a35"
+      "354027011":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1030.AppImage"
+        size: 135565068
+        sha256pre: "d38c0a923f248b86"
+      "354027013":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1030.AppImage"
+        size: 160302272
+        sha256pre: "e0d1e048447a4a51"
+      "354027014":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1030.AppImage"
+        size: 157245488
+        sha256pre: "ed873baaefe57ecd"
+      "354027087":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1030.AppImage"
+        size: 114667904
+        sha256pre: "069e16ca70fbc42f"
+      "354027099":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1030_macOS_10.10.0.dmg"
+        size: 114390819
+        sha256pre: "c6efc7062128a204"
+      "354027147":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1030_macOS_10.12.0.dmg"
+        size: 110195165
+        sha256pre: "f87aa9c87fa34534"
+      "354027148":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1030_macOS_10.13.0.dmg"
+        size: 125988257
+        sha256pre: "090dce9f9e545d54"
+      "354627342":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1031_macOS_10.12.0.dmg"
+        size: 110195118
+        sha256pre: "a0950c707de32a3c"
+      "354627343":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1031.AppImage"
+        size: 147632512
+        sha256pre: "539b1b534d875229"
+      "354627346":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1031.AppImage"
+        size: 135565068
+        sha256pre: "25272a91dffb4c5c"
+      "354627347":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1031.AppImage"
+        size: 157245488
+        sha256pre: "b9cf0aa0da3dc974"
+      "354627373":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1031.AppImage"
+        size: 160302272
+        sha256pre: "cb61cd11efae0722"
+      "354627378":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1031.AppImage"
+        size: 114667904
+        sha256pre: "1986a7a20a6334ab"
+      "354627384":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1031_macOS_10.10.0.dmg"
+        size: 114391153
+        sha256pre: "34a02c00ce0c0c52"
+      "354627427":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1031_macOS_10.13.0.dmg"
+        size: 125988058
+        sha256pre: "c8a76be0b7638099"
+      "355186207":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1032.AppImage"
+        size: 160302272
+        sha256pre: "d5ed32c9c08a3cb4"
+      "355186209":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1032.AppImage"
+        size: 147632512
+        sha256pre: "34c3add236ff8fe4"
+      "355186223":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1032_macOS_10.10.0.dmg"
+        size: 114391639
+        sha256pre: "2c0302d6f42da29c"
+      "355186233":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1032.AppImage"
+        size: 114667904
+        sha256pre: "09a7ec18cacb4571"
+      "355186241":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1032.AppImage"
+        size: 135565068
+        sha256pre: "dbe168ff0f217279"
+      "355186244":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1032_macOS_10.12.0.dmg"
+        size: 110195208
+        sha256pre: "190b48ed8fffb2e1"
+      "355186252":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1032_macOS_10.13.0.dmg"
+        size: 125987207
+        sha256pre: "507252924341ec7a"
+      "355186256":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1032.AppImage"
+        size: 157245488
+        sha256pre: "76064fac43d96d71"
+      "355410523":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1033.AppImage"
+        size: 147689856
+        sha256pre: "2bd44514662c6fac"
+      "355410530":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1033.AppImage"
+        size: 135585548
+        sha256pre: "789f39f8f3e3db0e"
+      "355410603":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1033.AppImage"
+        size: 114725248
+        sha256pre: "6bb7c1e6e1da6bc3"
+      "355410606":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1033.AppImage"
+        size: 157265968
+        sha256pre: "13d15fd18aab6503"
+      "355410646":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1033.AppImage"
+        size: 160347328
+        sha256pre: "24e90ba18fb6fc4b"
+      "355410663":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1033_macOS_10.12.0.dmg"
+        size: 110221908
+        sha256pre: "8f010f2ac1c8800d"
+      "355410674":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1033_macOS_10.10.0.dmg"
+        size: 114462761
+        sha256pre: "a1c6324a59afe67b"
+      "355410689":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1033_macOS_10.13.0.dmg"
+        size: 126033902
+        sha256pre: "b5a7344b980952ab"
+      "355756312":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1034.AppImage"
+        size: 157265968
+        sha256pre: "8a71dd797db35020"
+      "355756314":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1034.AppImage"
+        size: 135585548
+        sha256pre: "3dc2a44418840476"
+      "355756319":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1034.AppImage"
+        size: 147689856
+        sha256pre: "99615547b37f0f59"
+      "355756333":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1034.AppImage"
+        size: 160347328
+        sha256pre: "01dc073f497f628a"
+      "355889851":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1035.AppImage"
+        size: 147689856
+        sha256pre: "2ecbbb25d2a95fea"
+      "355889852":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1035.AppImage"
+        size: 157265968
+        sha256pre: "0f92e5f34250835c"
+      "355889854":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1035.AppImage"
+        size: 160347328
+        sha256pre: "60bfc2efd6fa817e"
+      "355889858":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1035.AppImage"
+        size: 135585548
+        sha256pre: "576bde42126ef319"
+      "356143629":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1036.AppImage"
+        size: 157265968
+        sha256pre: "afe9bad6cf79346d"
+      "356143636":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1036.AppImage"
+        size: 147689856
+        sha256pre: "015ca6bd88dc457b"
+      "356143639":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1036.AppImage"
+        size: 160347328
+        sha256pre: "7e51dc8a1502cacd"
+      "356143669":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1036.AppImage"
+        size: 135585548
+        sha256pre: "1bdd1cde2728db75"
+      "356584079":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1037.AppImage"
+        size: 135585548
+        sha256pre: "74f0529abe81767d"
+      "356584080":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1037.AppImage"
+        size: 157265968
+        sha256pre: "d7290b77e6dcaf76"
+      "356584081":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1037.AppImage"
+        size: 147689856
+        sha256pre: "54d9e428052f1be0"
+      "356584082":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1037.AppImage"
+        size: 160347328
+        sha256pre: "c8b473ac57c709c3"
+      "357126883":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1038.AppImage"
+        size: 147689856
+        sha256pre: "4c61f14429bba5a7"
+      "357126885":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1038.AppImage"
+        size: 135585548
+        sha256pre: "c31ca067bdf29887"
+      "357126886":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1038.AppImage"
+        size: 157261872
+        sha256pre: "bdd9cd28dd73dce2"
+      "357126887":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1038.AppImage"
+        size: 160347328
+        sha256pre: "7d2204330f218a76"
+      "357757039":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1039.AppImage"
+        size: 147698048
+        sha256pre: "d5654d3ddfe3c175"
+      "357757045":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1039.AppImage"
+        size: 157265968
+        sha256pre: "1b9a1adaa6a711f5"
+      "357757046":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1039.AppImage"
+        size: 135589644
+        sha256pre: "0561d1d13cff9d75"
+      "357757047":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1039.AppImage"
+        size: 160351424
+        sha256pre: "d34213300f9434c0"
+      "358381855":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1040.AppImage"
+        size: 157265968
+        sha256pre: "36b1b2a4bf73ad26"
+      "358381857":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1040.AppImage"
+        size: 135593740
+        sha256pre: "896c0342428f671b"
+      "358381862":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1040.AppImage"
+        size: 160351424
+        sha256pre: "6558bfe2f5d12beb"
+      "358381869":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1040.AppImage"
+        size: 147702144
+        sha256pre: "e49df4ad093b3cb2"
+      "358994990":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1041.AppImage"
+        size: 135593740
+        sha256pre: "ee34e6abf166795a"
+      "358994997":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1041.AppImage"
+        size: 157265968
+        sha256pre: "57d4ec68af771bbe"
+      "358994999":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1041.AppImage"
+        size: 160351424
+        sha256pre: "fd5ea5f77aa1a3df"
+      "358995000":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1041.AppImage"
+        size: 147702144
+        sha256pre: "bc7529c02d8f0fb3"
+      "359557850":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1042.AppImage"
+        size: 147702144
+        sha256pre: "0c4b1c4d9525c039"
+      "359557856":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1042.AppImage"
+        size: 157265968
+        sha256pre: "82c6cbda67f8d2b9"
+      "359557858":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1042.AppImage"
+        size: 135593740
+        sha256pre: "3de922f6ebd40ac6"
+      "359557859":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1042.AppImage"
+        size: 160351424
+        sha256pre: "1bdd7e6e97cf0184"
+      "360050590":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1043.AppImage"
+        size: 147702144
+        sha256pre: "7856579c3c99756a"
+      "360050591":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1043.AppImage"
+        size: 135593740
+        sha256pre: "09f15a75eb264d67"
+      "360050592":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1043.AppImage"
+        size: 157265968
+        sha256pre: "87d9aa47ad04096d"
+      "360050593":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1043.AppImage"
+        size: 160351424
+        sha256pre: "26440a741807f18c"
+      "360588356":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1044.AppImage"
+        size: 147702144
+        sha256pre: "95a38f63cd9c5ea3"
+      "360588358":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1044.AppImage"
+        size: 135593740
+        sha256pre: "7ebf41b28ba3f501"
+      "360588368":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1044.AppImage"
+        size: 157265968
+        sha256pre: "589d2738269121f8"
+      "360588369":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1044.AppImage"
+        size: 160351424
+        sha256pre: "d7a0437ff54733db"
+      "361268380":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1045.AppImage"
+        size: 147702144
+        sha256pre: "dc69d12ca3178db5"
+      "361268381":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1045.AppImage"
+        size: 135593740
+        sha256pre: "ff5bf9d193fb990d"
+      "361268385":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1045.AppImage"
+        size: 157265968
+        sha256pre: "4a9697cee7d520fb"
+      "361268386":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1045.AppImage"
+        size: 160351424
+        sha256pre: "ccad0b148901331b"
+      "361922192":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1046.AppImage"
+        size: 135593740
+        sha256pre: "59edc44639f757d7"
+      "361922200":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1046.AppImage"
+        size: 147702144
+        sha256pre: "09b5225beecfa76b"
+      "361922201":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1046.AppImage"
+        size: 157265968
+        sha256pre: "f5d8807036135e45"
+      "361922212":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1046.AppImage"
+        size: 160351424
+        sha256pre: "fb112f49891843b7"
+      "362622228":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1047_macOS_10.10.0.dmg"
+        size: 114455531
+        sha256pre: "6f189d0d51f0d0ab"
+      "362622233":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1047.AppImage"
+        size: 114729344
+        sha256pre: "44246f7aa2613fc9"
+      "362622238":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1047_macOS_10.13.0.dmg"
+        size: 126022945
+        sha256pre: "a7f8a3c9bc0ae1cd"
+      "362622239":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1047_macOS_10.12.0.dmg"
+        size: 110229281
+        sha256pre: "44ba56be0f2f2440"
+      "362622332":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1047.AppImage"
+        size: 135593740
+        sha256pre: "223c22b5b72dcd3f"
+      "362622337":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1047.AppImage"
+        size: 147702144
+        sha256pre: "8af967f51eb2257f"
+      "362622338":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1047.AppImage"
+        size: 157265968
+        sha256pre: "e5aa3b0f7524c798"
+      "362622339":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1047.AppImage"
+        size: 160351424
+        sha256pre: "08e31ea052a1e453"
+      "363309386":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1048.AppImage"
+        size: 114729344
+        sha256pre: "53bbff5f24b8a2ee"
+      "363309387":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1048.AppImage"
+        size: 147706240
+        sha256pre: "94646c43aeb86576"
+      "363309398":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1048_macOS_10.12.0.dmg"
+        size: 110224206
+        sha256pre: "75c8980843620f7a"
+      "363309401":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1048_macOS_10.10.0.dmg"
+        size: 114453131
+        sha256pre: "cc1c8b0a4cd5ea18"
+      "363309483":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1048_macOS_10.13.0.dmg"
+        size: 126023151
+        sha256pre: "b85623d9c3c5a226"
+      "363309489":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1048.AppImage"
+        size: 157270064
+        sha256pre: "87ba0d6ca6d02822"
+      "363309490":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1048.AppImage"
+        size: 135593740
+        sha256pre: "fbc193e3a179f86c"
+      "363309494":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1048.AppImage"
+        size: 160355520
+        sha256pre: "017c9a82a64fbcbd"
+      "363920038":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1049.AppImage"
+        size: 147706240
+        sha256pre: "6c9b879b9c49a321"
+      "363920040":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1049.AppImage"
+        size: 135593740
+        sha256pre: "5636f9e41ac12ba3"
+      "363920041":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1049.AppImage"
+        size: 157270064
+        sha256pre: "b63327bb3e737bdb"
+      "363920042":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1049.AppImage"
+        size: 160355520
+        sha256pre: "7959da78ceb2c612"
+      "363920059":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1049.AppImage"
+        size: 114729344
+        sha256pre: "a7a9d4677b9caa12"
+      "363920061":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1049_macOS_10.10.0.dmg"
+        size: 114460988
+        sha256pre: "fc208ed369bb5534"
+      "363920070":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1049_macOS_10.12.0.dmg"
+        size: 110221211
+        sha256pre: "9e21edada2dc2106"
+      "363920071":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1049_macOS_10.13.0.dmg"
+        size: 126033256
+        sha256pre: "30b7e626c67ed595"
+      "364491510":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1050_macOS_10.10.0.dmg"
+        size: 114460865
+        sha256pre: "6285717274edee8e"
+      "364491511":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1050.AppImage"
+        size: 160355520
+        sha256pre: "9cd4c7722e1f86b9"
+      "364491518":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1050.AppImage"
+        size: 147706240
+        sha256pre: "791db09e8bb5f20b"
+      "364491519":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1050.AppImage"
+        size: 135593740
+        sha256pre: "3c8f0a53c36a9824"
+      "364491534":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1050.AppImage"
+        size: 157270064
+        sha256pre: "74af10acdb1a0a26"
+      "364491539":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1050.AppImage"
+        size: 114729344
+        sha256pre: "93b7989f96abb1dc"
+      "364491547":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1050_macOS_10.12.0.dmg"
+        size: 110219732
+        sha256pre: "988d6071c6dc1783"
+      "364491548":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1050_macOS_10.13.0.dmg"
+        size: 126033402
+        sha256pre: "833df14fbf2be68d"
+      "365072892":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1051.AppImage"
+        size: 147706240
+        sha256pre: "9430e38beb365088"
+      "365072907":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1051.AppImage"
+        size: 114729344
+        sha256pre: "f41212b75d23bd67"
+      "365072913":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1051.AppImage"
+        size: 157270064
+        sha256pre: "a9223af6490b5908"
+      "365072914":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1051.AppImage"
+        size: 135593740
+        sha256pre: "6b727ccc59dcd821"
+      "365072948":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1051.AppImage"
+        size: 160355520
+        sha256pre: "c952ff4bc4e70898"
+      "365072956":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1051_macOS_10.10.0.dmg"
+        size: 114460148
+        sha256pre: "fa9f50dfe151c7a0"
+      "365072977":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1051_macOS_10.12.0.dmg"
+        size: 110221048
+        sha256pre: "80258dda4cbe81ce"
+      "365072981":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1051_macOS_10.13.0.dmg"
+        size: 126033717
+        sha256pre: "8def1a71d28779a8"
+      "365816701":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1052_macOS_10.10.0.dmg"
+        size: 114460996
+        sha256pre: "07d6d0f55ed28f18"
+      "365816702":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1052.AppImage"
+        size: 147706240
+        sha256pre: "be5258c6e4c0ddd1"
+      "365816704":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1052.AppImage"
+        size: 135593740
+        sha256pre: "dcbc9ef32f44fd14"
+      "365816705":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1052_macOS_10.12.0.dmg"
+        size: 110222254
+        sha256pre: "506e9d64b8f24eb2"
+      "365816725":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1052_macOS_10.13.0.dmg"
+        size: 126033827
+        sha256pre: "cd477beda0328a43"
+      "365816726":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1052.AppImage"
+        size: 157270064
+        sha256pre: "2c8feec50d51a2c1"
+      "365816735":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1052.AppImage"
+        size: 160355520
+        sha256pre: "39f2bf256444bde5"
+      "365816742":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1052.AppImage"
+        size: 114729344
+        sha256pre: "53b4480751c61a8b"
+      "366542784":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1053.AppImage"
+        size: 147706240
+        sha256pre: "689fd32845a8ee6f"
+      "366542799":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1053.AppImage"
+        size: 160355520
+        sha256pre: "28cc621286c54f34"
+      "366542800":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1053.AppImage"
+        size: 135593740
+        sha256pre: "5ef0b9313b6613ac"
+      "366542802":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1053.AppImage"
+        size: 157270064
+        sha256pre: "07beaa292fc465d1"
+      "366542809":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1053_macOS_10.10.0.dmg"
+        size: 114460637
+        sha256pre: "26f8c11d1d647c6b"
+      "366542811":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1053.AppImage"
+        size: 114729344
+        sha256pre: "f05fc72812e793b7"
+      "366542817":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1053_macOS_10.13.0.dmg"
+        size: 126035425
+        sha256pre: "2981c9cec534d9e2"
+      "367274318":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1054.AppImage"
+        size: 114729344
+        sha256pre: "a1c58d74512f6e2b"
+      "367274320":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1054.AppImage"
+        size: 160355520
+        sha256pre: "d92c905992de6ae0"
+      "367274322":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1054.AppImage"
+        size: 135593740
+        sha256pre: "0e1a97f37dac7f4d"
+      "367274323":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1054_macOS_10.12.0.dmg"
+        size: 110224465
+        sha256pre: "1ce12b7d0623591b"
+      "367274339":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1054_macOS_10.13.0.dmg"
+        size: 126023943
+        sha256pre: "34ca2153d5754aa8"
+      "367274357":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1054.AppImage"
+        size: 147706240
+        sha256pre: "64536c9cac5b1c9e"
+      "367274358":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1054.AppImage"
+        size: 157270064
+        sha256pre: "2e9948cd81faaf6c"
+      "368035353":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1055.AppImage"
+        size: 160355520
+        sha256pre: "17fbd1b22fc53632"
+      "368035354":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1055.AppImage"
+        size: 147706240
+        sha256pre: "b2f8aa99e5336857"
+      "368035357":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1055.AppImage"
+        size: 135593740
+        sha256pre: "cb8c60ffdf6ac63c"
+      "368035358":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1055.AppImage"
+        size: 157270064
+        sha256pre: "3306b3ad2d7807ba"
+      "368035387":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1055_macOS_10.10.0.dmg"
+        size: 114453569
+        sha256pre: "47c855b138a56c38"
+      "368035392":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1055.AppImage"
+        size: 114729344
+        sha256pre: "5e5c83fe610807e9"
+      "368035394":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1055_macOS_10.12.0.dmg"
+        size: 110224617
+        sha256pre: "37c0502525d456cb"
+      "368035395":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1055_macOS_10.13.0.dmg"
+        size: 126024899
+        sha256pre: "493c02840bcde225"
+      "368731131":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1056.AppImage"
+        size: 114729344
+        sha256pre: "7b96e5d7e3d94319"
+      "368731134":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1056.AppImage"
+        size: 147706240
+        sha256pre: "ad709e45cc18743e"
+      "368731135":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1056_macOS_10.10.0.dmg"
+        size: 114454070
+        sha256pre: "93bdb4426e39c092"
+      "368731137":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1056_macOS_10.12.0.dmg"
+        size: 110224491
+        sha256pre: "d8fcc3880af4aab9"
+      "368731200":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1056_macOS_10.13.0.dmg"
+        size: 126024173
+        sha256pre: "beaa829167c05747"
+      "368731201":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1056.AppImage"
+        size: 157270064
+        sha256pre: "5bd31941239b5103"
+      "368731202":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1056.AppImage"
+        size: 135593740
+        sha256pre: "0aa421499a96d0db"
+      "368731203":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1056.AppImage"
+        size: 160355520
+        sha256pre: "264a67c1043df736"
+      "369287234":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1057.AppImage"
+        size: 160355520
+        sha256pre: "1a6df28c6887582b"
+      "369287235":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1057_macOS_10.10.0.dmg"
+        size: 114453901
+        sha256pre: "a2df6f00a7817ddd"
+      "369287238":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1057_macOS_10.12.0.dmg"
+        size: 110223057
+        sha256pre: "de0e2da87ce1c433"
+      "369287239":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1057_macOS_10.13.0.dmg"
+        size: 126024254
+        sha256pre: "7265db878b41973d"
+      "369287265":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1057.AppImage"
+        size: 135593740
+        sha256pre: "e15bb1838987b954"
+      "369287266":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1057.AppImage"
+        size: 147706240
+        sha256pre: "614a8b30a58c7f15"
+      "369287269":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1057.AppImage"
+        size: 114729344
+        sha256pre: "1d3f83f52b1898bc"
+      "369287270":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1057.AppImage"
+        size: 157270064
+        sha256pre: "29cf782580732229"
+      "369869663":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1058.AppImage"
+        size: 147706240
+        sha256pre: "99a35ec91fd2b445"
+      "369869670":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1058.AppImage"
+        size: 114729344
+        sha256pre: "022aa5b25b419d47"
+      "369869671":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1058.AppImage"
+        size: 135593740
+        sha256pre: "3d0221e35996d04f"
+      "369869673":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1058.AppImage"
+        size: 157270064
+        sha256pre: "07901caa14daab5d"
+      "369869693":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1058.AppImage"
+        size: 160355520
+        sha256pre: "852e41f95f60d3b4"
+      "369869696":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1058_macOS_10.12.0.dmg"
+        size: 110225473
+        sha256pre: "fe8fdd426d603061"
+      "369869698":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1058_macOS_10.10.0.dmg"
+        size: 114452700
+        sha256pre: "9059000e161bcd9b"
+      "369869710":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1058_macOS_10.13.0.dmg"
+        size: 126024052
+        sha256pre: "56ce98b1affad3ad"
+      "370602163":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1059.AppImage"
+        size: 160355520
+        sha256pre: "66ba951d79dbd1a7"
+      "370602168":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1059.AppImage"
+        size: 147706240
+        sha256pre: "ed24f2d6546b9e3f"
+      "370602169":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1059.AppImage"
+        size: 135593740
+        sha256pre: "a230fd0ae53749cd"
+      "370602170":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1059.AppImage"
+        size: 157270064
+        sha256pre: "dbaae6c3079a49cb"
+      "370602232":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1059_macOS_10.10.0.dmg"
+        size: 114453987
+        sha256pre: "f2a0996028f34554"
+      "370602233":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1059.AppImage"
+        size: 114729344
+        sha256pre: "d5d4a7ee72f51376"
+      "370602238":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1059_macOS_10.12.0.dmg"
+        size: 110224488
+        sha256pre: "56ada563872893cc"
+      "370602249":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1059_macOS_10.13.0.dmg"
+        size: 126025391
+        sha256pre: "7788c3726f96fa32"
+      "371318837":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1060_macOS_10.13.0.dmg"
+        size: 126025480
+        sha256pre: "6f7254791334fa0c"
+      "371318856":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1060.AppImage"
+        size: 160355520
+        sha256pre: "3e0c99c2a6b6c4c6"
+      "371318857":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1060.AppImage"
+        size: 147706240
+        sha256pre: "c71b35ab1bb2dcc1"
+      "371318858":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1060.AppImage"
+        size: 135593740
+        sha256pre: "117f1296ca3fe2bf"
+      "371318874":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1060.AppImage"
+        size: 157270064
+        sha256pre: "4ab84a820ad57a75"
+      "371318892":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1060_macOS_10.10.0.dmg"
+        size: 114453828
+        sha256pre: "09db80261c160ffb"
+      "371318895":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1060.AppImage"
+        size: 114729344
+        sha256pre: "f85e238edf5a6377"
+      "371318898":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1060_macOS_10.12.0.dmg"
+        size: 110224387
+        sha256pre: "c053f3ef40995592"
+      "372882253":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1062.AppImage"
+        size: 160355520
+        sha256pre: "184c04ecf2544b13"
+      "372882255":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1062.AppImage"
+        size: 114729344
+        sha256pre: "6ec80c873102ce94"
+      "372882257":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1062.AppImage"
+        size: 147706240
+        sha256pre: "b63a168e4a810155"
+      "372882258":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1062.AppImage"
+        size: 135593740
+        sha256pre: "797a0b1e94f54c99"
+      "372882287":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1062.AppImage"
+        size: 157270064
+        sha256pre: "b7ec80ad841c702e"
+      "372882290":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1062_macOS_10.12.0.dmg"
+        size: 110225233
+        sha256pre: "5c04634d93b8cb01"
+      "372882293":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1062_macOS_10.10.0.dmg"
+        size: 114453950
+        sha256pre: "9e3ec80e1fe60321"
+      "372882320":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1062_macOS_10.13.0.dmg"
+        size: 126024128
+        sha256pre: "ff368665c071933a"
+      "373588230":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1063.AppImage"
+        size: 157270064
+        sha256pre: "1f48824da76ac702"
+      "373588231":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1063.AppImage"
+        size: 160355520
+        sha256pre: "813f427f377e9370"
+      "373588232":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1063_macOS_10.13.0.dmg"
+        size: 126024311
+        sha256pre: "11636e6dfd45d503"
+      "373588234":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1063.AppImage"
+        size: 114729344
+        sha256pre: "518bd16d5179a84e"
+      "373588253":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1063_macOS_10.12.0.dmg"
+        size: 110225347
+        sha256pre: "27b08b1c2d636087"
+      "373588260":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1063.AppImage"
+        size: 147706240
+        sha256pre: "b5a02409396b11ad"
+      "373588265":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1063.AppImage"
+        size: 135593740
+        sha256pre: "04805252fdf75cb5"
+      "374162510":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1064.AppImage"
+        size: 160355520
+        sha256pre: "49b7805d2045efa4"
+      "374162525":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1064_macOS_10.10.0.dmg"
+        size: 114453902
+        sha256pre: "9809d645ea3723af"
+      "374162527":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1064.AppImage"
+        size: 114729344
+        sha256pre: "c250c683dc2b0cef"
+      "374162533":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1064_macOS_10.12.0.dmg"
+        size: 110224612
+        sha256pre: "ca752be7f85a51ed"
+      "374162552":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1064_macOS_10.13.0.dmg"
+        size: 126024149
+        sha256pre: "66026ba047885d0b"
+      "374162554":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1064.AppImage"
+        size: 135593740
+        sha256pre: "317a934c932ac9bf"
+      "374162556":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1064.AppImage"
+        size: 147706240
+        sha256pre: "2d51405123ae851a"
+      "374162558":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1064.AppImage"
+        size: 157270064
+        sha256pre: "633c6e44b3c8bca7"
+      "374753898":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1065.AppImage"
+        size: 160355520
+        sha256pre: "3c025bdd52f819e3"
+      "374753899":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1065.AppImage"
+        size: 147706240
+        sha256pre: "368ae82875f022b1"
+      "374753900":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1065.AppImage"
+        size: 157270064
+        sha256pre: "0922a51a2bea175e"
+      "374753901":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1065.AppImage"
+        size: 135593740
+        sha256pre: "4e24410c96e2fc76"
+      "374753968":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1065_macOS_10.10.0.dmg"
+        size: 114453412
+        sha256pre: "5c4c08eaf0093fc0"
+      "374753971":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1065.AppImage"
+        size: 114729344
+        sha256pre: "34d1d0a4921ac5ce"
+      "374753980":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1065_macOS_10.13.0.dmg"
+        size: 126024115
+        sha256pre: "b37a45f56617c422"
+      "375515195":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1066_macOS_10.13.0.dmg"
+        size: 126024576
+        sha256pre: "97293490766442b8"
+      "375515197":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1066.AppImage"
+        size: 160355520
+        sha256pre: "4f162a06fe6cf608"
+      "375515201":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1066.AppImage"
+        size: 147706240
+        sha256pre: "8c83b0f8614c2eb6"
+      "375515202":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1066.AppImage"
+        size: 135593740
+        sha256pre: "564a276760a1c3d3"
+      "375515239":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1066.AppImage"
+        size: 157270064
+        sha256pre: "ddc6072e4b9f9cea"
+      "375515259":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1066_macOS_10.10.0.dmg"
+        size: 114453622
+        sha256pre: "cd6ca6b2c8a3e7aa"
+      "375515260":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1066_macOS_10.12.0.dmg"
+        size: 110224027
+        sha256pre: "e4a3078a0faa1686"
+      "375515261":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1066.AppImage"
+        size: 114729344
+        sha256pre: "c56cf61bc2a7df98"
+      "376234162":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1067.AppImage"
+        size: 135593740
+        sha256pre: "3a901a53b2dc2229"
+      "376234165":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1067.AppImage"
+        size: 160355520
+        sha256pre: "d262bee28c0251df"
+      "376234169":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1067.AppImage"
+        size: 114729344
+        sha256pre: "e1fdab95087da6ed"
+      "376234170":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.0.1067_macOS_10.10.0.dmg"
+        size: 114453448
+        sha256pre: "f87df2d6c26f6f32"
+      "376234218":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.1.1067_macOS_10.12.0.dmg"
+        size: 110224956
+        sha256pre: "495818623ede604a"
+      "376234220":
+        name: "Minecraft_Bedrock_Launcher_v1.x-nightly-macOS-x86_64-0.2.1067_macOS_10.13.0.dmg"
+        size: 126024410
+        sha256pre: "9c81d5b02c70fd76"
+      "376234227":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1067.AppImage"
+        size: 157270064
+        sha256pre: "245a490d41788c42"
+      "376234249":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1067.AppImage"
+        size: 147706240
+        sha256pre: "195aabd009825c0b"
+      "376953781":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1068.AppImage"
+        size: 157270064
+        sha256pre: "067868b64291f357"
+      "376953783":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1068.AppImage"
+        size: 147706240
+        sha256pre: "18bd722d0f233332"
+      "376953784":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1068.AppImage"
+        size: 135593740
+        sha256pre: "894c79fb88d37dda"
+      "376953796":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1068.AppImage"
+        size: 114729344
+        sha256pre: "5ce726a08bb2ed35"
+      "376953806":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1068.AppImage"
+        size: 160355520
+        sha256pre: "2b4cf7c2b69da3b4"
+      "377721173":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1069.AppImage"
+        size: 147706240
+        sha256pre: "7ed5e1966a03f84c"
+      "377721177":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1069.AppImage"
+        size: 135593740
+        sha256pre: "9732091cf6a749e7"
+      "377721178":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1069.AppImage"
+        size: 157270064
+        sha256pre: "30d6104cd866b2e2"
+      "377721179":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1069.AppImage"
+        size: 160355520
+        sha256pre: "9b9ee093e517dcfc"
+      "377721195":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1069.AppImage"
+        size: 114733440
+        sha256pre: "bd9fa615bd20f8bd"
+      "378400383":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1070.AppImage"
+        size: 160355520
+        sha256pre: "4049fdb36a562993"
+      "378400386":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1070.AppImage"
+        size: 157270064
+        sha256pre: "d4149e00fc5eabfc"
+      "378400388":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1070.AppImage"
+        size: 147706240
+        sha256pre: "de03d3b5752c08e6"
+      "378400389":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1070.AppImage"
+        size: 135593740
+        sha256pre: "dde901c94329644d"
+      "378400412":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1070.AppImage"
+        size: 114733440
+        sha256pre: "f8061459d1f978a4"
+      "378940150":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1071.AppImage"
+        size: 160355520
+        sha256pre: "13a295fb99e0442e"
+      "378940152":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1071.AppImage"
+        size: 157270064
+        sha256pre: "4aa2d0e99e046dab"
+      "378940162":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1071.AppImage"
+        size: 114729344
+        sha256pre: "0a5e16fcb87b7b53"
+      "378940166":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1071.AppImage"
+        size: 147706240
+        sha256pre: "d405c29a0911397f"
+      "378940177":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1071.AppImage"
+        size: 135593740
+        sha256pre: "3306d60122c65a16"
+      "379529645":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1072.AppImage"
+        size: 147706240
+        sha256pre: "4b1d8ccb35636d27"
+      "379529652":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1072.AppImage"
+        size: 135593740
+        sha256pre: "dbddd62aee4d1708"
+      "379529655":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1072.AppImage"
+        size: 157270064
+        sha256pre: "2c3721a901fdd908"
+      "379529658":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1072.AppImage"
+        size: 114733440
+        sha256pre: "f0b024039ad23a4b"
+      "379529679":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1072.AppImage"
+        size: 160355520
+        sha256pre: "0fe9c93d8b35ea59"
+      "380234363":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1073.AppImage"
+        size: 160355520
+        sha256pre: "7a8227a9e5ee6ea2"
+      "380234364":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1073.AppImage"
+        size: 147706240
+        sha256pre: "21fed73a1d2f8d75"
+      "380234366":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1073.AppImage"
+        size: 135593740
+        sha256pre: "09ba96db1cc6575a"
+      "380234367":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1073.AppImage"
+        size: 157270064
+        sha256pre: "bd0bf6801f9edc2b"
+      "380234394":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1073.AppImage"
+        size: 114733440
+        sha256pre: "3b6d9a17c2bffca0"
+      "381020888":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1074.AppImage"
+        size: 157270064
+        sha256pre: "c1810b8c02e2e87a"
+      "381020909":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1074.AppImage"
+        size: 147706240
+        sha256pre: "d09aaa1bc5240eab"
+      "381020911":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1074.AppImage"
+        size: 114733440
+        sha256pre: "23e0cecbc6534f11"
+      "381020912":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1074.AppImage"
+        size: 160355520
+        sha256pre: "dbc5e7e13bd26e30"
+      "381020946":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1074.AppImage"
+        size: 135593740
+        sha256pre: "79f7f9230e7df5f3"
+      "381860886":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1075.AppImage"
+        size: 147706240
+        sha256pre: "f475403f3c30fd7f"
+      "381860900":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1075.AppImage"
+        size: 160351424
+        sha256pre: "3c3f2eabd032d0b5"
+      "381860902":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1075.AppImage"
+        size: 135593740
+        sha256pre: "c1b8167d86dd974a"
+      "381860904":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1075.AppImage"
+        size: 157265968
+        sha256pre: "121c4eb70a261045"
+      "381860953":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1075.AppImage"
+        size: 114733440
+        sha256pre: "cd9fc86e21968506"
+      "382668085":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1076.AppImage"
+        size: 147706240
+        sha256pre: "cf3913d112c76417"
+      "382668089":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1076.AppImage"
+        size: 157265968
+        sha256pre: "5bdb1fcc46ee4901"
+      "382668115":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1076.AppImage"
+        size: 135593740
+        sha256pre: "0a2579b88f41b3ee"
+      "382668120":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1076.AppImage"
+        size: 114733440
+        sha256pre: "8311e5b4f23a3f35"
+      "382668184":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1076.AppImage"
+        size: 160351424
+        sha256pre: "25f1ca922658ac92"
+      "383374103":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1077.AppImage"
+        size: 157265968
+        sha256pre: "0475113edd9d22f6"
+      "383374104":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1077.AppImage"
+        size: 147706240
+        sha256pre: "ae16029bf9aafe95"
+      "383374107":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1077.AppImage"
+        size: 160351424
+        sha256pre: "244b3a37d22060ce"
+      "383374109":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1077.AppImage"
+        size: 114733440
+        sha256pre: "96f7aa9dfcee61f8"
+      "383374149":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1077.AppImage"
+        size: 135593740
+        sha256pre: "2c51bca43b470f48"
+      "383898785":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1078.AppImage"
+        size: 157265968
+        sha256pre: "05ab7c49b7408ad7"
+      "383898789":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1078.AppImage"
+        size: 147706240
+        sha256pre: "b5e9409c6acfb8b4"
+      "383898790":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1078.AppImage"
+        size: 135593740
+        sha256pre: "dd86e27b459acffb"
+      "383898791":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1078.AppImage"
+        size: 114733440
+        sha256pre: "fabfd29123f6c9c1"
+      "383898805":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1078.AppImage"
+        size: 160351424
+        sha256pre: "5d334e4de156d520"
+      "384477002":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1079.AppImage"
+        size: 147706240
+        sha256pre: "1b9fd0c77628c7dd"
+      "384477016":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1079.AppImage"
+        size: 160351424
+        sha256pre: "2549b6e054973469"
+      "384477019":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1079.AppImage"
+        size: 157265968
+        sha256pre: "c0aa96d177b9e152"
+      "384477020":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1079.AppImage"
+        size: 135593740
+        sha256pre: "56ec8ff28e0d43a0"
+      "384477071":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1079.AppImage"
+        size: 114733440
+        sha256pre: "1a27606d15d3e550"
+      "385318135":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1080.AppImage"
+        size: 157265968
+        sha256pre: "5e9cfffe52d521a8"
+      "385318137":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-arm64-v1.0.0.1080.AppImage"
+        size: 147706240
+        sha256pre: "0641722cc4b2df14"
+      "385318142":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1080.AppImage"
+        size: 135593740
+        sha256pre: "00da6950b2369198"
+      "385318146":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1080.AppImage"
+        size: 160351424
+        sha256pre: "6d09883f3185f5d0"
+      "385318202":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1080.AppImage"
+        size: 114733440
+        sha256pre: "3f97c56efffaacef"
+      "386188596":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-armhf-v1.0.0.1081.AppImage"
+        size: 135593740
+        sha256pre: "ee96d08bc409e042"
+      "386188597":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1081.AppImage"
+        size: 157270064
+        sha256pre: "8f0e85753e1ac425"
+      "386188599":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1081.AppImage"
+        size: 160359616
+        sha256pre: "6eb688b270026050"
+      "386188600":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1081.AppImage"
+        size: 114729344
+        sha256pre: "7a45bae3c272e563"
+      "388679040":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1084.AppImage"
+        size: 157270064
+        sha256pre: "4de0810d797ab985"
+      "388679042":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86_64-v1.0.0.1084.AppImage"
+        size: 160359616
+        sha256pre: "da052dda3993c1e4"
+      "388679044":
+        name: "Minecraft_Bedrock_Launcher-sdl3-arm64-v1.0.0.1084.AppImage"
+        size: 114729344
+        sha256pre: "35cf2abec3832d23"
+      "391382382":
+        name: "Minecraft_Bedrock_Launcher-bookworm-sdl3-x86-v1.0.0.1089.AppImage"
+        size: 157270064
+        sha256pre: "a954e3c937e998be"
   "390815313":
     tag: "v1.8.4"
     published_at: "2026-09-17T14:57:03Z"

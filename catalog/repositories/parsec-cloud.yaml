@@ -1,9 +1,175 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 67684772
 repository: "Scille/parsec-cloud"
-observed_at: "2026-11-24T21:23:28Z"
+observed_at: "2026-11-29T19:16:56Z"
 history_complete: true
 releases:
+  "326944725":
+    tag: "v3.9.0"
+    title: "Release v3.9.0"
+    published_at: "2026-06-03T08:20:45Z"
+    prerelease: false
+    assets:
+      "426171693":
+        name: "latest-hardened-mac-x86_64.yml"
+        size: 536
+        sha256pre: "d648a60a1e111cac"
+      "426171694":
+        name: "python-macos-requirements.txt"
+        size: 38298
+        sha256pre: "22a36fe818b85578"
+      "426171695":
+        name: "latest-mac-x86_64.yml"
+        size: 509
+        sha256pre: "00c3a55d72f78010"
+      "426171696":
+        name: "Parsec_3.9.0_mac_x86_64.hardened.zip"
+        size: 141126233
+        sha256pre: "718a836e7604f8f9"
+      "426171697":
+        name: "latest-linux-x86_64.yml"
+        size: 408
+        sha256pre: "6e469e520ec2b393"
+      "426171698":
+        name: "latest-mac-arm64.yml"
+        size: 506
+        sha256pre: "662cb8427c7f2634"
+      "426171699":
+        name: "Parsec_3.9.0_linux_x86_64.snap"
+        size: 151879680
+        sha256pre: "b2461206208bffe6"
+      "426171700":
+        name: "Parsec_3.9.0_mac_x86_64.hardened.dmg"
+        size: 146728924
+        sha256pre: "0e483bd8d07a0221"
+      "426171701":
+        name: "Parsec_3.9.0_mac_arm64.dmg"
+        size: 139325149
+        sha256pre: "da8f639e934edeae"
+      "426171702":
+        name: "parsec_cloud-3.9.0-cp312-cp312-win_amd64.whl"
+        size: 6636236
+        sha256pre: "f4dbc0d4d1ab4070"
+      "426171703":
+        name: "parsec-cli-3.9.0-x86_64-unknown-linux-gnu"
+        size: 31636864
+        sha256pre: "99fd9b439f96ad57"
+      "426171704":
+        name: "parsec_cloud-3.9.0-cp312-cp312-macosx_11_0_arm64.whl"
+        size: 6837903
+        sha256pre: "d5e306203ed612fd"
+      "426171705":
+        name: "checksums.sha256"
+        size: 3766
+        sha256pre: "9c0362c7e0a28bf2"
+      "426171706":
+        name: "python-linux-requirements.txt"
+        size: 38298
+        sha256pre: "22a36fe818b85578"
+      "426171707":
+        name: "python-win-requirements.txt"
+        size: 38749
+        sha256pre: "e26039821d476133"
+      "426171708":
+        name: "parsec_cloud-3.9.0-cp312-cp312-manylinux_2_28_x86_64.whl"
+        size: 7202438
+        sha256pre: "84678b5263ba49fb"
+      "426171709":
+        name: "parsec-web-3.9.0.zip"
+        size: 9091965
+        sha256pre: "f0e5db627f8996bb"
+      "426171710":
+        name: "Parsec-SBOM-Electron-linux-snap.spdx.json"
+        size: 4300113
+        sha256pre: "cb621aab9f4953ec"
+      "426171711":
+        name: "Parsec_3.9.0_mac_arm64.zip"
+        size: 133815324
+        sha256pre: "f5b9b1eec25f442d"
+      "426171712":
+        name: "Parsec-SBOM-Web.spdx.json"
+        size: 4300161
+        sha256pre: "b0f028959e1a71dc"
+      "426171713":
+        name: "Parsec-SBOM-Wheel-linux-gnu.spdx.json"
+        size: 4791532
+        sha256pre: "f3662a002d23cb9d"
+      "426171714":
+        name: "version"
+        size: 65
+        sha256pre: "63dc7e41191cc7ef"
+      "426171715":
+        name: "Parsec_3.9.0_linux_x86_64.unsigned.AppImage"
+        size: 144342476
+        sha256pre: "60b21b60ac2dd50f"
+      "426171716":
+        name: "Parsec-SBOM-Electron-linux-appimage-X64.spdx.json"
+        size: 4814967
+        sha256pre: "b4734836aee52056"
+      "426171717":
+        name: "Parsec-SBOM-Wheel-macos.spdx.json"
+        size: 4791532
+        sha256pre: "5d3fb7a4e68cd71b"
+      "426171718":
+        name: "Parsec-SBOM-Electron-macos-dmg-hardened-X64.spdx.json"
+        size: 4814952
+        sha256pre: "42fab97699f3fb63"
+      "426171719":
+        name: "parsec-cli-3.9.0-x86_64-unknown-linux-musl"
+        size: 37762016
+        sha256pre: "0c10014a1704b899"
+      "426171720":
+        name: "Parsec-SBOM-Wheel-windows.spdx.json"
+        size: 4793907
+        sha256pre: "e039f047761b6c4e"
+      "426171721":
+        name: "Parsec_3.9.0_mac_x86_64.dmg"
+        size: 146739364
+        sha256pre: "2d8508a49f0a0051"
+      "426171723":
+        name: "Parsec-SBOM-Electron-macos-dmg-X64.spdx.json"
+        size: 4814952
+        sha256pre: "f63bb7581b1fb2eb"
+      "426171724":
+        name: "Parsec-SBOM-Electron-macos-dmg-ARM64.spdx.json"
+        size: 4814952
+        sha256pre: "fee2e546380fbb9b"
+      "426171725":
+        name: "Parsec_3.9.0_mac_x86_64.zip"
+        size: 141125490
+        sha256pre: "a47cdd347d2d6b2b"
+      "426453793":
+        name: "parsec-cli_3.9.0_windows-x86_64-msvc.exe"
+        size: 30205808
+        sha256pre: "9346e0077b7afbec"
+      "426453794":
+        name: "parsec-cli_3.9.0_windows-x86_64-msvc.exe.sha256"
+        size: 64
+        sha256pre: "670bb16b03f7b000"
+      "426488021":
+        name: "latest-win-x86_64.yml"
+        size: 351
+        sha256pre: "812d6a312edc1c53"
+      "426488022":
+        name: "Parsec_3.9.0_win_x86_64.exe.blockmap"
+        size: 123819
+        sha256pre: "1d89beb7a411efda"
+      "426488023":
+        name: "latest-win-x86_64.yml.sha256"
+        size: 65
+        sha256pre: "4092a8c2f7e4e3e7"
+      "426488024":
+        name: "Parsec_3.9.0_win_x86_64.exe.blockmap.sha256"
+        size: 65
+        sha256pre: "6008f5fc9425712e"
+      "426488028":
+        name: "Parsec_3.9.0_win_x86_64.exe.sha256"
+        size: 65
+        sha256pre: "3c43bcd97da01915"
+      "426488029":
+        name: "Parsec_3.9.0_win_x86_64.exe"
+        size: 118070808
+        sha256pre: "bf6612b1918579a0"
   "337812467":
     tag: "v3.9.1"
     title: "Release v3.9.1"
@@ -564,394 +730,6 @@ releases:
         name: "Parsec_3.10.0_win_x86_64.exe"
         size: 132978240
         sha256pre: "15b301a7c2dd13a6"
-  "418408381":
-    tag: "v3.11.0-rc.2"
-    title: "Release v3.11.0-rc.2"
-    published_at: "2026-10-20T13:04:21Z"
-    prerelease: true
-    assets:
-      "659355265":
-        name: "Parsec_3.11.0-rc.2_mac_arm64.dmg"
-        size: 272817836
-        sha256pre: "dd7350591ad30321"
-      "659355267":
-        name: "python-linux-requirements.txt"
-        size: 23076
-        sha256pre: "d4e88f44da4252a8"
-      "659355268":
-        name: "latest-win-x86_64.yml"
-        size: 369
-        sha256pre: "08219827e1fdd901"
-      "659355270":
-        name: "parsec_cloud-3.11.0rc2-cp314-cp314-macosx_11_0_arm64.whl"
-        size: 6890361
-        sha256pre: "044a56e2230200f9"
-      "659355272":
-        name: "parsec-cli-3.11.0-rc.2-x86_64-unknown-linux-gnu"
-        size: 36084072
-        sha256pre: "88b491ec3a3228ec"
-      "659355273":
-        name: "Parsec-SBOM-Electron-linux-appimage-X64.spdx.json"
-        size: 3410451
-        sha256pre: "bf33255a7a54c7b8"
-      "659355274":
-        name: "python-win-requirements.txt"
-        size: 23063
-        sha256pre: "aaf3dab31df4b21c"
-      "659355275":
-        name: "parsec-cli-3.11.0-rc.2-x86_64-pc-windows-msvc.exe"
-        size: 32512000
-        sha256pre: "71a9a8e26da1bf4e"
-      "659355276":
-        name: "Parsec_3.11.0-rc.2_mac_arm64.zip"
-        size: 272032635
-        sha256pre: "70a80c242972a6ea"
-      "659355277":
-        name: "Parsec-SBOM-Electron-windows-exe-hardened-X64.spdx.json"
-        size: 3399045
-        sha256pre: "28e57b572465979f"
-      "659355278":
-        name: "latest-mac-arm64.yml"
-        size: 530
-        sha256pre: "455c757ba06084f9"
-      "659355279":
-        name: "parsec_cloud-3.11.0rc2-cp314-cp314-manylinux_2_28_x86_64.whl"
-        size: 7006584
-        sha256pre: "cbad667e92f52abb"
-      "659355280":
-        name: "version"
-        size: 80
-        sha256pre: "0e844ce395c5bdbe"
-      "659355281":
-        name: "Parsec_3.11.0-rc.2_mac_x86_64.dmg.blockmap"
-        size: 290091
-        sha256pre: "90a8bb3727ac847d"
-      "659355282":
-        name: "latest-hardened-mac-x86_64.yml"
-        size: 560
-        sha256pre: "1d65c9dc22d7ee2b"
-      "659355283":
-        name: "Parsec_3.11.0-rc.2_win_x86_64.exe"
-        size: 245577544
-        sha256pre: "db2addd741003e6b"
-      "659355284":
-        name: "Parsec_3.11.0-rc.2_win_x86_64.hardened.exe.blockmap"
-        size: 144517
-        sha256pre: "1b4b06df6c99c8d5"
-      "659355285":
-        name: "Parsec_3.11.0-rc.2_linux_x86_64.snap"
-        size: 277110784
-        sha256pre: "ddb637a276b96ab8"
-      "659355286":
-        name: "Parsec-SBOM-Electron-macos-dmg-hardened-X64.spdx.json"
-        size: 3410471
-        sha256pre: "6ce2e92c5a15b8b0"
-      "659355287":
-        name: "Parsec-SBOM-Wheel-macos.spdx.json"
-        size: 3876961
-        sha256pre: "aba1e2406523ba92"
-      "659355288":
-        name: "Parsec_3.11.0-rc.2_mac_x86_64.hardened.zip"
-        size: 169125792
-        sha256pre: "afb4ce967616406e"
-      "659355289":
-        name: "Parsec_3.11.0-rc.2_mac_x86_64.hardened.dmg"
-        size: 169382969
-        sha256pre: "4753eaa76893b89a"
-      "659355290":
-        name: "Parsec_3.11.0-rc.2_mac_x86_64.zip"
-        size: 278020895
-        sha256pre: "868f6eb2a05ff59a"
-      "659355291":
-        name: "Parsec-SBOM-Electron-macos-dmg-X64.spdx.json"
-        size: 3410471
-        sha256pre: "26b6b3f1c74e7b92"
-      "659355292":
-        name: "Parsec-SBOM-Electron-macos-dmg-ARM64.spdx.json"
-        size: 3409193
-        sha256pre: "3f9a3d980826fa64"
-      "659355293":
-        name: "checksums.sha256"
-        size: 4852
-        sha256pre: "4ffddfd638fec00e"
-      "659355294":
-        name: "latest-hardened-win-x86_64.yml"
-        size: 387
-        sha256pre: "53a0d797befb68a6"
-      "659355295":
-        name: "Parsec-SBOM-Wheel-linux-gnu.spdx.json"
-        size: 3876961
-        sha256pre: "f72fdf446465e3a0"
-      "659355296":
-        name: "python-macos-requirements.txt"
-        size: 23077
-        sha256pre: "30fcb6c889318f2f"
-      "659355297":
-        name: "parsec_cloud-3.11.0rc2-cp314-cp314-win_amd64.whl"
-        size: 6767747
-        sha256pre: "056f3d9ed401daf3"
-      "659355298":
-        name: "Parsec_3.11.0-rc.2_linux_x86_64.unsigned.AppImage"
-        size: 269818936
-        sha256pre: "01e4c58cce523534"
-      "659355299":
-        name: "Parsec_3.11.0-rc.2_mac_x86_64.dmg"
-        size: 278725716
-        sha256pre: "9255ecde6b59b63e"
-      "659355300":
-        name: "Parsec_3.11.0-rc.2_mac_x86_64.hardened.dmg.blockmap"
-        size: 178380
-        sha256pre: "fcf29eab5ace8b1f"
-      "659355301":
-        name: "Parsec-SBOM-Wheel-windows.spdx.json"
-        size: 3878637
-        sha256pre: "0d5fa8d285fb5db1"
-      "659355302":
-        name: "parsec-cli-3.11.0-rc.2-x86_64-unknown-linux-musl"
-        size: 43238096
-        sha256pre: "cdc9cdb41a4e79b6"
-      "659355303":
-        name: "latest-mac-x86_64.yml"
-        size: 533
-        sha256pre: "7427173b4c47ad76"
-      "659355304":
-        name: "Parsec_3.11.0-rc.2_mac_arm64.zip.blockmap"
-        size: 285323
-        sha256pre: "b85a748dca433810"
-      "659355305":
-        name: "Parsec-SBOM-Electron-windows-exe-X64.spdx.json"
-        size: 3399045
-        sha256pre: "b08761e892ff9021"
-      "659355306":
-        name: "Parsec_3.11.0-rc.2_mac_x86_64.hardened.zip.blockmap"
-        size: 177498
-        sha256pre: "edb6015c5529d957"
-      "659355307":
-        name: "Parsec-SBOM-Web.spdx.json"
-        size: 3397519
-        sha256pre: "8ebeed63675f89f3"
-      "659355308":
-        name: "Parsec_3.11.0-rc.2_mac_x86_64.zip.blockmap"
-        size: 290169
-        sha256pre: "569c91ceaababeae"
-      "659355309":
-        name: "Parsec_3.11.0-rc.2_win_x86_64.hardened.exe"
-        size: 137697360
-        sha256pre: "f20443e819058dc0"
-      "659355310":
-        name: "Parsec_3.11.0-rc.2_win_x86_64.exe.blockmap"
-        size: 257015
-        sha256pre: "5d16f87dc10f4854"
-      "659355311":
-        name: "parsec-web-3.11.0-rc.2.zip"
-        size: 246345719
-        sha256pre: "5e32a707f77b4068"
-      "659355312":
-        name: "Parsec-SBOM-Electron-linux-snap.spdx.json"
-        size: 3397495
-        sha256pre: "6193db6b543858ff"
-      "659355314":
-        name: "latest-linux-x86_64.yml"
-        size: 426
-        sha256pre: "5312b1da7c57f3b0"
-      "659355321":
-        name: "Parsec_3.11.0-rc.2_mac_arm64.dmg.blockmap"
-        size: 284651
-        sha256pre: "725a5bbf7e9044f9"
-  "421898573":
-    tag: "v3.11.0-rc.3"
-    title: "Release v3.11.0-rc.3"
-    published_at: "2026-10-23T13:49:43Z"
-    prerelease: true
-    assets:
-      "669270876":
-        name: "parsec_cloud-3.11.0rc3-cp314-cp314-manylinux_2_28_x86_64.whl"
-        size: 7006543
-        sha256pre: "d87591aa081bb3c5"
-      "669270877":
-        name: "parsec-cli-3.11.0-rc.3-x86_64-unknown-linux-gnu"
-        size: 36077544
-        sha256pre: "106ff54e0430b7ac"
-      "669270878":
-        name: "latest-hardened-win-x86_64.yml"
-        size: 387
-        sha256pre: "1d78c7e3ae86a18c"
-      "669270879":
-        name: "latest-linux-x86_64.yml"
-        size: 426
-        sha256pre: "d483055a9439cca6"
-      "669270880":
-        name: "latest-win-x86_64.yml"
-        size: 369
-        sha256pre: "6220556978afd834"
-      "669270881":
-        name: "Parsec_3.11.0-rc.3_linux_x86_64.snap"
-        size: 277114880
-        sha256pre: "601724c8889f9882"
-      "669270882":
-        name: "parsec-cli-3.11.0-rc.3-x86_64-pc-windows-msvc.exe"
-        size: 32525136
-        sha256pre: "c73799e65c7e6e41"
-      "669270883":
-        name: "Parsec_3.11.0-rc.3_win_x86_64.hardened.exe"
-        size: 137694856
-        sha256pre: "54388e927b145054"
-      "669270884":
-        name: "Parsec_3.11.0-rc.3_mac_arm64.zip"
-        size: 272034467
-        sha256pre: "389e0f1bbfdec551"
-      "669270885":
-        name: "Parsec_3.11.0-rc.3_mac_x86_64.dmg.blockmap"
-        size: 290238
-        sha256pre: "8b39b76b0dcb758b"
-      "669270886":
-        name: "Parsec_3.11.0-rc.3_mac_x86_64.zip"
-        size: 278034995
-        sha256pre: "3da5ae6a387cb4c5"
-      "669270889":
-        name: "Parsec-SBOM-Wheel-linux-gnu.spdx.json"
-        size: 3876989
-        sha256pre: "f2d42eebedd82e3c"
-      "669270890":
-        name: "latest-hardened-mac-x86_64.yml"
-        size: 560
-        sha256pre: "1b466d4dda8a29d2"
-      "669270891":
-        name: "parsec_cloud-3.11.0rc3-cp314-cp314-win_amd64.whl"
-        size: 6767650
-        sha256pre: "4e03f2d65481e3fd"
-      "669270892":
-        name: "python-macos-requirements.txt"
-        size: 23078
-        sha256pre: "7c29b62900550494"
-      "669270893":
-        name: "Parsec-SBOM-Wheel-windows.spdx.json"
-        size: 3878665
-        sha256pre: "3ebce8eb83f48f27"
-      "669270894":
-        name: "latest-mac-x86_64.yml"
-        size: 533
-        sha256pre: "44662ffd985dbb47"
-      "669270895":
-        name: "Parsec-SBOM-Electron-windows-exe-hardened-X64.spdx.json"
-        size: 3399045
-        sha256pre: "dba16bf1814efc32"
-      "669270897":
-        name: "Parsec-SBOM-Electron-macos-dmg-X64.spdx.json"
-        size: 3410471
-        sha256pre: "78df67e38615649f"
-      "669270898":
-        name: "Parsec_3.11.0-rc.3_mac_x86_64.dmg"
-        size: 278734285
-        sha256pre: "605577245555f8c9"
-      "669270899":
-        name: "Parsec_3.11.0-rc.3_mac_x86_64.hardened.dmg.blockmap"
-        size: 178183
-        sha256pre: "36dc71ec744d746d"
-      "669270900":
-        name: "version"
-        size: 80
-        sha256pre: "7da243e1ae82f20f"
-      "669270901":
-        name: "latest-mac-arm64.yml"
-        size: 530
-        sha256pre: "2a7a696addf0a56c"
-      "669270902":
-        name: "Parsec-SBOM-Electron-macos-dmg-ARM64.spdx.json"
-        size: 3409193
-        sha256pre: "63021377a0cef163"
-      "669270903":
-        name: "Parsec_3.11.0-rc.3_win_x86_64.hardened.exe.blockmap"
-        size: 145135
-        sha256pre: "ef53f61d58167ad2"
-      "669270904":
-        name: "Parsec-SBOM-Electron-windows-exe-X64.spdx.json"
-        size: 3399045
-        sha256pre: "acf1d9bc7acae797"
-      "669270905":
-        name: "Parsec_3.11.0-rc.3_mac_arm64.dmg"
-        size: 272815018
-        sha256pre: "c41bd08b4f288542"
-      "669270906":
-        name: "Parsec_3.11.0-rc.3_mac_x86_64.hardened.zip.blockmap"
-        size: 177916
-        sha256pre: "60ca22a4f47f0aa4"
-      "669270907":
-        name: "Parsec_3.11.0-rc.3_mac_x86_64.zip.blockmap"
-        size: 290582
-        sha256pre: "d873409810dd530c"
-      "669270908":
-        name: "Parsec_3.11.0-rc.3_mac_x86_64.hardened.zip"
-        size: 169136839
-        sha256pre: "4b21969879a15acb"
-      "669270909":
-        name: "Parsec-SBOM-Wheel-macos.spdx.json"
-        size: 3876989
-        sha256pre: "adc3935a1351a49a"
-      "669270910":
-        name: "Parsec-SBOM-Electron-macos-dmg-hardened-X64.spdx.json"
-        size: 3410471
-        sha256pre: "0d89774cd033d776"
-      "669270911":
-        name: "Parsec_3.11.0-rc.3_win_x86_64.exe"
-        size: 245582064
-        sha256pre: "65b6c0b08f0cc3e0"
-      "669270912":
-        name: "Parsec_3.11.0-rc.3_mac_arm64.zip.blockmap"
-        size: 285606
-        sha256pre: "801e88e3a503266e"
-      "669270913":
-        name: "parsec_cloud-3.11.0rc3-cp314-cp314-macosx_11_0_arm64.whl"
-        size: 6893893
-        sha256pre: "ed4c0316aff338e5"
-      "669270914":
-        name: "Parsec-SBOM-Electron-linux-snap.spdx.json"
-        size: 3397495
-        sha256pre: "e50acc6147ef6bc5"
-      "669270915":
-        name: "parsec-cli-3.11.0-rc.3-x86_64-unknown-linux-musl"
-        size: 43242792
-        sha256pre: "333028091377b5ab"
-      "669270916":
-        name: "parsec-web-3.11.0-rc.3.zip"
-        size: 246353080
-        sha256pre: "66b3d87b054ad1a2"
-      "669270917":
-        name: "python-linux-requirements.txt"
-        size: 23077
-        sha256pre: "bb2607f5a1ebe0ca"
-      "669270918":
-        name: "Parsec-SBOM-Electron-linux-appimage-X64.spdx.json"
-        size: 3410451
-        sha256pre: "ddb0b8784e631be0"
-      "669270919":
-        name: "python-win-requirements.txt"
-        size: 23064
-        sha256pre: "2e0a9782b4fb6c53"
-      "669270920":
-        name: "Parsec_3.11.0-rc.3_linux_x86_64.unsigned.AppImage"
-        size: 269815759
-        sha256pre: "4762c561c5f7fd47"
-      "669270921":
-        name: "Parsec_3.11.0-rc.3_win_x86_64.exe.blockmap"
-        size: 256544
-        sha256pre: "a6713f7b71cae0c6"
-      "669270924":
-        name: "Parsec_3.11.0-rc.3_mac_x86_64.hardened.dmg"
-        size: 169401148
-        sha256pre: "4a405acf66b40a64"
-      "669270926":
-        name: "Parsec_3.11.0-rc.3_mac_arm64.dmg.blockmap"
-        size: 284816
-        sha256pre: "2ae2c0d4d83ba23b"
-      "669270927":
-        name: "Parsec-SBOM-Web.spdx.json"
-        size: 3397519
-        sha256pre: "ec9b77005a32c4ac"
-      "669270931":
-        name: "checksums.sha256"
-        size: 4852
-        sha256pre: "c4e8ad5d856d7d86"
   "426719935":
     tag: "v3.11.0"
     title: "Release v3.11.0"
@@ -1146,222 +924,416 @@ releases:
         name: "version"
         size: 68
         sha256pre: "135338660038116e"
-  "454821918":
-    tag: "nightly"
-    title: "Nightly release"
-    published_at: "2026-11-22T23:15:36Z"
+  "459272028":
+    tag: "v3.12.0-a.2"
+    title: "Release v3.12.0-a.2"
+    published_at: "2026-11-26T10:42:40Z"
     prerelease: true
     assets:
-      "780783656":
-        name: "parsec_cloud-3.11.1a0.dev20779+55cb2e4-cp314-cp314-macosx_11_0_arm64.whl"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec_cloud-3.11.1a0.dev20779%2B55cb2e4-cp314-cp314-macosx_11_0_arm64.whl"
-        size: 6982009
-        sha256pre: "78740cc50d5aa5ba"
-      "780783657":
-        name: "python-win-requirements.txt"
-        size: 23065
-        sha256pre: "2d619b19cd5c0a1e"
-      "780783658":
-        name: "parsec-cli-3.11.1-a.0.dev.20779+55cb2e4-x86_64-pc-windows-msvc.exe"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec-cli-3.11.1-a.0.dev.20779%2B55cb2e4-x86_64-pc-windows-msvc.exe"
-        size: 32605040
-        sha256pre: "e5a5701b8b6fea67"
-      "780783659":
-        name: "Parsec-SBOM-Wheel-windows.spdx.json"
-        size: 3941747
-        sha256pre: "e7625c8eaa2faaaa"
-      "780783660":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_x86_64.hardened.dmg.blockmap"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_x86_64.hardened.dmg.blockmap"
-        size: 171359
-        sha256pre: "f38b1fb5d35833cd"
-      "780783661":
-        name: "latest-win-x86_64.yml"
-        size: 412
-        sha256pre: "6fbb2c7bc00bce74"
-      "780783662":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_arm64.dmg.blockmap"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_arm64.dmg.blockmap"
-        size: 279134
-        sha256pre: "636ae925b539093f"
-      "780783663":
-        name: "Parsec-SBOM-Electron-windows-exe-hardened-X64.spdx.json"
-        size: 3455600
-        sha256pre: "f36c912bcc75f3a5"
-      "780783664":
-        name: "parsec-cli-3.11.1-a.0.dev.20779+55cb2e4-x86_64-unknown-linux-gnu"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec-cli-3.11.1-a.0.dev.20779%2B55cb2e4-x86_64-unknown-linux-gnu"
-        size: 36177200
-        sha256pre: "58f6773d19019868"
-      "780783665":
+      "795420315":
+        name: "Parsec-SBOM-Electron-macos-dmg-hardened-X64.spdx.json"
+        size: 3462953
+        sha256pre: "1f858b31fef5167a"
+      "795420316":
+        name: "Parsec_3.12.0-a.2_mac_x86_64.dmg"
+        size: 272385815
+        sha256pre: "335196e5059dec38"
+      "795420317":
+        name: "latest-linux-x86_64.yml"
+        size: 423
+        sha256pre: "b382d3836ec3d3f1"
+      "795420318":
         name: "python-linux-requirements.txt"
-        size: 23078
-        sha256pre: "9f9eaf81bcdbc2b8"
-      "780783666":
-        name: "parsec_cloud-3.11.1a0.dev20779+55cb2e4-cp314-cp314-win_amd64.whl"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec_cloud-3.11.1a0.dev20779%2B55cb2e4-cp314-cp314-win_amd64.whl"
-        size: 6853231
-        sha256pre: "614e163fabeb435b"
-      "780783667":
-        name: "Parsec-SBOM-Wheel-macos.spdx.json"
-        size: 3939880
-        sha256pre: "063cdfbaf4ad4768"
-      "780783668":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_arm64.dmg"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_arm64.dmg"
-        size: 266538270
-        sha256pre: "7671f442edb396cf"
-      "780783669":
-        name: "checksums.sha256"
-        size: 5274
-        sha256pre: "a6538ccb0d68fdfc"
-      "780783670":
-        name: "Parsec-SBOM-Electron-linux-snap.spdx.json"
-        size: 3453860
-        sha256pre: "069c2bcbad50f6e0"
-      "780783671":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_x86_64.zip"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_x86_64.zip"
-        size: 266649015
-        sha256pre: "b145c8dd5a093a98"
-      "780783672":
-        name: "parsec-cli-3.11.1-a.0.dev.20779+55cb2e4-x86_64-unknown-linux-musl"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec-cli-3.11.1-a.0.dev.20779%2B55cb2e4-x86_64-unknown-linux-musl"
-        size: 43530792
-        sha256pre: "01b928c44bd75973"
-      "780783673":
-        name: "Parsec-SBOM-Wheel-linux-gnu.spdx.json"
-        size: 3939880
-        sha256pre: "8fab57059bfdf890"
-      "780783674":
-        name: "version"
-        size: 124
-        sha256pre: "50f42357707bbe65"
-      "780783675":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_win_x86_64.exe.blockmap"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_win_x86_64.exe.blockmap"
-        size: 266112
-        sha256pre: "4d4a151784a63a9a"
-      "780783676":
-        name: "Parsec-SBOM-Electron-windows-exe-X64.spdx.json"
-        size: 3455600
-        sha256pre: "0bffdf6d889026c1"
-      "780783677":
+        size: 22862
+        sha256pre: "24f65dbd6ec6e270"
+      "795420319":
+        name: "Parsec-SBOM-Electron-macos-dmg-X64.spdx.json"
+        size: 3462953
+        sha256pre: "8c626b2da4dd9f27"
+      "795420320":
+        name: "Parsec_3.12.0-a.2_win_x86_64.hardened.exe.blockmap"
+        size: 154856
+        sha256pre: "4382a3eb1ca5bd4f"
+      "795420321":
+        name: "Parsec_3.12.0-a.2_mac_x86_64.hardened.dmg.blockmap"
+        size: 170806
+        sha256pre: "efbc64e6918054cf"
+      "795420322":
+        name: "Parsec_3.12.0-a.2_win_x86_64.hardened.exe"
+        size: 147444448
+        sha256pre: "ad0a4ac56920ac3c"
+      "795420323":
+        name: "Parsec_3.12.0-a.2_mac_x86_64.hardened.zip"
+        size: 157524504
+        sha256pre: "4c3451856ae8f5e1"
+      "795420324":
+        name: "parsec_cloud-3.12.0a2-cp314-cp314-win_amd64.whl"
+        size: 5186190
+        sha256pre: "193c55b82e1380de"
+      "795420325":
+        name: "Parsec_3.12.0-a.2_win_x86_64.exe.blockmap"
+        size: 268001
+        sha256pre: "42b4e2a3d5c5e114"
+      "795420326":
         name: "Parsec-SBOM-Electron-linux-appimage-X64.spdx.json"
-        size: 3466792
-        sha256pre: "05c3a37212bd3327"
-      "780783678":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_arm64.zip.blockmap"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_arm64.zip.blockmap"
-        size: 273419
-        sha256pre: "5c29f5c49f32e3cc"
-      "780783679":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_x86_64.hardened.zip.blockmap"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_x86_64.hardened.zip.blockmap"
-        size: 165723
-        sha256pre: "1b1bd8f43df20ddd"
-      "780783680":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_win_x86_64.hardened.exe"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_win_x86_64.hardened.exe"
-        size: 147230440
-        sha256pre: "52686fc68b655fd4"
-      "780783681":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_x86_64.hardened.dmg"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_x86_64.hardened.dmg"
-        size: 163211024
-        sha256pre: "00a276cacd77e682"
-      "780783682":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_arm64.zip"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_arm64.zip"
-        size: 260442764
-        sha256pre: "b60972db514e6d19"
-      "780783683":
-        name: "parsec-web-3.11.1-a.0.dev.20779+55cb2e4.zip"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec-web-3.11.1-a.0.dev.20779%2B55cb2e4.zip"
-        size: 247364059
-        sha256pre: "a379f6a475ed5d35"
-      "780783684":
+        size: 3462933
+        sha256pre: "9990355330b5223f"
+      "795420327":
+        name: "parsec-web-3.12.0-a.2.zip"
+        size: 247327576
+        sha256pre: "d21706ff7356a8d2"
+      "795420328":
+        name: "parsec-cli-3.12.0-a.2-x86_64-unknown-linux-musl"
+        size: 41134992
+        sha256pre: "7402371f0fd54a37"
+      "795420329":
+        name: "Parsec-SBOM-Wheel-windows.spdx.json"
+        size: 3934524
+        sha256pre: "92eaf42ea525d19f"
+      "795420330":
+        name: "latest-hardened-mac-x86_64.yml"
+        size: 556
+        sha256pre: "6fb0e6937c605903"
+      "795420331":
+        name: "Parsec_3.12.0-a.2_mac_x86_64.hardened.zip.blockmap"
+        size: 164699
+        sha256pre: "318adbf5dc34ec06"
+      "795420332":
+        name: "Parsec_3.12.0-a.2_win_x86_64.exe"
+        size: 255476528
+        sha256pre: "b57b1ebbf8a254e6"
+      "795420333":
+        name: "Parsec-SBOM-Wheel-linux-gnu.spdx.json"
+        size: 3932657
+        sha256pre: "2e393eb303d61370"
+      "795420334":
+        name: "Parsec_3.12.0-a.2_mac_arm64.zip"
+        size: 260130757
+        sha256pre: "f4a236ea5966a74d"
+      "795420336":
+        name: "parsec_cloud-3.12.0a2-cp314-cp314-macosx_11_0_arm64.whl"
+        size: 5227859
+        sha256pre: "b1ba5949db00340e"
+      "795420337":
+        name: "Parsec-SBOM-Electron-linux-snap.spdx.json"
+        size: 3450001
+        sha256pre: "d4fb56d057f45614"
+      "795420339":
+        name: "checksums.sha256"
+        size: 4827
+        sha256pre: "4b824fa132e60a31"
+      "795420340":
+        name: "parsec-cli-3.12.0-a.2-x86_64-pc-windows-msvc.exe"
+        size: 32533328
+        sha256pre: "cfdcaf49b89f2656"
+      "795420341":
+        name: "Parsec_3.12.0-a.2_linux_x86_64.snap"
+        size: 278179840
+        sha256pre: "52aaa6b7d3d8a5d8"
+      "795420342":
+        name: "Parsec_3.12.0-a.2_mac_x86_64.hardened.dmg"
+        size: 162926561
+        sha256pre: "55b80f02a5d02409"
+      "795420344":
+        name: "latest-hardened-win-x86_64.yml"
+        size: 384
+        sha256pre: "8de1746d66432c3f"
+      "795420345":
+        name: "Parsec-SBOM-Electron-macos-dmg-ARM64.spdx.json"
+        size: 3461675
+        sha256pre: "eb27def5b5deaab5"
+      "795420347":
+        name: "latest-mac-x86_64.yml"
+        size: 529
+        sha256pre: "5b0182cce13a5084"
+      "795420348":
+        name: "latest-mac-arm64.yml"
+        size: 526
+        sha256pre: "23e6043bf328c585"
+      "795420349":
+        name: "parsec_cloud-3.12.0a2-cp314-cp314-manylinux_2_28_x86_64.whl"
+        size: 6780563
+        sha256pre: "b04763d2749d070d"
+      "795420350":
+        name: "python-win-requirements.txt"
+        size: 22849
+        sha256pre: "ddfb2721e1d863ad"
+      "795420351":
+        name: "Parsec_3.12.0-a.2_mac_x86_64.zip"
+        size: 266378060
+        sha256pre: "8ecfb1cda7a2ea97"
+      "795420352":
+        name: "Parsec_3.12.0-a.2_mac_x86_64.zip.blockmap"
+        size: 276423
+        sha256pre: "aeb35325d6db835f"
+      "795420353":
+        name: "Parsec_3.12.0-a.2_mac_arm64.dmg.blockmap"
+        size: 278452
+        sha256pre: "91e1922947fa3b77"
+      "795420354":
+        name: "Parsec-SBOM-Web.spdx.json"
+        size: 3450001
+        sha256pre: "9c76a4afb8a4dcba"
+      "795420355":
+        name: "Parsec_3.12.0-a.2_mac_arm64.zip.blockmap"
+        size: 271584
+        sha256pre: "c23e019518cf1cc1"
+      "795420356":
+        name: "Parsec-SBOM-Electron-windows-exe-X64.spdx.json"
+        size: 3451742
+        sha256pre: "36c22c12d12fb13c"
+      "795420357":
+        name: "version"
+        size: 77
+        sha256pre: "5cac36dd35f5676a"
+      "795420358":
+        name: "python-macos-requirements.txt"
+        size: 22863
+        sha256pre: "3fd59d028015b34d"
+      "795420359":
+        name: "Parsec_3.12.0-a.2_mac_x86_64.dmg.blockmap"
+        size: 285694
+        sha256pre: "4aa2101db7a6525b"
+      "795420360":
+        name: "latest-win-x86_64.yml"
+        size: 366
+        sha256pre: "320146cc31f755cf"
+      "795420361":
+        name: "Parsec-SBOM-Wheel-macos.spdx.json"
+        size: 3932657
+        sha256pre: "5c403a5f7bdda1a8"
+      "795420362":
+        name: "Parsec-SBOM-Electron-windows-exe-hardened-X64.spdx.json"
+        size: 3451742
+        sha256pre: "d36ab64c0bd95f52"
+      "795420365":
+        name: "Parsec_3.12.0-a.2_mac_arm64.dmg"
+        size: 266160976
+        sha256pre: "e37e8adcd5ff3d26"
+      "795420366":
+        name: "Parsec_3.12.0-a.2_linux_x86_64.unsigned.AppImage"
+        size: 270885242
+        sha256pre: "01ac804cdb0a86fd"
+      "795420369":
+        name: "parsec-cli-3.12.0-a.2-x86_64-unknown-linux-gnu"
+        size: 39323752
+        sha256pre: "277762ee5156e080"
+  "461925403":
+    tag: "nightly"
+    title: "Nightly release"
+    published_at: "2026-11-28T23:10:13Z"
+    prerelease: true
+    assets:
+      "806322187":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_x86_64.hardened.dmg.blockmap"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_x86_64.hardened.dmg.blockmap"
+        size: 171022
+        sha256pre: "151b2b34b79f7886"
+      "806322189":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_x86_64.hardened.zip.blockmap"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_x86_64.hardened.zip.blockmap"
+        size: 164458
+        sha256pre: "f96d16c4f2235832"
+      "806322191":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_x86_64.hardened.zip"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_x86_64.hardened.zip"
+        size: 157542917
+        sha256pre: "9d193d225181e805"
+      "806322194":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_x86_64.dmg"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_x86_64.dmg"
+        size: 272410864
+        sha256pre: "3620a0b2dbf7db30"
+      "806322195":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_x86_64.zip.blockmap"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_x86_64.zip.blockmap"
+        size: 276538
+        sha256pre: "c02f46ce308b9c0d"
+      "806322198":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_win_x86_64.hardened.exe"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_win_x86_64.hardened.exe"
+        size: 147445096
+        sha256pre: "6a2b16844bc92492"
+      "806322200":
+        name: "parsec_cloud-3.11.1a0.dev20785+093d40b-cp314-cp314-macosx_11_0_arm64.whl"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec_cloud-3.11.1a0.dev20785%2B093d40b-cp314-cp314-macosx_11_0_arm64.whl"
+        size: 5241387
+        sha256pre: "cc3de6c264a9f109"
+      "806322201":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_win_x86_64.hardened.exe.blockmap"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_win_x86_64.hardened.exe.blockmap"
+        size: 154400
+        sha256pre: "370943fe1596174c"
+      "806322202":
+        name: "parsec-cli-3.11.1-a.0.dev.20785+093d40b-x86_64-unknown-linux-gnu"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec-cli-3.11.1-a.0.dev.20785%2B093d40b-x86_64-unknown-linux-gnu"
+        size: 39343368
+        sha256pre: "96ce8293c76e4940"
+      "806322203":
+        name: "parsec-cli-3.11.1-a.0.dev.20785+093d40b-x86_64-pc-windows-msvc.exe"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec-cli-3.11.1-a.0.dev.20785%2B093d40b-x86_64-pc-windows-msvc.exe"
+        size: 32550256
+        sha256pre: "30e82e823f7553c2"
+      "806322204":
+        name: "python-macos-requirements.txt"
+        size: 22863
+        sha256pre: "3fd59d028015b34d"
+      "806322205":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_x86_64.hardened.dmg"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_x86_64.hardened.dmg"
+        size: 162944329
+        sha256pre: "08fb0cfd071600d0"
+      "806322206":
         name: "latest-hardened-win-x86_64.yml"
         size: 430
-        sha256pre: "9fba73dc152fd857"
-      "780783685":
-        name: "Parsec-SBOM-Electron-macos-dmg-ARM64.spdx.json"
-        size: 3465534
-        sha256pre: "27ed53f1b75b6339"
-      "780783686":
-        name: "Parsec-SBOM-Web.spdx.json"
-        size: 3453860
-        sha256pre: "51954773847eb054"
-      "780783687":
-        name: "latest-linux-x86_64.yml"
-        size: 469
-        sha256pre: "6eff7da03e298095"
-      "780783688":
-        name: "python-macos-requirements.txt"
-        size: 23079
-        sha256pre: "77161c24f46f5ae7"
-      "780783689":
-        name: "Parsec-SBOM-Electron-macos-dmg-hardened-X64.spdx.json"
-        size: 3466812
-        sha256pre: "011640173fcbf1ac"
-      "780783690":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_x86_64.zip.blockmap"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_x86_64.zip.blockmap"
-        size: 279537
-        sha256pre: "1c7bffad0fb71dbe"
-      "780783691":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_x86_64.dmg"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_x86_64.dmg"
-        size: 272773306
-        sha256pre: "7b1529b7bc51ed86"
-      "780783692":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_x86_64.dmg.blockmap"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_x86_64.dmg.blockmap"
-        size: 284708
-        sha256pre: "b7c57469059bc0d3"
-      "780783693":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_linux_x86_64.snap"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_linux_x86_64.snap"
-        size: 278437888
-        sha256pre: "45216834383cd1c6"
-      "780783694":
-        name: "parsec_cloud-3.11.1a0.dev20779+55cb2e4-cp314-cp314-manylinux_2_28_x86_64.whl"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec_cloud-3.11.1a0.dev20779%2B55cb2e4-cp314-cp314-manylinux_2_28_x86_64.whl"
-        size: 7115712
-        sha256pre: "9db3c46aceada943"
-      "780783695":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_mac_x86_64.hardened.zip"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_mac_x86_64.hardened.zip"
-        size: 157806748
-        sha256pre: "a6e043de4491a047"
-      "780783696":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_win_x86_64.hardened.exe.blockmap"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_win_x86_64.hardened.exe.blockmap"
-        size: 152889
-        sha256pre: "d96d9ec30d20ac53"
-      "780783697":
-        name: "latest-mac-x86_64.yml"
-        size: 593
-        sha256pre: "f9b73621be2ba518"
-      "780783698":
-        name: "Parsec-SBOM-Electron-macos-dmg-X64.spdx.json"
-        size: 3466812
-        sha256pre: "72125eef433c4899"
-      "780783699":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_win_x86_64.exe"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_win_x86_64.exe"
-        size: 255320272
-        sha256pre: "508434ab8fcea083"
-      "780783700":
-        name: "Parsec_3.11.1-a.0.dev.20779+55cb2e4_linux_x86_64.unsigned.AppImage"
-        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20779%2B55cb2e4_linux_x86_64.unsigned.AppImage"
-        size: 271227906
-        sha256pre: "3ecd2b70dc112f5b"
-      "780783701":
-        name: "latest-hardened-mac-x86_64.yml"
-        size: 620
-        sha256pre: "66d8aac27e21e29f"
-      "780783702":
+        sha256pre: "e805a891538935c5"
+      "806322207":
+        name: "parsec_cloud-3.11.1a0.dev20785+093d40b-cp314-cp314-win_amd64.whl"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec_cloud-3.11.1a0.dev20785%2B093d40b-cp314-cp314-win_amd64.whl"
+        size: 5194094
+        sha256pre: "06fd68c8c6316694"
+      "806322208":
         name: "latest-mac-arm64.yml"
         size: 590
-        sha256pre: "787ebc2e8f156039"
+        sha256pre: "7bfe98002a5d568c"
+      "806322210":
+        name: "Parsec-SBOM-Web.spdx.json"
+        size: 3456373
+        sha256pre: "5ced1dfb820a106d"
+      "806322212":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_x86_64.dmg.blockmap"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_x86_64.dmg.blockmap"
+        size: 284112
+        sha256pre: "8b2a8022726bd368"
+      "806322213":
+        name: "checksums.sha256"
+        size: 5274
+        sha256pre: "5293ccf7c3a067b5"
+      "806322214":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_x86_64.zip"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_x86_64.zip"
+        size: 266395544
+        sha256pre: "a1d71a4d06920f83"
+      "806322215":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_arm64.zip"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_arm64.zip"
+        size: 260138096
+        sha256pre: "fabec45ce7d749ed"
+      "806322216":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_arm64.zip.blockmap"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_arm64.zip.blockmap"
+        size: 271771
+        sha256pre: "21f166d26b167eba"
+      "806322217":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_arm64.dmg"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_arm64.dmg"
+        size: 266133341
+        sha256pre: "8a0270e9d52b0dd2"
+      "806322218":
+        name: "parsec-web-3.11.1-a.0.dev.20785+093d40b.zip"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec-web-3.11.1-a.0.dev.20785%2B093d40b.zip"
+        size: 247331210
+        sha256pre: "a79810f342e5b98b"
+      "806322219":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_win_x86_64.exe.blockmap"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_win_x86_64.exe.blockmap"
+        size: 268446
+        sha256pre: "0581a86c3859e3b9"
+      "806322221":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_win_x86_64.exe"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_win_x86_64.exe"
+        size: 255478296
+        sha256pre: "afc6af3708627eb7"
+      "806322223":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_mac_arm64.dmg.blockmap"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_mac_arm64.dmg.blockmap"
+        size: 278788
+        sha256pre: "a9c106527a19e946"
+      "806322224":
+        name: "parsec_cloud-3.11.1a0.dev20785+093d40b-cp314-cp314-manylinux_2_28_x86_64.whl"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec_cloud-3.11.1a0.dev20785%2B093d40b-cp314-cp314-manylinux_2_28_x86_64.whl"
+        size: 6792628
+        sha256pre: "344b8b98aa21392a"
+      "806322226":
+        name: "parsec-cli-3.11.1-a.0.dev.20785+093d40b-x86_64-unknown-linux-musl"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/parsec-cli-3.11.1-a.0.dev.20785%2B093d40b-x86_64-unknown-linux-musl"
+        size: 41162864
+        sha256pre: "4c24bb32dfebad0b"
+      "806322227":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_linux_x86_64.snap"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_linux_x86_64.snap"
+        size: 278196224
+        sha256pre: "a1d7ae9ecb009226"
+      "806322228":
+        name: "python-win-requirements.txt"
+        size: 22849
+        sha256pre: "ddfb2721e1d863ad"
+      "806322231":
+        name: "Parsec-SBOM-Wheel-linux-gnu.spdx.json"
+        size: 3939029
+        sha256pre: "ac22d9125c4177b9"
+      "806322232":
+        name: "latest-win-x86_64.yml"
+        size: 412
+        sha256pre: "e8c63f752cfc45ff"
+      "806322233":
+        name: "Parsec-SBOM-Wheel-windows.spdx.json"
+        size: 3940896
+        sha256pre: "425d75ab5e59dfaf"
+      "806322234":
+        name: "Parsec-SBOM-Electron-linux-appimage-X64.spdx.json"
+        size: 3469305
+        sha256pre: "519766a37e5092ce"
+      "806322235":
+        name: "python-linux-requirements.txt"
+        size: 22862
+        sha256pre: "24f65dbd6ec6e270"
+      "806322236":
+        name: "Parsec_3.11.1-a.0.dev.20785+093d40b_linux_x86_64.unsigned.AppImage"
+        url: "https://github.com/Scille/parsec-cloud/releases/download/nightly/Parsec_3.11.1-a.0.dev.20785%2B093d40b_linux_x86_64.unsigned.AppImage"
+        size: 270905488
+        sha256pre: "24c2fa2e298ffa04"
+      "806322237":
+        name: "Parsec-SBOM-Wheel-macos.spdx.json"
+        size: 3939029
+        sha256pre: "6dff70fe60cbc974"
+      "806322238":
+        name: "latest-hardened-mac-x86_64.yml"
+        size: 620
+        sha256pre: "adcfb35c28b64739"
+      "806322239":
+        name: "Parsec-SBOM-Electron-linux-snap.spdx.json"
+        size: 3456373
+        sha256pre: "16fabce7de6c8a1b"
+      "806322240":
+        name: "Parsec-SBOM-Electron-macos-dmg-X64.spdx.json"
+        size: 3469325
+        sha256pre: "f82180c6d4f5afd8"
+      "806322241":
+        name: "latest-linux-x86_64.yml"
+        size: 469
+        sha256pre: "5065a5d49f4a3e6f"
+      "806322242":
+        name: "Parsec-SBOM-Electron-macos-dmg-hardened-X64.spdx.json"
+        size: 3469325
+        sha256pre: "1d1c4180e5913a4d"
+      "806322243":
+        name: "Parsec-SBOM-Electron-windows-exe-hardened-X64.spdx.json"
+        size: 3458114
+        sha256pre: "d91538e4e02f299b"
+      "806322244":
+        name: "Parsec-SBOM-Electron-macos-dmg-ARM64.spdx.json"
+        size: 3468047
+        sha256pre: "3f9b5db102b559dc"
+      "806322246":
+        name: "latest-mac-x86_64.yml"
+        size: 593
+        sha256pre: "efc9e1c044259137"
+      "806322247":
+        name: "version"
+        size: 124
+        sha256pre: "01fdc11240b46ecf"
+      "806322252":
+        name: "Parsec-SBOM-Electron-windows-exe-X64.spdx.json"
+        size: 3458114
+        sha256pre: "754e90c679d5398a"
