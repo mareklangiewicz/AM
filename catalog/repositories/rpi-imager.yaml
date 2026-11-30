@@ -1,78 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 211858553
 repository: "raspberrypi/rpi-imager"
-observed_at: "2026-11-25T10:01:54Z"
+observed_at: "2026-11-30T01:31:51Z"
 history_complete: true
 releases:
-  "301812333":
-    tag: "v2.0.7"
-    published_at: "2026-03-26T12:06:00Z"
-    prerelease: false
-    assets:
-      "382050998":
-        name: "Raspberry_Pi_Imager-v2.0.7-cli-aarch64.AppImage"
-        size: 22682120
-        sha256pre: "bb583d188777c5c6"
-      "382051015":
-        name: "Raspberry_Pi_Imager-v2.0.7-cli-x86_64.AppImage"
-        size: 21674488
-        sha256pre: "2c8c9ba76dd69827"
-      "382051021":
-        name: "Raspberry_Pi_Imager-v2.0.7-desktop-aarch64.AppImage"
-        size: 39762440
-        sha256pre: "11d525c34edcca33"
-      "382051029":
-        name: "Raspberry_Pi_Imager-v2.0.7-desktop-x86_64.AppImage"
-        size: 38152696
-        sha256pre: "176f6a73b8ee7efb"
-      "382051041":
-        name: "rpi-imager_2.0.7_amd64.buildinfo"
-        size: 9683
-        sha256pre: "7ba253f5a8aa961e"
-      "382051065":
-        name: "rpi-imager_2.0.7_amd64.changes"
-        size: 3025
-        sha256pre: "d3985a5cfec53f63"
-      "382051074":
-        name: "rpi-imager_2.0.7_amd64.deb"
-        size: 37361794
-        sha256pre: "c2d2389613cf1b4e"
-      "382051093":
-        name: "rpi-imager_2.0.7_arm64.buildinfo"
-        size: 6385
-        sha256pre: "9545d22972977bbb"
-      "382051099":
-        name: "rpi-imager_2.0.7_arm64.changes"
-        size: 2526
-        sha256pre: "dcf19da1cdd11a8f"
-      "382051112":
-        name: "rpi-imager_2.0.7_arm64.deb"
-        size: 38892212
-        sha256pre: "8fc0711313cd07c3"
-      "382051124":
-        name: "rpi-imager_2.0.7.dsc"
-        size: 832
-        sha256pre: "ab19761d48e29e31"
-      "382051128":
-        name: "rpi-imager_2.0.7.tar.xz"
-        size: 4482304
-        sha256pre: "0de8bc1fca3357de"
-      "382051133":
-        name: "rpi-imager-cli_2.0.7_amd64.deb"
-        size: 20912606
-        sha256pre: "390de1e47a332827"
-      "382051141":
-        name: "rpi-imager-cli_2.0.7_arm64.deb"
-        size: 21820316
-        sha256pre: "d8b4f52cad56ea1e"
-      "382056728":
-        name: "imager-v2.0.7.exe"
-        size: 20733800
-        sha256pre: "a1bb2b60fca9cf5f"
-      "382952895":
-        name: "rpi-imager-v2.0.7.dmg"
-        size: 46076245
-        sha256pre: "63e686e95db9e8b3"
   "306666549":
     tag: "v2.0.8"
     title: "v2.0.8: Bugfixes, Fastboot improvements"
@@ -593,3 +524,105 @@ releases:
         name: "SHA256SUMS"
         size: 2485
         sha256pre: "53b318c4ce1f6c1e"
+  "459600671":
+    tag: "v2.1.0-rc1"
+    title: "v2.1.0-rc1: Privilege separation, much, much more!"
+    published_at: "2026-11-26T16:45:42Z"
+    prerelease: true
+    assets:
+      "796537010":
+        name: "imager_2.1.0-rc1.dmg"
+        size: 29193520
+        sha256pre: "fdbfec8d12fe3abb"
+      "796537163":
+        name: "imager_2.1.0-rc1.dmg.cdx.json"
+        size: 296515
+        sha256pre: "d394d6e577afeef8"
+      "796537177":
+        name: "imager_2.1.0-rc1.dmg.spdx.json"
+        size: 365932
+        sha256pre: "e03b824ddfefc975"
+      "796587413":
+        name: "rpi-imager_2.1.0.rc1-1_amd64.buildinfo"
+        size: 7587
+        sha256pre: "bd76e1daa4c7c8ce"
+      "796587458":
+        name: "rpi-imager_2.1.0.rc1-1_amd64.changes"
+        size: 5299
+        sha256pre: "d715424a7e3be89d"
+      "796587472":
+        name: "rpi-imager_2.1.0.rc1-1_amd64.deb"
+        size: 37761916
+        sha256pre: "572f1aa83016f619"
+      "796587658":
+        name: "rpi-imager_2.1.0.rc1-1_source.buildinfo"
+        size: 9245
+        sha256pre: "55f8ba5ab3ae6078"
+      "796587682":
+        name: "rpi-imager_2.1.0.rc1-1_source.changes"
+        size: 5382
+        sha256pre: "a5ce877e7553ab43"
+      "796587694":
+        name: "rpi-imager_2.1.0.rc1-1.debian.tar.xz"
+        size: 48792
+        sha256pre: "6fd2544dcc526e3b"
+      "796587718":
+        name: "rpi-imager_2.1.0.rc1-1.dsc"
+        size: 1169
+        sha256pre: "91b777dbe9d960de"
+      "796587745":
+        name: "rpi-imager_2.1.0.rc1.orig.tar.xz"
+        size: 5854412
+        sha256pre: "05b8a67f9af21ed4"
+      "796587780":
+        name: "rpi-imager-cli_2.1.0.rc1-1_amd64.deb"
+        size: 11454400
+        sha256pre: "fb06d618084f0711"
+      "796776339":
+        name: "imager_2.1.0-rc1-1-g49a3305b-dirty.exe.spdx.json"
+        size: 1165626
+        sha256pre: "81296f972f368eed"
+      "796776422":
+        name: "imager_2.1.0-rc1-1-g49a3305b-dirty.exe.cdx.json"
+        size: 883762
+        sha256pre: "740ec902d16848df"
+      "796776443":
+        name: "imager_2.1.0-rc1-1-g49a3305b-dirty.exe"
+        size: 26832768
+        sha256pre: "66e574e956b7db2f"
+      "796811029":
+        name: "rpi-imager_2.1.0.rc1-1_arm64.buildinfo"
+        size: 7609
+        sha256pre: "f2c637eb545beabf"
+      "796811062":
+        name: "rpi-imager_2.1.0.rc1-1_arm64.changes"
+        size: 5299
+        sha256pre: "f5db557e5c26acbe"
+      "796811083":
+        name: "rpi-imager_2.1.0.rc1-1_arm64.deb"
+        size: 37820756
+        sha256pre: "71bd5a97644d92f1"
+      "796811248":
+        name: "rpi-imager-cli_2.1.0.rc1-1_arm64.deb"
+        size: 11184628
+        sha256pre: "2aaa34e6f8d29afb"
+      "800235895":
+        name: "rpi-imager_2.1.0.rc1-1_armhf.buildinfo"
+        size: 7607
+        sha256pre: "45a52442d1705db8"
+      "800235929":
+        name: "rpi-imager_2.1.0.rc1-1_armhf.changes"
+        size: 5299
+        sha256pre: "1c66d988a83b2868"
+      "800235952":
+        name: "rpi-imager_2.1.0.rc1-1_armhf.deb"
+        size: 35886588
+        sha256pre: "08b42465a60ad599"
+      "800236191":
+        name: "rpi-imager-cli_2.1.0.rc1-1_armhf.deb"
+        size: 10646404
+        sha256pre: "04d626a751b2a4da"
+      "800236246":
+        name: "rpi-imager-embedded_2.1.0.rc1-1_arm64.deb"
+        size: 18114820
+        sha256pre: "41642bc38c58b137"

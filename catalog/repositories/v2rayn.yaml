@@ -1,179 +1,83 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 199570071
 repository: "2dust/v2rayN"
-observed_at: "2026-11-25T10:01:19Z"
+observed_at: "2026-11-30T01:31:23Z"
 history_complete: false
 releases:
-  "385950518":
-    tag: "7.25.1"
+  "256903626":
+    tag: "7.15.6"
     title: ""
-    published_at: "2026-09-10T01:44:13Z"
-    prerelease: true
+    published_at: "2025-10-24T06:40:07Z"
+    prerelease: false
     assets:
-      "553989969":
-        name: "v2rayN-public-key.asc"
-        size: 547
-        sha256pre: "e61a5be0450ee99e"
-      "553992102":
-        name: "v2rayN-linux-64.zip"
-        size: 142155386
-        sha256pre: "7734838bf6eb9d7b"
-      "553992129":
-        name: "v2rayN-linux-arm64.zip"
-        size: 133566647
-        sha256pre: "3903c176b63a1145"
-      "553992210":
-        name: "v2rayN-linux-64.zip.sig"
-        size: 297
-        sha256pre: "16f10cb58318af0f"
-      "553992230":
-        name: "v2rayN-linux-arm64.zip.sig"
-        size: 297
-        sha256pre: "534707c1429aef87"
-      "553992741":
-        name: "v2rayN-macos-arm64.zip"
-        size: 136874944
-        sha256pre: "05414719470e7fe2"
-      "553992908":
-        name: "v2rayN-macos-arm64.zip.sig"
-        size: 297
-        sha256pre: "994c606a4684a269"
-      "553992997":
-        name: "v2rayN-macos-64.zip"
-        size: 144312332
-        sha256pre: "357a01a33e6288d9"
-      "553993172":
-        name: "v2rayN-macos-64.zip.sig"
-        size: 297
-        sha256pre: "b40c87f9b77c877b"
-      "553994416":
-        name: "v2rayN-linux-arm64.deb"
-        size: 77786012
-        sha256pre: "21565166d8eee89f"
-      "553994466":
-        name: "v2rayN-macos-64.dmg"
-        size: 142091167
-        sha256pre: "d317402479ac6a94"
-      "553994487":
-        name: "v2rayN-macos-arm64.dmg"
-        size: 134919113
-        sha256pre: "2601945c1c6507df"
-      "553994498":
-        name: "v2rayN-linux-64.deb"
-        size: 85901752
-        sha256pre: "6431e91b0379c608"
-      "553994602":
-        name: "v2rayN-macos-64.dmg.sig"
-        size: 297
-        sha256pre: "09ffadddc0baf2bb"
-      "553994621":
-        name: "v2rayN-linux-arm64.deb.sig"
-        size: 297
-        sha256pre: "9f09ac227c411ce0"
-      "553994633":
-        name: "v2rayN-linux-64.deb.sig"
-        size: 297
-        sha256pre: "b5de04562a20429e"
-      "553994645":
-        name: "v2rayN-macos-arm64.dmg.sig"
-        size: 297
-        sha256pre: "a1668d4b1a29b636"
-      "553995116":
-        name: "v2rayN-windows-arm64.zip"
-        size: 155250511
-        sha256pre: "6a75f6f8d13f720b"
-      "553995170":
-        name: "v2rayN-windows-64.zip"
-        size: 168018831
-        sha256pre: "734fb0d41ea573fc"
-      "553995232":
-        name: "v2rayN-windows-arm64.zip.sig"
-        size: 297
-        sha256pre: "a0f2f7f0a61e033d"
-      "553995436":
-        name: "v2rayN-windows-64.zip.sig"
-        size: 297
-        sha256pre: "d6f1063b9a0edbc4"
-      "553997876":
-        name: "v2rayN-windows-64-desktop.zip"
-        size: 144024477
-        sha256pre: "e1c5b45a3eac4f8a"
-      "553997976":
-        name: "v2rayN-linux-rhel-arm64.rpm"
-        size: 89125516
-        sha256pre: "c3ff83d22855a184"
-      "553998029":
-        name: "v2rayN-windows-64-desktop.zip.sig"
-        size: 297
-        sha256pre: "cbdd56ad455441b1"
-      "553998038":
+      "308091689":
         name: "v2rayN-windows-arm64-desktop.zip"
-        size: 134329951
-        sha256pre: "536367c542139a2b"
-      "553998047":
-        name: "v2rayN-linux-rhel-64.rpm"
-        size: 95397154
-        sha256pre: "aeb994702672daa0"
-      "553998126":
-        name: "v2rayN-linux-rhel-arm64.rpm.sig"
-        size: 297
-        sha256pre: "e849dc53552a5efd"
-      "553998135":
-        name: "v2rayN-linux-rhel-64.rpm.sig"
-        size: 297
-        sha256pre: "558aef73f55b672b"
-      "553998159":
-        name: "v2rayN-windows-arm64-desktop.zip.sig"
-        size: 297
-        sha256pre: "21caac20fa996b70"
-      "554011392":
-        name: "v2rayN-linux-riscv64.deb"
-        size: 146972388
-        sha256pre: "efbb5cebb63c2f96"
-      "554011529":
-        name: "v2rayN-linux-riscv64.deb.sig"
-        size: 297
-        sha256pre: "35558f7b3bc398dd"
-      "554017504":
-        name: "v2rayN-linux-loong64.deb"
-        size: 73786888
-        sha256pre: "cf9a2d81916e5804"
-      "554017623":
-        name: "v2rayN-linux-loong64.deb.sig"
-        size: 297
-        sha256pre: "0fc858dc1e0f408e"
-      "554023368":
-        name: "v2rayN-linux-rhel-riscv64.rpm"
-        size: 88215199
-        sha256pre: "447cdae01bbc3049"
-      "554023456":
-        name: "v2rayN-linux-rhel-riscv64.rpm.sig"
-        size: 297
-        sha256pre: "c52443a61454d10b"
-      "554031401":
-        name: "v2rayN-linux-rhel-loong64.rpm"
-        size: 84721963
-        sha256pre: "a4d9d446fc1e27f6"
-      "554031476":
-        name: "v2rayN-linux-rhel-loong64.rpm.sig"
-        size: 297
-        sha256pre: "db5b1406d81cb018"
-      "557188453":
-        name: "v2rayN-windows-86.zip"
-        size: 140297680
-        sha256pre: "697174e91e2e34df"
-      "557188490":
-        name: "v2rayN-windows-86-desktop.zip"
-        size: 144580184
-        sha256pre: "bd8c332f03688a1b"
-      "557188626":
-        name: "v2rayN-windows-86-desktop.zip.sig"
-        size: 297
-        sha256pre: "42247dc48e8087db"
-      "557188629":
-        name: "v2rayN-windows-86.zip.sig"
-        size: 297
-        sha256pre: "27a4ffd8a6602cd6"
+        size: 101378384
+        sha256pre: "f702d7824b4130ef"
+      "308091690":
+        name: "v2rayN-windows-64-desktop.zip"
+        size: 108068940
+        sha256pre: "9136dd7e115e3fe1"
+      "308091705":
+        name: "v2rayN-windows-arm64.zip"
+        size: 64562729
+        sha256pre: "b7918edb54c64aca"
+      "308091714":
+        name: "v2rayN-windows-64.zip"
+        size: 69522468
+        sha256pre: "a9917b3626e69179"
+      "308091720":
+        name: "v2rayN-windows-64-SelfContained.zip"
+        size: 139237306
+        sha256pre: "e67b983ea72062b0"
+      "308091881":
+        name: "v2rayN-macos-arm64.dmg"
+        size: 103390839
+        sha256pre: "250e48f041bf1978"
+      "308091885":
+        name: "v2rayN-macos-64.dmg"
+        size: 108175791
+        sha256pre: "220eca83002dee8e"
+      "308091892":
+        name: "v2rayN-linux-arm64.deb"
+        size: 69989168
+        sha256pre: "3d4f224462488680"
+      "308091897":
+        name: "v2rayN-linux-64.deb"
+        size: 77647484
+        sha256pre: "312ed86bba28e9b7"
+      "308091910":
+        name: "v2rayN-macos-arm64.zip"
+        size: 106475201
+        sha256pre: "416d2f19269526cb"
+      "308091923":
+        name: "v2rayN-macos-64.zip"
+        size: 111616486
+        sha256pre: "7df7dbab09505143"
+      "308092002":
+        name: "v2rayN-linux-arm64.AppImage"
+        size: 102633856
+        sha256pre: "4d8fedfabb37d0bf"
+      "308092015":
+        name: "v2rayN-linux-64.AppImage"
+        size: 108664000
+        sha256pre: "46ea4b62e4e32b94"
+      "308092049":
+        name: "v2rayN-linux-arm64.zip"
+        size: 104709231
+        sha256pre: "052736def2951453"
+      "308092052":
+        name: "v2rayN-linux-64.zip"
+        size: 111298731
+        sha256pre: "54122dfc63bba672"
+      "308092875":
+        name: "v2rayN-linux-rhel-x64.rpm"
+        size: 104865255
+        sha256pre: "cde5ce8fdc3c581b"
+      "308092896":
+        name: "v2rayN-linux-rhel-arm64.rpm"
+        size: 98884727
+        sha256pre: "b1a776e610d689c8"
   "392288380":
     tag: "7.25.2"
     published_at: "2026-09-20T02:32:04Z"
@@ -1747,3 +1651,405 @@ releases:
         name: "WebAPI-update.json.sig"
         size: 297
         sha256pre: "1137d136be71777f"
+  "460086121":
+    tag: "8.0.2"
+    title: ""
+    published_at: "2026-11-27T02:12:24Z"
+    prerelease: true
+    assets:
+      "798570631":
+        name: "v2rayN-public-key.asc"
+        size: 547
+        sha256pre: "e61a5be0450ee99e"
+      "798583622":
+        name: "v2rayN-linux-86.deb"
+        size: 72158008
+        sha256pre: "f4d10d1f29e87d8b"
+      "798583765":
+        name: "v2rayN-linux-86.deb.sig"
+        size: 297
+        sha256pre: "c3921aa833cb4a53"
+      "798587566":
+        name: "v2rayN-linux-rhel-86.rpm"
+        size: 72689087
+        sha256pre: "d9a41083d897186a"
+      "798587724":
+        name: "v2rayN-linux-rhel-86.rpm.sig"
+        size: 297
+        sha256pre: "86a37b38b56780d5"
+      "798589654":
+        name: "v2rayN-linux-arm64.zip"
+        size: 135598028
+        sha256pre: "cb80a0d71ff12a05"
+      "798589863":
+        name: "v2rayN-linux-arm64.zip.sig"
+        size: 297
+        sha256pre: "77e042959727f468"
+      "798590187":
+        name: "v2rayN-linux-64.zip"
+        size: 144187258
+        sha256pre: "ba698c113a168fb6"
+      "798590579":
+        name: "v2rayN-linux-64.zip.sig"
+        size: 297
+        sha256pre: "635cd0324f7c64c3"
+      "798590751":
+        name: "v2rayN-windows-86.zip"
+        size: 141779699
+        sha256pre: "479d7bf2c217a53e"
+      "798591088":
+        name: "v2rayN-windows-86.zip.sig"
+        size: 297
+        sha256pre: "59abb30ec0bdfe0f"
+      "798591254":
+        name: "v2rayN-windows-86-desktop.zip"
+        size: 146855743
+        sha256pre: "aa6c86febc70a828"
+      "798591279":
+        name: "v2rayN-linux-arm64-aot.zip"
+        size: 112546001
+        sha256pre: "027259eb4d91005b"
+      "798591291":
+        name: "v2rayN-linux-64-aot.zip"
+        size: 120594349
+        sha256pre: "5572670bd52c3bab"
+      "798591414":
+        name: "v2rayN-linux-arm64-aot.zip.sig"
+        size: 297
+        sha256pre: "8a8fe6d5b2faf10e"
+      "798591435":
+        name: "v2rayN-linux-64-aot.zip.sig"
+        size: 297
+        sha256pre: "478dc500517cbc00"
+      "798591555":
+        name: "v2rayN-windows-86-desktop.zip.sig"
+        size: 297
+        sha256pre: "3ba655d4fcfb6fbf"
+      "798592080":
+        name: "v2rayN-windows-arm64.zip"
+        size: 156666902
+        sha256pre: "c2729ee6e4c6e552"
+      "798592101":
+        name: "v2rayN-windows-64.zip"
+        size: 169351411
+        sha256pre: "9195621700dd1c92"
+      "798592141":
+        name: "v2rayN-macos-64.zip"
+        size: 146525993
+        sha256pre: "4d91f8bb438b91f3"
+      "798592322":
+        name: "v2rayN-macos-arm64.zip"
+        size: 139070937
+        sha256pre: "80f8d46cb1232a58"
+      "798592524":
+        name: "v2rayN-macos-64.zip.sig"
+        size: 297
+        sha256pre: "4321fc96de84d75e"
+      "798592556":
+        name: "v2rayN-windows-arm64.zip.sig"
+        size: 297
+        sha256pre: "ce4ab11928ab3699"
+      "798592603":
+        name: "v2rayN-windows-64.zip.sig"
+        size: 297
+        sha256pre: "9200c57844b6aa1f"
+      "798592791":
+        name: "v2rayN-macos-arm64.zip.sig"
+        size: 297
+        sha256pre: "cadcafebc0402b3a"
+      "798594038":
+        name: "v2rayN-macos-64.dmg"
+        size: 144230717
+        sha256pre: "f27c312a7f3a5249"
+      "798594246":
+        name: "v2rayN-macos-arm64.dmg"
+        size: 137082677
+        sha256pre: "939f8a4b0e956eda"
+      "798594387":
+        name: "v2rayN-macos-64.dmg.sig"
+        size: 297
+        sha256pre: "d07e16fd9b1e60f1"
+      "798594585":
+        name: "v2rayN-macos-arm64.dmg.sig"
+        size: 297
+        sha256pre: "da5eb95947a41ed5"
+      "798596002":
+        name: "v2rayN-windows-64-desktop.zip"
+        size: 146126167
+        sha256pre: "e82dff7202d7d574"
+      "798596005":
+        name: "v2rayN-windows-arm64-desktop.zip"
+        size: 136499033
+        sha256pre: "937497682bf3f065"
+      "798596454":
+        name: "v2rayN-windows-64-desktop.zip.sig"
+        size: 297
+        sha256pre: "f0f92e909fa0584a"
+      "798596480":
+        name: "v2rayN-windows-arm64-desktop.zip.sig"
+        size: 297
+        sha256pre: "87d27c622499e6ca"
+      "798597516":
+        name: "v2rayN-linux-riscv64.deb"
+        size: 148989456
+        sha256pre: "3e1ed09d43f4bf9c"
+      "798597699":
+        name: "v2rayN-linux-ppc64le.deb"
+        size: 69936444
+        sha256pre: "e91beb47c6fce2a5"
+      "798597726":
+        name: "v2rayN-macos-arm64-aot.zip"
+        size: 113472511
+        sha256pre: "53ade7396ead2d8e"
+      "798597835":
+        name: "v2rayN-linux-loong64.deb"
+        size: 144706428
+        sha256pre: "32dc59b73d378ad8"
+      "798597876":
+        name: "v2rayN-macos-64-aot.zip"
+        size: 120448031
+        sha256pre: "62b1c423c350cca8"
+      "798598012":
+        name: "v2rayN-macos-arm64-aot.zip.sig"
+        size: 297
+        sha256pre: "4628ea91123b3a55"
+      "798598086":
+        name: "v2rayN-linux-arm64.deb"
+        size: 79310132
+        sha256pre: "f9d16332839f3cbf"
+      "798598151":
+        name: "v2rayN-macos-64-aot.zip.sig"
+        size: 297
+        sha256pre: "87e1795df4a993ee"
+      "798598210":
+        name: "v2rayN-linux-64.deb"
+        size: 88010300
+        sha256pre: "f8df51a766d545ca"
+      "798598402":
+        name: "v2rayN-linux-riscv64.deb.sig"
+        size: 297
+        sha256pre: "2a30dc08ca9dab44"
+      "798598434":
+        name: "v2rayN-linux-ppc64le.deb.sig"
+        size: 297
+        sha256pre: "3807a6d3fa853f91"
+      "798598463":
+        name: "v2rayN-linux-loong64.deb.sig"
+        size: 297
+        sha256pre: "9c7ac62ec8aa1b18"
+      "798598486":
+        name: "v2rayN-linux-arm64.deb.sig"
+        size: 297
+        sha256pre: "94b0bbe325df0889"
+      "798598522":
+        name: "v2rayN-linux-64.deb.sig"
+        size: 297
+        sha256pre: "e3b0c4a5c226487f"
+      "798605162":
+        name: "v2rayN-windows-64-desktop-aot.zip"
+        size: 119928144
+        sha256pre: "8c153172ab745231"
+      "798605250":
+        name: "v2rayN-windows-arm64-desktop-aot.zip"
+        size: 110793122
+        sha256pre: "82edd19cc509c64a"
+      "798605362":
+        name: "v2rayN-windows-64-desktop-aot.zip.sig"
+        size: 297
+        sha256pre: "d2e0f78106102a3a"
+      "798605608":
+        name: "v2rayN-windows-arm64-desktop-aot.zip.sig"
+        size: 297
+        sha256pre: "fa086644573e87db"
+      "798613680":
+        name: "v2rayN-windows-86-desktop.exe"
+        size: 118712591
+        sha256pre: "a97a29bdf143391b"
+      "798614057":
+        name: "v2rayN-windows-64-desktop.exe"
+        size: 128206591
+        sha256pre: "b60ab6fa9a45740c"
+      "798614107":
+        name: "v2rayN-windows-86-desktop.exe.sig"
+        size: 297
+        sha256pre: "f9a99a6e4c14595e"
+      "798614172":
+        name: "v2rayN-windows-64.exe"
+        size: 127037295
+        sha256pre: "fc12df3a26d964ab"
+      "798614358":
+        name: "v2rayN-windows-86.exe"
+        size: 116851341
+        sha256pre: "770183a26b1f1ccf"
+      "798614402":
+        name: "v2rayN-windows-64-desktop.exe.sig"
+        size: 297
+        sha256pre: "2eab35869898ca90"
+      "798614530":
+        name: "v2rayN-windows-64.exe.sig"
+        size: 297
+        sha256pre: "7d56151a7e6a1180"
+      "798614764":
+        name: "v2rayN-windows-arm64.exe"
+        size: 115505973
+        sha256pre: "3ef325be09dcf839"
+      "798614771":
+        name: "v2rayN-windows-86.exe.sig"
+        size: 297
+        sha256pre: "5d7c83a18d66fad5"
+      "798615147":
+        name: "v2rayN-windows-arm64.exe.sig"
+        size: 297
+        sha256pre: "d517573eb4a4e746"
+      "798615218":
+        name: "v2rayN-windows-arm64-desktop.exe"
+        size: 120438685
+        sha256pre: "6efcdbacc8085270"
+      "798615582":
+        name: "v2rayN-windows-arm64-desktop.exe.sig"
+        size: 297
+        sha256pre: "6625a402d477e530"
+      "798623660":
+        name: "v2rayN-linux-rhel-riscv64.rpm"
+        size: 90340673
+        sha256pre: "139cf2864c848cf9"
+      "798623934":
+        name: "v2rayN-linux-rhel-ppc64le.rpm"
+        size: 71724502
+        sha256pre: "4f3e319f3bc321bb"
+      "798624153":
+        name: "v2rayN-linux-rhel-loong64.rpm"
+        size: 87903952
+        sha256pre: "7895cd5b4b726a42"
+      "798624405":
+        name: "v2rayN-linux-rhel-arm64.rpm"
+        size: 91253302
+        sha256pre: "284813d7a26d118a"
+      "798624671":
+        name: "v2rayN-linux-rhel-64.rpm"
+        size: 97493439
+        sha256pre: "24b470b2e9f9b3cd"
+      "798625027":
+        name: "v2rayN-linux-rhel-riscv64.rpm.sig"
+        size: 297
+        sha256pre: "3dbe0892b8973286"
+      "798625152":
+        name: "v2rayN-linux-rhel-ppc64le.rpm.sig"
+        size: 297
+        sha256pre: "16a4aba46c567676"
+      "798625238":
+        name: "v2rayN-linux-rhel-loong64.rpm.sig"
+        size: 297
+        sha256pre: "2382bca52d33914d"
+      "798625334":
+        name: "v2rayN-linux-rhel-arm64.rpm.sig"
+        size: 297
+        sha256pre: "9b7ab72f91b28d22"
+      "798625443":
+        name: "v2rayN-linux-rhel-64.rpm.sig"
+        size: 297
+        sha256pre: "b3addcd758960957"
+      "798630977":
+        name: "v2rayN-windows-arm64-WebAPI.zip"
+        size: 130692179
+        sha256pre: "978ccbd941f18e6e"
+      "798631371":
+        name: "v2rayN-windows-arm64-WebAPI-update.zip"
+        size: 54588108
+        sha256pre: "40085b2e4b769054"
+      "798631586":
+        name: "v2rayN-windows-64-WebAPI.zip"
+        size: 140188652
+        sha256pre: "fa5403f94036a377"
+      "798631921":
+        name: "v2rayN-windows-64-WebAPI-update.zip"
+        size: 56970548
+        sha256pre: "24e3774bf2bca31a"
+      "798632134":
+        name: "v2rayN-linux-riscv64-WebAPI.zip"
+        size: 208246480
+        sha256pre: "a78126359f27ceb8"
+      "798632767":
+        name: "v2rayN-linux-riscv64-WebAPI-update.zip"
+        size: 135056256
+        sha256pre: "2fdc5b8de52db1c1"
+      "798633130":
+        name: "v2rayN-linux-loong64-WebAPI.zip"
+        size: 118602428
+        sha256pre: "bbdfa34da54e9438"
+      "798633504":
+        name: "v2rayN-linux-loong64-WebAPI-update.zip"
+        size: 44749447
+        sha256pre: "76120f4aeb434aa2"
+      "798633714":
+        name: "v2rayN-linux-arm64-WebAPI.zip"
+        size: 123041510
+        sha256pre: "1e0fca3bcb67f643"
+      "798634045":
+        name: "v2rayN-linux-arm64-WebAPI-update.zip"
+        size: 47661243
+        sha256pre: "4c786beb1e31d089"
+      "798634216":
+        name: "v2rayN-linux-64-WebAPI.zip"
+        size: 131159227
+        sha256pre: "17e05d8cf7085d27"
+      "798634504":
+        name: "v2rayN-linux-64-WebAPI-update.zip"
+        size: 49905559
+        sha256pre: "8ef7f99010940a1a"
+      "798634692":
+        name: "v2rayN-windows-arm64-WebAPI.zip.sig"
+        size: 297
+        sha256pre: "a3a57879b0bbc4df"
+      "798634753":
+        name: "v2rayN-windows-arm64-WebAPI-update.zip.sig"
+        size: 297
+        sha256pre: "16bbab7926666dc2"
+      "798634822":
+        name: "v2rayN-windows-64-WebAPI.zip.sig"
+        size: 297
+        sha256pre: "e63106537885244a"
+      "798634901":
+        name: "v2rayN-windows-64-WebAPI-update.zip.sig"
+        size: 297
+        sha256pre: "c2fa68bf3a7cb3eb"
+      "798634964":
+        name: "v2rayN-linux-riscv64-WebAPI.zip.sig"
+        size: 297
+        sha256pre: "1b941c88d4bceb87"
+      "798635018":
+        name: "v2rayN-linux-riscv64-WebAPI-update.zip.sig"
+        size: 297
+        sha256pre: "9b13e93bb8538a9a"
+      "798635103":
+        name: "v2rayN-linux-loong64-WebAPI.zip.sig"
+        size: 297
+        sha256pre: "8cddceab7f81adfe"
+      "798635177":
+        name: "v2rayN-linux-loong64-WebAPI-update.zip.sig"
+        size: 297
+        sha256pre: "4e127e8469bfee43"
+      "798635257":
+        name: "v2rayN-linux-arm64-WebAPI.zip.sig"
+        size: 297
+        sha256pre: "f98dcdeef8cc5f96"
+      "798635385":
+        name: "v2rayN-linux-arm64-WebAPI-update.zip.sig"
+        size: 297
+        sha256pre: "237fe71569e6ba13"
+      "798635512":
+        name: "v2rayN-linux-64-WebAPI.zip.sig"
+        size: 297
+        sha256pre: "8b520a48a18f5fc1"
+      "798635600":
+        name: "v2rayN-linux-64-WebAPI-update.zip.sig"
+        size: 297
+        sha256pre: "dd076d54595e8df7"
+      "798636056":
+        name: "WebAPI-update.json"
+        size: 1723
+        sha256pre: "6f22f65adc7c6acb"
+      "798636144":
+        name: "WebAPI-update.json.sig"
+        size: 297
+        sha256pre: "48bfaf0cbc2dc51d"
