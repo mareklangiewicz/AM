@@ -1,34 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 372360411
 repository: "nunchuk-io/nunchuk-desktop"
-observed_at: "2026-11-25T15:44:16Z"
+observed_at: "2026-11-30T11:43:37Z"
 history_complete: true
 releases:
-  "369867803":
-    tag: "2.6.5"
-    published_at: "2026-08-13T11:40:01Z"
-    prerelease: false
-    assets:
-      "512908057":
-        name: "nunchuk-linux-v2.6.5.zip"
-        size: 371579233
-        sha256pre: "527b2ff37f58d0ec"
-      "512910415":
-        name: "nunchuk-macos-v2.6.5.zip"
-        size: 150812524
-        sha256pre: "3ae8ee9d75c39558"
-      "512912959":
-        name: "nunchuk-window-v2.6.5.zip"
-        size: 123824241
-        sha256pre: "c98ccb8bd6c27581"
-      "512920674":
-        name: "SHA256SUMS"
-        size: 274
-        sha256pre: "616318fb7927a0a4"
-      "512920754":
-        name: "SHA256SUMS.asc"
-        size: 1156
-        sha256pre: "ed62e6a5ab88cbf2"
   "373514774":
     tag: "2.6.6"
     published_at: "2026-08-20T05:54:43Z"
@@ -238,7 +213,7 @@ releases:
   "451375578":
     tag: "2.9.5"
     published_at: "2026-11-19T13:21:18Z"
-    prerelease: true
+    prerelease: false
     assets:
       "767938455":
         name: "nunchuk-linux-v2.9.5-aarch64.AppImage"
@@ -272,3 +247,40 @@ releases:
         name: "SHA256SUMS.asc"
         size: 833
         sha256pre: "58ad0197cd73d5cf"
+  "459686560":
+    tag: "2.9.6"
+    published_at: "2026-11-26T16:54:49Z"
+    prerelease: false
+    assets:
+      "797035354":
+        name: "nunchuk-linux-v2.9.6-aarch64.AppImage"
+        size: 220428808
+        sha256pre: "7a72c10f3327b79c"
+      "797035358":
+        name: "nunchuk-linux-v2.9.6-x86_64.AppImage"
+        size: 227146232
+        sha256pre: "6408beebf6539383"
+      "797149754":
+        name: "nunchuk-macos-v2.9.6-arm64.dmg"
+        size: 196641846
+        sha256pre: "08df42b222fa195c"
+      "797149755":
+        name: "nunchuk-macos-v2.9.6-x86_64.dmg"
+        size: 212126529
+        sha256pre: "06d78c3941114bd9"
+      "797287279":
+        name: "nunchuk-windows-v2.9.6-x64-setup-unsigned.exe"
+        size: 155088876
+        sha256pre: "6fabbd0931c8cf70"
+      "797287284":
+        name: "nunchuk-windows-v2.9.6-x64-portable-unsigned.zip"
+        size: 502408684
+        sha256pre: "caf73ae18befde42"
+      "798932674":
+        name: "SHA256SUMS.asc"
+        size: 833
+        sha256pre: "f1e4929051e23945"
+      "798932699":
+        name: "SHA256SUMS"
+        size: 629
+        sha256pre: "5c2fc36ca4e7303f"

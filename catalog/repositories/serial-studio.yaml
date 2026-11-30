@@ -1,7 +1,7 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 305089628
 repository: "Serial-Studio/Serial-Studio"
-observed_at: "2026-11-25T10:05:29Z"
+observed_at: "2026-11-30T11:41:53Z"
 history_complete: true
 releases:
   "183515002":
@@ -22,48 +22,6 @@ releases:
       "204196941":
         name: "Serial-Studio-3.0.4-Windows.exe"
         size: 33964635
-  "341500312":
-    tag: "v4.0.1"
-    title: "Serial Studio 4.0.1"
-    published_at: "2026-06-18T15:44:26Z"
-    prerelease: false
-    assets:
-      "451347251":
-        name: "Serial-Studio-Pro-4.0.1-Linux-x64.AppImage"
-        size: 223884480
-        sha256pre: "ab592034b342b5dc"
-      "451347378":
-        name: "Serial-Studio-Pro-4.0.1-Linux-arm64.AppImage"
-        size: 220455296
-        sha256pre: "205d58b2fd32e956"
-      "451347501":
-        name: "Serial-Studio-Pro-4.0.1-macOS.dmg"
-        size: 325257659
-        sha256pre: "2dad21f5823e7d36"
-      "451347880":
-        name: "Serial-Studio-Pro-4.0.1-Windows.msi"
-        size: 190123662
-        sha256pre: "c0c182fb823afa66"
-      "451347999":
-        name: "Serial-Studio-Pro-4.0.1-Windows-Portable.zip"
-        size: 182834720
-        sha256pre: "362e70b7bec451b0"
-      "457581614":
-        name: "Serial-Studio-Pro-4.0.1-Linux-x64.rpm"
-        size: 221529184
-        sha256pre: "18102188cf872aa3"
-      "457582011":
-        name: "Serial-Studio-Pro-4.0.1-Linux-x64.deb"
-        size: 162210388
-        sha256pre: "d86373ccfbabaec2"
-      "457582182":
-        name: "Serial-Studio-Pro-4.0.1-Linux-arm64.rpm"
-        size: 218299583
-        sha256pre: "9aca2f8af54f213f"
-      "457582688":
-        name: "Serial-Studio-Pro-4.0.1-Linux-arm64.deb"
-        size: 151660516
-        sha256pre: "77f411e2b60528de"
   "348600929":
     tag: "v4.0.2"
     title: "Serial Studio 4.0.2"
@@ -320,49 +278,95 @@ releases:
         name: "libusb-1.0.30.tar.bz2"
         size: 656112
         sha256pre: "fea36f34f9156400"
-  "454898076":
+  "462678793":
+    tag: "v4.2.3"
+    title: "Serial Studio 4.2.3"
+    published_at: "2026-11-29T21:26:01Z"
+    prerelease: false
+    assets:
+      "809946944":
+        name: "Serial-Studio-Pro-4.2.3-Linux-x64.AppImage"
+        size: 303438328
+        sha256pre: "22ee487fcbea1d0f"
+      "809947343":
+        name: "Serial-Studio-Pro-4.2.3-Linux-arm64.AppImage"
+        size: 294763016
+        sha256pre: "37d8808f462f5b29"
+      "809947730":
+        name: "Serial-Studio-Pro-4.2.3-Linux-x64.deb"
+        size: 241489374
+        sha256pre: "42544f389ddeba80"
+      "809948034":
+        name: "Serial-Studio-Pro-4.2.3-Linux-arm64.deb"
+        size: 225182714
+        sha256pre: "f7419d9b27fecf0e"
+      "809948550":
+        name: "Serial-Studio-Pro-4.2.3-Linux-x64.rpm"
+        size: 337987672
+        sha256pre: "5f9806c3d60c196d"
+      "809948994":
+        name: "Serial-Studio-Pro-4.2.3-Linux-arm64.rpm"
+        size: 331130068
+        sha256pre: "85708089d1bef6d3"
+      "809949529":
+        name: "Serial-Studio-Pro-4.2.3-macOS.dmg"
+        size: 387369060
+        sha256pre: "1684cb9eab9a0412"
+      "809950066":
+        name: "Serial-Studio-Pro-4.2.3-Windows.msi"
+        size: 215823029
+        sha256pre: "0db1a49ec03a5b51"
+      "809950287":
+        name: "Serial-Studio-Pro-4.2.3-Windows-Portable.zip"
+        size: 208211113
+        sha256pre: "a973405e25b5ec18"
+      "809950630":
+        name: "libusb-1.0.30.tar.bz2"
+        size: 656112
+        sha256pre: "fea36f34f9156400"
+  "462683621":
     tag: "continuous"
     title: "Continuous Build"
-    published_at: "2026-11-23T01:44:38Z"
+    published_at: "2026-11-29T21:34:26Z"
     prerelease: true
     assets:
-      "781126120":
-        name: "Serial-Studio-Pro-4.2.2-Linux-x64.AppImage"
-        size: 303270392
-        sha256pre: "aab4a9d207497032"
-      "781126506":
-        name: "Serial-Studio-Pro-4.2.2-Linux-arm64.AppImage"
-        size: 294578696
-        sha256pre: "0da9e81982a0cec6"
-      "781126884":
-        name: "Serial-Studio-Pro-4.2.2-Linux-x64.deb"
-        size: 241374834
-        sha256pre: "3c86ed5cd9b2c1b9"
-      "781127162":
-        name: "Serial-Studio-Pro-4.2.2-Linux-arm64.deb"
-        size: 225090814
-        sha256pre: "f9588665a8fac229"
-      "781127485":
-        name: "Serial-Studio-Pro-4.2.2-Linux-x64.rpm"
-        size: 337849184
-        sha256pre: "33f37af221430989"
-      "781128026":
-        name: "Serial-Studio-Pro-4.2.2-Linux-arm64.rpm"
-        size: 330951194
-        sha256pre: "9bdd40498fa969b0"
-      "781128397":
-        name: "Serial-Studio-Pro-4.2.2-macOS.dmg"
-        size: 387030680
-        sha256pre: "3ac949574c10495d"
-      "781128852":
-        name: "Serial-Studio-Pro-4.2.2-Windows.msi"
-        size: 215630517
-        sha256pre: "bbbe5e38785c682f"
-      "781129179":
-        name: "Serial-Studio-Pro-4.2.2-Windows-Portable.zip"
-        size: 208024211
-        sha256pre: "432a2f49813019d8"
-      "781129362":
+      "809970110":
+        name: "Serial-Studio-Pro-4.2.3-Linux-x64.AppImage"
+        size: 303434232
+        sha256pre: "5c0557697ea5dcff"
+      "809970578":
+        name: "Serial-Studio-Pro-4.2.3-Linux-arm64.AppImage"
+        size: 294767112
+        sha256pre: "3cc1388f42743106"
+      "809970990":
+        name: "Serial-Studio-Pro-4.2.3-Linux-x64.deb"
+        size: 241469842
+        sha256pre: "5d2b30010e773de2"
+      "809971387":
+        name: "Serial-Studio-Pro-4.2.3-Linux-arm64.deb"
+        size: 225260358
+        sha256pre: "467a67af7c4f3594"
+      "809971661":
+        name: "Serial-Studio-Pro-4.2.3-Linux-x64.rpm"
+        size: 337993573
+        sha256pre: "f57d7c6c067c5407"
+      "809972143":
+        name: "Serial-Studio-Pro-4.2.3-Linux-arm64.rpm"
+        size: 331132110
+        sha256pre: "eb1767040cb21873"
+      "809972630":
+        name: "Serial-Studio-Pro-4.2.3-macOS.dmg"
+        size: 387517441
+        sha256pre: "5bdaa9878a5eba2e"
+      "809972978":
+        name: "Serial-Studio-Pro-4.2.3-Windows.msi"
+        size: 215806645
+        sha256pre: "169b012a4c4f7d5b"
+      "809973297":
+        name: "Serial-Studio-Pro-4.2.3-Windows-Portable.zip"
+        size: 208197666
+        sha256pre: "e1f1a5ebc289fa5c"
+      "809973589":
         name: "libusb-1.0.30.tar.bz2"
         size: 656112
         sha256pre: "fea36f34f9156400"
