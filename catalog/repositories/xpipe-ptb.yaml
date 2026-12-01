@@ -1,365 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 690440707
 repository: "xpipe-io/xpipe-ptb"
-observed_at: "2026-11-25T16:57:34Z"
+observed_at: "2026-12-01T19:25:57Z"
 history_complete: false
 releases:
-  "421455610":
-    tag: "24.8-2"
-    published_at: "2026-10-23T04:39:23Z"
-    prerelease: false
-    assets:
-      "667976583":
-        name: "xpipe-portable-windows-x86_64.zip.asc"
-        size: 195
-        sha256pre: "16501a37e827a5ff"
-      "667976610":
-        name: "xpipe-portable-windows-x86_64.zip"
-        size: 163144458
-        sha256pre: "ea67b9f9ef186958"
-      "667976782":
-        name: "xpipe-portable-macos-arm64.dmg.asc"
-        size: 195
-        sha256pre: "941670f24d0ee318"
-      "667976814":
-        name: "xpipe-portable-macos-arm64.dmg"
-        size: 163525199
-        sha256pre: "2a9e5c402836ae67"
-      "667976919":
-        name: "xpipe-portable-linux-x86_64.tar.gz.asc"
-        size: 195
-        sha256pre: "8a5fdebd1096bd80"
-      "667976943":
-        name: "xpipe-portable-linux-x86_64.tar.gz"
-        size: 162364708
-        sha256pre: "5dc8eefb09f6c4f2"
-      "667977092":
-        name: "xpipe-portable-linux-x86_64.AppImage.asc"
-        size: 195
-        sha256pre: "8e8efc2b79814054"
-      "667977118":
-        name: "xpipe-portable-linux-x86_64.AppImage"
-        size: 146295288
-        sha256pre: "b41f51f466f93ddb"
-      "667977236":
-        name: "xpipe-installer-windows-x86_64.msi.asc"
-        size: 195
-        sha256pre: "44909ee5a469b553"
-      "667977271":
-        name: "xpipe-installer-windows-x86_64.msi"
-        size: 136028160
-        sha256pre: "99d64b48703cffac"
-      "667977474":
-        name: "xpipe-installer-macos-arm64.pkg.asc"
-        size: 195
-        sha256pre: "12b146edfbf9cd71"
-      "667977493":
-        name: "xpipe-installer-macos-arm64.pkg"
-        size: 164364599
-        sha256pre: "a843de7970907f85"
-      "667977659":
-        name: "xpipe-installer-linux-x86_64.rpm.asc"
-        size: 195
-        sha256pre: "d10468dbebd0f6ac"
-      "667977692":
-        name: "xpipe-installer-linux-x86_64.rpm"
-        size: 164837539
-        sha256pre: "eda42cd1992ec8e8"
-      "667977857":
-        name: "xpipe-installer-linux-x86_64.deb.asc"
-        size: 195
-        sha256pre: "11d47223e3740d4a"
-      "667977913":
-        name: "xpipe-installer-linux-x86_64.deb"
-        size: 164824490
-        sha256pre: "0f48962189088ff5"
-      "667978068":
-        name: "sha256sums.txt.asc"
-        size: 195
-        sha256pre: "0bee65088577bcc0"
-      "667978103":
-        name: "sha256sums.txt"
-        size: 868
-        sha256pre: "6530691f4676024d"
-      "667978125":
-        name: "get-xpipe.ps1.asc"
-        size: 195
-        sha256pre: "1fb6d7f73de37b6e"
-      "667978135":
-        name: "get-xpipe.ps1"
-        size: 25313
-        sha256pre: "a3e68439fe7babcc"
-      "667978160":
-        name: "changelog_incremental.md"
-        size: 999
-        sha256pre: "16c88eb2dd2f69a1"
-  "422774420":
-    tag: "24.9-1"
-    published_at: "2026-10-24T14:19:50Z"
-    prerelease: false
-    assets:
-      "672451448":
-        name: "xpipe-portable-windows-x86_64.zip.asc"
-        size: 195
-        sha256pre: "bfec1d69d4dde104"
-      "672451490":
-        name: "xpipe-portable-windows-x86_64.zip"
-        size: 163156669
-        sha256pre: "c750b8d4f5159f4d"
-      "672451732":
-        name: "xpipe-portable-macos-arm64.dmg.asc"
-        size: 195
-        sha256pre: "65fe848fb644e24a"
-      "672451767":
-        name: "xpipe-portable-macos-arm64.dmg"
-        size: 163522851
-        sha256pre: "2a769d913af92684"
-      "672451998":
-        name: "xpipe-portable-linux-x86_64.tar.gz.asc"
-        size: 195
-        sha256pre: "6b7cea3941b99d11"
-      "672452027":
-        name: "xpipe-portable-linux-x86_64.tar.gz"
-        size: 162367422
-        sha256pre: "9964a49b29f05acd"
-      "672452262":
-        name: "xpipe-portable-linux-x86_64.AppImage.asc"
-        size: 195
-        sha256pre: "343d1c2615387361"
-      "672452297":
-        name: "xpipe-portable-linux-x86_64.AppImage"
-        size: 146262520
-        sha256pre: "a3882ac3f1dd986a"
-      "672452506":
-        name: "xpipe-installer-windows-x86_64.msi.asc"
-        size: 195
-        sha256pre: "d8b5cbccb686e99c"
-      "672452543":
-        name: "xpipe-installer-windows-x86_64.msi"
-        size: 135999488
-        sha256pre: "48164820e648cfcc"
-      "672452685":
-        name: "xpipe-installer-macos-arm64.pkg.asc"
-        size: 195
-        sha256pre: "ac16b7c0bbfd528e"
-      "672452718":
-        name: "xpipe-installer-macos-arm64.pkg"
-        size: 164384795
-        sha256pre: "3fc7b30a09755996"
-      "672452928":
-        name: "xpipe-installer-linux-x86_64.rpm.asc"
-        size: 195
-        sha256pre: "4cfdb7eb7500ab8e"
-      "672452951":
-        name: "xpipe-installer-linux-x86_64.rpm"
-        size: 164855580
-        sha256pre: "c20490b5e43ac75e"
-      "672453079":
-        name: "xpipe-installer-linux-x86_64.deb.asc"
-        size: 195
-        sha256pre: "8d64f93de36ff176"
-      "672453104":
-        name: "xpipe-installer-linux-x86_64.deb"
-        size: 164847020
-        sha256pre: "e4d1e11c50caaf67"
-      "672453330":
-        name: "sha256sums.txt.asc"
-        size: 195
-        sha256pre: "6cfaccc8912b4bc3"
-      "672453366":
-        name: "sha256sums.txt"
-        size: 868
-        sha256pre: "a566ee40066125fb"
-      "672453387":
-        name: "get-xpipe.ps1.asc"
-        size: 195
-        sha256pre: "108f04b0109e5c6e"
-      "672453409":
-        name: "get-xpipe.ps1"
-        size: 25313
-        sha256pre: "b6c01d3c591dc7ba"
-      "672453437":
-        name: "changelog_incremental.md"
-        size: 62
-        sha256pre: "a3a837354ce910bb"
-  "441984798":
-    tag: "24.11-1"
-    published_at: "2026-11-11T17:16:16Z"
-    prerelease: false
-    assets:
-      "736279886":
-        name: "xpipe-portable-windows-x86_64.zip.asc"
-        size: 195
-        sha256pre: "14cbb1bd1608dcfa"
-      "736279933":
-        name: "xpipe-portable-windows-x86_64.zip"
-        size: 163162247
-        sha256pre: "4685b8b6c12bf6d1"
-      "736280313":
-        name: "xpipe-portable-macos-arm64.dmg.asc"
-        size: 195
-        sha256pre: "93fe3b9dd4e9d0e0"
-      "736280360":
-        name: "xpipe-portable-macos-arm64.dmg"
-        size: 163576693
-        sha256pre: "0b4b2965467385cf"
-      "736280711":
-        name: "xpipe-portable-linux-x86_64.tar.gz.asc"
-        size: 195
-        sha256pre: "94e1d60452241332"
-      "736280762":
-        name: "xpipe-portable-linux-x86_64.tar.gz"
-        size: 162389019
-        sha256pre: "3aff1ce5fee11a87"
-      "736281028":
-        name: "xpipe-portable-linux-x86_64.AppImage.asc"
-        size: 195
-        sha256pre: "3b7ec6bcc295f679"
-      "736281097":
-        name: "xpipe-portable-linux-x86_64.AppImage"
-        size: 146250232
-        sha256pre: "63cde8bdf733bcf2"
-      "736281297":
-        name: "xpipe-installer-windows-x86_64.msi.asc"
-        size: 195
-        sha256pre: "af045801c259afda"
-      "736281341":
-        name: "xpipe-installer-windows-x86_64.msi"
-        size: 136032256
-        sha256pre: "4b1a7ff21171d703"
-      "736281550":
-        name: "xpipe-installer-macos-arm64.pkg.asc"
-        size: 195
-        sha256pre: "be88752cd9ea970d"
-      "736281598":
-        name: "xpipe-installer-macos-arm64.pkg"
-        size: 164435066
-        sha256pre: "e7d0c35dcaf66121"
-      "736281867":
-        name: "xpipe-installer-linux-x86_64.rpm.asc"
-        size: 195
-        sha256pre: "a22c11bb36ffab42"
-      "736281906":
-        name: "xpipe-installer-linux-x86_64.rpm"
-        size: 164858188
-        sha256pre: "967dc702bf62bf9f"
-      "736282166":
-        name: "xpipe-installer-linux-x86_64.deb.asc"
-        size: 195
-        sha256pre: "2ae8e8f6182b8359"
-      "736282216":
-        name: "xpipe-installer-linux-x86_64.deb"
-        size: 164858306
-        sha256pre: "dfa529906c219784"
-      "736282624":
-        name: "sha256sums.txt.asc"
-        size: 195
-        sha256pre: "6c04ac5f2752868f"
-      "736282651":
-        name: "sha256sums.txt"
-        size: 868
-        sha256pre: "675561d5eafbe6f5"
-      "736282679":
-        name: "get-xpipe.ps1.asc"
-        size: 195
-        sha256pre: "861b77081c4bb4de"
-      "736282724":
-        name: "get-xpipe.ps1"
-        size: 25313
-        sha256pre: "d2ab33195e521840"
-      "736282768":
-        name: "changelog_incremental.md"
-        size: 684
-        sha256pre: "531086ad4fd4f7db"
-  "442139671":
-    tag: "24.11-2"
-    published_at: "2026-11-11T19:47:27Z"
-    prerelease: false
-    assets:
-      "736746349":
-        name: "xpipe-portable-windows-x86_64.zip.asc"
-        size: 195
-        sha256pre: "fa79621b78a75e46"
-      "736746365":
-        name: "xpipe-portable-windows-x86_64.zip"
-        size: 163241041
-        sha256pre: "b687ebb75b1f355e"
-      "736746637":
-        name: "xpipe-portable-macos-arm64.dmg.asc"
-        size: 195
-        sha256pre: "975f93cd59a1d416"
-      "736746669":
-        name: "xpipe-portable-macos-arm64.dmg"
-        size: 163601357
-        sha256pre: "ef2d2c54379f5f40"
-      "736746994":
-        name: "xpipe-portable-linux-x86_64.tar.gz.asc"
-        size: 195
-        sha256pre: "cdfa6b495ab1cee6"
-      "736747063":
-        name: "xpipe-portable-linux-x86_64.tar.gz"
-        size: 162383671
-        sha256pre: "48b2b3e391c7d8fb"
-      "736747469":
-        name: "xpipe-portable-linux-x86_64.AppImage.asc"
-        size: 195
-        sha256pre: "83fe8d7afcadaac1"
-      "736747537":
-        name: "xpipe-portable-linux-x86_64.AppImage"
-        size: 146225656
-        sha256pre: "a5617292431d74b1"
-      "736747910":
-        name: "xpipe-installer-windows-x86_64.msi.asc"
-        size: 195
-        sha256pre: "9b1d74008deed0f8"
-      "736747954":
-        name: "xpipe-installer-windows-x86_64.msi"
-        size: 136065024
-        sha256pre: "0a4da5959be5b0e1"
-      "736748179":
-        name: "xpipe-installer-macos-arm64.pkg.asc"
-        size: 195
-        sha256pre: "a4a98a21c5aff0a4"
-      "736748234":
-        name: "xpipe-installer-macos-arm64.pkg"
-        size: 164431529
-        sha256pre: "dd14824d0dca3989"
-      "736748534":
-        name: "xpipe-installer-linux-x86_64.rpm.asc"
-        size: 195
-        sha256pre: "5dfcfa6abb4ae707"
-      "736748584":
-        name: "xpipe-installer-linux-x86_64.rpm"
-        size: 164858541
-        sha256pre: "a0aa20d8be14d076"
-      "736748796":
-        name: "xpipe-installer-linux-x86_64.deb.asc"
-        size: 195
-        sha256pre: "e8f6e85886c5ba7a"
-      "736748839":
-        name: "xpipe-installer-linux-x86_64.deb"
-        size: 164863058
-        sha256pre: "133d9b5904a75aa9"
-      "736749194":
-        name: "sha256sums.txt.asc"
-        size: 195
-        sha256pre: "adec6f1e8ba3c453"
-      "736749251":
-        name: "sha256sums.txt"
-        size: 868
-        sha256pre: "24cb12cfa5a5696b"
-      "736749292":
-        name: "get-xpipe.ps1.asc"
-        size: 195
-        sha256pre: "1bc08ad7d00b358e"
-      "736749351":
-        name: "get-xpipe.ps1"
-        size: 25313
-        sha256pre: "18425f4c87c35e76"
-      "736749406":
-        name: "changelog_incremental.md"
-        size: 684
-        sha256pre: "531086ad4fd4f7db"
   "446532321":
     tag: "25.0-1"
     published_at: "2026-11-16T02:13:42Z"
@@ -780,3 +424,359 @@ releases:
         name: "changelog_incremental.md"
         size: 9081
         sha256pre: "b4a2460dd432db86"
+  "459499846":
+    tag: "25.0-5"
+    published_at: "2026-11-26T14:10:24Z"
+    prerelease: false
+    assets:
+      "796193743":
+        name: "xpipe-portable-windows-x86_64.zip.asc"
+        size: 195
+        sha256pre: "ef558e99cb8e6280"
+      "796193827":
+        name: "xpipe-portable-windows-x86_64.zip"
+        size: 173613168
+        sha256pre: "298a170e6a798e4a"
+      "796194484":
+        name: "xpipe-portable-macos-arm64.dmg.asc"
+        size: 195
+        sha256pre: "ee2d50aed22c0d61"
+      "796194576":
+        name: "xpipe-portable-macos-arm64.dmg"
+        size: 173095935
+        sha256pre: "f3e9b148f6b5f7f7"
+      "796195091":
+        name: "xpipe-portable-linux-x86_64.tar.gz.asc"
+        size: 195
+        sha256pre: "56cb6a87b5fde090"
+      "796195165":
+        name: "xpipe-portable-linux-x86_64.tar.gz"
+        size: 167549312
+        sha256pre: "244f7900deaf642c"
+      "796195645":
+        name: "xpipe-portable-linux-x86_64.AppImage.asc"
+        size: 195
+        sha256pre: "a2ff7d0261152e19"
+      "796195711":
+        name: "xpipe-portable-linux-x86_64.AppImage"
+        size: 159308280
+        sha256pre: "09bce3d8a7a19c66"
+      "796196442":
+        name: "xpipe-installer-windows-x86_64.msi.asc"
+        size: 195
+        sha256pre: "a82d2f286a217962"
+      "796196524":
+        name: "xpipe-installer-windows-x86_64.msi"
+        size: 160636928
+        sha256pre: "5eba64d91eb9e5d5"
+      "796197590":
+        name: "xpipe-installer-macos-arm64.pkg.asc"
+        size: 195
+        sha256pre: "d2bf67e0985a5a65"
+      "796197669":
+        name: "xpipe-installer-macos-arm64.pkg"
+        size: 172915759
+        sha256pre: "023a45c5bf94cbd3"
+      "796198161":
+        name: "xpipe-installer-linux-x86_64.rpm.asc"
+        size: 195
+        sha256pre: "6020f014f4041219"
+      "796198232":
+        name: "xpipe-installer-linux-x86_64.rpm"
+        size: 170026249
+        sha256pre: "3dd4325adfe74020"
+      "796199013":
+        name: "xpipe-installer-linux-x86_64.deb.asc"
+        size: 195
+        sha256pre: "b0d673dd39ee6e2c"
+      "796199097":
+        name: "xpipe-installer-linux-x86_64.deb"
+        size: 170023848
+        sha256pre: "5e2cb600f138dc5d"
+      "796199628":
+        name: "sha256sums.txt.asc"
+        size: 195
+        sha256pre: "bc87e434d91c00c0"
+      "796199733":
+        name: "sha256sums.txt"
+        size: 878
+        sha256pre: "0f137bf49d8e6990"
+      "796199825":
+        name: "get-xpipe.ps1.asc"
+        size: 195
+        sha256pre: "32833b680dd88fb6"
+      "796199936":
+        name: "get-xpipe.ps1"
+        size: 25313
+        sha256pre: "4676d47f7952a7f3"
+      "796200048":
+        name: "changelog_incremental.md"
+        size: 9630
+        sha256pre: "6459687c16411466"
+  "462664483":
+    tag: "25.0-6"
+    published_at: "2026-11-29T21:03:45Z"
+    prerelease: false
+    assets:
+      "809875506":
+        name: "xpipe-portable-windows-x86_64.zip.asc"
+        size: 195
+        sha256pre: "c724f9031f0b1e09"
+      "809875562":
+        name: "xpipe-portable-windows-x86_64.zip"
+        size: 173778550
+        sha256pre: "db1554121fbf9c46"
+      "809875913":
+        name: "xpipe-portable-macos-arm64.dmg.asc"
+        size: 195
+        sha256pre: "47607225b3d7577e"
+      "809875958":
+        name: "xpipe-portable-macos-arm64.dmg"
+        size: 173319888
+        sha256pre: "12f2a5437f835f54"
+      "809876354":
+        name: "xpipe-portable-linux-x86_64.tar.gz.asc"
+        size: 195
+        sha256pre: "2498bcf9469cb02a"
+      "809876386":
+        name: "xpipe-portable-linux-x86_64.tar.gz"
+        size: 167716024
+        sha256pre: "4ea93a1ada6cc54f"
+      "809876647":
+        name: "xpipe-portable-linux-x86_64.AppImage.asc"
+        size: 195
+        sha256pre: "738a0caf0571061c"
+      "809876683":
+        name: "xpipe-portable-linux-x86_64.AppImage"
+        size: 159414776
+        sha256pre: "846caf39f3b6cb1a"
+      "809877133":
+        name: "xpipe-installer-windows-x86_64.msi.asc"
+        size: 195
+        sha256pre: "c96f7b2a502279e8"
+      "809877209":
+        name: "xpipe-installer-windows-x86_64.msi"
+        size: 160755712
+        sha256pre: "eab2d9598140dbd2"
+      "809877459":
+        name: "xpipe-installer-macos-arm64.pkg.asc"
+        size: 195
+        sha256pre: "d1802f321dea34f9"
+      "809877500":
+        name: "xpipe-installer-macos-arm64.pkg"
+        size: 173118406
+        sha256pre: "0236b69ab4887dca"
+      "809878038":
+        name: "xpipe-installer-linux-x86_64.rpm.asc"
+        size: 195
+        sha256pre: "d6ef0c3812bba723"
+      "809878091":
+        name: "xpipe-installer-linux-x86_64.rpm"
+        size: 170190125
+        sha256pre: "73c239eb6cf8ea9e"
+      "809878417":
+        name: "xpipe-installer-linux-x86_64.deb.asc"
+        size: 195
+        sha256pre: "b592aa3f2c3547b9"
+      "809878463":
+        name: "xpipe-installer-linux-x86_64.deb"
+        size: 170185214
+        sha256pre: "1ec5378f37245aee"
+      "809879051":
+        name: "sha256sums.txt.asc"
+        size: 195
+        sha256pre: "a3a90259a1fbc42d"
+      "809879123":
+        name: "sha256sums.txt"
+        size: 878
+        sha256pre: "9156dc4fe9b3d74e"
+      "809879198":
+        name: "get-xpipe.ps1.asc"
+        size: 195
+        sha256pre: "66215d25105cfdb3"
+      "809879284":
+        name: "get-xpipe.ps1"
+        size: 25313
+        sha256pre: "2e079354d595a8c9"
+      "809879352":
+        name: "changelog_incremental.md"
+        size: 11060
+        sha256pre: "7718ec891b4d3908"
+  "462764319":
+    tag: "25.0-7"
+    published_at: "2026-11-30T00:01:46Z"
+    prerelease: false
+    assets:
+      "810375200":
+        name: "xpipe-portable-windows-x86_64.zip.asc"
+        size: 195
+        sha256pre: "cfedaa1b89a50085"
+      "810375250":
+        name: "xpipe-portable-windows-x86_64.zip"
+        size: 173804441
+        sha256pre: "c983eef4aeb0e67b"
+      "810375606":
+        name: "xpipe-portable-macos-arm64.dmg.asc"
+        size: 195
+        sha256pre: "0f4e40ed62287673"
+      "810375660":
+        name: "xpipe-portable-macos-arm64.dmg"
+        size: 173328384
+        sha256pre: "a6cf1092d9698499"
+      "810376018":
+        name: "xpipe-portable-linux-x86_64.tar.gz.asc"
+        size: 195
+        sha256pre: "4bbd8a00289d8b9a"
+      "810376064":
+        name: "xpipe-portable-linux-x86_64.tar.gz"
+        size: 167715823
+        sha256pre: "c9e4c910b1120391"
+      "810376416":
+        name: "xpipe-portable-linux-x86_64.AppImage.asc"
+        size: 195
+        sha256pre: "8c2dabe22c0eb3d7"
+      "810376440":
+        name: "xpipe-portable-linux-x86_64.AppImage"
+        size: 159414776
+        sha256pre: "343a2140cf959053"
+      "810376628":
+        name: "xpipe-installer-windows-x86_64.msi.asc"
+        size: 195
+        sha256pre: "0dccc4f6e756d0c4"
+      "810376668":
+        name: "xpipe-installer-windows-x86_64.msi"
+        size: 160784384
+        sha256pre: "e2635840ca1ae4fb"
+      "810376965":
+        name: "xpipe-installer-macos-arm64.pkg.asc"
+        size: 195
+        sha256pre: "7136db21246e1e1c"
+      "810377008":
+        name: "xpipe-installer-macos-arm64.pkg"
+        size: 173115998
+        sha256pre: "bed2299d7320210a"
+      "810377376":
+        name: "xpipe-installer-linux-x86_64.rpm.asc"
+        size: 195
+        sha256pre: "30240e3e596bb810"
+      "810377414":
+        name: "xpipe-installer-linux-x86_64.rpm"
+        size: 170182112
+        sha256pre: "ec9113f2be01621b"
+      "810377793":
+        name: "xpipe-installer-linux-x86_64.deb.asc"
+        size: 195
+        sha256pre: "a0588117a4b77efa"
+      "810377837":
+        name: "xpipe-installer-linux-x86_64.deb"
+        size: 170183592
+        sha256pre: "61465bba149895ae"
+      "810378189":
+        name: "sha256sums.txt.asc"
+        size: 195
+        sha256pre: "98ec5f8a633b1299"
+      "810378227":
+        name: "sha256sums.txt"
+        size: 878
+        sha256pre: "f710d1df60058523"
+      "810378264":
+        name: "get-xpipe.ps1.asc"
+        size: 195
+        sha256pre: "f198cc975b2ebf4a"
+      "810378296":
+        name: "get-xpipe.ps1"
+        size: 25313
+        sha256pre: "d50af3cbb45136b5"
+      "810378321":
+        name: "changelog_incremental.md"
+        size: 11060
+        sha256pre: "7718ec891b4d3908"
+  "463487638":
+    tag: "25.0-9"
+    published_at: "2026-11-30T14:30:38Z"
+    prerelease: false
+    assets:
+      "813027149":
+        name: "xpipe-portable-windows-x86_64.zip.asc"
+        size: 195
+        sha256pre: "0f30b5234fa30636"
+      "813027206":
+        name: "xpipe-portable-windows-x86_64.zip"
+        size: 173756524
+        sha256pre: "6ea7a6933643569b"
+      "813027940":
+        name: "xpipe-portable-macos-arm64.dmg.asc"
+        size: 195
+        sha256pre: "516fe48737cf2afd"
+      "813028020":
+        name: "xpipe-portable-macos-arm64.dmg"
+        size: 173349198
+        sha256pre: "eecc86b4a6b9d677"
+      "813028587":
+        name: "xpipe-portable-linux-x86_64.tar.gz.asc"
+        size: 195
+        sha256pre: "8c83b98bdd6dfef8"
+      "813028647":
+        name: "xpipe-portable-linux-x86_64.tar.gz"
+        size: 167723877
+        sha256pre: "e4fc155ecf7d8b62"
+      "813029058":
+        name: "xpipe-portable-linux-x86_64.AppImage.asc"
+        size: 195
+        sha256pre: "c20cc2532d88e0ef"
+      "813029110":
+        name: "xpipe-portable-linux-x86_64.AppImage"
+        size: 159427064
+        sha256pre: "0f342427d1fcd5f8"
+      "813029529":
+        name: "xpipe-installer-windows-x86_64.msi.asc"
+        size: 195
+        sha256pre: "dd109ce8835bbe47"
+      "813029599":
+        name: "xpipe-installer-windows-x86_64.msi"
+        size: 160784384
+        sha256pre: "33b9c4f2e7c7a5a0"
+      "813030117":
+        name: "xpipe-installer-macos-arm64.pkg.asc"
+        size: 195
+        sha256pre: "b3eeec96a92d4cf0"
+      "813030180":
+        name: "xpipe-installer-macos-arm64.pkg"
+        size: 173102149
+        sha256pre: "a0244c8c02b62132"
+      "813030704":
+        name: "xpipe-installer-linux-x86_64.rpm.asc"
+        size: 195
+        sha256pre: "d5d3d2e3b33b8096"
+      "813030779":
+        name: "xpipe-installer-linux-x86_64.rpm"
+        size: 170193566
+        sha256pre: "dac816a8f926ba96"
+      "813031422":
+        name: "xpipe-installer-linux-x86_64.deb.asc"
+        size: 195
+        sha256pre: "37e4e2939270fc5e"
+      "813031516":
+        name: "xpipe-installer-linux-x86_64.deb"
+        size: 170196614
+        sha256pre: "2e841cee566df897"
+      "813032170":
+        name: "sha256sums.txt.asc"
+        size: 195
+        sha256pre: "dea96eff3773f112"
+      "813032265":
+        name: "sha256sums.txt"
+        size: 878
+        sha256pre: "98411fe22ee0d896"
+      "813032352":
+        name: "get-xpipe.ps1.asc"
+        size: 195
+        sha256pre: "dfb7ada433a0a234"
+      "813032410":
+        name: "get-xpipe.ps1"
+        size: 25313
+        sha256pre: "0d2706c16a47259b"
+      "813032477":
+        name: "changelog_incremental.md"
+        size: 11060
+        sha256pre: "7718ec891b4d3908"
