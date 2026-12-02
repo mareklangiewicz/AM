@@ -1,7 +1,7 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 893684207
 repository: "Termix-SSH/Termix"
-observed_at: "2026-11-26T00:25:34Z"
+observed_at: "2026-12-02T16:11:17Z"
 history_complete: true
 releases:
   "438728346":
@@ -170,18 +170,6 @@ releases:
         name: "termix_linux_flatpak.flatpak"
         size: 148669448
         sha256pre: "9a600689e0d2fff9"
-  "445782895":
-    tag: "sdk-v2.8.0"
-    title: "Plugin SDK v2.8.0"
-    published_at: "2026-11-15T03:25:15Z"
-    prerelease: false
-    assets: {}
-  "446504660":
-    tag: "sdk-v2.8.1"
-    title: "Plugin SDK v2.8.1"
-    published_at: "2026-11-16T01:19:43Z"
-    prerelease: false
-    assets: {}
   "447413061":
     tag: "sdk-v2.9.0"
     title: "Plugin SDK v2.9.0"
@@ -558,3 +546,175 @@ releases:
         name: "SHA256SUMS.sig"
         size: 766
         sha256pre: "06c25269a2c73373"
+  "465603234":
+    tag: "sdk-v2.12.0"
+    title: "Plugin SDK v2.12.0"
+    published_at: "2026-12-01T23:30:15Z"
+    prerelease: false
+    assets:
+      "819718401":
+        name: "termix-ssh-plugin-sdk-2.12.0.tgz"
+        size: 1391820
+        sha256pre: "e59cc2e942379162"
+      "819718414":
+        name: "termix-ssh-plugin-sdk-2.12.0.tgz.intoto.jsonl"
+        size: 10874
+        sha256pre: "09a0d8aaa7932b69"
+  "465672284":
+    tag: "v26.12.0"
+    title: "Termix v26.12.0"
+    published_at: "2026-12-02T02:52:08Z"
+    prerelease: false
+    assets:
+      "820212336":
+        name: "termix_linux_arm64_appimage.AppImage"
+        size: 271263746
+        sha256pre: "54a3219332b722dc"
+      "820212888":
+        name: "termix_linux_arm64_deb.deb"
+        size: 196742392
+        sha256pre: "c2219e7a8617c13b"
+      "820213234":
+        name: "termix_linux_arm64_portable.tar.gz"
+        size: 259980870
+        sha256pre: "6b72e2762a7d3eda"
+      "820213708":
+        name: "termix_linux_x64_appimage.AppImage"
+        size: 270360889
+        sha256pre: "15ddeddf7bdba778"
+      "820214246":
+        name: "termix_linux_x64_deb.deb"
+        size: 202894504
+        sha256pre: "8c0d0e2aeb1e28f6"
+      "820214602":
+        name: "termix_linux_x64_full_appimage.AppImage"
+        size: 294943715
+        sha256pre: "3587f35e806997be"
+      "820215344":
+        name: "termix_linux_x64_full_deb.deb"
+        size: 222264136
+        sha256pre: "b12916cddb388919"
+      "820215757":
+        name: "termix_linux_x64_portable.tar.gz"
+        size: 259360145
+        sha256pre: "555d490e618ffbbd"
+      "820216291":
+        name: "termix_macos_arm64_dmg.dmg"
+        size: 264373860
+        sha256pre: "4ec6b4da6d7b7022"
+      "820216781":
+        name: "termix_macos_arm64_update.zip"
+        size: 260259831
+        sha256pre: "59f5da86e8c4d3d4"
+      "820217409":
+        name: "termix_macos_arm64_update.zip.blockmap"
+        size: 272092
+        sha256pre: "08ad2bd773ff0b11"
+      "820217487":
+        name: "termix_macos_universal_dmg.dmg"
+        size: 516600731
+        sha256pre: "01d09f6dea58af0a"
+      "820218470":
+        name: "termix_macos_universal_full_dmg.dmg"
+        size: 574991850
+        sha256pre: "71223e193ca10533"
+      "820219737":
+        name: "termix_macos_universal_mas.pkg"
+        size: 515809738
+        sha256pre: "87f9e63fa7b6390d"
+      "820220997":
+        name: "termix_macos_x64_dmg.dmg"
+        size: 274024931
+        sha256pre: "0b801946126ffacf"
+      "820221554":
+        name: "termix_macos_x64_update.zip"
+        size: 269933684
+        sha256pre: "ee6ac5142903f0a1"
+      "820222321":
+        name: "termix_macos_x64_update.zip.blockmap"
+        size: 284668
+        sha256pre: "b9f7cf44e0048a4c"
+      "820222377":
+        name: "termix_sbom.cdx.json"
+        size: 634424
+        sha256pre: "75e9e2ee4efb6447"
+      "820222455":
+        name: "termix_windows_arm64_msi.msi"
+        size: 228188160
+        sha256pre: "1d7b767d1eea0baf"
+      "820223240":
+        name: "termix_windows_arm64_nsis.exe"
+        size: 228473768
+        sha256pre: "d72e39ef8899d2f9"
+      "820223743":
+        name: "termix_windows_arm64_portable.zip"
+        size: 307924579
+        sha256pre: "f276aad9e0a31f70"
+      "820224449":
+        name: "termix_windows_x64_full_nsis.exe"
+        size: 266633304
+        sha256pre: "a050117f9dee7f71"
+      "820225144":
+        name: "termix_windows_x64_msi.msi"
+        size: 238166016
+        sha256pre: "48d7571c3fdb287d"
+      "820225597":
+        name: "termix_windows_x64_nsis.exe"
+        size: 238079176
+        sha256pre: "9daf1376dcea1bfc"
+      "820226139":
+        name: "termix_windows_x64_nsis.exe.blockmap"
+        size: 242700
+        sha256pre: "ddb34b0e2f578f66"
+      "820226187":
+        name: "termix_windows_x64_portable.zip"
+        size: 313738484
+        sha256pre: "f8c1fa122f450e9c"
+      "820226826":
+        name: "termix.rb"
+        size: 722
+        sha256pre: "512436a8ba552dab"
+      "820226862":
+        name: "latest-linux-arm64.yml"
+        size: 553
+        sha256pre: "b0125e2705ef8cfd"
+      "820226886":
+        name: "latest-linux.yml"
+        size: 547
+        sha256pre: "337433a7172062f2"
+      "820226935":
+        name: "latest-mac.yml"
+        size: 825
+        sha256pre: "3309da119547a3a6"
+      "820226973":
+        name: "latest.yml"
+        size: 353
+        sha256pre: "b8001d5fc9f3e18c"
+      "820290067":
+        name: "com.karmaa.termix.flatpakref"
+        size: 1075
+        sha256pre: "de083fa345319682"
+      "820290122":
+        name: "termix_linux_aarch64_flatpak.flatpak"
+        size: 185706352
+        sha256pre: "f7c80bf2511a974a"
+      "820290584":
+        name: "termix_linux_flatpak.flatpak"
+        size: 190233416
+        sha256pre: "ce0d7eb6d9ad361d"
+      "820320754":
+        name: "SHA256SUMS"
+        size: 3232
+        sha256pre: "96bde181419c98f4"
+      "820320781":
+        name: "SHA256SUMS.intoto.jsonl"
+        size: 16681
+        sha256pre: "53d5ed2bf3bd1a2b"
+      "820320810":
+        name: "SHA256SUMS.sigstore.json"
+        size: 10587
+        sha256pre: "a30b2d8d6505f254"
+      "820329736":
+        name: "SHA256SUMS.sig"
+        size: 766
+        sha256pre: "03e5b58b8e5a4219"
