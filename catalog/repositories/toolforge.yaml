@@ -1,82 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1101059011
 repository: "devlive-community/toolforge"
-observed_at: "2026-11-26T09:38:14Z"
+observed_at: "2026-12-03T18:17:37Z"
 history_complete: true
 releases:
-  "412474446":
-    tag: "v0.1.9"
-    published_at: "2026-10-14T08:27:11Z"
-    prerelease: false
-    assets:
-      "639695063":
-        name: "ToolForge_0.1.9_amd64.deb"
-        size: 23892700
-        sha256pre: "f1172440d8a514c9"
-      "639695136":
-        name: "ToolForge_0.1.9_amd64.deb.sig"
-        size: 432
-        sha256pre: "0f562bccee9c389c"
-      "639695172":
-        name: "ToolForge-0.1.9-1.x86_64.rpm"
-        size: 23893218
-        sha256pre: "237b6336f486ef3f"
-      "639695265":
-        name: "ToolForge-0.1.9-1.x86_64.rpm.sig"
-        size: 436
-        sha256pre: "6170074241acccc8"
-      "639695299":
-        name: "ToolForge_0.1.9_amd64.AppImage"
-        size: 100092408
-        sha256pre: "8c29d447d1c6da1d"
-      "639695503":
-        name: "ToolForge_0.1.9_amd64.AppImage.sig"
-        size: 440
-        sha256pre: "9fe1f85697a8fcfe"
-      "639702173":
-        name: "ToolForge_0.1.9_x64.dmg"
-        size: 24072485
-        sha256pre: "35983d1c23006086"
-      "639702238":
-        name: "ToolForge_0.1.9_x64.app.tar.gz"
-        size: 23416471
-        sha256pre: "74b20337c622b231"
-      "639702309":
-        name: "ToolForge_0.1.9_x64.app.tar.gz.sig"
-        size: 428
-        sha256pre: "7bf326bbeeb573fe"
-      "639724800":
-        name: "ToolForge_0.1.9_aarch64.dmg"
-        size: 21769559
-        sha256pre: "d92ece83760c4240"
-      "639724906":
-        name: "ToolForge_0.1.9_aarch64.app.tar.gz"
-        size: 21325834
-        sha256pre: "162e77231185450e"
-      "639724980":
-        name: "ToolForge_0.1.9_aarch64.app.tar.gz.sig"
-        size: 428
-        sha256pre: "c7db04589a80b19d"
-      "639734578":
-        name: "ToolForge_0.1.9_x64_en-US.msi"
-        size: 21929984
-        sha256pre: "a7a4e713d73d90a9"
-      "639734635":
-        name: "ToolForge_0.1.9_x64_en-US.msi.sig"
-        size: 440
-        sha256pre: "16241452d6b9898c"
-      "639734665":
-        name: "ToolForge_0.1.9_x64-setup.exe"
-        size: 15540783
-        sha256pre: "0fdccd0a65386fea"
-      "639734719":
-        name: "ToolForge_0.1.9_x64-setup.exe.sig"
-        size: 440
-        sha256pre: "5d5caecd509f8f07"
-      "639734777":
-        name: "latest.json"
-        size: 7761
-        sha256pre: "3dfe64bba1114752"
   "414719720":
     tag: "plugins"
     title: "Plugins"
@@ -723,14 +650,510 @@ releases:
         name: "org.devlive.toolforge.workflow-dag-0.1.0.tfp"
         size: 156092
         sha256pre: "bc2134181882c17c"
-      "708496605":
-        name: "release-catalog.json"
-        size: 65158
-        sha256pre: "2dd132f55660db50"
-      "708496606":
+      "825493258":
+        name: "org.devlive.toolforge.address-parser-0.1.0.tfp"
+        size: 112280
+        sha256pre: "52584e2e8bc0e3fc"
+      "825493316":
+        name: "org.devlive.toolforge.avro-inspector-0.1.0.tfp"
+        size: 96112
+        sha256pre: "aa702efc3b16a08c"
+      "825493392":
+        name: "org.devlive.toolforge.bingo-cards-0.1.1.tfp"
+        size: 115617
+        sha256pre: "ab74bf5895e33d62"
+      "825493475":
+        name: "org.devlive.toolforge.chat-mockup-0.1.0.tfp"
+        size: 97685
+        sha256pre: "3f6e2e08a1e7c223"
+      "825493518":
+        name: "org.devlive.toolforge.color-0.1.4.tfp"
+        size: 146459
+        sha256pre: "05fd8035eb32d224"
+      "825493570":
+        name: "org.devlive.toolforge.css-generator-0.1.0.tfp"
+        size: 125994
+        sha256pre: "f966203974c315f7"
+      "825493615":
+        name: "org.devlive.toolforge.css-selector-inspector-0.1.0.tfp"
+        size: 95688
+        sha256pre: "3bea83f83f9f814f"
+      "825493684":
+        name: "org.devlive.toolforge.dep-graph-0.1.0.tfp"
+        size: 99861
+        sha256pre: "cc7e20b8697a8382"
+      "825493725":
+        name: "org.devlive.toolforge.device-mockup-0.1.0.tfp"
+        size: 309031
+        sha256pre: "4e602eb946e1436b"
+      "825493786":
+        name: "org.devlive.toolforge.festival-avatar-0.1.0.tfp"
+        size: 314187
+        sha256pre: "f8aaa1f4d2af955b"
+      "825493836":
+        name: "org.devlive.toolforge.file-permission-inspector-0.1.0.tfp"
+        size: 92994
+        sha256pre: "b04a12ee6330de83"
+      "825493917":
+        name: "org.devlive.toolforge.git-hooks-manager-0.1.0.tfp"
+        size: 114762
+        sha256pre: "910ac05cf0ab2097"
+      "825493964":
+        name: "org.devlive.toolforge.hanzi-pinyin-0.1.0.tfp"
+        size: 131867
+        sha256pre: "1d131987e98ed158"
+      "825494010":
+        name: "org.devlive.toolforge.icu-lint-0.1.1.tfp"
+        size: 117174
+        sha256pre: "dc3b189b500be407"
+      "825494049":
+        name: "org.devlive.toolforge.id-photo-maker-0.1.0.tfp"
+        size: 396404
+        sha256pre: "791b0be90545a398"
+      "825494101":
+        name: "org.devlive.toolforge.idiom-reference-0.1.0.tfp"
+        size: 129528
+        sha256pre: "b1bd745d2eab2f75"
+      "825494156":
+        name: "org.devlive.toolforge.invoice-assistant-0.1.1.tfp"
+        size: 114145
+        sha256pre: "c5bf59826e2b2084"
+      "825494196":
+        name: "org.devlive.toolforge.js-minify-beautify-0.1.0.tfp"
+        size: 111947
+        sha256pre: "cef0de9d5ffc8b3e"
+      "825494232":
+        name: "org.devlive.toolforge.keyword-density-0.1.0.tfp"
+        size: 122809
+        sha256pre: "b733c860f47717e3"
+      "825494283":
+        name: "org.devlive.toolforge.license-plate-0.1.0.tfp"
+        size: 93524
+        sha256pre: "4812792683958648"
+      "825494335":
+        name: "org.devlive.toolforge.markdown-editor-0.2.4.tfp"
+        size: 215113
+        sha256pre: "ed50dcc384ba4193"
+      "825494373":
+        name: "org.devlive.toolforge.mock-data-0.1.2.tfp"
+        size: 348474
+        sha256pre: "c38ad9293f2f7071"
+      "825494436":
+        name: "org.devlive.toolforge.name-generator-0.1.0.tfp"
+        size: 122490
+        sha256pre: "ead8200c0421929f"
+      "825494484":
+        name: "org.devlive.toolforge.native-deps-inspector-0.1.0.tfp"
+        size: 94202
+        sha256pre: "7ef9431d17fa48a6"
+      "825494537":
+        name: "org.devlive.toolforge.nginx-config-generator-0.1.0.tfp"
+        size: 111917
+        sha256pre: "c7e02a0e0f4dcc00"
+      "825494584":
+        name: "org.devlive.toolforge.nginx-log-analyzer-0.1.0.tfp"
+        size: 118865
+        sha256pre: "364dec42daf06963"
+      "825494655":
+        name: "org.devlive.toolforge.paper-box-templates-0.1.1.tfp"
+        size: 110714
+        sha256pre: "6640872b01e381f8"
+      "825494719":
+        name: "org.devlive.toolforge.parquet-inspector-0.1.0.tfp"
+        size: 1293958
+        sha256pre: "29536d7b98d96849"
+      "825494761":
+        name: "org.devlive.toolforge.phone-region-lookup-0.1.0.tfp"
+        size: 110839
+        sha256pre: "dbc8ec64f4642b82"
+      "825494811":
+        name: "org.devlive.toolforge.physics-calculator-0.1.1.tfp"
+        size: 117506
+        sha256pre: "9ae3034b06934340"
+      "825494839":
+        name: "org.devlive.toolforge.pour-over-coffee-0.1.1.tfp"
+        size: 117247
+        sha256pre: "efabc56075eba4c6"
+      "825494876":
+        name: "org.devlive.toolforge.random-0.1.2.tfp"
+        size: 148913
+        sha256pre: "3b852596f843f904"
+      "825494911":
+        name: "org.devlive.toolforge.redirect-map-0.1.1.tfp"
+        size: 103338
+        sha256pre: "a2f8151ce33df93d"
+      "825494958":
+        name: "org.devlive.toolforge.rewrite-converter-0.1.0.tfp"
+        size: 99989
+        sha256pre: "f609872ec99b7422"
+      "825495020":
+        name: "org.devlive.toolforge.robots-sitemap-0.1.1.tfp"
+        size: 118863
+        sha256pre: "6c6c1a1154ad713f"
+      "825495084":
+        name: "org.devlive.toolforge.saml-inspector-0.1.0.tfp"
+        size: 132770
+        sha256pre: "02c7c6e43792100e"
+      "825495159":
+        name: "org.devlive.toolforge.scratch-calculator-0.1.2.tfp"
+        size: 135348
+        sha256pre: "ddb4f194ec28f464"
+      "825495210":
+        name: "org.devlive.toolforge.seo-auditor-0.1.0.tfp"
+        size: 97657
+        sha256pre: "09524591c0ceae3c"
+      "825495264":
+        name: "org.devlive.toolforge.symmetry-drawing-0.1.1.tfp"
+        size: 119863
+        sha256pre: "f7ac92e2846f2353"
+      "825495311":
+        name: "org.devlive.toolforge.tangram-studio-0.1.1.tfp"
+        size: 114863
+        sha256pre: "9c27f836166bff9b"
+      "825495359":
+        name: "org.devlive.toolforge.text-diff-0.1.3.tfp"
+        size: 518815
+        sha256pre: "c5c7d007e5928fb7"
+      "825495404":
+        name: "org.devlive.toolforge.text-tools-0.1.3.tfp"
+        size: 177153
+        sha256pre: "14cb25a6b1e35893"
+      "825495445":
+        name: "org.devlive.toolforge.undercover-host-0.1.1.tfp"
+        size: 118499
+        sha256pre: "9c44aa888cb7dac6"
+      "825495499":
+        name: "org.devlive.toolforge.unicode-0.1.3.tfp"
+        size: 756799
+        sha256pre: "2f3b3b72c59a2225"
+      "825495556":
+        name: "org.devlive.toolforge.unit-converter-0.1.2.tfp"
+        size: 117937
+        sha256pre: "478b01c595ccd58e"
+      "825495613":
+        name: "org.devlive.toolforge.url-rewrite-generator-0.1.0.tfp"
+        size: 98388
+        sha256pre: "e1a8637878a885c3"
+      "825495675":
+        name: "org.devlive.toolforge.verse-checker-0.1.0.tfp"
+        size: 100243
+        sha256pre: "9a63a4654af34230"
+      "825495750":
+        name: "org.devlive.toolforge.wardrobe-journal-0.1.1.tfp"
+        size: 118532
+        sha256pre: "ff2c3bfdd4e19cb0"
+      "825495814":
+        name: "org.devlive.toolforge.weekly-menu-0.1.1.tfp"
+        size: 125080
+        sha256pre: "ffbe3ef357794170"
+      "826655683":
+        name: "org.devlive.toolforge.address-parser-0.1.1.tfp"
+        size: 112519
+        sha256pre: "f926fd9fbf8bc3c6"
+      "826655757":
+        name: "org.devlive.toolforge.ambient-effects-0.1.1.tfp"
+        size: 108565
+        sha256pre: "916f7108400bc0cf"
+      "826655830":
+        name: "org.devlive.toolforge.avro-inspector-0.1.1.tfp"
+        size: 96435
+        sha256pre: "aa048c5e04f8e6dd"
+      "826655884":
+        name: "org.devlive.toolforge.bead-pattern-0.1.1.tfp"
+        size: 340821
+        sha256pre: "ecf8a008ed2eda27"
+      "826655952":
+        name: "org.devlive.toolforge.bingo-cards-0.1.2.tfp"
+        size: 115845
+        sha256pre: "ff707df934ab9cf3"
+      "826656058":
+        name: "org.devlive.toolforge.chat-mockup-0.1.1.tfp"
+        size: 97920
+        sha256pre: "0964408dd0722003"
+      "826656157":
+        name: "org.devlive.toolforge.css-generator-0.1.1.tfp"
+        size: 126231
+        sha256pre: "5358dabc5c55f891"
+      "826656232":
+        name: "org.devlive.toolforge.css-selector-inspector-0.1.1.tfp"
+        size: 95926
+        sha256pre: "d44ae6316115a37f"
+      "826656350":
+        name: "org.devlive.toolforge.dep-graph-0.1.1.tfp"
+        size: 100089
+        sha256pre: "4d151fd586c1b0e7"
+      "826656453":
+        name: "org.devlive.toolforge.dev-directory-0.1.1.tfp"
+        size: 97375
+        sha256pre: "bee12181aeeeb3b9"
+      "826656557":
+        name: "org.devlive.toolforge.device-mockup-0.1.1.tfp"
+        size: 309239
+        sha256pre: "4b20fc4629cc0e94"
+      "826656689":
+        name: "org.devlive.toolforge.dockerfile-lint-0.1.1.tfp"
+        size: 97129
+        sha256pre: "db06349114db6ef2"
+      "826656813":
+        name: "org.devlive.toolforge.domain-lookup-0.1.0.tfp"
+        size: 199129
+        sha256pre: "0ab6a0db0ca651c4"
+      "826656943":
+        name: "org.devlive.toolforge.domain-toolbox-0.1.1.tfp"
+        size: 107883
+        sha256pre: "ec98804162cb7294"
+      "826657012":
+        name: "org.devlive.toolforge.dynasty-timeline-0.1.1.tfp"
+        size: 114863
+        sha256pre: "a1726c929d4abdb8"
+      "826657071":
+        name: "org.devlive.toolforge.festival-avatar-0.1.1.tfp"
+        size: 314454
+        sha256pre: "371ee1d9156ac6ab"
+      "826657144":
+        name: "org.devlive.toolforge.file-extension-0.1.1.tfp"
+        size: 103834
+        sha256pre: "2af03c35f394a026"
+      "826657222":
+        name: "org.devlive.toolforge.file-permission-inspector-0.1.1.tfp"
+        size: 93256
+        sha256pre: "ffd8f4ae74a0eca1"
+      "826657268":
+        name: "org.devlive.toolforge.fortune-tarot-0.1.1.tfp"
+        size: 114695
+        sha256pre: "63cd50b1874f2fb2"
+      "826657359":
+        name: "org.devlive.toolforge.geometry-calculator-0.1.1.tfp"
+        size: 113351
+        sha256pre: "44de0f857e370900"
+      "826657428":
+        name: "org.devlive.toolforge.git-hooks-manager-0.1.1.tfp"
+        size: 114986
+        sha256pre: "6801910c06173735"
+      "826657506":
+        name: "org.devlive.toolforge.hanzi-copybook-0.1.1.tfp"
+        size: 109749
+        sha256pre: "f1a0a5e061071a38"
+      "826657581":
+        name: "org.devlive.toolforge.hanzi-pinyin-0.1.1.tfp"
+        size: 132117
+        sha256pre: "ef91088be8b702ad"
+      "826657658":
+        name: "org.devlive.toolforge.health-calculator-0.1.1.tfp"
+        size: 117878
+        sha256pre: "7ea1285d47257d04"
+      "826657740":
+        name: "org.devlive.toolforge.icu-lint-0.1.2.tfp"
+        size: 117400
+        sha256pre: "f7cb9642d217dccf"
+      "826657788":
+        name: "org.devlive.toolforge.id-photo-maker-0.1.1.tfp"
+        size: 398331
+        sha256pre: "e336598ed24db7d3"
+      "826657864":
+        name: "org.devlive.toolforge.idiom-reference-0.1.1.tfp"
+        size: 129748
+        sha256pre: "3b6ff6a1776fc193"
+      "826657938":
+        name: "org.devlive.toolforge.invoice-assistant-0.1.2.tfp"
+        size: 114351
+        sha256pre: "ca533ac3ea2a640d"
+      "826657993":
+        name: "org.devlive.toolforge.js-minify-beautify-0.1.1.tfp"
+        size: 112154
+        sha256pre: "be65dd38f35df815"
+      "826658058":
+        name: "org.devlive.toolforge.keyword-density-0.1.1.tfp"
+        size: 123047
+        sha256pre: "dd9e41040fe546d4"
+      "826658129":
+        name: "org.devlive.toolforge.kinship-calculator-0.1.1.tfp"
+        size: 95655
+        sha256pre: "379bd07d746dd74b"
+      "826658194":
+        name: "org.devlive.toolforge.license-plate-0.1.1.tfp"
+        size: 93751
+        sha256pre: "74e1ae40a6008600"
+      "826658249":
+        name: "org.devlive.toolforge.markdown-editor-0.2.5.tfp"
+        size: 1127695
+        sha256pre: "0ad887008e735b7a"
+      "826658304":
+        name: "org.devlive.toolforge.meme-composer-0.1.1.tfp"
+        size: 315927
+        sha256pre: "29f0d1d0200fa225"
+      "826658384":
+        name: "org.devlive.toolforge.meta-tags-0.1.1.tfp"
+        size: 93867
+        sha256pre: "813c9f0f9a00f7e9"
+      "826658467":
+        name: "org.devlive.toolforge.metronome-0.1.1.tfp"
+        size: 112926
+        sha256pre: "fd0906cf25e6efac"
+      "826658540":
+        name: "org.devlive.toolforge.mini-instrument-0.1.1.tfp"
+        size: 114322
+        sha256pre: "5bb2edf5c4e7a626"
+      "826658625":
+        name: "org.devlive.toolforge.name-generator-0.1.1.tfp"
+        size: 122705
+        sha256pre: "b2434d11ae5d37d0"
+      "826658710":
+        name: "org.devlive.toolforge.native-deps-inspector-0.1.1.tfp"
+        size: 94469
+        sha256pre: "48c3e1f1e6f90321"
+      "826658781":
+        name: "org.devlive.toolforge.nginx-config-generator-0.1.1.tfp"
+        size: 112205
+        sha256pre: "51b34dd0b89c2b25"
+      "826658853":
+        name: "org.devlive.toolforge.nginx-log-analyzer-0.1.1.tfp"
+        size: 119078
+        sha256pre: "7fbcb422dcf4f3d4"
+      "826658928":
+        name: "org.devlive.toolforge.package-entry-resolver-0.1.1.tfp"
+        size: 96960
+        sha256pre: "255631cf43d87111"
+      "826658988":
+        name: "org.devlive.toolforge.paper-box-templates-0.1.2.tfp"
+        size: 110933
+        sha256pre: "2b804ec9494eeecb"
+      "826659058":
+        name: "org.devlive.toolforge.paper-size-0.1.1.tfp"
+        size: 114514
+        sha256pre: "c795499e6d5d8096"
+      "826659132":
+        name: "org.devlive.toolforge.parquet-inspector-0.1.1.tfp"
+        size: 1294191
+        sha256pre: "5592cc7e4c9e445a"
+      "826659186":
+        name: "org.devlive.toolforge.pcap-viewer-0.1.1.tfp"
+        size: 115964
+        sha256pre: "26143479aa573d0b"
+      "826659296":
+        name: "org.devlive.toolforge.periodic-table-0.1.1.tfp"
+        size: 99323
+        sha256pre: "99b88d7795c4529a"
+      "826659366":
+        name: "org.devlive.toolforge.phone-region-lookup-0.1.1.tfp"
+        size: 111100
+        sha256pre: "978e9cb2258084d1"
+      "826659424":
+        name: "org.devlive.toolforge.physics-calculator-0.1.2.tfp"
+        size: 117707
+        sha256pre: "94236b22bdea5c96"
+      "826659517":
+        name: "org.devlive.toolforge.postal-lookup-0.1.1.tfp"
+        size: 95002
+        sha256pre: "499c7611b0fc4e7b"
+      "826659589":
+        name: "org.devlive.toolforge.pour-over-coffee-0.1.2.tfp"
+        size: 117431
+        sha256pre: "c6595652afd5aef8"
+      "826659670":
+        name: "org.devlive.toolforge.reaction-challenge-0.1.1.tfp"
+        size: 115253
+        sha256pre: "5aec4476858f7308"
+      "826659752":
+        name: "org.devlive.toolforge.redirect-map-0.1.2.tfp"
+        size: 103540
+        sha256pre: "fd7f117fbb83d451"
+      "826659839":
+        name: "org.devlive.toolforge.rewrite-converter-0.1.1.tfp"
+        size: 100207
+        sha256pre: "4204b539cd17f8a4"
+      "826659865":
+        name: "org.devlive.toolforge.robots-sitemap-0.1.2.tfp"
+        size: 119107
+        sha256pre: "133a19a49f4793c7"
+      "826659959":
+        name: "org.devlive.toolforge.saml-inspector-0.1.1.tfp"
+        size: 132992
+        sha256pre: "747cfc035313fdb0"
+      "826660042":
+        name: "org.devlive.toolforge.scratch-calculator-0.1.3.tfp"
+        size: 135556
+        sha256pre: "1b9fb823bf5bbeaf"
+      "826660088":
+        name: "org.devlive.toolforge.seal-designer-0.1.1.tfp"
+        size: 109132
+        sha256pre: "8cc759a9b42c5ef4"
+      "826660139":
+        name: "org.devlive.toolforge.seo-auditor-0.1.1.tfp"
+        size: 97883
+        sha256pre: "e0983b7b5193ffa2"
+      "826660190":
+        name: "org.devlive.toolforge.shortcut-cheatsheet-0.1.1.tfp"
+        size: 101520
+        sha256pre: "db404064dcb8ce34"
+      "826660246":
+        name: "org.devlive.toolforge.stargazing-guide-0.1.1.tfp"
+        size: 115904
+        sha256pre: "4ae952c5fcda0a39"
+      "826660296":
+        name: "org.devlive.toolforge.sudoku-0.1.1.tfp"
+        size: 115910
+        sha256pre: "e5e398d7b9cc9680"
+      "826660369":
+        name: "org.devlive.toolforge.symmetry-drawing-0.1.2.tfp"
+        size: 120077
+        sha256pre: "bbadc953a6b2fd54"
+      "826660430":
+        name: "org.devlive.toolforge.tangram-studio-0.1.2.tfp"
+        size: 115105
+        sha256pre: "6a89228e08620e9f"
+      "826660504":
+        name: "org.devlive.toolforge.token-counter-0.1.1.tfp"
+        size: 111443
+        sha256pre: "56cc0aa75540ab0d"
+      "826660566":
+        name: "org.devlive.toolforge.torrent-analyzer-0.1.1.tfp"
+        size: 97247
+        sha256pre: "7591c914d382ed61"
+      "826660639":
+        name: "org.devlive.toolforge.trace-viewer-0.1.1.tfp"
+        size: 118088
+        sha256pre: "9ad177c06167b317"
+      "826660689":
+        name: "org.devlive.toolforge.undercover-host-0.1.2.tfp"
+        size: 118712
+        sha256pre: "4f5d9c4ff19b253e"
+      "826660804":
+        name: "org.devlive.toolforge.url-rewrite-generator-0.1.1.tfp"
+        size: 98618
+        sha256pre: "28238e4e31251b60"
+      "826660877":
+        name: "org.devlive.toolforge.verse-checker-0.1.1.tfp"
+        size: 100475
+        sha256pre: "1089adf98f28b0bc"
+      "826660949":
+        name: "org.devlive.toolforge.vertical-stationery-0.1.1.tfp"
+        size: 109981
+        sha256pre: "5eaa067178eaeaae"
+      "826661012":
+        name: "org.devlive.toolforge.wardrobe-journal-0.1.2.tfp"
+        size: 118776
+        sha256pre: "ee6f55b1e8cbbc53"
+      "826661087":
+        name: "org.devlive.toolforge.weekly-menu-0.1.2.tfp"
+        size: 125304
+        sha256pre: "cefd0a2002e4c6eb"
+      "826661134":
+        name: "org.devlive.toolforge.workflow-dag-0.1.1.tfp"
+        size: 156339
+        sha256pre: "8080a05eb81b1adf"
+      "826661191":
+        name: "org.devlive.toolforge.world-geography-0.1.1.tfp"
+        size: 100213
+        sha256pre: "7b15b16f710331f6"
+      "826661266":
         name: "registry.json"
-        size: 166668
-        sha256pre: "e9aaac3aeb2b7533"
+        size: 206631
+        sha256pre: "88b5bf0f8bdca2f8"
+      "826661280":
+        name: "release-catalog.json"
+        size: 116147
+        sha256pre: "6682129afeb1ed21"
   "414806242":
     tag: "v0.1.10"
     published_at: "2026-10-16T10:21:27Z"
@@ -1173,3 +1596,76 @@ releases:
         name: "latest.json"
         size: 6835
         sha256pre: "f56aa0c433851d7c"
+  "467298245":
+    tag: "v0.2.5"
+    published_at: "2026-12-03T05:55:10Z"
+    prerelease: false
+    assets:
+      "825699235":
+        name: "ToolForge_0.2.5_aarch64.dmg"
+        size: 28068374
+        sha256pre: "d9d16d0d601254d1"
+      "825699389":
+        name: "ToolForge_0.2.5_aarch64.app.tar.gz"
+        size: 27722586
+        sha256pre: "cbb45482a71d1bff"
+      "825699496":
+        name: "ToolForge_0.2.5_aarch64.app.tar.gz.sig"
+        size: 428
+        sha256pre: "55e17d55d93e8f36"
+      "825732454":
+        name: "ToolForge_0.2.5_amd64.deb"
+        size: 32036514
+        sha256pre: "557b4932ac4acea8"
+      "825732667":
+        name: "ToolForge_0.2.5_amd64.deb.sig"
+        size: 432
+        sha256pre: "7a9532444a0aeb09"
+      "825732707":
+        name: "ToolForge-0.2.5-1.x86_64.rpm"
+        size: 32037015
+        sha256pre: "132a1dbfdcec9481"
+      "825732886":
+        name: "ToolForge-0.2.5-1.x86_64.rpm.sig"
+        size: 436
+        sha256pre: "bbd0c55d238da01b"
+      "825732945":
+        name: "ToolForge_0.2.5_amd64.AppImage"
+        size: 107289080
+        sha256pre: "463ffce331783d22"
+      "825733322":
+        name: "ToolForge_0.2.5_amd64.AppImage.sig"
+        size: 440
+        sha256pre: "c474209a9e9eac5c"
+      "825761641":
+        name: "ToolForge_0.2.5_x64.dmg"
+        size: 31547153
+        sha256pre: "565483d2bcb22038"
+      "825761799":
+        name: "ToolForge_0.2.5_x64.app.tar.gz"
+        size: 30948858
+        sha256pre: "a7c214adf1ba1b45"
+      "825761950":
+        name: "ToolForge_0.2.5_x64.app.tar.gz.sig"
+        size: 428
+        sha256pre: "3c5b91fa062ef9e4"
+      "825848034":
+        name: "ToolForge_0.2.5_x64-setup.exe"
+        size: 21106224
+        sha256pre: "3c7cac95906d617b"
+      "825851702":
+        name: "ToolForge_0.2.5_x64-setup.exe.sig"
+        size: 440
+        sha256pre: "aa7fd7c98986b68e"
+      "825881618":
+        name: "ToolForge_0.2.5_x64_en-US.msi"
+        size: 29069312
+        sha256pre: "336125491fb69cff"
+      "825886915":
+        name: "ToolForge_0.2.5_x64_en-US.msi.sig"
+        size: 440
+        sha256pre: "4d234b28c415b98d"
+      "825889403":
+        name: "latest.json"
+        size: 15171
+        sha256pre: "8e1ad491fc767674"

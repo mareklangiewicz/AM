@@ -1,7 +1,7 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1127162843
 repository: "evb0110/evb-viewer"
-observed_at: "2026-11-26T10:58:07Z"
+observed_at: "2026-12-03T18:21:03Z"
 history_complete: false
 releases:
   "392362986":
@@ -191,555 +191,579 @@ releases:
         name: "evb-qpdf-12.3.2-r1.mjs"
         size: 82818
         sha256pre: "588c8d50aba83da8"
-  "447257511":
-    tag: "v0.1.513"
-    published_at: "2026-11-16T15:58:24Z"
+      "797299872":
+        name: "evb-djvulibre-3.5.30-r1.wasm"
+        size: 991767
+        sha256pre: "00062edad0b74ef8"
+      "797299874":
+        name: "evb-djvulibre-3.5.30-r1.mjs"
+        size: 25350
+        sha256pre: "33ecc6df42534526"
+      "799930743":
+        name: "evb-djvulibre-3.5.30-r2.mjs"
+        size: 25790
+        sha256pre: "f1bf1fb6cd349454"
+      "799930747":
+        name: "evb-djvulibre-3.5.30-r2.wasm"
+        size: 1001083
+        sha256pre: "e54845bc75d2db6a"
+      "817134105":
+        name: "evb-tesseract-5.5.3-r3.mjs"
+        size: 71172
+        sha256pre: "f2212ad432f1e733"
+      "817134107":
+        name: "evb-tesseract-5.5.3-r3.wasm"
+        size: 2537313
+        sha256pre: "a4661ea18cf70b11"
+  "462466458":
+    tag: "v0.1.529"
+    published_at: "2026-11-29T15:53:07Z"
     prerelease: false
     assets:
-      "755456020":
-        name: "EVB-Viewer-0.1.513-amd64.deb"
-        size: 150192292
-        sha256pre: "df2a9ca7e456eaf2"
-      "755457102":
-        name: "EVB-Viewer-0.1.513-arm64-setup.exe"
-        size: 207144528
-        sha256pre: "81a3b4e0d1a7cd99"
-      "755458166":
-        name: "EVB-Viewer-0.1.513-arm64-setup.exe.blockmap"
-        size: 196428
-        sha256pre: "be549c7cddd6340f"
-      "755458355":
-        name: "EVB-Viewer-0.1.513-arm64.deb"
-        size: 141877864
-        sha256pre: "cc942b92023367df"
-      "755459106":
-        name: "EVB-Viewer-0.1.513-arm64.dmg"
-        size: 196221016
-        sha256pre: "79327ca69a352bcd"
-      "755460197":
-        name: "EVB-Viewer-0.1.513-arm64.dmg.blockmap"
-        size: 206567
-        sha256pre: "77125f8503a5c266"
-      "755460299":
-        name: "EVB-Viewer-0.1.513-arm64.zip"
-        size: 196287172
-        sha256pre: "2230b2c4de9a1ea1"
-      "755461249":
-        name: "EVB-Viewer-0.1.513-arm64.zip.blockmap"
-        size: 206265
-        sha256pre: "94fcf096d3bda207"
-      "755461362":
-        name: "EVB-Viewer-0.1.513-win-arm64-provenance.json"
-        size: 120569
-        sha256pre: "817ac4c99479b985"
-      "755461512":
-        name: "EVB-Viewer-0.1.513-win-x64-provenance.json"
-        size: 79687
-        sha256pre: "4602b3b887eea764"
-      "755461671":
-        name: "EVB-Viewer-0.1.513-x64-setup.exe"
-        size: 182064160
-        sha256pre: "e8cdab5af87bd181"
-      "755463187":
-        name: "EVB-Viewer-0.1.513-x64-setup.exe.blockmap"
-        size: 191759
-        sha256pre: "881d88c45a10c935"
-      "755463359":
+      "808927180":
+        name: "EVB-Viewer-0.1.529-amd64.deb"
+        size: 134745868
+        sha256pre: "5f07ce112f06c62a"
+      "808927655":
+        name: "EVB-Viewer-0.1.529-arm64-setup.exe"
+        size: 178200556
+        sha256pre: "3273f543c1df0a14"
+      "808928223":
+        name: "EVB-Viewer-0.1.529-arm64-setup.exe.blockmap"
+        size: 188041
+        sha256pre: "9b389642ee7b0122"
+      "808928361":
+        name: "EVB-Viewer-0.1.529-arm64.deb"
+        size: 128710264
+        sha256pre: "fcb757f13cb8f33e"
+      "808928946":
+        name: "EVB-Viewer-0.1.529-arm64.dmg"
+        size: 180409335
+        sha256pre: "11f90ce91903e9e1"
+      "808929445":
+        name: "EVB-Viewer-0.1.529-arm64.dmg.blockmap"
+        size: 188308
+        sha256pre: "4ea5da87ffa22cb2"
+      "808929576":
+        name: "EVB-Viewer-0.1.529-arm64.zip"
+        size: 180487991
+        sha256pre: "330a71cdd93a2d17"
+      "808930134":
+        name: "EVB-Viewer-0.1.529-arm64.zip.blockmap"
+        size: 190260
+        sha256pre: "90c84589af89f033"
+      "808930235":
+        name: "EVB-Viewer-0.1.529-win-arm64-provenance.json"
+        size: 98207
+        sha256pre: "ebf354e8a45a3d96"
+      "808930356":
+        name: "EVB-Viewer-0.1.529-win-x64-provenance.json"
+        size: 76822
+        sha256pre: "64dad2406997c2f2"
+      "808930451":
+        name: "EVB-Viewer-0.1.529-x64-setup.exe"
+        size: 170142341
+        sha256pre: "01890ef3b426f20e"
+      "808931087":
+        name: "EVB-Viewer-0.1.529-x64-setup.exe.blockmap"
+        size: 178711
+        sha256pre: "e2567b2142857507"
+      "808931198":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "4d2e71ffcf204058"
-      "755463549":
+        sha256pre: "2e98644a30ca4397"
+      "808931291":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "db00468ece889905"
-      "755463735":
+        sha256pre: "87591d1b91360ad4"
+      "808931382":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "ae25cbe51b7210ba"
-      "755464005":
+        sha256pre: "317aa6afb35b312e"
+      "808931487":
         name: "SHA256SUMS"
         size: 1479
-        sha256pre: "f7e76f9131134210"
-  "448305380":
-    tag: "v0.1.514"
-    published_at: "2026-11-17T07:51:53Z"
+        sha256pre: "12d02872ef4f364d"
+  "462661489":
+    tag: "v0.1.530"
+    published_at: "2026-11-29T20:58:45Z"
     prerelease: false
     assets:
-      "758132922":
-        name: "EVB-Viewer-0.1.514-amd64.deb"
-        size: 150191596
-        sha256pre: "0045e4bdc5d27b0f"
-      "758133538":
-        name: "EVB-Viewer-0.1.514-arm64-setup.exe"
-        size: 207142973
-        sha256pre: "d7c77bcea145ea1d"
-      "758134309":
-        name: "EVB-Viewer-0.1.514-arm64-setup.exe.blockmap"
-        size: 196043
-        sha256pre: "f7afbdd6033b902d"
-      "758134435":
-        name: "EVB-Viewer-0.1.514-arm64.deb"
-        size: 141954108
-        sha256pre: "effe91919ea288a6"
-      "758134883":
-        name: "EVB-Viewer-0.1.514-arm64.dmg"
-        size: 196245525
-        sha256pre: "b73ffd25b42b813f"
-      "758135548":
-        name: "EVB-Viewer-0.1.514-arm64.dmg.blockmap"
-        size: 205910
-        sha256pre: "28de2e3890089bb0"
-      "758135675":
-        name: "EVB-Viewer-0.1.514-arm64.zip"
-        size: 196341327
-        sha256pre: "d48bb51790a12c2a"
-      "758136615":
-        name: "EVB-Viewer-0.1.514-arm64.zip.blockmap"
-        size: 205848
-        sha256pre: "070813503a8db3e2"
-      "758136713":
-        name: "EVB-Viewer-0.1.514-win-arm64-provenance.json"
-        size: 120569
-        sha256pre: "ef6704e6af3df440"
-      "758136822":
-        name: "EVB-Viewer-0.1.514-win-x64-provenance.json"
-        size: 79687
-        sha256pre: "498c8101f99a87cc"
-      "758136915":
-        name: "EVB-Viewer-0.1.514-x64-setup.exe"
-        size: 182060376
-        sha256pre: "1310709c6e849e93"
-      "758137468":
-        name: "EVB-Viewer-0.1.514-x64-setup.exe.blockmap"
-        size: 191826
-        sha256pre: "f440b946c82c95c1"
-      "758137574":
+      "809861132":
+        name: "EVB-Viewer-0.1.530-amd64.deb"
+        size: 134769076
+        sha256pre: "3ae48107f609b82b"
+      "809861540":
+        name: "EVB-Viewer-0.1.530-arm64-setup.exe"
+        size: 178239778
+        sha256pre: "f719250306d4f3cc"
+      "809861967":
+        name: "EVB-Viewer-0.1.530-arm64-setup.exe.blockmap"
+        size: 187990
+        sha256pre: "9720e8049564f8a8"
+      "809862089":
+        name: "EVB-Viewer-0.1.530-arm64.deb"
+        size: 128724660
+        sha256pre: "1f1dad98d9cf9d2e"
+      "809862547":
+        name: "EVB-Viewer-0.1.530-arm64.dmg"
+        size: 180435563
+        sha256pre: "63fba6db2dcbe67b"
+      "809863026":
+        name: "EVB-Viewer-0.1.530-arm64.dmg.blockmap"
+        size: 189494
+        sha256pre: "369ec2c7888089da"
+      "809863133":
+        name: "EVB-Viewer-0.1.530-arm64.zip"
+        size: 180503385
+        sha256pre: "8d3394bfe6af8c15"
+      "809863672":
+        name: "EVB-Viewer-0.1.530-arm64.zip.blockmap"
+        size: 190727
+        sha256pre: "0ddb44642e9e5b49"
+      "809863745":
+        name: "EVB-Viewer-0.1.530-win-arm64-provenance.json"
+        size: 98412
+        sha256pre: "e4b9bdcc81946b1b"
+      "809863799":
+        name: "EVB-Viewer-0.1.530-win-x64-provenance.json"
+        size: 77027
+        sha256pre: "3d32ec825f6d8434"
+      "809863894":
+        name: "EVB-Viewer-0.1.530-x64-setup.exe"
+        size: 170181369
+        sha256pre: "3a82fd750e261efa"
+      "809864327":
+        name: "EVB-Viewer-0.1.530-x64-setup.exe.blockmap"
+        size: 178728
+        sha256pre: "af776427215f333c"
+      "809864430":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "4dbc33c791ed07f4"
-      "758137679":
+        sha256pre: "aaf9e60e4cc2a0fd"
+      "809864537":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "2cae2288e2543a96"
-      "758137799":
+        sha256pre: "756bd9f817e540eb"
+      "809864634":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "7bf0537e13bc059b"
-      "758137908":
+        sha256pre: "64257f5d5198ef0d"
+      "809864728":
         name: "SHA256SUMS"
         size: 1479
-        sha256pre: "54afc3098c2e89c7"
-  "449329197":
-    tag: "v0.1.515"
-    published_at: "2026-11-17T23:37:13Z"
+        sha256pre: "f437dd9da6148465"
+  "463547304":
+    tag: "v0.1.531"
+    published_at: "2026-11-30T15:15:59Z"
     prerelease: false
     assets:
-      "761075948":
-        name: "EVB-Viewer-0.1.515-amd64.deb"
-        size: 150184396
-        sha256pre: "e712eb96dd8dc40f"
-      "761076564":
-        name: "EVB-Viewer-0.1.515-arm64-setup.exe"
-        size: 207172316
-        sha256pre: "5818c673f1fa211e"
-      "761077281":
-        name: "EVB-Viewer-0.1.515-arm64-setup.exe.blockmap"
-        size: 196429
-        sha256pre: "95d4ebaede491d2c"
-      "761077385":
-        name: "EVB-Viewer-0.1.515-arm64.deb"
-        size: 141954340
-        sha256pre: "ead7607b667c47e0"
-      "761078070":
-        name: "EVB-Viewer-0.1.515-arm64.dmg"
-        size: 196236372
-        sha256pre: "669b74d5a8d4bafd"
-      "761079030":
-        name: "EVB-Viewer-0.1.515-arm64.dmg.blockmap"
-        size: 206048
-        sha256pre: "5237e2ca20a109a5"
-      "761079167":
-        name: "EVB-Viewer-0.1.515-arm64.zip"
-        size: 196338994
-        sha256pre: "f4d57a4525942b91"
-      "761080248":
-        name: "EVB-Viewer-0.1.515-arm64.zip.blockmap"
-        size: 206374
-        sha256pre: "0cd3eb6a562f7227"
-      "761080388":
-        name: "EVB-Viewer-0.1.515-win-arm64-provenance.json"
-        size: 120569
-        sha256pre: "bbfdce745149288b"
-      "761080515":
-        name: "EVB-Viewer-0.1.515-win-x64-provenance.json"
-        size: 79687
-        sha256pre: "ce13029ff9a49b54"
-      "761080636":
-        name: "EVB-Viewer-0.1.515-x64-setup.exe"
-        size: 182088100
-        sha256pre: "e200633d04d10e21"
-      "761081261":
-        name: "EVB-Viewer-0.1.515-x64-setup.exe.blockmap"
-        size: 191037
-        sha256pre: "b162b46b33fdb7e5"
-      "761081373":
+      "813213204":
+        name: "EVB-Viewer-0.1.531-arm64-setup.exe"
+        size: 178229033
+        sha256pre: "e3943736d0c6287c"
+      "813213205":
+        name: "EVB-Viewer-0.1.531-arm64.deb"
+        size: 128749020
+        sha256pre: "21f32fbc563878c4"
+      "813213206":
+        name: "EVB-Viewer-0.1.531-arm64-setup.exe.blockmap"
+        size: 188089
+        sha256pre: "13b1fca997821c37"
+      "813213218":
+        name: "EVB-Viewer-0.1.531-amd64.deb"
+        size: 134771740
+        sha256pre: "b30bb08eb59ba1c9"
+      "813213282":
+        name: "EVB-Viewer-0.1.531-arm64.dmg"
+        size: 180421003
+        sha256pre: "cc2ad41065a3f992"
+      "813213519":
+        name: "EVB-Viewer-0.1.531-arm64.dmg.blockmap"
+        size: 190001
+        sha256pre: "128fdd7f9e236107"
+      "813213572":
+        name: "EVB-Viewer-0.1.531-arm64.zip"
+        size: 180511790
+        sha256pre: "a83b764d114bd7f1"
+      "813213582":
+        name: "EVB-Viewer-0.1.531-arm64.zip.blockmap"
+        size: 191100
+        sha256pre: "47cf3208890d5cf0"
+      "813213598":
+        name: "EVB-Viewer-0.1.531-win-arm64-provenance.json"
+        size: 98412
+        sha256pre: "3911d495b3172e6a"
+      "813213643":
+        name: "EVB-Viewer-0.1.531-win-x64-provenance.json"
+        size: 77027
+        sha256pre: "a32bb5519bec709c"
+      "813213657":
+        name: "EVB-Viewer-0.1.531-x64-setup.exe"
+        size: 170171691
+        sha256pre: "7d78717640c4933e"
+      "813213682":
+        name: "EVB-Viewer-0.1.531-x64-setup.exe.blockmap"
+        size: 178985
+        sha256pre: "4da52ca5ef9f05e9"
+      "813213713":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "ff032fd3da4b3a8a"
-      "761081499":
+        sha256pre: "d67bd349827da0f0"
+      "813213756":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "1b61fa1ffc25c05f"
-      "761081634":
+        sha256pre: "93e6ac913d718f95"
+      "813213780":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "6a2bc35aad21b5e3"
-      "761081816":
+        sha256pre: "db38e8e1353cfdcc"
+      "813214301":
         name: "SHA256SUMS"
         size: 1479
-        sha256pre: "9221a414dae7ca1c"
-  "456598989":
-    tag: "v0.1.516"
-    published_at: "2026-11-24T10:24:50Z"
+        sha256pre: "2ad0a6c4b19b0c84"
+  "463712197":
+    tag: "v0.1.532"
+    published_at: "2026-11-30T17:31:43Z"
     prerelease: false
     assets:
-      "786699556":
-        name: "EVB-Viewer-0.1.516-amd64.deb"
-        size: 150170848
-        sha256pre: "28171cf59f60b53d"
-      "786700568":
-        name: "EVB-Viewer-0.1.516-arm64-setup.exe"
-        size: 207241266
-        sha256pre: "f1f21f391f1d2164"
-      "786701578":
-        name: "EVB-Viewer-0.1.516-arm64-setup.exe.blockmap"
-        size: 196850
-        sha256pre: "d3e23c54fd46122d"
-      "786701755":
-        name: "EVB-Viewer-0.1.516-arm64.deb"
-        size: 142134728
-        sha256pre: "121c2d76a83fecae"
-      "786702456":
-        name: "EVB-Viewer-0.1.516-arm64.dmg"
-        size: 196583629
-        sha256pre: "9aa4b899ae186807"
-      "786703263":
-        name: "EVB-Viewer-0.1.516-arm64.dmg.blockmap"
-        size: 206259
-        sha256pre: "7a596a905d4b2164"
-      "786703434":
-        name: "EVB-Viewer-0.1.516-arm64.zip"
-        size: 196675103
-        sha256pre: "302bd692725e2165"
-      "786704215":
-        name: "EVB-Viewer-0.1.516-arm64.zip.blockmap"
-        size: 206783
-        sha256pre: "9026925fbc8f2338"
-      "786704378":
-        name: "EVB-Viewer-0.1.516-win-arm64-provenance.json"
-        size: 120568
-        sha256pre: "707b4fd389a23e65"
-      "786704510":
-        name: "EVB-Viewer-0.1.516-win-x64-provenance.json"
-        size: 79685
-        sha256pre: "db4c6ea0f39d4b51"
-      "786704670":
-        name: "EVB-Viewer-0.1.516-x64-setup.exe"
-        size: 182118950
-        sha256pre: "cc8a30fdd9a78c94"
-      "786705485":
-        name: "EVB-Viewer-0.1.516-x64-setup.exe.blockmap"
-        size: 191633
-        sha256pre: "9f6426ea22e5ffbb"
-      "786705654":
+      "813712397":
+        name: "EVB-Viewer-0.1.532-arm64-setup.exe.blockmap"
+        size: 187624
+        sha256pre: "f89167c5af44c0cc"
+      "813712399":
+        name: "EVB-Viewer-0.1.532-amd64.deb"
+        size: 134765276
+        sha256pre: "013ca8cfd3226a5f"
+      "813712401":
+        name: "EVB-Viewer-0.1.532-arm64-setup.exe"
+        size: 178214688
+        sha256pre: "b237b4c5a6cb2497"
+      "813712402":
+        name: "EVB-Viewer-0.1.532-arm64.deb"
+        size: 128726444
+        sha256pre: "77d3f28ecf5443b0"
+      "813712483":
+        name: "EVB-Viewer-0.1.532-arm64.dmg"
+        size: 180419619
+        sha256pre: "607cf519f7465d1f"
+      "813712755":
+        name: "EVB-Viewer-0.1.532-arm64.dmg.blockmap"
+        size: 190849
+        sha256pre: "ced95f58c3a69b2c"
+      "813712775":
+        name: "EVB-Viewer-0.1.532-arm64.zip"
+        size: 180508644
+        sha256pre: "6ac633af60cad033"
+      "813712817":
+        name: "EVB-Viewer-0.1.532-arm64.zip.blockmap"
+        size: 190480
+        sha256pre: "451239f61535c5ac"
+      "813712877":
+        name: "EVB-Viewer-0.1.532-win-arm64-provenance.json"
+        size: 98412
+        sha256pre: "2fcf42b98f117313"
+      "813712895":
+        name: "EVB-Viewer-0.1.532-win-x64-provenance.json"
+        size: 77027
+        sha256pre: "3cf7756e068cada8"
+      "813712903":
+        name: "EVB-Viewer-0.1.532-x64-setup.exe"
+        size: 170156776
+        sha256pre: "bd5ea127d6409f33"
+      "813712933":
+        name: "EVB-Viewer-0.1.532-x64-setup.exe.blockmap"
+        size: 178347
+        sha256pre: "de0d7ab52f3ebc5d"
+      "813712951":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "bb00ee7d08ea9c0f"
-      "786705822":
+        sha256pre: "1bea0f5b7543bed2"
+      "813713004":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "b86b1b4d1f230b46"
-      "786705973":
+        sha256pre: "4252e64272e784dc"
+      "813713030":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "38f9674870472b3d"
-      "786706137":
+        sha256pre: "c64924045fb344f0"
+      "813713490":
         name: "SHA256SUMS"
         size: 1479
-        sha256pre: "5e871fee1d5fb4b2"
-  "457476418":
-    tag: "v0.1.517"
-    published_at: "2026-11-24T23:58:38Z"
+        sha256pre: "80ecdbc9ffe2c210"
+  "464027494":
+    tag: "v0.1.533"
+    published_at: "2026-11-30T22:32:19Z"
     prerelease: false
     assets:
-      "789348699":
-        name: "EVB-Viewer-0.1.517-amd64.deb"
-        size: 150183516
-        sha256pre: "12f70187ae5bd5c7"
-      "789349228":
-        name: "EVB-Viewer-0.1.517-arm64-setup.exe"
-        size: 207143949
-        sha256pre: "c1a6904f44ee8b99"
-      "789349866":
-        name: "EVB-Viewer-0.1.517-arm64-setup.exe.blockmap"
-        size: 195977
-        sha256pre: "b5a6e71b6600a713"
-      "789349980":
-        name: "EVB-Viewer-0.1.517-arm64.deb"
-        size: 142095332
-        sha256pre: "4055d63297701055"
-      "789350577":
-        name: "EVB-Viewer-0.1.517-arm64.dmg"
-        size: 196474693
-        sha256pre: "d0565d57768ce4b2"
-      "789351188":
-        name: "EVB-Viewer-0.1.517-arm64.dmg.blockmap"
-        size: 207022
-        sha256pre: "dcd276081a217736"
-      "789351296":
-        name: "EVB-Viewer-0.1.517-arm64.zip"
-        size: 196550825
-        sha256pre: "b17e7107633d8b01"
-      "789351774":
-        name: "EVB-Viewer-0.1.517-arm64.zip.blockmap"
-        size: 207070
-        sha256pre: "3ef46ee069ef94a6"
-      "789351875":
-        name: "EVB-Viewer-0.1.517-win-arm64-provenance.json"
-        size: 120358
-        sha256pre: "2fa2d196678e1017"
-      "789352009":
-        name: "EVB-Viewer-0.1.517-win-x64-provenance.json"
-        size: 79475
-        sha256pre: "f8a67a803db8d8e3"
-      "789352109":
-        name: "EVB-Viewer-0.1.517-x64-setup.exe"
-        size: 182015596
-        sha256pre: "9c6071d561120568"
-      "789352913":
-        name: "EVB-Viewer-0.1.517-x64-setup.exe.blockmap"
-        size: 191616
-        sha256pre: "7c11daa7ea5618b3"
-      "789353043":
+      "814735088":
+        name: "EVB-Viewer-0.1.533-arm64.deb"
+        size: 128746640
+        sha256pre: "1764775b1a5f065f"
+      "814735089":
+        name: "EVB-Viewer-0.1.533-arm64-setup.exe.blockmap"
+        size: 187411
+        sha256pre: "2a0b9046df31e0e3"
+      "814735090":
+        name: "EVB-Viewer-0.1.533-arm64-setup.exe"
+        size: 178201312
+        sha256pre: "a96673d5bdb1e11d"
+      "814735091":
+        name: "EVB-Viewer-0.1.533-amd64.deb"
+        size: 134746744
+        sha256pre: "9c35f1912c6cb533"
+      "814735152":
+        name: "EVB-Viewer-0.1.533-arm64.dmg"
+        size: 180425941
+        sha256pre: "27daecbeb2c435d4"
+      "814735266":
+        name: "EVB-Viewer-0.1.533-arm64.dmg.blockmap"
+        size: 188383
+        sha256pre: "0fd92f22d05c07a5"
+      "814735295":
+        name: "EVB-Viewer-0.1.533-arm64.zip"
+        size: 180515488
+        sha256pre: "2888a072fbbac7cd"
+      "814735305":
+        name: "EVB-Viewer-0.1.533-arm64.zip.blockmap"
+        size: 190710
+        sha256pre: "9c184bfe34af23b5"
+      "814735351":
+        name: "EVB-Viewer-0.1.533-win-arm64-provenance.json"
+        size: 98412
+        sha256pre: "27ad2782ae2f315e"
+      "814735365":
+        name: "EVB-Viewer-0.1.533-win-x64-provenance.json"
+        size: 77027
+        sha256pre: "1853b214d389af79"
+      "814735422":
+        name: "EVB-Viewer-0.1.533-x64-setup.exe"
+        size: 170143961
+        sha256pre: "531f1da4f840ce77"
+      "814735425":
+        name: "EVB-Viewer-0.1.533-x64-setup.exe.blockmap"
+        size: 178567
+        sha256pre: "ee49b1cc8e4987c9"
+      "814735443":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "643133a6819ae944"
-      "789353141":
+        sha256pre: "361414b4bfcd6013"
+      "814735499":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "a07760d8d9601774"
-      "789353262":
+        sha256pre: "d2f9179de479c62f"
+      "814735522":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "cd4f300fca291c2a"
-      "789353399":
+        sha256pre: "3276c86c6b1264ca"
+      "814735979":
         name: "SHA256SUMS"
         size: 1479
-        sha256pre: "b6ecc1d977702996"
-  "457798906":
-    tag: "v0.1.518"
-    published_at: "2026-11-25T07:56:06Z"
+        sha256pre: "05147e78f49f5db7"
+  "464310669":
+    tag: "v0.1.534"
+    published_at: "2026-12-01T05:11:56Z"
     prerelease: false
     assets:
-      "790609330":
-        name: "EVB-Viewer-0.1.518-amd64.deb"
-        size: 150207800
-        sha256pre: "83f771ac98de8d69"
-      "790610026":
-        name: "EVB-Viewer-0.1.518-arm64-setup.exe"
-        size: 207141601
-        sha256pre: "6582d6d9646bd4ac"
-      "790611320":
-        name: "EVB-Viewer-0.1.518-arm64-setup.exe.blockmap"
-        size: 196416
-        sha256pre: "8b5b026661e0f91d"
-      "790611415":
-        name: "EVB-Viewer-0.1.518-arm64.deb"
-        size: 142092808
-        sha256pre: "5c7912a1ab440ca1"
-      "790612914":
-        name: "EVB-Viewer-0.1.518-arm64.dmg"
-        size: 196478239
-        sha256pre: "1d40ad94cd47dca2"
-      "790613747":
-        name: "EVB-Viewer-0.1.518-arm64.dmg.blockmap"
-        size: 207937
-        sha256pre: "06ca9da92ca5a30d"
-      "790613874":
-        name: "EVB-Viewer-0.1.518-arm64.zip"
-        size: 196549385
-        sha256pre: "e90b9d98f69f08bf"
-      "790614676":
-        name: "EVB-Viewer-0.1.518-arm64.zip.blockmap"
-        size: 207336
-        sha256pre: "950f92e1112a40ed"
-      "790614784":
-        name: "EVB-Viewer-0.1.518-win-arm64-provenance.json"
-        size: 120358
-        sha256pre: "df812560aba80a8a"
-      "790614982":
-        name: "EVB-Viewer-0.1.518-win-x64-provenance.json"
-        size: 79475
-        sha256pre: "0d8e3dbba0750369"
-      "790615126":
-        name: "EVB-Viewer-0.1.518-x64-setup.exe"
-        size: 182008794
-        sha256pre: "b3361c937194b42f"
-      "790616032":
-        name: "EVB-Viewer-0.1.518-x64-setup.exe.blockmap"
-        size: 191837
-        sha256pre: "509f5148e53d475d"
-      "790616201":
+      "815885746":
+        name: "EVB-Viewer-0.1.534-arm64-setup.exe.blockmap"
+        size: 187457
+        sha256pre: "ec6e61fd3472c2e8"
+      "815885755":
+        name: "EVB-Viewer-0.1.534-arm64-setup.exe"
+        size: 178240728
+        sha256pre: "d97893e169c64e91"
+      "815885756":
+        name: "EVB-Viewer-0.1.534-amd64.deb"
+        size: 134782068
+        sha256pre: "a0995f9c91e30217"
+      "815885765":
+        name: "EVB-Viewer-0.1.534-arm64.deb"
+        size: 128733344
+        sha256pre: "6db2089bff030355"
+      "815885807":
+        name: "EVB-Viewer-0.1.534-arm64.dmg"
+        size: 180448236
+        sha256pre: "6cf0d7cb120c5056"
+      "815886083":
+        name: "EVB-Viewer-0.1.534-arm64.dmg.blockmap"
+        size: 190362
+        sha256pre: "9981b6139a139918"
+      "815886140":
+        name: "EVB-Viewer-0.1.534-arm64.zip"
+        size: 180522286
+        sha256pre: "2d87c1d15ff824fd"
+      "815886149":
+        name: "EVB-Viewer-0.1.534-arm64.zip.blockmap"
+        size: 190530
+        sha256pre: "b1398f7abe508226"
+      "815886215":
+        name: "EVB-Viewer-0.1.534-win-arm64-provenance.json"
+        size: 98412
+        sha256pre: "8c91b2163f4599ab"
+      "815886241":
+        name: "EVB-Viewer-0.1.534-win-x64-provenance.json"
+        size: 77027
+        sha256pre: "3e4686e39c83722b"
+      "815886258":
+        name: "EVB-Viewer-0.1.534-x64-setup.exe"
+        size: 170183591
+        sha256pre: "19be635b36e1b555"
+      "815886292":
+        name: "EVB-Viewer-0.1.534-x64-setup.exe.blockmap"
+        size: 178631
+        sha256pre: "c310cb254a832beb"
+      "815886295":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "c307177f16acdd58"
-      "790616358":
+        sha256pre: "4b384e0841bdd94e"
+      "815886352":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "6e18e09ba14cb043"
-      "790616519":
+        sha256pre: "f0da2ffdc73c7554"
+      "815886362":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "ca9ec91c443ad7e6"
-      "790616653":
+        sha256pre: "4289ce448fe8786f"
+      "815886744":
         name: "SHA256SUMS"
         size: 1479
-        sha256pre: "94296fe588d2f3c9"
-  "458845361":
-    tag: "v0.1.519"
-    published_at: "2026-11-26T01:42:58Z"
+        sha256pre: "26d559f68cae05f9"
+  "465817119":
+    tag: "v0.1.535"
+    published_at: "2026-12-02T04:31:47Z"
     prerelease: false
     assets:
-      "793890431":
-        name: "EVB-Viewer-0.1.519-amd64.deb"
-        size: 150173940
-        sha256pre: "fd8124a4e841d257"
-      "793890778":
-        name: "EVB-Viewer-0.1.519-arm64-setup.exe"
-        size: 207136683
-        sha256pre: "dbba2eee0e7699f6"
-      "793891183":
-        name: "EVB-Viewer-0.1.519-arm64-setup.exe.blockmap"
-        size: 196078
-        sha256pre: "62d8427cc85d2155"
-      "793891255":
-        name: "EVB-Viewer-0.1.519-arm64.deb"
-        size: 142099216
-        sha256pre: "cdfd07d354eae3f1"
-      "793891635":
-        name: "EVB-Viewer-0.1.519-arm64.dmg"
-        size: 196501077
-        sha256pre: "d59438b763d7908d"
-      "793892116":
-        name: "EVB-Viewer-0.1.519-arm64.dmg.blockmap"
-        size: 206101
-        sha256pre: "081fac9809daf513"
-      "793892310":
-        name: "EVB-Viewer-0.1.519-arm64.zip"
-        size: 196561052
-        sha256pre: "81b8e7b729311bbf"
-      "793892751":
-        name: "EVB-Viewer-0.1.519-arm64.zip.blockmap"
-        size: 206602
-        sha256pre: "d5d7bebbda963b3c"
-      "793892867":
-        name: "EVB-Viewer-0.1.519-win-arm64-provenance.json"
-        size: 120358
-        sha256pre: "a7af3287c5bb8bd8"
-      "793892984":
-        name: "EVB-Viewer-0.1.519-win-x64-provenance.json"
-        size: 79475
-        sha256pre: "5549da068ba1873c"
-      "793893078":
-        name: "EVB-Viewer-0.1.519-x64-setup.exe"
-        size: 182005019
-        sha256pre: "2709f59e331a3420"
-      "793893523":
-        name: "EVB-Viewer-0.1.519-x64-setup.exe.blockmap"
-        size: 191587
-        sha256pre: "01b72b636b5ba8f1"
-      "793893603":
+      "820607853":
+        name: "EVB-Viewer-0.1.535-arm64-setup.exe.blockmap"
+        size: 188656
+        sha256pre: "7870e526797bc544"
+      "820607859":
+        name: "EVB-Viewer-0.1.535-arm64.deb"
+        size: 129621476
+        sha256pre: "5fea8a85f642b319"
+      "820607861":
+        name: "EVB-Viewer-0.1.535-amd64.deb"
+        size: 135632168
+        sha256pre: "d18483b06039556c"
+      "820607869":
+        name: "EVB-Viewer-0.1.535-arm64-setup.exe"
+        size: 179117678
+        sha256pre: "a04beb3245dc6a46"
+      "820607938":
+        name: "EVB-Viewer-0.1.535-arm64.dmg"
+        size: 181631124
+        sha256pre: "bd7167bbf066bdee"
+      "820608099":
+        name: "EVB-Viewer-0.1.535-arm64.dmg.blockmap"
+        size: 191341
+        sha256pre: "a33e5e6bbf4e05f6"
+      "820608136":
+        name: "EVB-Viewer-0.1.535-arm64.zip"
+        size: 181709198
+        sha256pre: "64d9592e4a69d758"
+      "820608150":
+        name: "EVB-Viewer-0.1.535-arm64.zip.blockmap"
+        size: 192012
+        sha256pre: "96f951c1d663a0aa"
+      "820608229":
+        name: "EVB-Viewer-0.1.535-win-arm64-provenance.json"
+        size: 98412
+        sha256pre: "acabec6e63e0f267"
+      "820608234":
+        name: "EVB-Viewer-0.1.535-win-x64-provenance.json"
+        size: 77027
+        sha256pre: "a68b6ec1a785eab1"
+      "820608258":
+        name: "EVB-Viewer-0.1.535-x64-setup.exe"
+        size: 171074493
+        sha256pre: "1354d9e53f167d41"
+      "820608273":
+        name: "EVB-Viewer-0.1.535-x64-setup.exe.blockmap"
+        size: 179385
+        sha256pre: "25a7b6e6de8e9092"
+      "820608275":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "3ec85fc435c7222d"
-      "793893693":
+        sha256pre: "33954e900dc79229"
+      "820608311":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "2dd1877e84a7f3e9"
-      "793893808":
+        sha256pre: "808f0845e757e24b"
+      "820608323":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "51c6c267941299f3"
-      "793893996":
+        sha256pre: "7a9adbf4a2b02f07"
+      "820608565":
         name: "SHA256SUMS"
         size: 1479
-        sha256pre: "675e88e2e86a81f4"
-  "459124892":
-    tag: "v0.1.520"
-    published_at: "2026-11-26T08:21:53Z"
+        sha256pre: "61e83d0f27217d01"
+  "466819678":
+    tag: "v0.1.537"
+    published_at: "2026-12-02T20:03:04Z"
     prerelease: false
     assets:
-      "794924059":
-        name: "EVB-Viewer-0.1.520-amd64.deb"
-        size: 150183632
-        sha256pre: "c3776cb14184eaac"
-      "794924460":
-        name: "EVB-Viewer-0.1.520-arm64-setup.exe"
-        size: 207138133
-        sha256pre: "d667aec56145b387"
-      "794925015":
-        name: "EVB-Viewer-0.1.520-arm64-setup.exe.blockmap"
-        size: 196703
-        sha256pre: "a58d5e08a2ea4023"
-      "794925147":
-        name: "EVB-Viewer-0.1.520-arm64.deb"
-        size: 142720664
-        sha256pre: "7662c2f6702d2668"
-      "794925615":
-        name: "EVB-Viewer-0.1.520-arm64.dmg"
-        size: 196497745
-        sha256pre: "0ec951ba48b4cfbd"
-      "794926129":
-        name: "EVB-Viewer-0.1.520-arm64.dmg.blockmap"
-        size: 205200
-        sha256pre: "65fa5f35ef3575e3"
-      "794926296":
-        name: "EVB-Viewer-0.1.520-arm64.zip"
-        size: 196559455
-        sha256pre: "1657207b8b056085"
-      "794926941":
-        name: "EVB-Viewer-0.1.520-arm64.zip.blockmap"
-        size: 206323
-        sha256pre: "4e5e34ad5bd8a962"
-      "794927037":
-        name: "EVB-Viewer-0.1.520-win-arm64-provenance.json"
-        size: 120358
-        sha256pre: "79380874ac22455d"
-      "794927155":
-        name: "EVB-Viewer-0.1.520-win-x64-provenance.json"
-        size: 79475
-        sha256pre: "aa038e3fdd558231"
-      "794927292":
-        name: "EVB-Viewer-0.1.520-x64-setup.exe"
-        size: 182004541
-        sha256pre: "413dd26e287131b8"
-      "794927807":
-        name: "EVB-Viewer-0.1.520-x64-setup.exe.blockmap"
-        size: 192013
-        sha256pre: "3c9a6fc3572aabad"
-      "794927926":
+      "823858261":
+        name: "EVB-Viewer-0.1.537-arm64-setup.exe.blockmap"
+        size: 189677
+        sha256pre: "c3c4e916bce0003c"
+      "823858266":
+        name: "EVB-Viewer-0.1.537-arm64.deb"
+        size: 129929040
+        sha256pre: "a96d60e730a50c27"
+      "823858267":
+        name: "EVB-Viewer-0.1.537-amd64.deb"
+        size: 135991932
+        sha256pre: "d442eb610871c3ba"
+      "823858274":
+        name: "EVB-Viewer-0.1.537-arm64-setup.exe"
+        size: 179604909
+        sha256pre: "bdfb33b5a71fde7d"
+      "823858360":
+        name: "EVB-Viewer-0.1.537-arm64.dmg"
+        size: 182185046
+        sha256pre: "81ee4dc416a41e19"
+      "823858634":
+        name: "EVB-Viewer-0.1.537-arm64.dmg.blockmap"
+        size: 191372
+        sha256pre: "ca0f34e2f7c24995"
+      "823858724":
+        name: "EVB-Viewer-0.1.537-arm64.zip"
+        size: 182242358
+        sha256pre: "5d2eabfbb2d75a4d"
+      "823858791":
+        name: "EVB-Viewer-0.1.537-arm64.zip.blockmap"
+        size: 191799
+        sha256pre: "eea3b90ca9aab70e"
+      "823858824":
+        name: "EVB-Viewer-0.1.537-win-arm64-provenance.json"
+        size: 98412
+        sha256pre: "9cf72a7213b4bc6a"
+      "823858880":
+        name: "EVB-Viewer-0.1.537-win-x64-provenance.json"
+        size: 77027
+        sha256pre: "5d9fd76b460e0edb"
+      "823858912":
+        name: "EVB-Viewer-0.1.537-x64-setup.exe"
+        size: 171562719
+        sha256pre: "26c76867a2ebdc8f"
+      "823858958":
+        name: "EVB-Viewer-0.1.537-x64-setup.exe.blockmap"
+        size: 180227
+        sha256pre: "fde962839d43a509"
+      "823858959":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "71172eed985a4d3c"
-      "794928001":
+        sha256pre: "78afa5e354bdf660"
+      "823859042":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "93e6455ae4827099"
-      "794928097":
+        sha256pre: "11c21fac08e4208e"
+      "823859043":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "bd39c4a5abb42605"
-      "794928201":
+        sha256pre: "e92a00a399edc2f7"
+      "823859512":
         name: "SHA256SUMS"
         size: 1479
-        sha256pre: "94ffde7c8fc8a107"
+        sha256pre: "e1037b975de9fe51"
