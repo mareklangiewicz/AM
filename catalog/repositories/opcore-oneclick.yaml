@@ -1,59 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1185760113
 repository: "redpersongpt/OpCore-OneClick"
-observed_at: "2026-11-27T02:54:58Z"
+observed_at: "2026-12-04T19:13:18Z"
 history_complete: true
 releases:
-  "301159731":
-    tag: "v3.2.4"
-    title: "v3.2.4 — Dortania conformance pass + flash pipeline hardening"
-    published_at: "2026-03-25T11:40:38Z"
-    prerelease: false
-    assets: {}
-  "301842926":
-    tag: "v3.2.5"
-    title: "v3.2.5 — Fix CI publish-release workflow"
-    published_at: "2026-03-26T12:43:03Z"
-    prerelease: false
-    assets:
-      "382080844":
-        name: "OpCore-OneClick.Setup.3.2.5.exe"
-        size: 124829588
-        sha256pre: "e1f871719df44834"
-      "382080845":
-        name: "OpCore-OneClick-3.2.5-arm64.dmg"
-        size: 150559887
-        sha256pre: "621c9c82ea0a2ba2"
-      "382080846":
-        name: "OpCore-OneClick-3.2.5.AppImage"
-        size: 157643260
-        sha256pre: "888a348330fff1fa"
-      "382080847":
-        name: "opcore-oneclick_3.2.5_amd64.deb"
-        size: 123814260
-        sha256pre: "d423b88d7f249195"
-  "303588722":
-    tag: "v3.2.6"
-    title: "v3.2.6 — Fix #50: itlwm download failure no longer blocks EFI build"
-    published_at: "2026-03-31T08:46:09Z"
-    prerelease: false
-    assets:
-      "385404435":
-        name: "opcore-oneclick_3.2.6_amd64.deb"
-        size: 123848044
-        sha256pre: "d8285abe5716e945"
-      "385404439":
-        name: "OpCore-OneClick.Setup.3.2.6.exe"
-        size: 124830095
-        sha256pre: "5d577cd4ac19daae"
-      "385404441":
-        name: "OpCore-OneClick-3.2.6.AppImage"
-        size: 157643215
-        sha256pre: "0edbe0ce69044f89"
-      "385404442":
-        name: "OpCore-OneClick-3.2.6-arm64.dmg"
-        size: 150555259
-        sha256pre: "8275390f46230562"
   "304531753":
     tag: "v3.2.7"
     title: "v3.2.7 — Fix #51: SSDT-GPIO sourcing + cache auto-clear on startup"
@@ -153,3 +103,78 @@ releases:
         name: "OpCore-OneClick_6.0.0_x64-setup.exe"
         size: 4034221
         sha256pre: "96535071e488b548"
+  "462653077":
+    tag: "v6.1.0"
+    published_at: "2026-11-29T20:43:14Z"
+    prerelease: false
+    assets:
+      "809818376":
+        name: "OpCore-OneClick_6.1.0_amd64.AppImage"
+        size: 85109240
+        sha256pre: "a46e95d7417e0a44"
+      "809818380":
+        name: "OpCore-OneClick_6.1.0_universal.dmg"
+        size: 10340795
+        sha256pre: "29228b1dc25e9546"
+      "809818381":
+        name: "SHA256SUMS.txt"
+        size: 405
+        sha256pre: "6085149497297942"
+      "809818397":
+        name: "OpCore-OneClick_6.1.0_x64-setup.exe"
+        size: 4106994
+        sha256pre: "afee908955084579"
+      "809818401":
+        name: "OpCore-OneClick_6.1.0_amd64.deb"
+        size: 5120782
+        sha256pre: "b901ec0f8d24274c"
+  "465561244":
+    tag: "v6.1.1"
+    published_at: "2026-12-01T22:50:33Z"
+    prerelease: false
+    assets:
+      "819591183":
+        name: "OpCore-OneClick_6.1.1_universal.dmg"
+        size: 10343370
+        sha256pre: "3a2e5e5411842c15"
+      "819591184":
+        name: "OpCore-OneClick_6.1.1_amd64.AppImage"
+        size: 85105144
+        sha256pre: "6c0067dfaa0aa5d3"
+      "819591185":
+        name: "SHA256SUMS.txt"
+        size: 405
+        sha256pre: "05fa0023b138126f"
+      "819591186":
+        name: "OpCore-OneClick_6.1.1_x64-setup.exe"
+        size: 4106404
+        sha256pre: "43f1c40cd770f33c"
+      "819591189":
+        name: "OpCore-OneClick_6.1.1_amd64.deb"
+        size: 5121784
+        sha256pre: "b102d665b6935742"
+  "466813898":
+    tag: "v6.2.0"
+    published_at: "2026-12-02T19:57:52Z"
+    prerelease: false
+    assets:
+      "823840414":
+        name: "OpCore-OneClick_6.2.0_amd64.deb"
+        size: 5604646
+        sha256pre: "938158c9a9f6e96c"
+      "823840421":
+        name: "OpCore-OneClick_6.2.0_universal.dmg"
+        size: 10486083
+        sha256pre: "9e23da027327cc76"
+      "823840422":
+        name: "OpCore-OneClick_6.2.0_x64-setup.exe"
+        size: 4160516
+        sha256pre: "061d6a712796cdd1"
+      "823840429":
+        name: "SHA256SUMS.txt"
+        size: 405
+        sha256pre: "51fd2895917b63c2"
+      "823840430":
+        name: "OpCore-OneClick_6.2.0_amd64.AppImage"
+        size: 85543416
+        sha256pre: "fa4e89d4fee88ed5"

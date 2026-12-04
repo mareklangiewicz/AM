@@ -1,51 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1159941368
 repository: "rendyhd/Vicu"
-observed_at: "2026-11-26T19:41:34Z"
+observed_at: "2026-12-04T19:08:28Z"
 history_complete: true
 releases:
-  "425875233":
-    tag: "v2.5.1"
-    published_at: "2026-10-27T19:15:53Z"
-    prerelease: false
-    assets:
-      "682589658":
-        name: "Vicu-2.5.1-arm64.AppImage"
-        size: 154614832
-        sha256pre: "f18e536a6c8625f5"
-      "682590292":
-        name: "Vicu-2.5.1-x86_64.AppImage"
-        size: 153507384
-        sha256pre: "1c28ecfe4c28fbf4"
-      "682597321":
-        name: "Vicu-Setup-2.5.1.exe"
-        size: 114100456
-        sha256pre: "4ceaf8d2b0b113f2"
-      "682600522":
-        name: "Vicu-2.5.1-arm64.dmg"
-        size: 156508397
-        sha256pre: "f42c425a2bd1d571"
-  "428175840":
-    tag: "v2.6.0"
-    published_at: "2026-10-29T17:27:16Z"
-    prerelease: false
-    assets:
-      "689320294":
-        name: "Vicu-2.6.0-arm64.AppImage"
-        size: 154614915
-        sha256pre: "3be486520be493f2"
-      "689321542":
-        name: "Vicu-2.6.0-x86_64.AppImage"
-        size: 153511461
-        sha256pre: "9083ff4a59db4ed9"
-      "689334500":
-        name: "Vicu-Setup-2.6.0.exe"
-        size: 114052507
-        sha256pre: "1bca6f6bcd539be1"
-      "689334525":
-        name: "Vicu-2.6.0-arm64.dmg"
-        size: 156510135
-        sha256pre: "b5ed06088a810e93"
   "428284164":
     tag: "v2.6.1"
     published_at: "2026-10-29T19:17:13Z"
@@ -159,21 +117,95 @@ releases:
         name: "Vicu-2.8.0-arm64.dmg"
         size: 156592318
         sha256pre: "f9f33dd1c7c8caa4"
-  "457970588":
+  "462626553":
+    tag: "v3.0.0"
+    published_at: "2026-11-29T20:08:40Z"
+    prerelease: false
+    assets:
+      "809684944":
+        name: "vicu-web-docker-compose.yml"
+        size: 1704
+        sha256pre: "27d0a72f98096efd"
+      "809684953":
+        name: "vicu-web-docker-compose.traefik.yml"
+        size: 2323
+        sha256pre: "66c35c19d2253019"
+      "809694420":
+        name: "Vicu-3.0.0-x86_64.AppImage"
+        size: 143829092
+        sha256pre: "17df50fe11cc09f9"
+      "809694421":
+        name: "Vicu-3.0.0-x86_64.AppImage.zsync"
+        size: 246029
+        sha256pre: "568bc27bfa0b8e29"
+      "809694735":
+        name: "Vicu-3.0.0-arm64.AppImage"
+        size: 143841337
+        sha256pre: "d54c00d71c9e08e2"
+      "809694737":
+        name: "Vicu-3.0.0-arm64.AppImage.zsync"
+        size: 246048
+        sha256pre: "de9cc1d261fabd09"
+      "809709061":
+        name: "Vicu-Setup-3.0.0.exe"
+        size: 115197655
+        sha256pre: "e1d51174b001bdd0"
+      "809710569":
+        name: "Vicu-3.0.0-arm64.dmg"
+        size: 158808466
+        sha256pre: "b169d830784bb09a"
+  "462639310":
     tag: "pro-alpha"
-    title: "Vicu Pro alpha (3.0.0-pro.16)"
-    published_at: "2026-11-25T10:42:33Z"
+    title: "Vicu Pro alpha (3.0.0-pro.23)"
+    published_at: "2026-11-29T20:21:00Z"
     prerelease: true
     assets:
-      "791130738":
-        name: "Vicu.Setup.3.0.0-pro.16.exe"
-        size: 115150700
-        sha256pre: "b21b9a90317dcde4"
-      "791130739":
-        name: "Vicu-3.0.0-pro.16-arm64.dmg"
-        size: 158700306
-        sha256pre: "f529a9f5d3382b17"
-      "791130740":
-        name: "Vicu-3.0.0-pro.16-x86_64.AppImage"
-        size: 143747055
-        sha256pre: "b5ed82335590f74d"
+      "809750747":
+        name: "Vicu-3.0.0-pro.23-x86_64.AppImage"
+        size: 143829163
+        sha256pre: "24d8587a16f749fb"
+      "809750752":
+        name: "Vicu-3.0.0-pro.23-arm64.dmg"
+        size: 158804414
+        sha256pre: "29a2ec2c63bdeaa8"
+      "809750756":
+        name: "Vicu.Setup.3.0.0-pro.23.exe"
+        size: 115183955
+        sha256pre: "0787597519482bfa"
+  "465421681":
+    tag: "v3.0.1"
+    published_at: "2026-12-01T21:33:08Z"
+    prerelease: true
+    assets:
+      "819186408":
+        name: "vicu-web-docker-compose.yml"
+        size: 1706
+        sha256pre: "3112e6f6511c99de"
+      "819186409":
+        name: "vicu-web-docker-compose.traefik.yml"
+        size: 2325
+        sha256pre: "54ac31c1c92bd9c9"
+      "819198104":
+        name: "Vicu-3.0.1-arm64.AppImage"
+        size: 143890352
+        sha256pre: "a0b40c1230857ed9"
+      "819198105":
+        name: "Vicu-3.0.1-arm64.AppImage.zsync"
+        size: 246132
+        sha256pre: "8c1cb84949e76c4b"
+      "819198363":
+        name: "Vicu-3.0.1-x86_64.AppImage"
+        size: 143874059
+        sha256pre: "d9e8328f155f7a70"
+      "819198365":
+        name: "Vicu-3.0.1-x86_64.AppImage.zsync"
+        size: 246106
+        sha256pre: "6118466cfc058b36"
+      "819214555":
+        name: "Vicu-Setup-3.0.1.exe"
+        size: 115219881
+        sha256pre: "65936d4e5abd89ec"
+      "819322985":
+        name: "Vicu-3.0.1-arm64.dmg"
+        size: 158805648
+        sha256pre: "ba74b92cfdd2e483"

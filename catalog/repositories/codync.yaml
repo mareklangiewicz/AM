@@ -1,552 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1185223752
 repository: "leepokai/Codync"
-observed_at: "2026-11-27T02:54:51Z"
+observed_at: "2026-12-04T19:13:11Z"
 history_complete: false
 releases:
-  "445419348":
-    tag: "v2.47.0"
-    published_at: "2026-11-14T16:11:44Z"
-    prerelease: false
-    assets:
-      "748037655":
-        name: "codync-linux-arm64.tar.gz.sha256"
-        size: 92
-        sha256pre: "a64f5069721b7e62"
-      "748037656":
-        name: "codync-linux-arm64.tar.gz"
-        size: 121995050
-        sha256pre: "b81a49beeffc6701"
-      "748037657":
-        name: "codync-linux-arm64.AppImage.sha256"
-        size: 94
-        sha256pre: "9029577d9968e35b"
-      "748037658":
-        name: "codync-linux-arm64.deb"
-        size: 95519756
-        sha256pre: "b99a307172178558"
-      "748037659":
-        name: "codync-linux-arm64.deb.sha256"
-        size: 89
-        sha256pre: "041b22ee606b6552"
-      "748037660":
-        name: "codync-linux-arm64.AppImage"
-        size: 128491738
-        sha256pre: "4f8667090ec84f9d"
-      "748037816":
-        name: "codync-linux-x86_64.tar.gz.sha256"
-        size: 93
-        sha256pre: "cee885c2e7ac0056"
-      "748037817":
-        name: "codync-linux-x86_64.tar.gz"
-        size: 121052084
-        sha256pre: "3238379799fb0cef"
-      "748037819":
-        name: "codync-linux-x86_64.deb"
-        size: 100353124
-        sha256pre: "8c67949002a42fe3"
-      "748037820":
-        name: "codync-linux-x86_64.AppImage.sha256"
-        size: 95
-        sha256pre: "c3f9f7533c73067f"
-      "748037821":
-        name: "codync-linux-x86_64.deb.sha256"
-        size: 90
-        sha256pre: "e9ed9928faf855b3"
-      "748037822":
-        name: "codync-linux-x86_64.AppImage"
-        size: 127245107
-        sha256pre: "5b4bf87fd6b40548"
-      "748038014":
-        name: "latest-linux-arm64.yml"
-        size: 529
-        sha256pre: "327905428cd9d08c"
-      "748038162":
-        name: "latest-linux.yml"
-        size: 533
-        sha256pre: "2dd20fabded5284b"
-      "748060217":
-        name: "install.sh"
-        size: 5778
-        sha256pre: "d7a5f11cf8e935d8"
-      "748060218":
-        name: "codync-host-linux-arm64.tar.gz.sha256"
-        size: 97
-        sha256pre: "b6c524e2eee52a06"
-      "748060221":
-        name: "codync-host-linux-arm64.tar.gz"
-        size: 37908474
-        sha256pre: "08aea13a50b35162"
-      "748060222":
-        name: "codync-host-macos-arm64.tar.gz"
-        size: 14515243
-        sha256pre: "a91a5ea1ed3da790"
-      "748060223":
-        name: "codync-host-macos-x86_64.tar.gz.sha256"
-        size: 98
-        sha256pre: "97f8c085a8da430c"
-      "748060224":
-        name: "codync-host-linux-x86_64.tar.gz.sha256"
-        size: 98
-        sha256pre: "d279574cf31336b7"
-      "748060230":
-        name: "codync-host-macos-arm64.tar.gz.sha256"
-        size: 97
-        sha256pre: "959eb6ee66fdbb0a"
-      "748060233":
-        name: "codync-host-macos-x86_64.tar.gz"
-        size: 15655187
-        sha256pre: "6c8bd73b79b65dfa"
-      "748060234":
-        name: "codync-host-linux-x86_64.tar.gz"
-        size: 39417262
-        sha256pre: "cf7ff88f8bb71a71"
-      "748060236":
-        name: "codync-host-compat.json"
-        size: 39
-        sha256pre: "7d50bc00817e6961"
-      "748060409":
-        name: "codync-host-linux-arm64.update.json"
-        size: 259
-        sha256pre: "eab871b2095572f5"
-      "748060410":
-        name: "codync-host-linux-x86_64.update.json"
-        size: 261
-        sha256pre: "f92e860fc81f8cf0"
-      "748060411":
-        name: "codync-host-linux-arm64.update.json.sig"
-        size: 89
-        sha256pre: "e895965140b9dd38"
-      "748060412":
-        name: "codync-host-macos-arm64.update.json"
-        size: 259
-        sha256pre: "be060c7b1c88357c"
-      "748060416":
-        name: "codync-host-macos-x86_64.update.json.sig"
-        size: 89
-        sha256pre: "06451325afc985b2"
-      "748060417":
-        name: "codync-host-macos-x86_64.update.json"
-        size: 261
-        sha256pre: "41cfa21e695d2d81"
-      "748060418":
-        name: "codync-host-macos-arm64.update.json.sig"
-        size: 89
-        sha256pre: "3f76ce730b418c67"
-      "748060419":
-        name: "codync-host-linux-x86_64.update.json.sig"
-        size: 89
-        sha256pre: "71d375721b007029"
-      "748066885":
-        name: "codync-windows-x64.exe"
-        size: 146595711
-        sha256pre: "f4aae9773fff5edc"
-      "748066886":
-        name: "codync-windows-x64.exe.sha256"
-        size: 89
-        sha256pre: "000913623465869e"
-      "748066887":
-        name: "codync-windows-x64.exe.blockmap"
-        size: 153591
-        sha256pre: "2b27235d43f95f30"
-      "748081352":
-        name: "codync-windows-arm64.exe.sha256"
-        size: 91
-        sha256pre: "7ccb808c6b276882"
-      "748081353":
-        name: "codync-windows-arm64.exe"
-        size: 140020871
-        sha256pre: "0678a0fe9eb66145"
-      "748081354":
-        name: "codync-windows-arm64.exe.blockmap"
-        size: 147788
-        sha256pre: "2affce6775b612bf"
-      "748084926":
-        name: "latest.yml"
-        size: 495
-        sha256pre: "8e33b1133fabda30"
-      "748105036":
-        name: "codync-macos.dmg"
-        size: 305312303
-        sha256pre: "d05bbe85cf4559e6"
-      "748105038":
-        name: "codync-macos.zip"
-        size: 304637932
-        sha256pre: "eaa3b0a304e4027e"
-      "748105040":
-        name: "codync-macos.zip.blockmap"
-        size: 319152
-        sha256pre: "439ba388da3b7529"
-      "748105041":
-        name: "codync-macos.dmg.sha256"
-        size: 83
-        sha256pre: "7fbd84c70dd259ab"
-      "748107765":
-        name: "latest-mac.yml"
-        size: 477
-        sha256pre: "ba4fac53c786480a"
-  "448160075":
-    tag: "v2.49.1"
-    published_at: "2026-11-17T05:02:45Z"
-    prerelease: false
-    assets:
-      "757720516":
-        name: "codync-linux-arm64.tar.gz.sha256"
-        size: 92
-        sha256pre: "e8d8fb256610f325"
-      "757720517":
-        name: "codync-linux-arm64.AppImage.sha256"
-        size: 94
-        sha256pre: "c10d0db791b8d20f"
-      "757720519":
-        name: "codync-linux-arm64.deb.sha256"
-        size: 89
-        sha256pre: "f8db8572bf52f294"
-      "757720521":
-        name: "codync-linux-arm64.tar.gz"
-        size: 122401592
-        sha256pre: "18fde8554308a19f"
-      "757720522":
-        name: "codync-linux-arm64.deb"
-        size: 95876644
-        sha256pre: "8fda59e7bea81827"
-      "757720523":
-        name: "codync-linux-arm64.AppImage"
-        size: 128905919
-        sha256pre: "6aa0026d4058059f"
-      "757720621":
-        name: "codync-linux-x86_64.tar.gz.sha256"
-        size: 93
-        sha256pre: "034751ea80c889ed"
-      "757720624":
-        name: "codync-linux-x86_64.tar.gz"
-        size: 121458948
-        sha256pre: "49c193b6d577346f"
-      "757720627":
-        name: "codync-linux-x86_64.deb.sha256"
-        size: 90
-        sha256pre: "1d4384f275285077"
-      "757720629":
-        name: "codync-linux-x86_64.AppImage.sha256"
-        size: 95
-        sha256pre: "e76f071f7d4a2cdc"
-      "757720631":
-        name: "codync-linux-x86_64.deb"
-        size: 100713584
-        sha256pre: "44cfc9915d324a83"
-      "757720634":
-        name: "codync-linux-x86_64.AppImage"
-        size: 127663355
-        sha256pre: "c49b73976c74983f"
-      "757720846":
-        name: "latest-linux-arm64.yml"
-        size: 529
-        sha256pre: "f36bdda5a2f98d29"
-      "757720896":
-        name: "latest-linux.yml"
-        size: 533
-        sha256pre: "2975cb45812da298"
-      "757745466":
-        name: "codync-host-macos-x86_64.tar.gz"
-        size: 16176490
-        sha256pre: "dfe830b35e999ff3"
-      "757745467":
-        name: "codync-host-macos-arm64.tar.gz"
-        size: 15006207
-        sha256pre: "ea52537bfc3bd308"
-      "757745468":
-        name: "codync-host-linux-arm64.tar.gz"
-        size: 38395818
-        sha256pre: "522daaf8070e3c5a"
-      "757745469":
-        name: "install.sh"
-        size: 5778
-        sha256pre: "d7a5f11cf8e935d8"
-      "757745470":
-        name: "codync-host-macos-arm64.tar.gz.sha256"
-        size: 97
-        sha256pre: "243298e566f3528a"
-      "757745471":
-        name: "codync-host-linux-arm64.tar.gz.sha256"
-        size: 97
-        sha256pre: "f45542c954090ae4"
-      "757745472":
-        name: "codync-host-compat.json"
-        size: 39
-        sha256pre: "2c7a61dbef3bd720"
-      "757745473":
-        name: "codync-host-linux-x86_64.tar.gz.sha256"
-        size: 98
-        sha256pre: "685caff8aefb5b2c"
-      "757745475":
-        name: "codync-host-linux-x86_64.tar.gz"
-        size: 39955937
-        sha256pre: "c5c4235649171ee1"
-      "757745477":
-        name: "codync-host-macos-x86_64.tar.gz.sha256"
-        size: 98
-        sha256pre: "4b4ece4fc17bc565"
-      "757745601":
-        name: "codync-host-macos-arm64.update.json"
-        size: 259
-        sha256pre: "c8324fb99621c664"
-      "757745602":
-        name: "codync-host-macos-x86_64.update.json.sig"
-        size: 89
-        sha256pre: "1a520f69098fa91d"
-      "757745603":
-        name: "codync-host-linux-x86_64.update.json.sig"
-        size: 89
-        sha256pre: "5dd6e3fdb2550dfc"
-      "757745604":
-        name: "codync-host-macos-x86_64.update.json"
-        size: 261
-        sha256pre: "09fdb50c828adb6a"
-      "757745605":
-        name: "codync-host-macos-arm64.update.json.sig"
-        size: 89
-        sha256pre: "81cdcee76cb1f83e"
-      "757745606":
-        name: "codync-host-linux-x86_64.update.json"
-        size: 261
-        sha256pre: "246dbd6d4ee4395d"
-      "757745607":
-        name: "codync-host-linux-arm64.update.json.sig"
-        size: 89
-        sha256pre: "695962f2e932c126"
-      "757745608":
-        name: "codync-host-linux-arm64.update.json"
-        size: 259
-        sha256pre: "7f6c9f5710362247"
-      "757757991":
-        name: "codync-windows-x64.exe.sha256"
-        size: 89
-        sha256pre: "b66b03265e212004"
-      "757757992":
-        name: "codync-windows-x64.exe"
-        size: 147391964
-        sha256pre: "4980009016a3ffea"
-      "757757993":
-        name: "codync-windows-x64.exe.blockmap"
-        size: 154811
-        sha256pre: "f1f33d7d215f3fe6"
-      "757764487":
-        name: "codync-windows-arm64.exe"
-        size: 140757068
-        sha256pre: "30bc7bbee7707d7e"
-      "757764488":
-        name: "codync-windows-arm64.exe.sha256"
-        size: 91
-        sha256pre: "758fd6bbf7a5e03b"
-      "757764489":
-        name: "codync-windows-arm64.exe.blockmap"
-        size: 148613
-        sha256pre: "ba7db094d392bbc8"
-      "757767954":
-        name: "latest.yml"
-        size: 495
-        sha256pre: "452c67685097419d"
-      "757792671":
-        name: "codync-macos.zip"
-        size: 304202943
-        sha256pre: "75674c6bd782bf5b"
-      "757792674":
-        name: "codync-macos.dmg"
-        size: 304879238
-        sha256pre: "b5ef9a9ed2101dba"
-      "757792678":
-        name: "codync-macos.dmg.sha256"
-        size: 83
-        sha256pre: "6156a593b5ae51b7"
-      "757792685":
-        name: "codync-macos.zip.blockmap"
-        size: 319249
-        sha256pre: "8daf8f317049c4fc"
-      "757793877":
-        name: "latest-mac.yml"
-        size: 477
-        sha256pre: "f08af8e102102d24"
-  "450598259":
-    tag: "v2.49.3"
-    published_at: "2026-11-18T21:46:57Z"
-    prerelease: false
-    assets:
-      "765138166":
-        name: "codync-linux-x86_64.tar.gz.sha256"
-        size: 93
-        sha256pre: "1670dad07d0613da"
-      "765138167":
-        name: "codync-linux-x86_64.deb.sha256"
-        size: 90
-        sha256pre: "8385e54a77725a7f"
-      "765138168":
-        name: "codync-linux-x86_64.AppImage.sha256"
-        size: 95
-        sha256pre: "638a787d14816225"
-      "765138171":
-        name: "codync-linux-x86_64.deb"
-        size: 100734900
-        sha256pre: "ca8a312cbd588448"
-      "765138172":
-        name: "codync-linux-x86_64.AppImage"
-        size: 127667253
-        sha256pre: "142526e077dc814d"
-      "765138174":
-        name: "codync-linux-x86_64.tar.gz"
-        size: 121461317
-        sha256pre: "afc045e6ffaa562e"
-      "765138291":
-        name: "codync-linux-arm64.tar.gz.sha256"
-        size: 92
-        sha256pre: "fa9038582b06e23b"
-      "765138292":
-        name: "codync-linux-arm64.deb.sha256"
-        size: 89
-        sha256pre: "d39b6b173b1ea91f"
-      "765138293":
-        name: "codync-linux-arm64.AppImage.sha256"
-        size: 94
-        sha256pre: "de569e463ea55682"
-      "765138295":
-        name: "codync-linux-arm64.tar.gz"
-        size: 122403236
-        sha256pre: "50fad2056f5c05b7"
-      "765138296":
-        name: "codync-linux-arm64.deb"
-        size: 95878088
-        sha256pre: "d34296ffee84cb9f"
-      "765138299":
-        name: "codync-linux-arm64.AppImage"
-        size: 128909788
-        sha256pre: "0df914572c7e9167"
-      "765138728":
-        name: "latest-linux.yml"
-        size: 533
-        sha256pre: "e51ea62241188da6"
-      "765138801":
-        name: "latest-linux-arm64.yml"
-        size: 529
-        sha256pre: "e724fb450bab2d86"
-      "765163450":
-        name: "codync-host-linux-arm64.tar.gz"
-        size: 38463967
-        sha256pre: "b74b4828b76f6e14"
-      "765163451":
-        name: "codync-host-macos-x86_64.tar.gz"
-        size: 16246001
-        sha256pre: "24c9ca84ae6d0f01"
-      "765163453":
-        name: "codync-host-linux-arm64.tar.gz.sha256"
-        size: 97
-        sha256pre: "67545d60c0a7df67"
-      "765163454":
-        name: "codync-host-linux-x86_64.tar.gz"
-        size: 40031913
-        sha256pre: "0943a61c4800d877"
-      "765163455":
-        name: "codync-host-macos-arm64.tar.gz"
-        size: 15064886
-        sha256pre: "f4000b5127eab86a"
-      "765163456":
-        name: "codync-host-compat.json"
-        size: 39
-        sha256pre: "e95dcf6e751a4b84"
-      "765163457":
-        name: "codync-host-macos-x86_64.tar.gz.sha256"
-        size: 98
-        sha256pre: "79069f23fcba2966"
-      "765163458":
-        name: "codync-host-linux-x86_64.tar.gz.sha256"
-        size: 98
-        sha256pre: "8e0e85d263b8f66c"
-      "765163462":
-        name: "install.sh"
-        size: 5778
-        sha256pre: "d7a5f11cf8e935d8"
-      "765163467":
-        name: "codync-host-macos-arm64.tar.gz.sha256"
-        size: 97
-        sha256pre: "aca3e3407fc73576"
-      "765163608":
-        name: "codync-host-macos-x86_64.update.json.sig"
-        size: 89
-        sha256pre: "7f5eb3fd74befb34"
-      "765163609":
-        name: "codync-host-linux-arm64.update.json.sig"
-        size: 89
-        sha256pre: "5a3e40f34df6079b"
-      "765163610":
-        name: "codync-host-macos-arm64.update.json"
-        size: 259
-        sha256pre: "181a0bc314c0dd2e"
-      "765163611":
-        name: "codync-host-macos-arm64.update.json.sig"
-        size: 89
-        sha256pre: "39ce1d2b59bc7d38"
-      "765163612":
-        name: "codync-host-linux-x86_64.update.json"
-        size: 261
-        sha256pre: "581ce052be4015ac"
-      "765163613":
-        name: "codync-host-macos-x86_64.update.json"
-        size: 261
-        sha256pre: "5bf83608e783eff4"
-      "765163614":
-        name: "codync-host-linux-arm64.update.json"
-        size: 259
-        sha256pre: "fa601616132b67af"
-      "765163615":
-        name: "codync-host-linux-x86_64.update.json.sig"
-        size: 89
-        sha256pre: "b245038f0d0b5502"
-      "765182009":
-        name: "codync-windows-x64.exe.sha256"
-        size: 89
-        sha256pre: "a217d170e62c0c3b"
-      "765182011":
-        name: "codync-windows-x64.exe.blockmap"
-        size: 155053
-        sha256pre: "382dc3e89c2fab83"
-      "765182012":
-        name: "codync-windows-x64.exe"
-        size: 147456388
-        sha256pre: "81f8be9305fd812e"
-      "765187995":
-        name: "codync-windows-arm64.exe"
-        size: 140823348
-        sha256pre: "12ece75422ce326d"
-      "765187996":
-        name: "codync-windows-arm64.exe.sha256"
-        size: 91
-        sha256pre: "48746d6625dc9bd9"
-      "765187998":
-        name: "codync-windows-arm64.exe.blockmap"
-        size: 149225
-        sha256pre: "90321bc101d454ad"
-      "765192148":
-        name: "latest.yml"
-        size: 495
-        sha256pre: "50f48f63cefb296b"
-      "765232198":
-        name: "codync-macos.zip.blockmap"
-        size: 319346
-        sha256pre: "2a0bd40c7c690571"
-      "765232199":
-        name: "codync-macos.zip"
-        size: 304346159
-        sha256pre: "b9d7e6372ce5e878"
-      "765232200":
-        name: "codync-macos.dmg.sha256"
-        size: 83
-        sha256pre: "b0deb7c286fdcacf"
-      "765232201":
-        name: "codync-macos.dmg"
-        size: 304991613
-        sha256pre: "811be81e80d2f3ff"
-      "765233015":
-        name: "latest-mac.yml"
-        size: 477
-        sha256pre: "2e0a3eccd4c67cee"
   "450970481":
     tag: "v2.50.0"
     published_at: "2026-11-19T06:43:37Z"
@@ -1452,3 +909,546 @@ releases:
         name: "latest-mac.yml"
         size: 477
         sha256pre: "ba13d50fe9d371ed"
+  "463353791":
+    tag: "v2.55.0"
+    published_at: "2026-11-30T12:38:20Z"
+    prerelease: false
+    assets:
+      "812641655":
+        name: "codync-linux-arm64.deb.sha256"
+        size: 89
+        sha256pre: "b7eebebaf6ca3fe6"
+      "812641656":
+        name: "codync-linux-arm64.tar.gz"
+        size: 122652536
+        sha256pre: "44b76ecc26294d52"
+      "812641658":
+        name: "codync-linux-arm64.AppImage"
+        size: 129176474
+        sha256pre: "f9f5410cb5683d98"
+      "812641659":
+        name: "codync-linux-arm64.tar.gz.sha256"
+        size: 92
+        sha256pre: "3c9eff3e628b0f31"
+      "812641661":
+        name: "codync-linux-arm64.AppImage.sha256"
+        size: 94
+        sha256pre: "d6e736916486fc19"
+      "812641662":
+        name: "codync-linux-arm64.deb"
+        size: 95995600
+        sha256pre: "b393f00215971a62"
+      "812642121":
+        name: "latest-linux-arm64.yml"
+        size: 529
+        sha256pre: "f2f7880b3486eed4"
+      "812643907":
+        name: "codync-linux-x86_64.tar.gz.sha256"
+        size: 93
+        sha256pre: "b07e8b932b1f2f64"
+      "812643908":
+        name: "codync-linux-x86_64.deb.sha256"
+        size: 90
+        sha256pre: "6faf30a264f7e13d"
+      "812643910":
+        name: "codync-linux-x86_64.AppImage"
+        size: 127933902
+        sha256pre: "f537b91836889ae7"
+      "812643911":
+        name: "codync-linux-x86_64.AppImage.sha256"
+        size: 95
+        sha256pre: "3ea5032675cdbc51"
+      "812643912":
+        name: "codync-linux-x86_64.deb"
+        size: 100785064
+        sha256pre: "5598d0f5b7145db3"
+      "812643916":
+        name: "codync-linux-x86_64.tar.gz"
+        size: 121711852
+        sha256pre: "37c8c69936038af9"
+      "812644365":
+        name: "latest-linux.yml"
+        size: 533
+        sha256pre: "4d007212fb26c64f"
+      "812690734":
+        name: "codync-host-linux-arm64.tar.gz.sha256"
+        size: 97
+        sha256pre: "5b46b94d1ad933bf"
+      "812690735":
+        name: "codync-host-macos-arm64.tar.gz.sha256"
+        size: 97
+        sha256pre: "1505a1a6a83c5f6e"
+      "812690736":
+        name: "codync-host-compat.json"
+        size: 39
+        sha256pre: "da2673f12e5b2272"
+      "812690738":
+        name: "codync-host-linux-arm64.tar.gz"
+        size: 42835727
+        sha256pre: "6db1d3cce6d31a6d"
+      "812690739":
+        name: "codync-host-macos-x86_64.tar.gz"
+        size: 21063731
+        sha256pre: "32843938fb32d816"
+      "812690741":
+        name: "codync-host-linux-x86_64.tar.gz"
+        size: 44970300
+        sha256pre: "bc5e1d30d096d822"
+      "812690742":
+        name: "codync-host-linux-x86_64.tar.gz.sha256"
+        size: 98
+        sha256pre: "dde35a17c13d5a43"
+      "812690749":
+        name: "codync-host-macos-arm64.tar.gz"
+        size: 19463684
+        sha256pre: "e694df31e3c6c4bf"
+      "812690750":
+        name: "install.sh"
+        size: 5776
+        sha256pre: "34d15adb53e038e5"
+      "812690753":
+        name: "codync-host-macos-x86_64.tar.gz.sha256"
+        size: 98
+        sha256pre: "9fc3e709f0dec56a"
+      "812691016":
+        name: "codync-host-linux-arm64.update.json"
+        size: 259
+        sha256pre: "38e8fad7c22de4ac"
+      "812691019":
+        name: "codync-host-linux-x86_64.update.json.sig"
+        size: 89
+        sha256pre: "75a396fbdf62af5d"
+      "812691020":
+        name: "codync-host-linux-x86_64.update.json"
+        size: 261
+        sha256pre: "cf02f712ca042dce"
+      "812691021":
+        name: "codync-host-macos-arm64.update.json.sig"
+        size: 89
+        sha256pre: "6a9831b64ae43360"
+      "812691025":
+        name: "codync-host-macos-arm64.update.json"
+        size: 259
+        sha256pre: "053f9307cd5a5ffc"
+      "812691026":
+        name: "codync-host-linux-arm64.update.json.sig"
+        size: 89
+        sha256pre: "d73640de36459010"
+      "812691031":
+        name: "codync-host-macos-x86_64.update.json"
+        size: 261
+        sha256pre: "b0394f2a750c6abc"
+      "812691040":
+        name: "codync-host-macos-x86_64.update.json.sig"
+        size: 89
+        sha256pre: "a6e179e605a089e6"
+      "812691963":
+        name: "codync-windows-x64.exe.blockmap"
+        size: 159887
+        sha256pre: "8ce334eeb7b5f8b5"
+      "812691964":
+        name: "codync-windows-x64.exe"
+        size: 151327012
+        sha256pre: "7b8a232ea7de76f8"
+      "812691975":
+        name: "codync-windows-x64.exe.sha256"
+        size: 89
+        sha256pre: "df768c7134c6d772"
+      "812713417":
+        name: "codync-windows-arm64.exe.sha256"
+        size: 91
+        sha256pre: "6f3546a6fd7e03a3"
+      "812713423":
+        name: "codync-windows-arm64.exe.blockmap"
+        size: 151791
+        sha256pre: "0ac632a7d7f54e1d"
+      "812713424":
+        name: "codync-windows-arm64.exe"
+        size: 144197056
+        sha256pre: "bd32e3a153dadfe3"
+      "812718859":
+        name: "latest.yml"
+        size: 495
+        sha256pre: "c90178a83b87eeef"
+      "812787993":
+        name: "codync-macos.dmg"
+        size: 314673838
+        sha256pre: "4046b3cfe4e68849"
+      "812787994":
+        name: "codync-macos.zip"
+        size: 313955721
+        sha256pre: "b47144d254ca7982"
+      "812787996":
+        name: "codync-macos.dmg.sha256"
+        size: 83
+        sha256pre: "e8f2effd18543f46"
+      "812787999":
+        name: "codync-macos.zip.blockmap"
+        size: 330049
+        sha256pre: "773f952404a724c1"
+      "812789087":
+        name: "latest-mac.yml"
+        size: 477
+        sha256pre: "8190053a69920bc9"
+  "464758356":
+    tag: "v2.56.0"
+    published_at: "2026-12-01T12:43:38Z"
+    prerelease: false
+    assets:
+      "817403286":
+        name: "codync-linux-arm64.deb.sha256"
+        size: 89
+        sha256pre: "f4f7d21b96ed2277"
+      "817403287":
+        name: "codync-linux-arm64.AppImage.sha256"
+        size: 94
+        sha256pre: "c52ea4183ef92fe7"
+      "817403288":
+        name: "codync-linux-arm64.tar.gz"
+        size: 122662893
+        sha256pre: "746dfdfbb8ef538f"
+      "817403289":
+        name: "codync-linux-arm64.tar.gz.sha256"
+        size: 92
+        sha256pre: "3143ad2bbbac8049"
+      "817403290":
+        name: "codync-linux-arm64.deb"
+        size: 96001380
+        sha256pre: "8a106e6e6975fb64"
+      "817403291":
+        name: "codync-linux-arm64.AppImage"
+        size: 129192904
+        sha256pre: "2d1471a3c21be915"
+      "817403514":
+        name: "codync-linux-x86_64.AppImage"
+        size: 127946258
+        sha256pre: "4a77f3b0d3c6d799"
+      "817403523":
+        name: "codync-linux-x86_64.tar.gz"
+        size: 121721499
+        sha256pre: "73f6c1cd7d268e3e"
+      "817403524":
+        name: "codync-linux-x86_64.deb"
+        size: 100771244
+        sha256pre: "e7bda6163846dc8b"
+      "817403525":
+        name: "codync-linux-x86_64.AppImage.sha256"
+        size: 95
+        sha256pre: "c406c9d87bd136b3"
+      "817403526":
+        name: "codync-linux-x86_64.deb.sha256"
+        size: 90
+        sha256pre: "a135eededc3947f4"
+      "817403528":
+        name: "codync-linux-x86_64.tar.gz.sha256"
+        size: 93
+        sha256pre: "8400a971d9321f80"
+      "817403793":
+        name: "latest-linux-arm64.yml"
+        size: 529
+        sha256pre: "8c44f60b3a11378c"
+      "817404007":
+        name: "latest-linux.yml"
+        size: 533
+        sha256pre: "25e7ff3eeb35a4fc"
+      "817457323":
+        name: "codync-windows-x64.exe.blockmap"
+        size: 159512
+        sha256pre: "6bba9b8a5f20ea88"
+      "817457325":
+        name: "codync-windows-x64.exe.sha256"
+        size: 89
+        sha256pre: "84d2a92e6549f46a"
+      "817457328":
+        name: "codync-windows-x64.exe"
+        size: 151433174
+        sha256pre: "82bc47ce191045db"
+      "817467900":
+        name: "codync-windows-arm64.exe.sha256"
+        size: 91
+        sha256pre: "26f5ddc39e5f339e"
+      "817467903":
+        name: "codync-windows-arm64.exe.blockmap"
+        size: 151371
+        sha256pre: "505bf943d80292e5"
+      "817467905":
+        name: "codync-windows-arm64.exe"
+        size: 144256409
+        sha256pre: "6325bb5802dd3085"
+      "817472479":
+        name: "latest.yml"
+        size: 495
+        sha256pre: "682a651390447edb"
+      "817532994":
+        name: "codync-host-macos-x86_64.tar.gz.sha256"
+        size: 98
+        sha256pre: "da853e29ce9c40cc"
+      "817532996":
+        name: "codync-host-macos-arm64.tar.gz"
+        size: 19673375
+        sha256pre: "0697a0cc795f2cf5"
+      "817532999":
+        name: "codync-host-macos-x86_64.tar.gz"
+        size: 21292391
+        sha256pre: "98ed323cf9fefab3"
+      "817533001":
+        name: "codync-host-linux-x86_64.tar.gz.sha256"
+        size: 98
+        sha256pre: "bd49fb0f08479dd5"
+      "817533002":
+        name: "codync-host-macos-arm64.tar.gz.sha256"
+        size: 97
+        sha256pre: "5c738cfa0f53e533"
+      "817533005":
+        name: "codync-host-compat.json"
+        size: 39
+        sha256pre: "d4c1b8c1fc71d702"
+      "817533006":
+        name: "install.sh"
+        size: 5776
+        sha256pre: "34d15adb53e038e5"
+      "817533008":
+        name: "codync-host-linux-arm64.tar.gz"
+        size: 43056216
+        sha256pre: "288918b88c839102"
+      "817533009":
+        name: "codync-host-linux-x86_64.tar.gz"
+        size: 45205320
+        sha256pre: "edd411b3d1ad1de8"
+      "817533010":
+        name: "codync-host-linux-arm64.tar.gz.sha256"
+        size: 97
+        sha256pre: "a3353da40d290cbb"
+      "817533272":
+        name: "codync-host-linux-arm64.update.json.sig"
+        size: 89
+        sha256pre: "6ed0e2ec4a0db9bc"
+      "817533274":
+        name: "codync-host-macos-x86_64.update.json.sig"
+        size: 89
+        sha256pre: "d8bec355eb7e5d18"
+      "817533275":
+        name: "codync-host-linux-arm64.update.json"
+        size: 259
+        sha256pre: "8eb47b4cd0267f28"
+      "817533277":
+        name: "codync-host-macos-arm64.update.json"
+        size: 259
+        sha256pre: "4201733947b60ad6"
+      "817533281":
+        name: "codync-host-macos-x86_64.update.json"
+        size: 261
+        sha256pre: "6344b0566f275d4a"
+      "817533282":
+        name: "codync-host-linux-x86_64.update.json"
+        size: 261
+        sha256pre: "e70ed3d0bdd60aab"
+      "817533283":
+        name: "codync-host-linux-x86_64.update.json.sig"
+        size: 89
+        sha256pre: "0c0c2b096a1e288d"
+      "817533291":
+        name: "codync-host-macos-arm64.update.json.sig"
+        size: 89
+        sha256pre: "01ae9cb6f117f487"
+      "817683045":
+        name: "codync-macos.dmg"
+        size: 315075017
+        sha256pre: "d80c796f0c08e833"
+      "817683047":
+        name: "codync-macos.dmg.sha256"
+        size: 83
+        sha256pre: "8fae8cd5d82bf95b"
+      "817683051":
+        name: "codync-macos.zip.blockmap"
+        size: 328679
+        sha256pre: "c239301d5bc4ceaf"
+      "817683053":
+        name: "codync-macos.zip"
+        size: 314407743
+        sha256pre: "897dfcb8db07c53a"
+      "817684143":
+        name: "latest-mac.yml"
+        size: 477
+        sha256pre: "304e3a3252346225"
+  "468203491":
+    tag: "v2.57.2"
+    published_at: "2026-12-03T18:55:53Z"
+    prerelease: false
+    assets:
+      "828588678":
+        name: "codync-linux-arm64.tar.gz.sha256"
+        size: 92
+        sha256pre: "e4661e4b9c0da575"
+      "828588679":
+        name: "codync-linux-arm64.tar.gz"
+        size: 122727654
+        sha256pre: "5aac1d34445476b2"
+      "828588682":
+        name: "codync-linux-arm64.deb.sha256"
+        size: 89
+        sha256pre: "e5cb5c94bae83ea8"
+      "828588683":
+        name: "codync-linux-arm64.AppImage"
+        size: 129258308
+        sha256pre: "d69d10329dce9982"
+      "828588684":
+        name: "codync-linux-arm64.AppImage.sha256"
+        size: 94
+        sha256pre: "49111f3b7ff1e148"
+      "828588686":
+        name: "codync-linux-arm64.deb"
+        size: 96030304
+        sha256pre: "776e00b3b27a4b40"
+      "828589031":
+        name: "codync-linux-x86_64.AppImage"
+        size: 128015761
+        sha256pre: "984f6decf3c592d7"
+      "828589034":
+        name: "codync-linux-x86_64.tar.gz.sha256"
+        size: 93
+        sha256pre: "2bcae7f3a7a5be28"
+      "828589040":
+        name: "codync-linux-x86_64.deb"
+        size: 100862552
+        sha256pre: "3e837730175b1af6"
+      "828589043":
+        name: "codync-linux-x86_64.tar.gz"
+        size: 121783718
+        sha256pre: "7adff23ca27589cc"
+      "828589044":
+        name: "codync-linux-x86_64.deb.sha256"
+        size: 90
+        sha256pre: "30ce290a87a7d8fc"
+      "828589047":
+        name: "codync-linux-x86_64.AppImage.sha256"
+        size: 95
+        sha256pre: "d7285b593eb7f134"
+      "828589224":
+        name: "latest-linux-arm64.yml"
+        size: 529
+        sha256pre: "a0b84e0c76c58669"
+      "828589486":
+        name: "latest-linux.yml"
+        size: 533
+        sha256pre: "50099278bbf6f384"
+      "828642749":
+        name: "codync-host-compat.json"
+        size: 39
+        sha256pre: "307e8d7723d7836f"
+      "828642750":
+        name: "install.sh"
+        size: 5776
+        sha256pre: "34d15adb53e038e5"
+      "828642751":
+        name: "codync-host-linux-x86_64.tar.gz"
+        size: 45790785
+        sha256pre: "ae8f3eb1d4553d5a"
+      "828642753":
+        name: "codync-host-linux-x86_64.tar.gz.sha256"
+        size: 98
+        sha256pre: "cd2ec12f128a6725"
+      "828642754":
+        name: "codync-host-macos-x86_64.tar.gz"
+        size: 21850728
+        sha256pre: "2919d09f9895310d"
+      "828642755":
+        name: "codync-host-macos-arm64.tar.gz.sha256"
+        size: 97
+        sha256pre: "4d893c06a8f1a76c"
+      "828642757":
+        name: "codync-host-linux-arm64.tar.gz"
+        size: 43591136
+        sha256pre: "4ffddf11a331d0ed"
+      "828642759":
+        name: "codync-host-linux-arm64.tar.gz.sha256"
+        size: 97
+        sha256pre: "cc1072c5f0720c75"
+      "828642761":
+        name: "codync-host-macos-x86_64.tar.gz.sha256"
+        size: 98
+        sha256pre: "f40c4f4ee800d5da"
+      "828642762":
+        name: "codync-host-macos-arm64.tar.gz"
+        size: 20190465
+        sha256pre: "1f8e2a716774a2ee"
+      "828643026":
+        name: "codync-host-linux-x86_64.update.json"
+        size: 261
+        sha256pre: "718f6d5440214c36"
+      "828643028":
+        name: "codync-host-linux-arm64.update.json"
+        size: 259
+        sha256pre: "da7fa52a7ef3c93c"
+      "828643030":
+        name: "codync-host-macos-arm64.update.json"
+        size: 259
+        sha256pre: "b3ddecc6bcc09bbe"
+      "828643032":
+        name: "codync-host-macos-x86_64.update.json.sig"
+        size: 89
+        sha256pre: "48b2a0fd0130e530"
+      "828643034":
+        name: "codync-host-linux-arm64.update.json.sig"
+        size: 89
+        sha256pre: "43ea3538d57ff7e9"
+      "828643036":
+        name: "codync-host-linux-x86_64.update.json.sig"
+        size: 89
+        sha256pre: "496b1e44345e8263"
+      "828643038":
+        name: "codync-host-macos-arm64.update.json.sig"
+        size: 89
+        sha256pre: "8f0db9db6bf76eb2"
+      "828643039":
+        name: "codync-host-macos-x86_64.update.json"
+        size: 261
+        sha256pre: "b13acf4a96adb069"
+      "828657945":
+        name: "codync-windows-arm64.exe.sha256"
+        size: 91
+        sha256pre: "f5fece8517dc6b9f"
+      "828657949":
+        name: "codync-windows-arm64.exe"
+        size: 144718911
+        sha256pre: "6fbee29cf9b74ae1"
+      "828657962":
+        name: "codync-windows-arm64.exe.blockmap"
+        size: 151943
+        sha256pre: "9692cd09ec82e87a"
+      "828662617":
+        name: "codync-windows-x64.exe.sha256"
+        size: 89
+        sha256pre: "ecbb4efa49ae8ad6"
+      "828662618":
+        name: "codync-windows-x64.exe"
+        size: 151952543
+        sha256pre: "f78d718cbfdf6ac0"
+      "828662620":
+        name: "codync-windows-x64.exe.blockmap"
+        size: 160549
+        sha256pre: "37d992586ca0464b"
+      "828666719":
+        name: "latest.yml"
+        size: 495
+        sha256pre: "fad887ebbf5519e9"
+      "828763085":
+        name: "codync-macos.zip.blockmap"
+        size: 330649
+        sha256pre: "528fbb423ee122e6"
+      "828763087":
+        name: "codync-macos.dmg.sha256"
+        size: 83
+        sha256pre: "3f50ef27b0f590e3"
+      "828763088":
+        name: "codync-macos.dmg"
+        size: 316230442
+        sha256pre: "ab00bfcc5c8c4c98"
+      "828763092":
+        name: "codync-macos.zip"
+        size: 315566743
+        sha256pre: "32bf7267ca75642d"
+      "828764350":
+        name: "latest-mac.yml"
+        size: 477
+        sha256pre: "d994d947beb4c504"
