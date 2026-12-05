@@ -1,38 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1309836866
 repository: "OhMyMeme/OhMyMeme"
-observed_at: "2026-11-28T13:03:44Z"
+observation: "apps"
 history_complete: true
 releases:
-  "371326905":
-    tag: "0.6.1"
-    published_at: "2026-08-16T13:04:18Z"
-    prerelease: false
-    assets:
-      "516843452":
-        name: "OhMyMeme-0.6.1-setup.exe"
-        size: 36138238
-        sha256pre: "c52c52055af54fd3"
-      "516843534":
-        name: "OhMyMeme-v0.6.1-amd64.deb"
-        size: 62542380
-        sha256pre: "35b48953a7a9bbed"
-      "516843707":
-        name: "OhMyMeme-v0.6.1-arm64.dmg"
-        size: 139934410
-        sha256pre: "941337a39cba5d66"
-      "516844276":
-        name: "OhMyMeme-v0.6.1-x86_64.AppImage"
-        size: 75031744
-        sha256pre: "1077233eb4c1c956"
-      "516844622":
-        name: "OhMyMeme-v0.6.1-x86_64.dmg"
-        size: 143233796
-        sha256pre: "86e46ea1f44a0590"
-      "516844926":
-        name: "OhMyMeme-v0.6.1-x86_64.rpm"
-        size: 50350286
-        sha256pre: "a7d6ccf1de8cd836"
   "371661747":
     tag: "0.6.2"
     published_at: "2026-08-17T09:57:53Z"
@@ -279,57 +250,110 @@ releases:
         name: "sha256.txt"
         size: 1007
         sha256pre: "5b4ac2728f827d0b"
-  "461247123":
-    tag: "nightly"
-    title: "Nightly Build (2026-11-28)"
-    published_at: "2026-11-28T02:35:32Z"
-    prerelease: true
+  "463445806":
+    tag: "0.7.2"
+    published_at: "2026-11-30T13:56:39Z"
+    prerelease: false
     assets:
-      "802916650":
-        name: "OhMyMeme-vnightly-aarch64.AppImage"
-        size: 78692736
-        sha256pre: "14eb8ca2c8cd0d6d"
-      "802916652":
-        name: "OhMyMeme-nightly.msix"
-        size: 52723525
-        sha256pre: "4c88842e6a432dbe"
-      "802916653":
-        name: "OhMyMeme-vnightly-aarch64.rpm"
-        size: 54570789
-        sha256pre: "cc4321c3d927dec6"
-      "802916657":
-        name: "OhMyMeme-nightly-setup.exe"
-        size: 41373284
-        sha256pre: "228b80244294ac54"
-      "802916659":
-        name: "OhMyMeme-vnightly-amd64.deb"
-        size: 83138008
-        sha256pre: "4c967e55b76be954"
-      "802916846":
-        name: "OhMyMeme-vnightly-arm64.deb"
-        size: 65425078
-        sha256pre: "c5eda1421fe3d374"
-      "802916859":
-        name: "OhMyMeme-vnightly-arm64.dmg"
-        size: 141668118
-        sha256pre: "01fbdeda8639d224"
-      "802916873":
-        name: "OhMyMeme-vnightly-x86_64.AppImage"
-        size: 101381312
-        sha256pre: "edf925e94b5c04d2"
-      "802916912":
-        name: "OhMyMeme-vnightly-x86_64.dmg"
-        size: 147750358
-        sha256pre: "913cbac944c22109"
-      "802916917":
-        name: "OhMyMeme-vnightly-x86_64.rpm"
-        size: 65155064
-        sha256pre: "df4c128664b23718"
-      "802916991":
+      "812903213":
+        name: "OhMyMeme-v0.7.2-amd64.deb"
+        size: 83437908
+        sha256pre: "dc5edd29be2c3c0b"
+      "812903221":
+        name: "OhMyMeme-0.7.2.msix"
+        size: 53027210
+        sha256pre: "2cc5416c9378a76c"
+      "812903222":
+        name: "OhMyMeme-0.7.2-setup.exe"
+        size: 41669360
+        sha256pre: "2e65a9959f00abd0"
+      "812903223":
+        name: "OhMyMeme-v0.7.2-aarch64.rpm"
+        size: 54875464
+        sha256pre: "8942e783f2aeed28"
+      "812903227":
+        name: "OhMyMeme-v0.7.2-aarch64.AppImage"
+        size: 78995840
+        sha256pre: "ec425e77784270ea"
+      "812903396":
+        name: "OhMyMeme-v0.7.2-arm64.deb"
+        size: 65733266
+        sha256pre: "1998fd17955a8441"
+      "812903403":
+        name: "OhMyMeme-v0.7.2-arm64.dmg"
+        size: 154636933
+        sha256pre: "d38782beedf82788"
+      "812903437":
+        name: "OhMyMeme-v0.7.2-x86_64.AppImage"
+        size: 101676224
+        sha256pre: "eb4e3046b0088a35"
+      "812903465":
+        name: "OhMyMeme-v0.7.2-x86_64.dmg"
+        size: 148725393
+        sha256pre: "9bbdb39f0f4cee05"
+      "812903501":
+        name: "OhMyMeme-v0.7.2-x86_64.rpm"
+        size: 65449563
+        sha256pre: "0bb7ed37228ff48a"
+      "812903527":
         name: "ffmpeg.exe"
         size: 3700736
         sha256pre: "5360415e6f0ee2a0"
-      "802917025":
+      "812903559":
+        name: "sha256.txt"
+        size: 1007
+        sha256pre: "e4dbb9849a3ac4fd"
+  "469949843":
+    tag: "nightly"
+    title: "Nightly Build (2026-12-05)"
+    published_at: "2026-12-05T02:21:58Z"
+    prerelease: true
+    assets:
+      "834897616":
+        name: "OhMyMeme-nightly.msix"
+        size: 53455349
+        sha256pre: "c2cb6a18e1fd33dd"
+      "834897620":
+        name: "OhMyMeme-vnightly-amd64.deb"
+        size: 83859752
+        sha256pre: "cabfcf334fc6168c"
+      "834897621":
+        name: "OhMyMeme-nightly-setup.exe"
+        size: 42057787
+        sha256pre: "502db2097d583cd8"
+      "834897622":
+        name: "OhMyMeme-vnightly-aarch64.rpm"
+        size: 55307093
+        sha256pre: "afcb3343025fae08"
+      "834897623":
+        name: "OhMyMeme-vnightly-aarch64.AppImage"
+        size: 79421824
+        sha256pre: "cccd8f14e55be8c7"
+      "834897866":
+        name: "OhMyMeme-vnightly-arm64.deb"
+        size: 66138596
+        sha256pre: "d2f0cc117e8c2d83"
+      "834897885":
+        name: "OhMyMeme-vnightly-arm64.dmg"
+        size: 162266391
+        sha256pre: "e8bfe2251946e0fc"
+      "834897898":
+        name: "OhMyMeme-vnightly-x86_64.AppImage"
+        size: 102143168
+        sha256pre: "8151abfb919d3c07"
+      "834897979":
+        name: "OhMyMeme-vnightly-x86_64.dmg"
+        size: 148369696
+        sha256pre: "c9449aa3a640f47a"
+      "834898048":
+        name: "OhMyMeme-vnightly-x86_64.rpm"
+        size: 65876687
+        sha256pre: "033bb447366cb533"
+      "834898260":
+        name: "ffmpeg.exe"
+        size: 3700736
+        sha256pre: "5360415e6f0ee2a0"
+      "834898300":
         name: "sha256.txt"
         size: 1027
-        sha256pre: "61f22177b3ea0c48"
+        sha256pre: "fbb5f6be2a4981b8"

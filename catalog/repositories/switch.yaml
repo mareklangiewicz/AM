@@ -1,7 +1,7 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1302612528
 repository: "sandbox-quantum/switch"
-observed_at: "2026-11-28T04:00:49Z"
+observation: "apps"
 history_complete: false
 releases:
   "457748395":
@@ -9,21 +9,8 @@ releases:
     title: "switch-core 0.32.2"
     published_at: "2026-11-25T06:52:07Z"
     prerelease: false
+    observed_at: "2026-11-28T04:00:49Z"
     assets: {}
-  "460643255":
-    tag: "switch-agent-controller-v0.32.3-dev.686.gbd3f3d6"
-    title: "switch-agent-controller 0.32.3-dev.686.gbd3f3d6 (dev build of main)"
-    published_at: "2026-11-27T13:34:54Z"
-    prerelease: true
-    assets:
-      "800628664":
-        name: "switch-agent-controller-0.32.3-dev.686.gbd3f3d6.tgz.sig"
-        size: 89
-        sha256pre: "2044ec3fd0deb86f"
-      "800628667":
-        name: "switch-agent-controller-0.32.3-dev.686.gbd3f3d6.tgz"
-        size: 2227195
-        sha256pre: "0a1364702b637b0a"
   "460652267":
     tag: "v0.42.0-canary.4"
     title: "Switch Console Canary 0.42.0-canary.4"
@@ -114,87 +101,115 @@ releases:
         name: "canary-mac.yml"
         size: 851
         sha256pre: "8bb0ecaafd0d222c"
-  "460653544":
-    tag: "switch-agent-controller-v0.32.3-dev.687.g90c2bfe"
-    title: "switch-agent-controller 0.32.3-dev.687.g90c2bfe (dev build of main)"
-    published_at: "2026-11-27T13:44:37Z"
+  "469599498":
+    tag: "switch-agent-controller-v0.32.3-dev.793.g2f140c3"
+    title: "switch-agent-controller 0.32.3-dev.793.g2f140c3 (dev build of main)"
+    published_at: "2026-12-04T19:10:34Z"
     prerelease: true
     assets:
-      "800659938":
-        name: "switch-agent-controller-0.32.3-dev.687.g90c2bfe.tgz"
-        size: 2227195
-        sha256pre: "618acc773c92c8be"
-      "800659942":
-        name: "switch-agent-controller-0.32.3-dev.687.g90c2bfe.tgz.sig"
+      "833576019":
+        name: "switch-agent-controller-0.32.3-dev.793.g2f140c3.tgz.sig"
         size: 89
-        sha256pre: "96d997646fae9cbd"
-  "460720965":
-    tag: "switch-agent-controller-v0.32.3-dev.688.g48d799c"
-    title: "switch-agent-controller 0.32.3-dev.688.g48d799c (dev build of main)"
-    published_at: "2026-11-27T14:44:11Z"
+        sha256pre: "dea5a0c13fc99993"
+      "833576020":
+        name: "switch-agent-controller-0.32.3-dev.793.g2f140c3.tgz"
+        size: 2291248
+        sha256pre: "10866255034ab4ca"
+  "469668167":
+    tag: "switch-agent-controller-v0.32.3-dev.794.g5e99b4f"
+    title: "switch-agent-controller 0.32.3-dev.794.g5e99b4f (dev build of main)"
+    published_at: "2026-12-04T20:17:01Z"
     prerelease: true
     assets:
-      "800860840":
-        name: "switch-agent-controller-0.32.3-dev.688.g48d799c.tgz.sig"
+      "833797029":
+        name: "switch-agent-controller-0.32.3-dev.794.g5e99b4f.tgz"
+        size: 2291351
+        sha256pre: "b1498ad2a7db57a1"
+      "833797037":
+        name: "switch-agent-controller-0.32.3-dev.794.g5e99b4f.tgz.sig"
         size: 89
-        sha256pre: "48cda96bdbdf613c"
-      "800860843":
-        name: "switch-agent-controller-0.32.3-dev.688.g48d799c.tgz"
-        size: 2227197
-        sha256pre: "037ba36d7d4bc680"
-  "460811482":
-    tag: "switch-agent-controller-v0.32.3-dev.689.g158abe7"
-    title: "switch-agent-controller 0.32.3-dev.689.g158abe7 (dev build of main)"
-    published_at: "2026-11-27T16:01:44Z"
+        sha256pre: "0bd4920b15b42fd1"
+  "470124598":
+    tag: "switch-agent-controller-v0.32.3-dev.797.gb07aed2"
+    title: "switch-agent-controller 0.32.3-dev.797.gb07aed2 (dev build of main)"
+    published_at: "2026-12-05T07:41:52Z"
     prerelease: true
     assets:
-      "801117490":
-        name: "switch-agent-controller-0.32.3-dev.689.g158abe7.tgz"
-        size: 2227195
-        sha256pre: "f3613a9a3a6b4477"
-      "801117491":
-        name: "switch-agent-controller-0.32.3-dev.689.g158abe7.tgz.sig"
+      "835750559":
+        name: "switch-agent-controller-0.32.3-dev.797.gb07aed2.tgz"
+        size: 2294040
+        sha256pre: "08c40b108c9f7c0e"
+      "835750561":
+        name: "switch-agent-controller-0.32.3-dev.797.gb07aed2.tgz.sig"
         size: 89
-        sha256pre: "06d223fe1f260402"
-  "460873548":
-    tag: "switch-agent-controller-v0.32.3-dev.690.g4361eb1"
-    title: "switch-agent-controller 0.32.3-dev.690.g4361eb1 (dev build of main)"
-    published_at: "2026-11-27T17:07:05Z"
+        sha256pre: "02d37c6a67c96642"
+  "470199947":
+    tag: "switch-agent-controller-v0.32.3-dev.799.g3b8819b"
+    title: "switch-agent-controller 0.32.3-dev.799.g3b8819b (dev build of main)"
+    published_at: "2026-12-05T09:48:42Z"
     prerelease: true
     assets:
-      "801338073":
-        name: "switch-agent-controller-0.32.3-dev.690.g4361eb1.tgz.sig"
+      "836120925":
+        name: "switch-agent-controller-0.32.3-dev.799.g3b8819b.tgz"
+        size: 2294377
+        sha256pre: "0c4c89ed323890c0"
+      "836120926":
+        name: "switch-agent-controller-0.32.3-dev.799.g3b8819b.tgz.sig"
         size: 89
-        sha256pre: "f56ee81672ee80c8"
-      "801338081":
-        name: "switch-agent-controller-0.32.3-dev.690.g4361eb1.tgz"
-        size: 2228156
-        sha256pre: "99a244f2661aaf4d"
-  "460890531":
-    tag: "switch-agent-controller-v0.32.3-dev.691.g1da66e1"
-    title: "switch-agent-controller 0.32.3-dev.691.g1da66e1 (dev build of main)"
-    published_at: "2026-11-27T17:26:12Z"
+        sha256pre: "45f3930d18d588dd"
+  "470215123":
+    tag: "switch-agent-controller-v0.32.3-dev.800.gee0d0b2"
+    title: "switch-agent-controller 0.32.3-dev.800.gee0d0b2 (dev build of main)"
+    published_at: "2026-12-05T10:13:52Z"
     prerelease: true
     assets:
-      "801398541":
-        name: "switch-agent-controller-0.32.3-dev.691.g1da66e1.tgz"
-        size: 2230770
-        sha256pre: "bfef76283172bc57"
-      "801398546":
-        name: "switch-agent-controller-0.32.3-dev.691.g1da66e1.tgz.sig"
+      "836195770":
+        name: "switch-agent-controller-0.32.3-dev.800.gee0d0b2.tgz"
+        size: 2294522
+        sha256pre: "ca27985b3482aa2e"
+      "836195771":
+        name: "switch-agent-controller-0.32.3-dev.800.gee0d0b2.tgz.sig"
         size: 89
-        sha256pre: "fcf7c60d577177d3"
-  "460991898":
-    tag: "switch-agent-controller-v0.32.3-dev.692.g4ff75b7"
-    title: "switch-agent-controller 0.32.3-dev.692.g4ff75b7 (dev build of main)"
-    published_at: "2026-11-27T19:29:45Z"
+        sha256pre: "9d9439ba348481bf"
+  "470402564":
+    tag: "switch-agent-controller-v0.32.3-dev.801.ge5638bc"
+    title: "switch-agent-controller 0.32.3-dev.801.ge5638bc (dev build of main)"
+    published_at: "2026-12-05T14:50:38Z"
     prerelease: true
     assets:
-      "801777516":
-        name: "switch-agent-controller-0.32.3-dev.692.g4ff75b7.tgz.sig"
+      "837059119":
+        name: "switch-agent-controller-0.32.3-dev.801.ge5638bc.tgz.sig"
         size: 89
-        sha256pre: "b0cf9d375f9458b2"
-      "801777522":
-        name: "switch-agent-controller-0.32.3-dev.692.g4ff75b7.tgz"
-        size: 2230773
-        sha256pre: "f2e69f61a84107fa"
+        sha256pre: "6db44015e7924b04"
+      "837059127":
+        name: "switch-agent-controller-0.32.3-dev.801.ge5638bc.tgz"
+        size: 2295048
+        sha256pre: "da245d8f7d93a53c"
+  "470446718":
+    tag: "switch-agent-controller-v0.32.3-dev.802.g3feb6fe"
+    title: "switch-agent-controller 0.32.3-dev.802.g3feb6fe (dev build of main)"
+    published_at: "2026-12-05T15:51:12Z"
+    prerelease: true
+    assets:
+      "837253153":
+        name: "switch-agent-controller-0.32.3-dev.802.g3feb6fe.tgz"
+        size: 2295042
+        sha256pre: "84ac07810871d2ab"
+      "837253154":
+        name: "switch-agent-controller-0.32.3-dev.802.g3feb6fe.tgz.sig"
+        size: 89
+        sha256pre: "34aad450badbd4b3"
+  "470450757":
+    tag: "switch-agent-controller-v0.32.3-dev.803.g0b04c57"
+    title: "switch-agent-controller 0.32.3-dev.803.g0b04c57 (dev build of main)"
+    published_at: "2026-12-05T15:57:21Z"
+    prerelease: true
+    assets:
+      "837271268":
+        name: "switch-agent-controller-0.32.3-dev.803.g0b04c57.tgz"
+        size: 2295094
+        sha256pre: "8156877df8a1c109"
+      "837271273":
+        name: "switch-agent-controller-0.32.3-dev.803.g0b04c57.tgz.sig"
+        size: 89
+        sha256pre: "045c9e2fe686dc9f"

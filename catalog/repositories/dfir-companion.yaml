@@ -1,23 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1292534135
 repository: "hasamba/DFIR-Companion"
-observed_at: "2026-11-28T03:59:33Z"
+observation: "apps"
 history_complete: true
 releases:
-  "443546374":
-    tag: "rules-2026.11.12.2"
-    title: "Detection rules rules-2026.11.12.2"
-    published_at: "2026-11-12T21:45:46Z"
-    prerelease: false
-    assets:
-      "741206362":
-        name: "tags.yaml"
-        size: 166840
-        sha256pre: "3309b570e5f209e3"
-      "741206365":
-        name: "rule-pack-manifest.json"
-        size: 1344
-        sha256pre: "513a58f20e6d0bdf"
   "444121339":
     tag: "v0.46.0"
     published_at: "2026-11-13T10:58:58Z"
@@ -146,3 +132,32 @@ releases:
         name: "ai-agent-pack-manifest.json"
         size: 10141
         sha256pre: "74e4316421edc170"
+  "464457600":
+    tag: "v0.48.0"
+    published_at: "2026-12-01T08:15:28Z"
+    prerelease: false
+    assets:
+      "816431895":
+        name: "SHA256SUMS.txt"
+        size: 416
+        sha256pre: "2f09b80b0b51e0e0"
+      "816431899":
+        name: "dfir-companion-v0.48.0-win-x64.zip"
+        size: 58122725
+        sha256pre: "094d1acdd29d90de"
+      "816431900":
+        name: "dfir-companion-v0.48.0-x86_64.AppImage"
+        size: 67025400
+        sha256pre: "be1cd24e0d23a980"
+      "816431901":
+        name: "dfir-capture-extension-v0.48.0.zip"
+        size: 72559
+        sha256pre: "3874bbf9743b1919"
+      "816431905":
+        name: "dfir-capture-extension-firefox-v0.48.0.zip"
+        size: 72698
+        sha256pre: "fdf7e71895622a5e"
+      "816433645":
+        name: "dfir-companion.0.48.0.nupkg"
+        size: 7540
+        sha256pre: "8c949ca3288887c1"
