@@ -1,17 +1,14 @@
 """One collector run: read GitHub, then commit catalog/ to main-marek.
 
-    catalog_run.py collect --checkout DIR --output CANDIDATE --run-id N --attempt N [--evidence DIR]
-    catalog_run.py publish --candidate CANDIDATE --remote URL --scratch DIR --run-id N --attempt N
+    catalog_run.py --checkout DIR --scratch DIR --remote URL --run-id N --attempt N [--evidence DIR]
 
-collect reads catalog/ from a checkout of
-main-marek: the apps in apps.yaml are enrolled, each through the repository
-file it points to. It reads the repositories whose data is oldest (never-read
-and newest-failure counted by the newer of observed_at and failed_at), and
-writes a candidate: the documents it changed under catalog/ (apps.yaml with
-fresh labels, never another set of apps), removed.json (repository files no
-app points to) and run.json (this run's summary) on the runner.
+Read catalog/ from a checkout of main-marek: apps.yaml enrolls each app through
+the repository file it points to. Read the repositories whose data is oldest
+(never-read first, then the newer of observed_at and failed_at), write changed
+YAML to a candidate directory, and keep the run summary, deletion list and
+shared-clock base index hash in memory.
 
-publish checks every candidate document with the host's reader
+The run checks every candidate document with the host's reader
 (modules/catalog-parser.am), then commits catalog/ on top of main-marek's tip
 and pushes. A push rejected by a newer commit is redone on the new tip, at
 most PUSH_ATTEMPTS times. Marek's commits touch catalog/ only to enroll or
@@ -24,7 +21,6 @@ only its run summary, with stop_reason internal.
 """
 import argparse
 import hashlib
-import json
 import os
 import shutil
 import subprocess
@@ -71,7 +67,7 @@ def linked_observation(apps, path, raw):
     return entry.get('observed_at', apps['observed_at'])
 
 
-def collect(args):
+def collect(args, candidate):
     started = time.monotonic()
     started_at = args.started_at or utc()
     checkout = Path(args.checkout)
@@ -79,7 +75,9 @@ def collect(args):
     rows, sources, names = host_catalog.enrollment(root=checkout)
     paths = {rid: catalog/'repositories'/f'{names[rid]}.yaml' for rid in sources}
     apps_path = catalog/'apps.yaml'
-    old_apps = load(apps_path)
+    base_apps = apps_path.read_bytes()
+    old_apps = yaml.load(base_apps.decode('utf-8'), Loader=LOADER)
+    old_apps.pop('$schema')
     old_default = old_apps.get('observed_at')
     tops, observations = {}, {}
     for rid, path in paths.items():
@@ -94,7 +92,6 @@ def collect(args):
     metrics, acquisitions = {}, {}
     report = host_catalog.collect(retained, args.evidence, batch_size=min(args.batch_size, len(sources)),
                                   metrics=metrics, acquisitions=acquisitions, root=checkout)
-    output = Path(args.output)
     changed = {}
     use_shared_clock = args.shared_clock or old_default is not None
     default = started_at if use_shared_clock and acquisitions else old_default
@@ -141,12 +138,10 @@ def collect(args):
     present = {f'repositories/{p.name}' for p in (catalog/'repositories').glob('*.yaml')} if (catalog/'repositories').exists() else set()
     removed = sorted(present-enrolled)
     for relative, raw in changed.items():
-        target = output/'catalog'/relative
+        target = candidate/'catalog'/relative
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(raw)
-    if default:
-        (output/'base-apps.sha256').write_text(hashlib.sha256(apps_path.read_bytes()).hexdigest()+'\n')
-    (output/'removed.json').write_text(json.dumps(removed)+'\n')
+    base_hash = hashlib.sha256(base_apps).hexdigest() if default else None
     selected = metrics['selected_sources']
     summary = dict(reported_at=now, enrolled=len(sources), selected=selected,
                    succeeded=sum(row['status'] == 'ok' for row in report),
@@ -156,7 +151,7 @@ def collect(args):
                    command_milliseconds=int((time.monotonic()-started)*1000))
     if len(report) < selected and metrics['stop_reason'] in STOPS:
         summary['stop_reason'] = STOPS[metrics['stop_reason']]
-    (output/'run.json').write_text(json.dumps(summary)+'\n')
+    return summary, removed, base_hash
 
 
 def valid(path, *, observed_at=''):
@@ -192,10 +187,7 @@ def validate_links(apps, candidate, catalog):
         linked_observation(apps, path, raw)
 
 
-def publish(args):
-    candidate = Path(args.candidate)
-    summary = json.loads((candidate/'run.json').read_text())
-    removed = json.loads((candidate/'removed.json').read_text())
+def publish(args, candidate, summary, removed, base_hash):
     files = sorted(p for p in (candidate/'catalog').rglob('*') if p.is_file())
     apps_path = candidate/'catalog/apps.yaml'
     ok = valid(apps_path)
@@ -203,8 +195,6 @@ def publish(args):
     if ok:
         apps = load(apps_path)
         shared = 'observations' in apps
-        if shared:
-            base_hash = (candidate/'base-apps.sha256').read_text().strip()
         for path in files:
             if path == apps_path:
                 continue
@@ -218,8 +208,8 @@ def publish(args):
             ok = valid(path, observed_at=seen) and ok
     if not ok:
         summary['stop_reason'] = 'internal'
-    scratch = Path(args.scratch)
-    git(scratch.parent, 'init', '-q', str(scratch))
+    scratch = args.scratch/'publish'
+    git(scratch.parent, 'init', '-q', scratch.name)
     git(scratch, 'remote', 'add', 'origin', args.remote)
     for attempt in range(1, PUSH_ATTEMPTS+1):
         git(scratch, 'fetch', '-q', '--depth=1', 'origin', BRANCH)
@@ -273,24 +263,21 @@ def publish(args):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split('\n')[0])
-    sub = parser.add_subparsers(dest='command', required=True)
-    c = sub.add_parser('collect')
-    c.add_argument('--checkout', required=True)
-    c.add_argument('--output', required=True)
-    c.add_argument('--evidence', help='saved GitHub answers instead of the network (tests)')
-    c.add_argument('--batch-size', type=int, default=BATCH_SIZE)
-    c.add_argument('--now', help='the run time (tests)')
-    c.add_argument('--started-at', help='the run start time (tests)')
-    c.add_argument('--shared-clock', action='store_true', help='start storing observation times in apps.yaml')
-    p = sub.add_parser('publish')
-    p.add_argument('--candidate', required=True)
-    p.add_argument('--remote', required=True)
-    p.add_argument('--scratch', required=True)
-    for command in (c, p):
-        command.add_argument('--run-id', type=int, required=True)
-        command.add_argument('--attempt', type=int, required=True)
+    parser.add_argument('--checkout', required=True)
+    parser.add_argument('--scratch', type=Path, required=True, help='new directory for candidate and Git worktree')
+    parser.add_argument('--remote', required=True)
+    parser.add_argument('--run-id', type=int, required=True)
+    parser.add_argument('--attempt', type=int, required=True)
+    parser.add_argument('--evidence', help='saved GitHub answers instead of the network (tests)')
+    parser.add_argument('--batch-size', type=int, default=BATCH_SIZE)
+    parser.add_argument('--now', help='the run time (tests)')
+    parser.add_argument('--started-at', help='the run start time (tests)')
+    parser.add_argument('--shared-clock', action='store_true', help='start storing observation times in apps.yaml')
     args = parser.parse_args(argv)
-    (collect if args.command == 'collect' else publish)(args)
+    args.scratch.mkdir(parents=True)
+    candidate = args.scratch/'candidate'
+    summary, removed, base_hash = collect(args, candidate)
+    publish(args, candidate, summary, removed, base_hash)
 
 
 if __name__ == '__main__':

@@ -13,30 +13,29 @@ The collector maintains the facts. Hand edits enroll or retire apps.
 
 `.github/workflows/catalog.yml` runs hourly (`17 * * * *`; GitHub fired it only
 2 to 4 times a day in November 2026) and on dispatch, never two at once. One
-job runs both commands of `catalog_run.py` with `contents: write`:
+job invokes `catalog_run.py` with `contents: write`. The command reads the
+checkout of `main-marek`'s tip, picks the repositories whose data is oldest
+(never-read first, then the newer of `observed_at` and `failed_at`) and reads one
+page of releases for each. It writes the changed documents to a temporary directory
+on the runner and keeps the deletion list, base index hash and run summary in
+memory.
 
-- `collect` on a checkout of `main-marek`'s tip: reads
-  `catalog/`, picks the repositories whose data is oldest (the newer of
-  `observed_at` and `failed_at`; never-read first), reads one page of releases
-  for each, and writes the changed documents, `removed.json` and `run.json`
-  to a temporary directory on the runner.
-- `publish` checks every candidate document with
-  the host's reader, commits `catalog/` on top of `main-marek`'s tip and pushes
-  with the job's `GITHUB_TOKEN`. A push rejected by a newer commit is redone on
-  the new tip, up to 5 times. A candidate that fails the reader commits only its
-  run summary, with `stop_reason: internal`.
+The command checks each candidate document with the host's reader, then commits
+`catalog/` on top of `main-marek`'s tip and pushes with the job's `GITHUB_TOKEN`.
+A push rejected by a newer commit is redone on the new tip, up to 5 times.
+A candidate that fails validation commits only its run summary, with
+`stop_reason: internal`.
 
 Locally, against saved GitHub answers and a scratch remote:
 
 ```sh
-python3 -B tools/catalog-collector/catalog_run.py collect --checkout . --output /tmp/candidate \
-  --evidence /path/to/saved-responses --run-id 1 --attempt 1
-python3 -B tools/catalog-collector/catalog_run.py publish --candidate /tmp/candidate \
-  --remote /tmp/test-remote.git --scratch /tmp/publish --run-id 1 --attempt 1
+python3 -B tools/catalog-collector/catalog_run.py --checkout . --scratch /tmp/catalog-run \
+  --evidence /path/to/saved-responses --remote /tmp/test-remote.git --run-id 1 --attempt 1
 ```
 
-Saved answers are `<repository id>-releases.json` plus `<repository id>-receipt.txt`.
-Without `--evidence`, `collect` reads GitHub (`GH_TOKEN` if set).
+Use a new scratch directory for each run. Saved answers are
+`<repository id>-releases.json` plus `<repository id>-receipt.txt`.
+Without `--evidence`, the command reads GitHub (`GH_TOKEN` if set).
 
 Pause collection with `gh workflow disable catalog.yml`.
 

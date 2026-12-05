@@ -3,9 +3,9 @@
 The fixture is a small AM checkout (three real recipes, enrolled in
 catalog/apps.yaml through never-read repository files) with a bare origin
 standing in for GitHub's repository, and saved GitHub
-release bodies standing in for the API. The run is the same two commands CI
-runs: collect (read-only) writes a candidate; publish validates it with the
-host's reader and commits it to main-marek, retrying after a rejected push.
+release bodies standing in for the API. The fixture runs the same command CI
+uses to collect, validate with the host's reader and commit to main-marek,
+retrying after a rejected push.
 """
 import os
 import hashlib
@@ -64,22 +64,25 @@ class Fixture:
         git(clone, 'push', '-q', 'origin', 'HEAD:main-marek')
 
     def run(self, run_id, *, env=None, tamper=None, extra=()):
-        """collect in a fresh checkout of main-marek's tip, then publish."""
+        """Run the collector against a fresh checkout of main-marek's tip."""
         work = self.base/f'run-{run_id}'
         git(self.base, 'clone', '-q', '-b', 'main-marek', str(self.origin), str(work))
-        candidate = self.base/f'candidate-{run_id}'
-        catalog_run.main(['collect', '--checkout', str(work), '--output', str(candidate), '--run-id', str(run_id),
-                          '--attempt', '1', '--evidence', str(self.evidence), '--now', '2026-11-25T10:00:05Z', *extra])
-        if tamper:
+        args = ['--checkout', str(work), '--remote', str(self.origin), '--scratch', str(self.base/f'scratch-{run_id}'),
+                '--run-id', str(run_id), '--attempt', '1', '--evidence', str(self.evidence),
+                '--now', '2026-11-25T10:00:05Z', *extra]
+        collect = catalog_run.collect
+
+        def collect_then_tamper(args, candidate):
+            result = collect(args, candidate)
             tamper(candidate)
-        old = dict(os.environ)
-        os.environ.update(env or {})
-        try:
-            catalog_run.main(['publish', '--candidate', str(candidate), '--remote', str(self.origin),
-                              '--scratch', str(self.base/f'publish-{run_id}'), '--run-id', str(run_id), '--attempt', '1'])
-        finally:
-            os.environ.clear()
-            os.environ.update(old)
+            return result
+
+        with patch.dict(os.environ, env or {}):
+            if tamper:
+                with patch.object(catalog_run, 'collect', side_effect=collect_then_tamper):
+                    catalog_run.main(args)
+            else:
+                catalog_run.main(args)
 
     def tip_files(self):
         return git(self.base, '--git-dir', str(self.origin), 'ls-tree', '-r', '--name-only', 'main-marek').splitlines()

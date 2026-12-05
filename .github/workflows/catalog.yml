@@ -29,30 +29,24 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 -m pip install 'PyYAML==6.0.3'
-      - name: Read GitHub, write a candidate
+      - name: Read GitHub and commit catalog/ to main-marek
         env:
           GH_TOKEN: ${{ github.token }}
           # Unset: catalog_run.BATCH_SIZE.
           BATCH: ${{ vars.CATALOG_BATCH_SIZE }}
           SHARED_CLOCK: ${{ vars.CATALOG_SHARED_CLOCK }}
-        run: |
-          args=()
-          if [[ "$SHARED_CLOCK" = true ]]; then args+=(--shared-clock); fi
-          python3 -B tools/catalog-collector/catalog_run.py collect \
-            --checkout "$GITHUB_WORKSPACE" --output "$RUNNER_TEMP/candidate" \
-            --run-id "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" ${BATCH:+--batch-size "$BATCH"} "${args[@]}"
-      - name: Commit catalog/ to main-marek
-        env:
-          GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
+          args=()
+          if [[ "$SHARED_CLOCK" = true ]]; then args+=(--shared-clock); fi
           # The job's token as an HTTP header, as actions/checkout passes it:
           # never in the remote URL, the scratch repository's config or a log.
           auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
           GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader \
           GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth" \
-            python3 -B tools/catalog-collector/catalog_run.py publish \
-              --candidate "$RUNNER_TEMP/candidate" --remote https://github.com/mareklangiewicz/AM.git \
-              --scratch "$RUNNER_TEMP/publish" --run-id "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT"
+            python3 -B tools/catalog-collector/catalog_run.py \
+              --checkout "$GITHUB_WORKSPACE" --scratch "$RUNNER_TEMP/catalog-run" \
+              --remote https://github.com/mareklangiewicz/AM.git \
+              --run-id "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" ${BATCH:+--batch-size "$BATCH"} "${args[@]}"
