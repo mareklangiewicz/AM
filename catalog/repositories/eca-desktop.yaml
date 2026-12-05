@@ -1,558 +1,598 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1211795776
 repository: "editor-code-assistant/eca-desktop"
-observed_at: "2026-11-27T12:28:59Z"
+observed_at: "2026-12-05T01:54:12Z"
 history_complete: true
 releases:
-  "361438290":
-    tag: "v0.9.13"
-    title: "0.9.13"
-    published_at: "2026-07-29T00:06:53Z"
+  "460921866":
+    tag: "v0.15.2"
+    title: "0.15.2"
+    published_at: "2026-11-27T18:10:23Z"
     prerelease: false
     assets:
-      "493364517":
+      "801517771":
         name: "eca-linux-x86_64.AppImage"
-        size: 121832152
-        sha256pre: "301d31fb3dcf23a0"
-      "493364550":
+        size: 121840163
+        sha256pre: "4f82ca4331f58428"
+      "801519549":
         name: "eca-linux-arm64.AppImage"
-        size: 122193620
-        sha256pre: "fc66f93b4af00852"
-      "493364564":
-        name: "eca-win-x64.exe"
-        size: 101734096
-        sha256pre: "ec688ed0c26ca73b"
-      "493364567":
-        name: "eca-win-x64.exe.blockmap"
-        size: 107630
-        sha256pre: "b98c235fd79ac5ae"
-      "493364620":
-        name: "latest.yml"
-        size: 328
-        sha256pre: "ab45b31be578d176"
-      "493365449":
-        name: "eca-linux-arm64.deb"
-        size: 89917944
-        sha256pre: "cd45b29dbb5da5de"
-      "493365490":
+        size: 122197536
+        sha256pre: "ae588945a932946a"
+      "801519923":
         name: "eca-linux-amd64.deb"
-        size: 95335628
-        sha256pre: "fdbc4e6d051b5c48"
-      "493365565":
-        name: "latest-linux-arm64.yml"
-        size: 520
-        sha256pre: "d52e7407882daa81"
-      "493365569":
+        size: 95709876
+        sha256pre: "38cd382929fa3433"
+      "801520621":
+        name: "eca-linux-arm64.deb"
+        size: 90321456
+        sha256pre: "333e37073b38afbd"
+      "801520964":
         name: "latest-linux.yml"
         size: 522
-        sha256pre: "db00a57c17721a85"
-      "493367360":
-        name: "eca-mac-x64.dmg.blockmap"
-        size: 131972
-        sha256pre: "56a04eaeb1ea20fb"
-      "493367361":
-        name: "eca-mac-x64.dmg"
-        size: 125912369
-        sha256pre: "a702825c7700ece0"
-      "493367661":
-        name: "eca-linux-x86_64.flatpak"
-        size: 86471960
-        sha256pre: "bf700cbe1257b156"
-      "493367800":
-        name: "eca-mac-x64.zip"
-        size: 120455197
-        sha256pre: "fb0b471f69f6ace4"
-      "493367801":
-        name: "eca-mac-x64.zip.blockmap"
-        size: 126287
-        sha256pre: "d3b8a5501274785a"
-      "493370304":
-        name: "eca-mac-arm64.dmg"
-        size: 117600582
-        sha256pre: "4cba4f38e1a80778"
-      "493370305":
-        name: "eca-mac-arm64.dmg.blockmap"
-        size: 123924
-        sha256pre: "4a649c2ca371d8c7"
-      "493370800":
-        name: "eca-mac-arm64.zip.blockmap"
-        size: 118509
-        sha256pre: "15bc15719dfe35f3"
-      "493370801":
-        name: "eca-mac-arm64.zip"
-        size: 112213775
-        sha256pre: "17c9b8f591d143e0"
-      "493370856":
-        name: "latest-mac.yml"
-        size: 770
-        sha256pre: "0651d600389fb4f8"
-  "375991358":
-    tag: "v0.10.0"
-    title: "0.10.0"
-    published_at: "2026-08-24T21:12:52Z"
-    prerelease: false
-    assets:
-      "528187553":
-        name: "eca-win-x64.exe"
-        size: 101734233
-        sha256pre: "3b47b8ef062f1062"
-      "528187555":
-        name: "eca-win-x64.exe.blockmap"
-        size: 107564
-        sha256pre: "9d130127cf31803f"
-      "528187618":
-        name: "latest.yml"
-        size: 328
-        sha256pre: "f19cae05029de8b7"
-      "528189046":
-        name: "eca-mac-x64.dmg"
-        size: 125907434
-        sha256pre: "15b5320d3281dc72"
-      "528189047":
-        name: "eca-mac-x64.dmg.blockmap"
-        size: 132130
-        sha256pre: "0f275ed5a8922378"
-      "528189430":
-        name: "eca-mac-x64.zip"
-        size: 120455095
-        sha256pre: "d37723dc8653ff15"
-      "528189437":
-        name: "eca-mac-x64.zip.blockmap"
-        size: 126391
-        sha256pre: "da3a2886e1916435"
-      "528192492":
-        name: "eca-mac-arm64.dmg.blockmap"
-        size: 123606
-        sha256pre: "959345e7f38ede97"
-      "528192493":
-        name: "eca-mac-arm64.dmg"
-        size: 117609795
-        sha256pre: "e1fd685629ebbfbc"
-      "528192881":
-        name: "eca-mac-arm64.zip.blockmap"
-        size: 118535
-        sha256pre: "fb1488232768ca06"
-      "528192888":
-        name: "eca-mac-arm64.zip"
-        size: 112213628
-        sha256pre: "57e89e2fed822852"
-      "528192976":
-        name: "latest-mac.yml"
-        size: 770
-        sha256pre: "b2fe96b4cb94dd8c"
-  "384780145":
-    tag: "v0.10.3"
-    title: "0.10.3"
-    published_at: "2026-09-08T14:08:34Z"
-    prerelease: false
-    assets:
-      "550613922":
-        name: "eca-win-x64.exe"
-        size: 108485509
-        sha256pre: "0703e5fde8631639"
-      "550614027":
-        name: "latest.yml"
-        size: 328
-        sha256pre: "5ff5a20ce6237e3e"
-      "550618996":
-        name: "eca-mac-x64.dmg"
-        size: 128148042
-        sha256pre: "a731e21e408ded67"
-      "550619002":
-        name: "eca-mac-x64.dmg.blockmap"
-        size: 133496
-        sha256pre: "58893542e6ec0185"
-      "550619654":
-        name: "eca-mac-x64.zip"
-        size: 122506184
-        sha256pre: "dfe39a0f5924c832"
-      "550619655":
-        name: "eca-mac-x64.zip.blockmap"
-        size: 128663
-        sha256pre: "5980cd156e97fa91"
-      "550623897":
-        name: "eca-mac-arm64.dmg.blockmap"
-        size: 126508
-        sha256pre: "2c237d0df35379c6"
-      "550623898":
-        name: "eca-mac-arm64.dmg"
-        size: 119837822
-        sha256pre: "dac43dfc899b0d4e"
-      "550624590":
-        name: "eca-mac-arm64.zip.blockmap"
-        size: 120363
-        sha256pre: "0176d0a48483025f"
-      "550624591":
-        name: "eca-mac-arm64.zip"
-        size: 114264765
-        sha256pre: "519264fcdb1f94c5"
-      "550624711":
-        name: "latest-mac.yml"
-        size: 770
-        sha256pre: "ccc2cd591585f738"
-      "550634948":
-        name: "eca-linux-x86_64.AppImage"
-        size: 121836214
-        sha256pre: "7c46321546411335"
-      "550634949":
-        name: "eca-linux-amd64.deb"
-        size: 95246536
-        sha256pre: "96ca2c100bd5b6f1"
-      "550634953":
-        name: "eca-linux-arm64.deb"
-        size: 89831940
-        sha256pre: "6c9fdceb2a50298b"
-      "550634954":
-        name: "eca-linux-arm64.AppImage"
-        size: 122193586
-        sha256pre: "260698df2bc43671"
-      "550634960":
-        name: "eca-linux-x86_64.flatpak"
-        size: 86432448
-        sha256pre: "b60abb997e3233f4"
-      "550636184":
-        name: "eca-win-x64.exe.blockmap"
-        size: 115105
-        sha256pre: "b92cc56d3f27a98e"
-      "550636197":
-        name: "latest-linux.yml"
-        size: 522
-        sha256pre: "8356e335fe680496"
-      "550636198":
+        sha256pre: "217eda0141191065"
+      "801520965":
         name: "latest-linux-arm64.yml"
         size: 520
-        sha256pre: "a7b6a3d39da4ca20"
-  "455771172":
-    tag: "v0.14.0"
-    title: "0.14.0"
-    published_at: "2026-11-23T17:47:27Z"
-    prerelease: false
-    assets:
-      "783926722":
-        name: "eca-linux-x86_64.AppImage"
-        size: 121836152
-        sha256pre: "5587d1beaa1037ad"
-      "783928636":
-        name: "eca-linux-arm64.AppImage"
-        size: 122193527
-        sha256pre: "8a45937147f437b7"
-      "783929248":
-        name: "eca-linux-amd64.deb"
-        size: 95710000
-        sha256pre: "5c55e3b49b2243f5"
-      "783929887":
-        name: "eca-linux-arm64.deb"
-        size: 90318672
-        sha256pre: "e59efdbdfed4255f"
-      "783930099":
-        name: "latest-linux-arm64.yml"
-        size: 520
-        sha256pre: "30090a295a9bfb85"
-      "783930101":
-        name: "latest-linux.yml"
-        size: 522
-        sha256pre: "0e13d23c29836c18"
-      "783931174":
-        name: "eca-win-x64.exe"
-        size: 99781353
-        sha256pre: "a6d9f7f2766bccad"
-      "783940597":
-        name: "eca-linux-x86_64.flatpak"
-        size: 86448376
-        sha256pre: "9c4dbaada58a7b73"
-  "455829007":
-    tag: "v0.14.1"
-    title: "0.14.1"
-    published_at: "2026-11-23T19:00:21Z"
-    prerelease: false
-    assets:
-      "784094178":
-        name: "eca-linux-x86_64.AppImage"
-        size: 121836132
-        sha256pre: "7fa127cc1f9520f6"
-      "784095270":
-        name: "eca-linux-arm64.AppImage"
-        size: 122193522
-        sha256pre: "ec29bf88a8776b56"
-      "784095652":
-        name: "eca-linux-amd64.deb"
-        size: 95709744
-        sha256pre: "a0507e77c4b40c6d"
-      "784096254":
-        name: "eca-linux-arm64.deb"
-        size: 90317756
-        sha256pre: "043308408ae42d56"
-      "784096395":
-        name: "latest-linux.yml"
-        size: 522
-        sha256pre: "af8e7c2f3dbc683e"
-      "784096406":
-        name: "latest-linux-arm64.yml"
-        size: 520
-        sha256pre: "f93adfd63f823bbf"
-      "784099312":
-        name: "eca-win-x64.exe"
-        size: 99781786
-        sha256pre: "bb86e219af5bfa89"
-      "784105440":
-        name: "eca-linux-x86_64.flatpak"
-        size: 86413912
-        sha256pre: "627c321cf8530360"
-      "784160756":
-        name: "eca-mac-x64.dmg"
-        size: 128138114
-        sha256pre: "0e077919365cf059"
-      "784160772":
+        sha256pre: "3aea3b330ec496e5"
+      "801523650":
         name: "eca-mac-x64.dmg.blockmap"
-        size: 135829
-        sha256pre: "b7648d051fc42516"
-      "784161824":
-        name: "eca-mac-x64.zip.blockmap"
-        size: 128715
-        sha256pre: "70e5b1ae059ead12"
-      "784161829":
+        size: 134944
+        sha256pre: "70910ecd6554d68b"
+      "801523654":
+        name: "eca-mac-x64.dmg"
+        size: 128144226
+        sha256pre: "9d532b57ee57d58d"
+      "801524167":
+        name: "eca-win-x64.exe"
+        size: 99782253
+        sha256pre: "63f7f871eb078e13"
+      "801524907":
         name: "eca-mac-x64.zip"
-        size: 122507441
-        sha256pre: "0b48eb6779b8ceb2"
-      "784164940":
-        name: "eca-mac-arm64.dmg.blockmap"
-        size: 125600
-        sha256pre: "f7f9dbe85d449ee5"
-      "784164945":
+        size: 122508897
+        sha256pre: "131fd02f568fd3fe"
+      "801524911":
+        name: "eca-mac-x64.zip.blockmap"
+        size: 128710
+        sha256pre: "731ed936b9b75c1f"
+      "801529521":
+        name: "eca-linux-x86_64.flatpak"
+        size: 86425720
+        sha256pre: "6740e9f6ab60d462"
+      "801529800":
         name: "eca-mac-arm64.dmg"
-        size: 119828073
-        sha256pre: "3c93c7524f789ab8"
-      "784165932":
-        name: "eca-mac-arm64.zip.blockmap"
-        size: 120386
-        sha256pre: "aeee8947f71deb1d"
-      "784165933":
+        size: 119820142
+        sha256pre: "19ff2ed60f67415d"
+      "801529802":
+        name: "eca-mac-arm64.dmg.blockmap"
+        size: 125003
+        sha256pre: "27324ef7428bcdcf"
+      "801531017":
         name: "eca-mac-arm64.zip"
-        size: 114266015
-        sha256pre: "9182ba48e8657c2c"
-      "784166280":
+        size: 114267477
+        sha256pre: "453b393c308df8a0"
+      "801531018":
+        name: "eca-mac-arm64.zip.blockmap"
+        size: 120315
+        sha256pre: "48d8422be0490064"
+      "801531451":
         name: "latest-mac.yml"
         size: 770
-        sha256pre: "fb7093824922353a"
-  "455937947":
-    tag: "v0.14.2"
-    title: "0.14.2"
-    published_at: "2026-11-23T20:18:35Z"
+        sha256pre: "5b18c3824412065d"
+  "462375857":
+    tag: "v0.16.1"
+    title: "0.16.1"
+    published_at: "2026-11-29T13:43:48Z"
     prerelease: false
     assets:
-      "784386196":
+      "808517589":
         name: "eca-linux-x86_64.AppImage"
-        size: 121836235
-        sha256pre: "8e3e0892d030db51"
-      "784387417":
-        name: "eca-linux-amd64.deb"
-        size: 95710200
-        sha256pre: "8ef8bb90686ef295"
-      "784387492":
+        size: 121971697
+        sha256pre: "62acafa40b8801a2"
+      "808518510":
+        name: "eca-mac-x64.dmg"
+        size: 128260637
+        sha256pre: "b91e144626e84b88"
+      "808518512":
+        name: "eca-mac-x64.dmg.blockmap"
+        size: 134019
+        sha256pre: "1b237d58c9e5c646"
+      "808518951":
         name: "eca-linux-arm64.AppImage"
-        size: 122197726
-        sha256pre: "016ff198c12136a5"
-      "784388275":
+        size: 122329041
+        sha256pre: "88872ebcd5e3a6cc"
+      "808518957":
+        name: "eca-win-x64.exe"
+        size: 99869157
+        sha256pre: "b720a8549e22fcef"
+      "808519180":
+        name: "eca-mac-x64.zip"
+        size: 122633963
+        sha256pre: "7b7c663b67832dfd"
+      "808519181":
+        name: "eca-mac-x64.zip.blockmap"
+        size: 128812
+        sha256pre: "be38cc6dd80e1726"
+      "808519583":
+        name: "eca-linux-amd64.deb"
+        size: 95802136
+        sha256pre: "f99d11a832d9b66b"
+      "808519984":
         name: "eca-linux-arm64.deb"
-        size: 90317864
-        sha256pre: "4c12218bdbd99316"
-      "784388390":
-        name: "latest-linux-arm64.yml"
-        size: 520
-        sha256pre: "3a88e0ca615e0e4c"
-      "784388392":
+        size: 90407536
+        sha256pre: "7909ebffd8242404"
+      "808520241":
         name: "latest-linux.yml"
         size: 522
-        sha256pre: "ec248140c2861b1c"
-      "784388848":
-        name: "eca-win-x64.exe"
-        size: 99779571
-        sha256pre: "dda07e0ec677d658"
-      "784395319":
-        name: "eca-mac-x64.dmg"
-        size: 128144693
-        sha256pre: "ec03720b3acb3850"
-      "784395321":
-        name: "eca-mac-x64.dmg.blockmap"
-        size: 135383
-        sha256pre: "5c3a0202312f709b"
-      "784396464":
-        name: "eca-mac-x64.zip.blockmap"
-        size: 128759
-        sha256pre: "8745ed8ed5941a45"
-      "784396470":
-        name: "eca-mac-x64.zip"
-        size: 122507280
-        sha256pre: "f66a75a2d6644576"
-      "784396485":
-        name: "eca-linux-x86_64.flatpak"
-        size: 86427896
-        sha256pre: "3c368e6b576fd49c"
-      "784400553":
-        name: "eca-mac-arm64.dmg"
-        size: 119827298
-        sha256pre: "18516a51fdf6d20c"
-      "784400554":
+        sha256pre: "d09308e00714c82a"
+      "808520249":
+        name: "latest-linux-arm64.yml"
+        size: 520
+        sha256pre: "8fbbf2024e08b7fc"
+      "808521722":
         name: "eca-mac-arm64.dmg.blockmap"
-        size: 125456
-        sha256pre: "94ddd8d45942ce8a"
-      "784401570":
+        size: 126292
+        sha256pre: "a9b4f30d15cad2b1"
+      "808521725":
+        name: "eca-mac-arm64.dmg"
+        size: 119955699
+        sha256pre: "5fe31e42602aa609"
+      "808522695":
         name: "eca-mac-arm64.zip.blockmap"
-        size: 120474
-        sha256pre: "dc5db4dc06009a0f"
-      "784401571":
+        size: 120692
+        sha256pre: "f2547842e43f0194"
+      "808522696":
         name: "eca-mac-arm64.zip"
-        size: 114265815
-        sha256pre: "177182228a1e03e2"
-      "784401854":
+        size: 114392533
+        sha256pre: "b3674c6cb8a12db9"
+      "808522976":
         name: "latest-mac.yml"
         size: 770
-        sha256pre: "83f52ddc306e59fa"
-  "457373065":
-    tag: "v0.15.0"
-    title: "0.15.0"
-    published_at: "2026-11-24T21:54:45Z"
+        sha256pre: "b0fc984009a9ab9d"
+      "808528610":
+        name: "eca-linux-x86_64.flatpak"
+        size: 86524496
+        sha256pre: "464cb6b1a019804f"
+  "462610655":
+    tag: "v0.17.0"
+    title: "0.17.0"
+    published_at: "2026-11-29T19:42:30Z"
     prerelease: false
     assets:
-      "788983894":
+      "809617814":
         name: "eca-linux-x86_64.AppImage"
-        size: 121836182
-        sha256pre: "ccedb39694533784"
-      "788984984":
+        size: 121983808
+        sha256pre: "66e776101253a56c"
+      "809619170":
         name: "eca-linux-arm64.AppImage"
-        size: 122197631
-        sha256pre: "d874e885e51feff9"
-      "788985381":
+        size: 122345303
+        sha256pre: "ecf1b6dcc8e46bb7"
+      "809619816":
         name: "eca-linux-amd64.deb"
-        size: 95710036
-        sha256pre: "7bab3a9fbb957ebb"
-      "788985957":
+        size: 95815052
+        sha256pre: "ffdacb7b2e8b6c85"
+      "809620225":
         name: "eca-linux-arm64.deb"
-        size: 90319372
-        sha256pre: "c322031ad89f18b1"
-      "788986168":
+        size: 90418524
+        sha256pre: "3ca5c72b1c873c36"
+      "809620359":
         name: "latest-linux.yml"
         size: 522
-        sha256pre: "c763ca7f1bf7a439"
-      "788986171":
+        sha256pre: "f9f2f2eac1a6cc96"
+      "809620361":
         name: "latest-linux-arm64.yml"
         size: 520
-        sha256pre: "3025e204f5a93de6"
-      "788989459":
-        name: "eca-win-x64.exe"
-        size: 99783356
-        sha256pre: "02ce73f6b2053b59"
-      "788991466":
+        sha256pre: "04630f642bd41940"
+      "809621191":
         name: "eca-mac-x64.dmg"
-        size: 128137825
-        sha256pre: "839213a244f34dad"
-      "788991473":
+        size: 128279335
+        sha256pre: "5bce1f2bb3c93de9"
+      "809621194":
         name: "eca-mac-x64.dmg.blockmap"
-        size: 135633
-        sha256pre: "21f2655960d3fabf"
-      "788992587":
-        name: "eca-mac-x64.zip"
-        size: 122507812
-        sha256pre: "953b5595ee41d992"
-      "788992588":
+        size: 133887
+        sha256pre: "4c12341db6e535db"
+      "809622130":
         name: "eca-mac-x64.zip.blockmap"
-        size: 128781
-        sha256pre: "127dfa0751815eda"
-      "788993131":
-        name: "eca-linux-x86_64.flatpak"
-        size: 86429104
-        sha256pre: "0788cee1b1020445"
-      "789000093":
+        size: 128804
+        sha256pre: "a82fa113e543de53"
+      "809622133":
+        name: "eca-mac-x64.zip"
+        size: 122647001
+        sha256pre: "42eb43a1a48c8b4e"
+      "809622488":
+        name: "eca-win-x64.exe"
+        size: 99879528
+        sha256pre: "65aeaad41ef66ee6"
+      "809625676":
         name: "eca-mac-arm64.dmg"
-        size: 119825023
-        sha256pre: "cea1901009aed4cf"
-      "789000094":
+        size: 119956852
+        sha256pre: "42edd94455f1aa89"
+      "809625677":
         name: "eca-mac-arm64.dmg.blockmap"
-        size: 125487
-        sha256pre: "028b96cbe83e5f69"
-      "789001358":
+        size: 126344
+        sha256pre: "20a8e8cda83e8633"
+      "809626521":
         name: "eca-mac-arm64.zip"
-        size: 114266363
-        sha256pre: "29ccd07305eb14d3"
-      "789001363":
+        size: 114405541
+        sha256pre: "2ab626184a5942f1"
+      "809626525":
         name: "eca-mac-arm64.zip.blockmap"
-        size: 120533
-        sha256pre: "2ab4a39a417445b5"
-      "789001638":
+        size: 120464
+        sha256pre: "6a2e8b188c1dc09d"
+      "809626689":
         name: "latest-mac.yml"
         size: 770
-        sha256pre: "7cbdcce19a8fb550"
-  "459637478":
-    tag: "v0.15.1"
-    title: "0.15.1"
-    published_at: "2026-11-26T16:16:46Z"
+        sha256pre: "7710a94ab1ceaa84"
+      "809628710":
+        name: "eca-linux-x86_64.flatpak"
+        size: 86576328
+        sha256pre: "7b4e6279d56ec1a5"
+  "462653300":
+    tag: "v0.18.0"
+    title: "0.18.0"
+    published_at: "2026-11-29T20:51:56Z"
     prerelease: false
     assets:
-      "796675945":
+      "809825465":
         name: "eca-linux-x86_64.AppImage"
-        size: 121840343
-        sha256pre: "96ca7f7c565cac13"
-      "796677594":
+        size: 121988043
+        sha256pre: "d3964c3dacd69043"
+      "809826399":
         name: "eca-linux-arm64.AppImage"
-        size: 122197690
-        sha256pre: "da9701eaffc7f777"
-      "796677668":
+        size: 122349512
+        sha256pre: "898fe854bdf03fb6"
+      "809826885":
         name: "eca-linux-amd64.deb"
-        size: 95708612
-        sha256pre: "463f9b2c66c68cfb"
-      "796678968":
+        size: 95819852
+        sha256pre: "dae545930657ac92"
+      "809827607":
         name: "eca-linux-arm64.deb"
-        size: 90320284
-        sha256pre: "49562af58363c617"
-      "796679353":
-        name: "latest-linux.yml"
-        size: 522
-        sha256pre: "ff8b1c85a8968baa"
-      "796679373":
+        size: 90421552
+        sha256pre: "2ba633321d7840a7"
+      "809827793":
         name: "latest-linux-arm64.yml"
         size: 520
-        sha256pre: "74986fb325e4b2f8"
-      "796683661":
+        sha256pre: "7a03fb8929b37436"
+      "809827796":
+        name: "latest-linux.yml"
+        size: 522
+        sha256pre: "46ef9e53cd2d6397"
+      "809831785":
         name: "eca-win-x64.exe"
-        size: 99782386
-        sha256pre: "3b2de11defb9f25a"
-      "796688998":
+        size: 99880868
+        sha256pre: "642082f71516e6d3"
+      "809835619":
         name: "eca-linux-x86_64.flatpak"
-        size: 86417336
-        sha256pre: "6aef4f1b95ddda02"
-      "796689636":
+        size: 86519512
+        sha256pre: "9a369bd7fcba98ab"
+      "809836583":
         name: "eca-mac-x64.dmg"
-        size: 128141774
-        sha256pre: "d946a3799088f81b"
-      "796689638":
+        size: 128290110
+        sha256pre: "abea6b868e83ba13"
+      "809836585":
         name: "eca-mac-x64.dmg.blockmap"
-        size: 135064
-        sha256pre: "52a51e23bdf943ee"
-      "796690999":
+        size: 134396
+        sha256pre: "7453688e4e7e80cb"
+      "809837188":
         name: "eca-mac-x64.zip"
-        size: 122507634
-        sha256pre: "b23f8b3307daf84d"
-      "796691001":
+        size: 122650923
+        sha256pre: "c5d08e9b44ea68b4"
+      "809837190":
         name: "eca-mac-x64.zip.blockmap"
-        size: 128558
-        sha256pre: "5384a682be2c0303"
-      "796698822":
-        name: "eca-mac-arm64.dmg.blockmap"
-        size: 125849
-        sha256pre: "9b43a4c6af7353c0"
-      "796698826":
+        size: 128818
+        sha256pre: "ed660bfde6c26093"
+      "809842336":
         name: "eca-mac-arm64.dmg"
-        size: 119830748
-        sha256pre: "6e95433de96822b0"
-      "796699824":
-        name: "eca-mac-arm64.zip.blockmap"
-        size: 120321
-        sha256pre: "eff8e39d2c5930e7"
-      "796699830":
+        size: 119968524
+        sha256pre: "8a92c104a5357149"
+      "809842340":
+        name: "eca-mac-arm64.dmg.blockmap"
+        size: 127637
+        sha256pre: "580c98bde5fd251a"
+      "809843557":
         name: "eca-mac-arm64.zip"
-        size: 114266195
-        sha256pre: "4ef023b275177e28"
-      "796700154":
+        size: 114409472
+        sha256pre: "b61824d2561b4b5a"
+      "809843559":
+        name: "eca-mac-arm64.zip.blockmap"
+        size: 120542
+        sha256pre: "2bac531412b3afa5"
+      "809843779":
         name: "latest-mac.yml"
         size: 770
-        sha256pre: "49d1a5780e5a7ddd"
+        sha256pre: "d286315f4320b03f"
+  "463501436":
+    tag: "v0.18.1"
+    title: "0.18.1"
+    published_at: "2026-11-30T14:49:42Z"
+    prerelease: false
+    assets:
+      "813084756":
+        name: "eca-linux-x86_64.AppImage"
+        size: 121988015
+        sha256pre: "7d10669d3721cd0f"
+      "813086974":
+        name: "eca-linux-arm64.AppImage"
+        size: 122349476
+        sha256pre: "0230fc5efa3c2e6a"
+      "813089849":
+        name: "eca-linux-arm64.deb"
+        size: 90421940
+        sha256pre: "236809037439d80a"
+      "813089850":
+        name: "eca-linux-amd64.deb"
+        size: 95819912
+        sha256pre: "e20b5129101dcf0a"
+      "813090150":
+        name: "latest-linux.yml"
+        size: 522
+        sha256pre: "a191a3b8a566ede7"
+      "813090151":
+        name: "latest-linux-arm64.yml"
+        size: 520
+        sha256pre: "b4c9191e6a232582"
+      "813092608":
+        name: "eca-win-x64.exe"
+        size: 99883627
+        sha256pre: "a219c2553757f084"
+      "813094123":
+        name: "eca-mac-x64.dmg"
+        size: 128291983
+        sha256pre: "ef556684bdd2e7a4"
+      "813094129":
+        name: "eca-mac-x64.dmg.blockmap"
+        size: 133821
+        sha256pre: "70b7354ec47191c2"
+      "813096240":
+        name: "eca-mac-x64.zip"
+        size: 122650931
+        sha256pre: "f5a0ebc19f2f0b95"
+      "813096246":
+        name: "eca-mac-x64.zip.blockmap"
+        size: 128949
+        sha256pre: "4f8dda3b0fbd3bed"
+      "813103143":
+        name: "eca-linux-x86_64.flatpak"
+        size: 86529584
+        sha256pre: "bd0134c9f2bdf658"
+      "813105133":
+        name: "eca-mac-arm64.dmg"
+        size: 119967364
+        sha256pre: "8a7303e4f10b186f"
+      "813105138":
+        name: "eca-mac-arm64.dmg.blockmap"
+        size: 127374
+        sha256pre: "979204eab64c8279"
+      "813107508":
+        name: "eca-mac-arm64.zip.blockmap"
+        size: 120540
+        sha256pre: "fecb22c1832a700d"
+      "813107515":
+        name: "eca-mac-arm64.zip"
+        size: 114409526
+        sha256pre: "b5e8b945956798be"
+      "813107839":
+        name: "latest-mac.yml"
+        size: 770
+        sha256pre: "c7e10c7d506230bc"
+  "463987436":
+    tag: "v0.18.2"
+    title: "0.18.2"
+    published_at: "2026-11-30T22:13:22Z"
+    prerelease: false
+    assets:
+      "814600888":
+        name: "eca-linux-x86_64.AppImage"
+        size: 121992111
+        sha256pre: "20cd077d9d409e18"
+      "814602548":
+        name: "eca-linux-arm64.AppImage"
+        size: 122349444
+        sha256pre: "4480795d324ed921"
+      "814603088":
+        name: "eca-linux-amd64.deb"
+        size: 95822560
+        sha256pre: "c11f6ffc26d977c7"
+      "814603558":
+        name: "eca-linux-arm64.deb"
+        size: 90423912
+        sha256pre: "12ed8daf6bac9b95"
+      "814603831":
+        name: "latest-linux-arm64.yml"
+        size: 520
+        sha256pre: "869af661ae453e06"
+      "814603833":
+        name: "latest-linux.yml"
+        size: 522
+        sha256pre: "72a0976508800039"
+      "814604145":
+        name: "eca-win-x64.exe"
+        size: 99884307
+        sha256pre: "1812073ce885553f"
+      "814612093":
+        name: "eca-linux-x86_64.flatpak"
+        size: 86568736
+        sha256pre: "75df5e506a1eb4d2"
+      "814656701":
+        name: "eca-mac-x64.dmg.blockmap"
+        size: 134724
+        sha256pre: "d2df98384f2c7e79"
+      "814656705":
+        name: "eca-mac-x64.dmg"
+        size: 128286487
+        sha256pre: "e7550749a60921a1"
+      "814657906":
+        name: "eca-mac-x64.zip"
+        size: 122654044
+        sha256pre: "31985f2b0a5d8bd3"
+      "814657907":
+        name: "eca-mac-x64.zip.blockmap"
+        size: 128874
+        sha256pre: "a86d8c32b5bcb7b6"
+      "814666366":
+        name: "eca-mac-arm64.dmg.blockmap"
+        size: 125722
+        sha256pre: "c416ab73ca8d7091"
+      "814666367":
+        name: "eca-mac-arm64.dmg"
+        size: 119979886
+        sha256pre: "4fc745d6d25ebbb9"
+      "814667955":
+        name: "eca-mac-arm64.zip"
+        size: 114412579
+        sha256pre: "abc450e7e99f36be"
+      "814667958":
+        name: "eca-mac-arm64.zip.blockmap"
+        size: 120475
+        sha256pre: "2cca487b4553cba1"
+      "814668263":
+        name: "latest-mac.yml"
+        size: 770
+        sha256pre: "3be6fafa8ddb96c3"
+  "464128510":
+    tag: "v0.19.0"
+    title: "0.19.0"
+    published_at: "2026-12-01T00:59:07Z"
+    prerelease: false
+    assets:
+      "815133114":
+        name: "eca-linux-x86_64.AppImage"
+        size: 121996157
+        sha256pre: "32b6d9b07955ef6e"
+      "815134646":
+        name: "eca-linux-arm64.AppImage"
+        size: 122353558
+        sha256pre: "2e5fe00b041460f6"
+      "815135306":
+        name: "eca-linux-amd64.deb"
+        size: 96105656
+        sha256pre: "f45abc2514daf1b7"
+      "815136015":
+        name: "eca-linux-arm64.deb"
+        size: 90380932
+        sha256pre: "15d7796c22101270"
+      "815136185":
+        name: "latest-linux.yml"
+        size: 522
+        sha256pre: "2097b2d27ecabec9"
+      "815136193":
+        name: "latest-linux-arm64.yml"
+        size: 520
+        sha256pre: "e0f54213242d0672"
+      "815137322":
+        name: "eca-win-x64.exe"
+        size: 99891330
+        sha256pre: "fb808e32cbae6499"
+      "815142151":
+        name: "eca-mac-x64.dmg.blockmap"
+        size: 134504
+        sha256pre: "fc065354e04c2bf4"
+      "815142153":
+        name: "eca-mac-x64.dmg"
+        size: 128287401
+        sha256pre: "8a501ad4bf73ee20"
+      "815142912":
+        name: "eca-mac-x64.zip"
+        size: 122659341
+        sha256pre: "9a7a9a98590d199e"
+      "815142913":
+        name: "eca-mac-x64.zip.blockmap"
+        size: 128686
+        sha256pre: "c93205dbeba74209"
+      "815144141":
+        name: "eca-linux-x86_64.flatpak"
+        size: 86531984
+        sha256pre: "d935b075a9699741"
+      "815149540":
+        name: "eca-mac-arm64.dmg.blockmap"
+        size: 126176
+        sha256pre: "d3f9143aca68587c"
+      "815149544":
+        name: "eca-mac-arm64.dmg"
+        size: 119985765
+        sha256pre: "c123087f6223db3c"
+      "815151285":
+        name: "eca-mac-arm64.zip.blockmap"
+        size: 120348
+        sha256pre: "b73b436208a79559"
+      "815151288":
+        name: "eca-mac-arm64.zip"
+        size: 114417885
+        sha256pre: "bb4b2b4fb9d058b1"
+      "815152350":
+        name: "latest-mac.yml"
+        size: 770
+        sha256pre: "c80bfc3391f29524"
+  "466760327":
+    tag: "v0.20.0"
+    title: "0.20.0"
+    published_at: "2026-12-02T19:21:19Z"
+    prerelease: false
+    assets:
+      "827154532":
+        name: "eca-linux-x86_64.flatpak"
+        size: 86541480
+        sha256pre: "dd3419e3fdb81101"
+      "827154534":
+        name: "eca-linux-amd64.deb"
+        size: 96119024
+        sha256pre: "58e931f4c6bd9f86"
+      "827154537":
+        name: "eca-linux-x86_64.AppImage"
+        size: 122037215
+        sha256pre: "635df8cbd76dac0c"
+      "827154544":
+        name: "eca-linux-arm64.deb"
+        size: 90411332
+        sha256pre: "da376c810f49017b"
+      "827154551":
+        name: "eca-linux-arm64.AppImage"
+        size: 122394617
+        sha256pre: "177644ad74701e8e"
+      "827155261":
+        name: "eca-mac-arm64.dmg"
+        size: 120015245
+        sha256pre: "3bbd7ecbd1a0f311"
+      "827155315":
+        name: "eca-mac-arm64.zip"
+        size: 114454376
+        sha256pre: "bee85fca824e2bff"
+      "827155316":
+        name: "eca-mac-arm64.dmg.blockmap"
+        size: 126187
+        sha256pre: "c9102b503a20e9e0"
+      "827155374":
+        name: "eca-mac-arm64.zip.blockmap"
+        size: 120430
+        sha256pre: "16a3ae3b01d72c99"
+      "827155410":
+        name: "eca-mac-x64.dmg"
+        size: 128327383
+        sha256pre: "a2eb32eb32e6667f"
+      "827155434":
+        name: "eca-mac-x64.dmg.blockmap"
+        size: 135517
+        sha256pre: "86695c464e68347c"
+      "827155463":
+        name: "eca-mac-x64.zip"
+        size: 122695822
+        sha256pre: "823a6d19c34a54f0"
+      "827155485":
+        name: "eca-mac-x64.zip.blockmap"
+        size: 128729
+        sha256pre: "02edfcf67b6e5ecc"
+      "827155532":
+        name: "eca-win-x64.exe"
+        size: 99917332
+        sha256pre: "459b2bd87fb21bce"
+      "827156414":
+        name: "latest-mac.yml"
+        size: 770
+        sha256pre: "53d62fa41c910dd9"
+      "827156415":
+        name: "latest-linux.yml"
+        size: 522
+        sha256pre: "fab26ae7863e245e"
+      "827156416":
+        name: "latest-linux-arm64.yml"
+        size: 520
+        sha256pre: "6bf87060060e8bd4"

@@ -1,466 +1,597 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1186098021
 repository: "markus-global/markus"
-observed_at: "2026-11-27T02:55:03Z"
+observed_at: "2026-12-05T01:50:20Z"
 history_complete: false
 releases:
-  "429736051":
-    tag: "v0.12.1-rc.0"
-    title: "v0.12.1-rc.0 (Pre-release)"
-    published_at: "2026-10-31T06:27:29Z"
+  "460718410":
+    tag: "v0.12.5-rc.3"
+    title: "v0.12.5-rc.3 (Pre-release)"
+    published_at: "2026-11-27T15:25:21Z"
     prerelease: true
     assets:
-      "694431582":
-        name: "latest-linux.yml"
-        size: 381
-        sha256pre: "152cbadcdebe6ee0"
-      "694436515":
-        name: "Markus-0.12.1-rc.0.dmg.blockmap"
-        size: 119515
-        sha256pre: "fc80c51ac90f986f"
-      "694436863":
-        name: "Markus-0.12.1-rc.0-arm64.dmg.blockmap"
-        size: 114225
-        sha256pre: "95dc4e08cd9735a3"
-      "694437085":
+      "800873435":
+        name: "Markus-0.12.5-rc.3-mac.zip.blockmap"
+        size: 133725
+        sha256pre: "eb5f84499120d5cf"
+      "800873460":
+        name: "Markus-0.12.5-rc.3.dmg.blockmap"
+        size: 120497
+        sha256pre: "77a579aab6c1769f"
+      "800884351":
+        name: "Markus-0.12.5-rc.3-arm64.dmg.blockmap"
+        size: 115119
+        sha256pre: "c246495610327777"
+      "800885185":
+        name: "Markus-0.12.5-rc.3-arm64-mac.zip.blockmap"
+        size: 126222
+        sha256pre: "b6b2e0656ae9ecf0"
+      "800993676":
+        name: "Markus-Setup-0.12.5-rc.3.exe.blockmap"
+        size: 103779
+        sha256pre: "cd10a3497473efd3"
+      "800996957":
+        name: "markus-setup-linux-x64.deb"
+        size: 54863490
+        sha256pre: "19f94fea4fa4d451"
+      "800996959":
+        name: "markus-v0.12.5-rc.3-linux-x64.deb"
+        size: 54863490
+        sha256pre: "19f94fea4fa4d451"
+      "800996961":
+        name: "markus-v0.12.5-rc.3-linux-x64.tar.gz"
+        size: 72844892
+        sha256pre: "198acaa5de00353b"
+      "800996991":
         name: "latest-mac.yml"
-        size: 359
-        sha256pre: "e6d3de1dfeb3efdb"
-      "694580405":
-        name: "Markus-Setup-0.12.1-rc.0.exe.blockmap"
-        size: 103183
-        sha256pre: "879e68762ebef146"
-      "694580558":
+        size: 830
+        sha256pre: "3b20afdc774e0442"
+      "800996994":
+        name: "Markus-Setup-0.12.5-rc.3.exe"
+        size: 99730968
+        sha256pre: "0f4b1e200745728d"
+      "800996996":
+        name: "Markus-0.12.5-rc.3.dmg"
+        size: 114116605
+        sha256pre: "d390cd2b89b14922"
+      "800996997":
         name: "latest.yml"
         size: 358
-        sha256pre: "916cb2e8c0a65180"
-      "694581890":
-        name: "markus-v0.12.1-rc.0-linux-x64.tar.gz"
-        size: 72590112
-        sha256pre: "fb28fa9da18ca71b"
-      "694581891":
-        name: "markus-setup-linux-x64.deb"
-        size: 54685792
-        sha256pre: "ee834a4cff430573"
-      "694581892":
-        name: "markus-v0.12.1-rc.0-linux-x64.deb"
-        size: 54685792
-        sha256pre: "ee834a4cff430573"
-      "694581903":
-        name: "Markus-0.12.1-rc.0.AppImage"
-        size: 98062930
-        sha256pre: "ac7d87637f2e7a17"
-      "694581905":
-        name: "Markus-Setup-0.12.1-rc.0.exe"
-        size: 99198976
-        sha256pre: "df3b5c10990d5c49"
-      "694581906":
-        name: "Markus-0.12.1-rc.0-arm64.dmg"
-        size: 107831880
-        sha256pre: "a52c240eff030a42"
-      "694581908":
-        name: "Markus-0.12.1-rc.0.dmg"
-        size: 113690043
-        sha256pre: "fa0794096ab03b4c"
-  "430406797":
-    tag: "v0.12.1"
-    published_at: "2026-11-01T06:50:44Z"
-    prerelease: false
-    assets:
-      "697553483":
+        sha256pre: "e08ef72db0a50848"
+      "800996998":
+        name: "Markus-0.12.5-rc.3-arm64.dmg"
+        size: 108262504
+        sha256pre: "870e95099ca98f2a"
+      "800997002":
+        name: "Markus-0.12.5-rc.3-mac.zip"
+        size: 126217052
+        sha256pre: "22589914e35a12ba"
+      "800997005":
+        name: "Markus-0.12.5-rc.3-arm64-mac.zip"
+        size: 119179823
+        sha256pre: "3df3daa2b6c13ce5"
+      "800997006":
         name: "latest-linux.yml"
-        size: 366
-        sha256pre: "34f25ff6408928fd"
-      "697557276":
-        name: "Markus-0.12.1-arm64.dmg.blockmap"
-        size: 114330
-        sha256pre: "f2bd7807ebd4cb2b"
-      "697562290":
-        name: "Markus-0.12.1.dmg.blockmap"
-        size: 119676
-        sha256pre: "32d055aed15ce5b8"
-      "697562476":
-        name: "latest-mac.yml"
-        size: 332
-        sha256pre: "16e9d14b7398f5c1"
-      "697577798":
-        name: "Markus-Setup-0.12.1.exe.blockmap"
-        size: 103275
-        sha256pre: "bb87b01b0827c1c2"
-      "697577910":
-        name: "latest.yml"
-        size: 343
-        sha256pre: "c78d501f6ae3a825"
-      "697578630":
-        name: "markus-v0.12.1-linux-x64.tar.gz"
-        size: 72592274
-        sha256pre: "64fba03971f398a8"
-      "697578631":
-        name: "markus-setup-linux-x64.deb"
-        size: 54689208
-        sha256pre: "d0a52d21c402c313"
-      "697578634":
-        name: "markus-v0.12.1-linux-x64.deb"
-        size: 54689208
-        sha256pre: "d0a52d21c402c313"
-      "697578638":
-        name: "Markus-0.12.1.AppImage"
-        size: 98067120
-        sha256pre: "e205b124280a0330"
-      "697578639":
-        name: "Markus-0.12.1-arm64.dmg"
-        size: 107814524
-        sha256pre: "3c08ab0b7602bbc4"
-      "697578640":
-        name: "Markus-Setup-0.12.1.exe"
-        size: 99203240
-        sha256pre: "5590f016a43f21f3"
-      "697578646":
-        name: "Markus-0.12.1.dmg"
-        size: 113763019
-        sha256pre: "b145bce4f9d9ed74"
-  "430534442":
-    tag: "v0.12.2"
-    published_at: "2026-11-01T12:16:11Z"
-    prerelease: false
-    assets:
-      "698129716":
-        name: "latest-linux.yml"
-        size: 366
-        sha256pre: "912197bd41cc8576"
-      "698137689":
-        name: "Markus-0.12.2.dmg.blockmap"
-        size: 120106
-        sha256pre: "309c356ca6ff629c"
-      "698139605":
-        name: "Markus-0.12.2-arm64.dmg.blockmap"
-        size: 112652
-        sha256pre: "b94dcb7500734df9"
-      "698139749":
-        name: "latest-mac.yml"
-        size: 344
-        sha256pre: "a8eac0f6408692a1"
-      "698253928":
-        name: "Markus-Setup-0.12.2.exe.blockmap"
-        size: 103875
-        sha256pre: "2857a53f15bb540d"
-      "698254106":
-        name: "latest.yml"
-        size: 343
-        sha256pre: "df766739f8043fe0"
-      "698254918":
-        name: "markus-v0.12.2-linux-x64.deb"
-        size: 54688394
-        sha256pre: "dcad10a31c40d717"
-      "698254920":
-        name: "markus-v0.12.2-linux-x64.tar.gz"
-        size: 72596078
-        sha256pre: "15f6801fa43ea41c"
-      "698254921":
-        name: "markus-setup-linux-x64.deb"
-        size: 54688394
-        sha256pre: "dcad10a31c40d717"
-      "698254930":
-        name: "Markus-Setup-0.12.2.exe"
-        size: 99203240
-        sha256pre: "7dae1ebaef52bcf4"
-      "698254933":
-        name: "Markus-0.12.2.AppImage"
-        size: 98067414
-        sha256pre: "106c27184bfcec98"
-      "698254934":
-        name: "Markus-0.12.2-arm64.dmg"
-        size: 107811664
-        sha256pre: "4e8f8c76463b246d"
-      "698254936":
-        name: "Markus-0.12.2.dmg"
-        size: 113752295
-        sha256pre: "2c0dc2231c988512"
-  "439116227":
-    tag: "v0.12.3-rc.0"
-    title: "v0.12.3-rc.0 (Pre-release)"
-    published_at: "2026-11-09T13:30:25Z"
+        size: 381
+        sha256pre: "f805713914b9746c"
+      "800997011":
+        name: "Markus-0.12.5-rc.3.AppImage"
+        size: 98510245
+        sha256pre: "7ed6fbaf732a9a30"
+  "460815631":
+    tag: "v0.12.5-rc.5"
+    title: "v0.12.5-rc.5 (Pre-release)"
+    published_at: "2026-11-28T06:03:47Z"
     prerelease: true
     assets:
-      "727437633":
+      "801158135":
+        name: "Markus-0.12.5-rc.5.dmg.blockmap"
+        size: 119981
+        sha256pre: "b16e05d527532960"
+      "801158149":
+        name: "Markus-0.12.5-rc.5-mac.zip.blockmap"
+        size: 134130
+        sha256pre: "0bf86c52c0b76e2e"
+      "801164711":
+        name: "Markus-0.12.5-rc.5-arm64.dmg.blockmap"
+        size: 115877
+        sha256pre: "caa3e1a0360b76fe"
+      "801165365":
+        name: "Markus-0.12.5-rc.5-arm64-mac.zip.blockmap"
+        size: 125982
+        sha256pre: "b9c2de0d1304d62a"
+      "803452505":
+        name: "Markus-Setup-0.12.5-rc.5.exe.blockmap"
+        size: 103893
+        sha256pre: "a6f2375452ccbe67"
+      "803453558":
+        name: "markus-v0.12.5-rc.5-linux-x64.deb"
+        size: 54863042
+        sha256pre: "11d44d3d2e47ae9e"
+      "803453559":
+        name: "markus-v0.12.5-rc.5-linux-x64.tar.gz"
+        size: 72843657
+        sha256pre: "0325edf38a66ce6c"
+      "803453562":
+        name: "markus-setup-linux-x64.deb"
+        size: 54863042
+        sha256pre: "11d44d3d2e47ae9e"
+      "803453568":
         name: "latest-linux.yml"
         size: 381
-        sha256pre: "173eff300126e1a8"
-      "727445960":
-        name: "Markus-0.12.3-rc.0-arm64.dmg.blockmap"
-        size: 113369
-        sha256pre: "9380bced07f89d12"
-      "727447126":
-        name: "Markus-0.12.3-rc.0.dmg.blockmap"
-        size: 119308
-        sha256pre: "e95363ee68f686d0"
-      "727447390":
-        name: "latest-mac.yml"
-        size: 347
-        sha256pre: "aa9347eb0f937558"
-      "727595405":
-        name: "Markus-Setup-0.12.3-rc.0.exe.blockmap"
-        size: 103199
-        sha256pre: "4e481312bb93a45b"
-      "727595610":
+        sha256pre: "8d8f2c1deb8ea55e"
+      "803453569":
         name: "latest.yml"
         size: 358
-        sha256pre: "a1b1275c9d9d1607"
-      "727597060":
-        name: "markus-v0.12.3-rc.0-linux-x64.deb"
-        size: 54708464
-        sha256pre: "f871873e47ff34f7"
-      "727597061":
-        name: "markus-v0.12.3-rc.0-linux-x64.tar.gz"
-        size: 72637805
-        sha256pre: "dba66e373823f31d"
-      "727597062":
-        name: "markus-setup-linux-x64.deb"
-        size: 54708464
-        sha256pre: "f871873e47ff34f7"
-      "727597079":
-        name: "Markus-Setup-0.12.3-rc.0.exe"
-        size: 99235856
-        sha256pre: "d3372280973e7af5"
-      "727597081":
-        name: "Markus-0.12.3-rc.0.dmg"
-        size: 113648153
-        sha256pre: "fcf7ab25d8f5be76"
-      "727597082":
-        name: "Markus-0.12.3-rc.0-arm64.dmg"
-        size: 107857498
-        sha256pre: "44fa87a92d4c52bf"
-      "727597083":
-        name: "Markus-0.12.3-rc.0.AppImage"
-        size: 98091518
-        sha256pre: "c2a8e645db943cc6"
-  "442900135":
-    tag: "v0.12.3-rc.1"
-    title: "v0.12.3-rc.1 (Pre-release)"
-    published_at: "2026-11-12T12:47:49Z"
+        sha256pre: "5b2894905309fa74"
+      "803453570":
+        name: "Markus-0.12.5-rc.5-mac.zip"
+        size: 126218390
+        sha256pre: "bd8e5a23e4996367"
+      "803453571":
+        name: "Markus-0.12.5-rc.5-arm64-mac.zip"
+        size: 119181288
+        sha256pre: "ad3942603e2ef142"
+      "803453572":
+        name: "Markus-Setup-0.12.5-rc.5.exe"
+        size: 99733560
+        sha256pre: "4260e22ded8b07c2"
+      "803453574":
+        name: "latest-mac.yml"
+        size: 830
+        sha256pre: "1722c453e3558598"
+      "803453575":
+        name: "Markus-0.12.5-rc.5.dmg"
+        size: 114159525
+        sha256pre: "3931dc636f236a86"
+      "803453576":
+        name: "Markus-0.12.5-rc.5.AppImage"
+        size: 98514333
+        sha256pre: "d36af60d4835e923"
+      "803453578":
+        name: "Markus-0.12.5-rc.5-arm64.dmg"
+        size: 108262126
+        sha256pre: "1232a36d4e57a609"
+  "461349093":
+    tag: "v0.12.5-rc.6"
+    title: "v0.12.5-rc.6 (Pre-release)"
+    published_at: "2026-11-28T06:36:01Z"
     prerelease: true
     assets:
-      "739359333":
-        name: "latest-linux.yml"
-        size: 381
-        sha256pre: "c356ddc3d364079c"
-      "739386074":
-        name: "Markus-0.12.3-rc.1.dmg.blockmap"
-        size: 119385
-        sha256pre: "32cc3d09537eec5c"
-      "739401742":
-        name: "Markus-0.12.3-rc.1-arm64.dmg.blockmap"
-        size: 115198
-        sha256pre: "c0e184f9743dc425"
-      "739402063":
-        name: "latest-mac.yml"
-        size: 359
-        sha256pre: "961af45b9d115675"
-      "739464926":
-        name: "Markus-Setup-0.12.3-rc.1.exe.blockmap"
-        size: 103583
-        sha256pre: "d9c00dd16358de9d"
-      "739465046":
+      "803505218":
+        name: "Markus-0.12.5-rc.6.dmg.blockmap"
+        size: 121133
+        sha256pre: "06a0be8c4efb0edd"
+      "803505307":
+        name: "Markus-0.12.5-rc.6-mac.zip.blockmap"
+        size: 134366
+        sha256pre: "111eb58787d38730"
+      "803510094":
+        name: "Markus-0.12.5-rc.6-arm64.dmg.blockmap"
+        size: 115106
+        sha256pre: "797d1ee2b41c8185"
+      "803510612":
+        name: "Markus-0.12.5-rc.6-arm64-mac.zip.blockmap"
+        size: 126135
+        sha256pre: "ff8703602180f84a"
+      "803534223":
+        name: "Markus-Setup-0.12.5-rc.6.exe.blockmap"
+        size: 103906
+        sha256pre: "f8934323696eff70"
+      "803536015":
+        name: "markus-v0.12.5-rc.6-linux-x64.deb"
+        size: 54866106
+        sha256pre: "493590ab3071102c"
+      "803536019":
+        name: "markus-v0.12.5-rc.6-linux-x64.tar.gz"
+        size: 72837603
+        sha256pre: "2929049a3a239e65"
+      "803536020":
+        name: "markus-setup-linux-x64.deb"
+        size: 54866106
+        sha256pre: "493590ab3071102c"
+      "803536025":
         name: "latest.yml"
         size: 358
-        sha256pre: "870710c6f3699cf0"
-      "739466419":
-        name: "markus-v0.12.3-rc.1-linux-x64.tar.gz"
-        size: 72639447
-        sha256pre: "7e1fdb550edba4e0"
-      "739466422":
-        name: "markus-setup-linux-x64.deb"
-        size: 54712294
-        sha256pre: "9d7aea21fe94d12e"
-      "739466427":
-        name: "markus-v0.12.3-rc.1-linux-x64.deb"
-        size: 54712294
-        sha256pre: "9d7aea21fe94d12e"
-      "739466442":
-        name: "Markus-0.12.3-rc.1.AppImage"
-        size: 98124484
-        sha256pre: "597c8f7eb453f278"
-      "739466443":
-        name: "Markus-0.12.3-rc.1-arm64.dmg"
-        size: 107863479
-        sha256pre: "dbc8ae3f41259d19"
-      "739466444":
-        name: "Markus-Setup-0.12.3-rc.1.exe"
-        size: 99270440
-        sha256pre: "96fecb8b979dce5a"
-      "739466458":
-        name: "Markus-0.12.3-rc.1.dmg"
-        size: 113772872
-        sha256pre: "d8a7c57bd8856fc7"
-  "443093179":
-    tag: "v0.12.3-rc.2"
-    title: "v0.12.3-rc.2 (Pre-release)"
-    published_at: "2026-11-12T15:10:10Z"
+        sha256pre: "87e48f4b8b311304"
+      "803536030":
+        name: "latest-mac.yml"
+        size: 830
+        sha256pre: "9f20b3d352a913c2"
+      "803536032":
+        name: "Markus-0.12.5-rc.6.dmg"
+        size: 114119111
+        sha256pre: "1e3c5932b1911437"
+      "803536033":
+        name: "Markus-Setup-0.12.5-rc.6.exe"
+        size: 99734184
+        sha256pre: "66e9e03e243303bc"
+      "803536034":
+        name: "Markus-0.12.5-rc.6-mac.zip"
+        size: 126219084
+        sha256pre: "6a8c35edc55d11ba"
+      "803536035":
+        name: "Markus-0.12.5-rc.6.AppImage"
+        size: 98513967
+        sha256pre: "c6d56c92918ec30c"
+      "803536037":
+        name: "Markus-0.12.5-rc.6-arm64.dmg"
+        size: 108268069
+        sha256pre: "5f6e894dd4da4d59"
+      "803536039":
+        name: "Markus-0.12.5-rc.6-arm64-mac.zip"
+        size: 119181871
+        sha256pre: "f8430664db6e4b12"
+      "803536049":
+        name: "latest-linux.yml"
+        size: 381
+        sha256pre: "64bde587b7e4c928"
+  "461458848":
+    tag: "v0.12.5-rc.7"
+    title: "v0.12.5-rc.7 (Pre-release)"
+    published_at: "2026-11-28T10:08:20Z"
     prerelease: true
     assets:
-      "739879160":
-        name: "latest-linux.yml"
-        size: 381
-        sha256pre: "50d1cd9824e212ad"
-      "739893193":
-        name: "Markus-0.12.3-rc.2-arm64.dmg.blockmap"
-        size: 113042
-        sha256pre: "d191d405755c3ead"
-      "739897429":
-        name: "Markus-Setup-0.12.3-rc.2.exe.blockmap"
-        size: 103509
-        sha256pre: "060ea286e138d82f"
-      "739897601":
+      "804094444":
+        name: "Markus-0.12.5-rc.7.dmg.blockmap"
+        size: 120312
+        sha256pre: "636093587657b94f"
+      "804094627":
+        name: "Markus-0.12.5-rc.7-mac.zip.blockmap"
+        size: 134056
+        sha256pre: "9b39eae7267cf8e2"
+      "804097860":
+        name: "Markus-Setup-0.12.5-rc.7.exe.blockmap"
+        size: 104076
+        sha256pre: "5a1fcf41677f42e3"
+      "804101795":
+        name: "Markus-0.12.5-rc.7-arm64.dmg.blockmap"
+        size: 114708
+        sha256pre: "268e1e8b69b97652"
+      "804102356":
+        name: "Markus-0.12.5-rc.7-arm64-mac.zip.blockmap"
+        size: 126469
+        sha256pre: "17a44f2744e452a9"
+      "804108054":
+        name: "markus-setup-linux-x64.deb"
+        size: 54868614
+        sha256pre: "b13a518678abd7b6"
+      "804108059":
+        name: "markus-v0.12.5-rc.7-linux-x64.deb"
+        size: 54868614
+        sha256pre: "b13a518678abd7b6"
+      "804108060":
+        name: "markus-v0.12.5-rc.7-linux-x64.tar.gz"
+        size: 72839128
+        sha256pre: "574f45103b547b83"
+      "804108076":
+        name: "latest-mac.yml"
+        size: 830
+        sha256pre: "9bf488bf3651ad9e"
+      "804108081":
+        name: "Markus-0.12.5-rc.7.dmg"
+        size: 114165127
+        sha256pre: "99bad1c71b39f9d0"
+      "804108084":
+        name: "Markus-Setup-0.12.5-rc.7.exe"
+        size: 99777520
+        sha256pre: "9d5a767453a2086d"
+      "804108090":
         name: "latest.yml"
         size: 358
-        sha256pre: "2d854f4fd08860b2"
-      "739925945":
-        name: "Markus-0.12.3-rc.2.dmg.blockmap"
-        size: 120390
-        sha256pre: "d026918e9d69494f"
-      "739926312":
-        name: "latest-mac.yml"
-        size: 347
-        sha256pre: "216794f32d976056"
-      "739929845":
-        name: "markus-v0.12.3-rc.2-linux-x64.tar.gz"
-        size: 72637806
-        sha256pre: "8f934480310c9b1b"
-      "739929847":
+        sha256pre: "a9e0f656da7f1380"
+      "804108094":
+        name: "Markus-0.12.5-rc.7-mac.zip"
+        size: 126284414
+        sha256pre: "677edff4fe63c014"
+      "804108096":
+        name: "Markus-0.12.5-rc.7-arm64.dmg"
+        size: 108227240
+        sha256pre: "c12238ad454bb3f5"
+      "804108097":
+        name: "Markus-0.12.5-rc.7.AppImage"
+        size: 98555000
+        sha256pre: "f47c10431ba56056"
+      "804108101":
+        name: "latest-linux.yml"
+        size: 381
+        sha256pre: "88f896d347384790"
+      "804108107":
+        name: "Markus-0.12.5-rc.7-arm64-mac.zip"
+        size: 119247335
+        sha256pre: "0b7dbc273308f7fc"
+  "462382635":
+    tag: "v0.12.5-rc.8"
+    title: "v0.12.5-rc.8 (Pre-release)"
+    published_at: "2026-11-29T14:00:25Z"
+    prerelease: true
+    assets:
+      "808543342":
+        name: "Markus-0.12.5-rc.8-mac.zip.blockmap"
+        size: 134131
+        sha256pre: "7dcdd62dbeadce53"
+      "808543347":
+        name: "Markus-0.12.5-rc.8.dmg.blockmap"
+        size: 119681
+        sha256pre: "84cb5a45ba0a85f2"
+      "808548899":
+        name: "Markus-0.12.5-rc.8-arm64.dmg.blockmap"
+        size: 116016
+        sha256pre: "eb4b09b1dd5af9b8"
+      "808549204":
+        name: "Markus-0.12.5-rc.8-arm64-mac.zip.blockmap"
+        size: 126713
+        sha256pre: "90fee0214d096609"
+      "808576962":
+        name: "Markus-Setup-0.12.5-rc.8.exe.blockmap"
+        size: 104045
+        sha256pre: "a3ab5880661872c6"
+      "808578429":
         name: "markus-setup-linux-x64.deb"
-        size: 54715032
-        sha256pre: "5515abd5c3cf4b2c"
-      "739929851":
-        name: "markus-v0.12.3-rc.2-linux-x64.deb"
-        size: 54715032
-        sha256pre: "5515abd5c3cf4b2c"
-      "739929860":
-        name: "Markus-Setup-0.12.3-rc.2.exe"
-        size: 99269664
-        sha256pre: "a80559c5b6214ef6"
-      "739929867":
-        name: "Markus-0.12.3-rc.2.dmg"
-        size: 113793529
-        sha256pre: "549ef50797e0761d"
-      "739929868":
-        name: "Markus-0.12.3-rc.2.AppImage"
-        size: 98124644
-        sha256pre: "1d386c840a026db5"
-      "739929903":
-        name: "Markus-0.12.3-rc.2-arm64.dmg"
-        size: 107895623
-        sha256pre: "cc09634e8f3cd6f6"
-  "444218584":
-    tag: "v0.12.3"
-    published_at: "2026-11-13T12:50:48Z"
+        size: 54872358
+        sha256pre: "df61fec95b718999"
+      "808578430":
+        name: "markus-v0.12.5-rc.8-linux-x64.deb"
+        size: 54872358
+        sha256pre: "df61fec95b718999"
+      "808578431":
+        name: "markus-v0.12.5-rc.8-linux-x64.tar.gz"
+        size: 72842002
+        sha256pre: "a94bf62a0f804dcc"
+      "808578437":
+        name: "latest-mac.yml"
+        size: 830
+        sha256pre: "c17e3f1d6d8a8055"
+      "808578438":
+        name: "Markus-Setup-0.12.5-rc.8.exe"
+        size: 99797592
+        sha256pre: "5fbc07f658e59c9f"
+      "808578439":
+        name: "Markus-0.12.5-rc.8.AppImage"
+        size: 98575522
+        sha256pre: "8dc7f1821c4907fa"
+      "808578441":
+        name: "Markus-0.12.5-rc.8.dmg"
+        size: 114127162
+        sha256pre: "bf6daacfcea7e161"
+      "808578442":
+        name: "latest-linux.yml"
+        size: 381
+        sha256pre: "0d4e906937e36233"
+      "808578445":
+        name: "Markus-0.12.5-rc.8-arm64.dmg"
+        size: 108210020
+        sha256pre: "064ba0068bf55a69"
+      "808578447":
+        name: "Markus-0.12.5-rc.8-mac.zip"
+        size: 126306223
+        sha256pre: "4ed9fcd2b2052863"
+      "808578457":
+        name: "latest.yml"
+        size: 358
+        sha256pre: "d1b877ec1830d20d"
+      "808578458":
+        name: "Markus-0.12.5-rc.8-arm64-mac.zip"
+        size: 119269026
+        sha256pre: "b4cbf4a73d4b13c5"
+  "463374092":
+    tag: "v0.12.5-rc.9"
+    title: "v0.12.5-rc.9 (Pre-release)"
+    published_at: "2026-11-30T13:16:20Z"
+    prerelease: true
+    assets:
+      "812704933":
+        name: "Markus-0.12.5-rc.9-mac.zip.blockmap"
+        size: 134275
+        sha256pre: "521bdf4486c64592"
+      "812704992":
+        name: "Markus-0.12.5-rc.9.dmg.blockmap"
+        size: 120320
+        sha256pre: "2cfc49088108f035"
+      "812713252":
+        name: "Markus-0.12.5-rc.9-arm64.dmg.blockmap"
+        size: 114304
+        sha256pre: "ece01fa826f32da9"
+      "812713786":
+        name: "Markus-0.12.5-rc.9-arm64-mac.zip.blockmap"
+        size: 126535
+        sha256pre: "1c7ad91e12c92e30"
+      "812758072":
+        name: "Markus-Setup-0.12.5-rc.9.exe.blockmap"
+        size: 103625
+        sha256pre: "1a1e766dbd409aa3"
+      "812759627":
+        name: "markus-v0.12.5-rc.9-linux-x64.tar.gz"
+        size: 72830530
+        sha256pre: "efb81b94fae88064"
+      "812759629":
+        name: "markus-v0.12.5-rc.9-linux-x64.deb"
+        size: 54872008
+        sha256pre: "a93d800bb2c96636"
+      "812759630":
+        name: "markus-setup-linux-x64.deb"
+        size: 54872008
+        sha256pre: "a93d800bb2c96636"
+      "812759639":
+        name: "latest.yml"
+        size: 358
+        sha256pre: "afe1bfdf77c877dc"
+      "812759640":
+        name: "latest-mac.yml"
+        size: 830
+        sha256pre: "e6963e04adc5bcd1"
+      "812759648":
+        name: "Markus-0.12.5-rc.9.dmg"
+        size: 114208590
+        sha256pre: "8e3c952149ae243b"
+      "812759649":
+        name: "latest-linux.yml"
+        size: 381
+        sha256pre: "ec9f383cbacc8771"
+      "812759650":
+        name: "Markus-0.12.5-rc.9-mac.zip"
+        size: 126305934
+        sha256pre: "ea810d3f595d71e0"
+      "812759652":
+        name: "Markus-0.12.5-rc.9-arm64-mac.zip"
+        size: 119268628
+        sha256pre: "4d83229cd2ec5942"
+      "812759653":
+        name: "Markus-0.12.5-rc.9-arm64.dmg"
+        size: 108179055
+        sha256pre: "22149843108cee43"
+      "812759654":
+        name: "Markus-0.12.5-rc.9.AppImage"
+        size: 98579642
+        sha256pre: "f10fbeacae316e79"
+      "812759656":
+        name: "Markus-Setup-0.12.5-rc.9.exe"
+        size: 99793632
+        sha256pre: "32e7e450d7c9942c"
+  "463494005":
+    tag: "v0.12.5-rc.10"
+    title: "v0.12.5-rc.10 (Pre-release)"
+    published_at: "2026-11-30T14:48:01Z"
+    prerelease: true
+    assets:
+      "813070169":
+        name: "Markus-0.12.5-rc.10.dmg.blockmap"
+        size: 120154
+        sha256pre: "fee83c0114602bcc"
+      "813070171":
+        name: "Markus-0.12.5-rc.10-mac.zip.blockmap"
+        size: 134220
+        sha256pre: "721e5667baf7e21a"
+      "813076533":
+        name: "Markus-0.12.5-rc.10-arm64.dmg.blockmap"
+        size: 114144
+        sha256pre: "3e6512fb46cb36b1"
+      "813076991":
+        name: "Markus-0.12.5-rc.10-arm64-mac.zip.blockmap"
+        size: 126071
+        sha256pre: "9e696c92308605a5"
+      "813101037":
+        name: "Markus-Setup-0.12.5-rc.10.exe.blockmap"
+        size: 104067
+        sha256pre: "448430a9f1c8f831"
+      "813103678":
+        name: "markus-v0.12.5-rc.10-linux-x64.deb"
+        size: 54871428
+        sha256pre: "97a4dc6e8adff78e"
+      "813103684":
+        name: "markus-setup-linux-x64.deb"
+        size: 54871428
+        sha256pre: "97a4dc6e8adff78e"
+      "813103686":
+        name: "markus-v0.12.5-rc.10-linux-x64.tar.gz"
+        size: 72833010
+        sha256pre: "8c8d93bfc26ea5ba"
+      "813103697":
+        name: "Markus-0.12.5-rc.10-mac.zip"
+        size: 126306389
+        sha256pre: "37eb7cea7e8c31fe"
+      "813103704":
+        name: "latest.yml"
+        size: 361
+        sha256pre: "9cb5d3c68e98e553"
+      "813103708":
+        name: "Markus-Setup-0.12.5-rc.10.exe"
+        size: 99799056
+        sha256pre: "8fd0bef237d5a820"
+      "813103709":
+        name: "Markus-0.12.5-rc.10-arm64.dmg"
+        size: 108162503
+        sha256pre: "37ff93807e9cfe43"
+      "813103711":
+        name: "Markus-0.12.5-rc.10.AppImage"
+        size: 98575276
+        sha256pre: "6772a6d29627de50"
+      "813103712":
+        name: "latest-mac.yml"
+        size: 836
+        sha256pre: "88c084f9230630bd"
+      "813103714":
+        name: "Markus-0.12.5-rc.10-arm64-mac.zip"
+        size: 119269087
+        sha256pre: "9a3369407dedc429"
+      "813103715":
+        name: "latest-linux.yml"
+        size: 384
+        sha256pre: "18184738df1ba6a2"
+      "813103717":
+        name: "Markus-0.12.5-rc.10.dmg"
+        size: 114190200
+        sha256pre: "a3e1337a94349192"
+  "464354355":
+    tag: "v0.12.5"
+    published_at: "2026-12-01T06:22:30Z"
     prerelease: false
     assets:
-      "743626143":
-        name: "latest-linux.yml"
-        size: 366
-        sha256pre: "cd0140f0f4afa143"
-      "743634260":
-        name: "Markus-0.12.3-arm64.dmg.blockmap"
-        size: 112418
-        sha256pre: "8f9a6cbf4dff14f4"
-      "743640973":
-        name: "Markus-0.12.3.dmg.blockmap"
-        size: 120125
-        sha256pre: "0af2bcf30651d7b7"
-      "743641389":
+      "816068785":
+        name: "Markus-Setup-0.12.5.exe.blockmap"
+        size: 103695
+        sha256pre: "e2e7945bf07aed3c"
+      "816070676":
+        name: "Markus-0.12.5.dmg.blockmap"
+        size: 120240
+        sha256pre: "9c42df888d626a3e"
+      "816070709":
+        name: "Markus-0.12.5-mac.zip.blockmap"
+        size: 134282
+        sha256pre: "67c97b609c5283b3"
+      "816076804":
+        name: "Markus-0.12.5-arm64.dmg.blockmap"
+        size: 113258
+        sha256pre: "e3a22daeccbf58e2"
+      "816077176":
+        name: "Markus-0.12.5-arm64-mac.zip.blockmap"
+        size: 126327
+        sha256pre: "9abca0575f01725e"
+      "816082574":
+        name: "markus-setup-linux-x64.deb"
+        size: 54872720
+        sha256pre: "c13500a007185bfc"
+      "816082575":
+        name: "markus-v0.12.5-linux-x64.tar.gz"
+        size: 72833608
+        sha256pre: "b71c380c0fdc3f66"
+      "816082578":
+        name: "markus-v0.12.5-linux-x64.deb"
+        size: 54872720
+        sha256pre: "c13500a007185bfc"
+      "816082592":
         name: "latest-mac.yml"
-        size: 332
-        sha256pre: "290147232895cd50"
-      "743645206":
-        name: "Markus-Setup-0.12.3.exe.blockmap"
-        size: 103455
-        sha256pre: "4faf86e9f4de5de4"
-      "743645414":
+        size: 800
+        sha256pre: "9b58195985a05d95"
+      "816082594":
         name: "latest.yml"
         size: 343
-        sha256pre: "d249508b22b6f08b"
-      "743646616":
-        name: "markus-v0.12.3-linux-x64.tar.gz"
-        size: 72643147
-        sha256pre: "c963403d59344916"
-      "743646617":
-        name: "markus-v0.12.3-linux-x64.deb"
-        size: 54716844
-        sha256pre: "b220834d086811a4"
-      "743646618":
-        name: "markus-setup-linux-x64.deb"
-        size: 54716844
-        sha256pre: "b220834d086811a4"
-      "743646633":
-        name: "Markus-Setup-0.12.3.exe"
-        size: 99272200
-        sha256pre: "10e81a5c0f09e965"
-      "743646638":
-        name: "Markus-0.12.3.dmg"
-        size: 113802119
-        sha256pre: "2817f234f734d5d8"
-      "743646639":
-        name: "Markus-0.12.3.AppImage"
-        size: 98128753
-        sha256pre: "af74173d8a713084"
-      "743646647":
-        name: "Markus-0.12.3-arm64.dmg"
-        size: 107895749
-        sha256pre: "59a12733ff2cd961"
-  "445476930":
-    tag: "v0.12.4"
-    published_at: "2026-11-14T17:51:35Z"
-    prerelease: false
-    assets:
-      "748276587":
+        sha256pre: "a367cf604cc5030d"
+      "816082600":
+        name: "Markus-0.12.5.dmg"
+        size: 114195335
+        sha256pre: "21bfbef23a4f9de2"
+      "816082601":
+        name: "Markus-0.12.5-mac.zip"
+        size: 126307053
+        sha256pre: "e1de4fd6d73d91a7"
+      "816082602":
         name: "latest-linux.yml"
         size: 366
-        sha256pre: "0c0d4eb01f464254"
-      "748280201":
-        name: "Markus-0.12.4.dmg.blockmap"
-        size: 119797
-        sha256pre: "29c3652a0797352d"
-      "748286203":
-        name: "Markus-Setup-0.12.4.exe.blockmap"
-        size: 103834
-        sha256pre: "4b2304812d32636c"
-      "748286414":
-        name: "latest.yml"
-        size: 343
-        sha256pre: "66f68831eeca7df1"
-      "748289093":
-        name: "Markus-0.12.4-arm64.dmg.blockmap"
-        size: 113046
-        sha256pre: "cf34bba7244b29e5"
-      "748289356":
-        name: "latest-mac.yml"
-        size: 344
-        sha256pre: "15e62e4fc0b21513"
-      "748292758":
-        name: "markus-v0.12.4-linux-x64.tar.gz"
-        size: 72633439
-        sha256pre: "69ebfb3073d1326e"
-      "748292759":
-        name: "markus-setup-linux-x64.deb"
-        size: 54713264
-        sha256pre: "b6e0f3e4eabf9005"
-      "748292760":
-        name: "markus-v0.12.4-linux-x64.deb"
-        size: 54713264
-        sha256pre: "b6e0f3e4eabf9005"
-      "748292763":
-        name: "Markus-Setup-0.12.4.exe"
-        size: 99272496
-        sha256pre: "e40a7f7278532c25"
-      "748292765":
-        name: "Markus-0.12.4.AppImage"
-        size: 98128846
-        sha256pre: "b0e0652fef73021c"
-      "748292766":
-        name: "Markus-0.12.4.dmg"
-        size: 113710672
-        sha256pre: "fef37e3168717a7c"
-      "748292771":
-        name: "Markus-0.12.4-arm64.dmg"
-        size: 107878218
-        sha256pre: "6365eb5f9d890ac1"
+        sha256pre: "b8bcf55162570076"
+      "816082604":
+        name: "Markus-0.12.5.AppImage"
+        size: 98579486
+        sha256pre: "f7b605dbdc59db12"
+      "816082606":
+        name: "Markus-0.12.5-arm64.dmg"
+        size: 108188174
+        sha256pre: "c320593ec16a2abc"
+      "816082607":
+        name: "Markus-Setup-0.12.5.exe"
+        size: 99799912
+        sha256pre: "151dd40ec02fd01e"
+      "816082608":
+        name: "Markus-0.12.5-arm64-mac.zip"
+        size: 119269943
+        sha256pre: "e10fb974bbaf34ae"

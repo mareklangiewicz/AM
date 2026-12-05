@@ -1,1294 +1,1294 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1203554064
 repository: "nimbus-agent/Nimbus"
-observed_at: "2026-11-27T12:27:46Z"
+observed_at: "2026-12-05T01:53:05Z"
 history_complete: false
 releases:
-  "456766436":
-    tag: "v11.12.0"
-    published_at: "2026-11-24T12:58:10Z"
+  "461724932":
+    tag: "v11.23.0"
+    published_at: "2026-11-28T17:18:26Z"
     prerelease: false
     assets:
-      "787208797":
+      "805355002":
+        name: "nimbus-headless-linux-amd64-v11.23.0.tar.gz.asc"
+        size: 228
+        sha256pre: "8b72d7b4889303c8"
+      "805355003":
+        name: "nimbus-headless-macos-x64.tar.gz"
+        size: 104143609
+        sha256pre: "4e08f99ace599a61"
+      "805355004":
+        name: "nimbus-verify.sh"
+        size: 8827
+        sha256pre: "747bbf9a63bacc87"
+      "805355005":
+        name: "nimbus-cli-macos-x64"
+        size: 102461744
+        sha256pre: "e58ffe0ec71f6063"
+      "805355007":
+        name: "nimbus-verify.ps1"
+        size: 7256
+        sha256pre: "89e0a850a33311d1"
+      "805355008":
+        name: "nimbus-headless-macos-arm64.pkg"
+        size: 97316908
+        sha256pre: "b2a6ea6896d9ce37"
+      "805355010":
+        name: "nimbus-headless-windows-x64.msi"
+        size: 102100992
+        sha256pre: "3d9defd7c8363d90"
+      "805355011":
+        name: "nimbus-headless_11.23.0_amd64.deb.asc"
+        size: 228
+        sha256pre: "d90d95188fb8cfae"
+      "805355012":
+        name: "nimbus-headless-macos-arm64.tar.gz"
+        size: 97354368
+        sha256pre: "b4e3964b83ef3a2a"
+      "805355013":
+        name: "nimbus-cli-linux-x64"
+        size: 113432752
+        sha256pre: "a687f6e518d6ddb9"
+      "805355014":
+        name: "nimbus-gateway-linux-x64.sig"
+        size: 88
+        sha256pre: "bac03a4d06d2df3a"
+      "805355015":
+        name: "nimbus-headless-linux-amd64-v11.23.0.tar.gz"
+        size: 118516194
+        sha256pre: "c6ffe91960f8be94"
+      "805355017":
+        name: "uninstall.sh"
+        size: 1666
+        sha256pre: "0dbe93fd2d96c79b"
+      "805355018":
+        name: "nimbus-headless-11.23.0-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "2365991afd1a701c"
+      "805355019":
+        name: "nimbus-headless-11.23.0-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "fd1c24cb0b044f7a"
+      "805355020":
+        name: "nimbus-gateway-macos-x64"
+        size: 159379760
+        sha256pre: "40c4e28b8b2038d5"
+      "805355021":
+        name: "nimbus_amd64.deb.asc"
+        size: 228
+        sha256pre: "d90d95188fb8cfae"
+      "805355022":
+        name: "nimbus-headless-11.23.0-x86_64.rpm"
+        size: 51684446
+        sha256pre: "e88d6798f886099a"
+      "805355023":
+        name: "nimbus-gateway-windows-x64.exe"
+        size: 157209600
+        sha256pre: "453ad041f293ca51"
+      "805355025":
         name: "uninstall.ps1"
         size: 7321
         sha256pre: "a419dcdb496e5521"
-      "787208800":
-        name: "nimbus-headless-linux-amd64-v11.12.0.tar.gz.asc"
-        size: 228
-        sha256pre: "dbbd3bc1827c0769"
-      "787208801":
-        name: "nimbus-headless-linux-amd64-v11.12.0.tar.gz"
-        size: 117889522
-        sha256pre: "a4c80162c31de9a2"
-      "787208802":
-        name: "nimbus-headless-macos-x64.pkg"
-        size: 103492178
-        sha256pre: "f494effca1e43e23"
-      "787208803":
-        name: "Nimbus-x86_64.AppImage"
-        size: 119334080
-        sha256pre: "b872514c52c49a3d"
-      "787208805":
-        name: "nimbus-gateway-linux-x64"
-        size: 157800624
-        sha256pre: "a897788635dd134e"
-      "787208807":
-        name: "nimbus-headless-11.12.0-x86_64.rpm"
-        size: 51294010
-        sha256pre: "5de1259147a46d6c"
-      "787208808":
-        name: "nimbus-headless_11.12.0_amd64.deb.asc"
-        size: 228
-        sha256pre: "f054fcf6ae2e3fc6"
-      "787208810":
-        name: "nimbus_amd64.deb"
-        size: 93133732
-        sha256pre: "533400857c7ce05f"
-      "787208811":
-        name: "nimbus-headless-11.12.0-x86_64.AppImage"
-        size: 119334080
-        sha256pre: "b872514c52c49a3d"
-      "787208812":
-        name: "nimbus-gateway-linux-x64.sig"
-        size: 88
-        sha256pre: "f023765118f74824"
-      "787208813":
-        name: "nimbus-v11.12.0-sbom.cdx.json"
-        size: 2137016
-        sha256pre: "45fcbb60fff6cb1f"
-      "787208814":
-        name: "nimbus-headless-macos-x64.tar.gz"
-        size: 103527337
-        sha256pre: "27f2c7e233137696"
-      "787208815":
-        name: "nimbus-gateway-linux-x64.asc"
-        size: 228
-        sha256pre: "244685e229acc130"
-      "787208816":
-        name: "nimbus-headless-windows-x64.msi"
-        size: 101605376
-        sha256pre: "1a8832b2adaa6eb1"
-      "787208818":
-        name: "nimbus-gateway-macos-arm64"
-        size: 144425730
-        sha256pre: "187e0e80b1445f79"
-      "787208819":
-        name: "nimbus_amd64.deb.asc"
-        size: 228
-        sha256pre: "f054fcf6ae2e3fc6"
-      "787208820":
-        name: "uninstall.sh"
-        size: 1666
-        sha256pre: "0dbe93fd2d96c79b"
-      "787208821":
-        name: "nimbus-verify.ps1"
-        size: 7256
-        sha256pre: "89e0a850a33311d1"
-      "787208822":
-        name: "nimbus-cli-macos-x64"
-        size: 102347056
-        sha256pre: "7268c3b800a29999"
-      "787208823":
+      "805355026":
         name: "SHA256SUMS"
         size: 3385
-        sha256pre: "af8a7c9792c5f4ab"
-      "787208825":
-        name: "nimbus-headless-macos-arm64.pkg"
-        size: 96673891
-        sha256pre: "61c094ef4775477b"
-      "787208826":
-        name: "nimbus-headless_11.12.0_amd64.deb"
-        size: 93133732
-        sha256pre: "533400857c7ce05f"
-      "787208827":
-        name: "nimbus-headless-windows-x64.zip"
-        size: 120436547
-        sha256pre: "9be97005da8d2d70"
-      "787208830":
-        name: "nimbus-headless-11.12.0-x86_64.rpm.asc"
+        sha256pre: "279045a40dbe9915"
+      "805355027":
+        name: "nimbus-headless-11.23.0-x86_64.AppImage"
+        size: 119973056
+        sha256pre: "676e364b87082985"
+      "805355028":
+        name: "nimbus-gateway-linux-x64.asc"
         size: 228
-        sha256pre: "4d83cb6f6b4d83db"
-      "787208831":
+        sha256pre: "5f912408e8a4f144"
+      "805355029":
+        name: "install.ps1"
+        size: 32493
+        sha256pre: "211bdd20aa62a655"
+      "805355030":
+        name: "nimbus-headless-windows-x64.zip"
+        size: 121057504
+        sha256pre: "d40545e5b291c538"
+      "805355031":
+        name: "nimbus-headless_11.23.0_amd64.deb"
+        size: 93526148
+        sha256pre: "fc9352e96aeb0bb9"
+      "805355032":
+        name: "nimbus-gateway-linux-x64"
+        size: 160553136
+        sha256pre: "ed068df6acaa720e"
+      "805355033":
+        name: "nimbus-headless-macos-x64.pkg"
+        size: 104109270
+        sha256pre: "39c3c2217e03bd9c"
+      "805355034":
+        name: "nimbus-cli-macos-arm64"
+        size: 93403650
+        sha256pre: "7b3bc5b72fcd0532"
+      "805355035":
+        name: "nimbus-gateway-linux-x64.sha256"
+        size: 64
+        sha256pre: "57aca53f41f7f1b2"
+      "805355036":
+        name: "nimbus-gateway-macos-arm64"
+        size: 147199746
+        sha256pre: "28b378ce86ff17e7"
+      "805355037":
+        name: "nimbus-v11.23.0-sbom.cdx.json"
+        size: 2183627
+        sha256pre: "9d05158507215267"
+      "805355038":
+        name: "nimbus_amd64.deb"
+        size: 93526148
+        sha256pre: "fc9352e96aeb0bb9"
+      "805355040":
+        name: "Nimbus-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "fd1c24cb0b044f7a"
+      "805355043":
+        name: "Nimbus-x86_64.AppImage"
+        size: 119973056
+        sha256pre: "676e364b87082985"
+      "805355044":
+        name: "SHA256SUMS.asc"
+        size: 228
+        sha256pre: "ff714da98f7262d4"
+      "805355045":
+        name: "nimbus-cli-windows-x64.exe"
+        size: 119592960
+        sha256pre: "4a7e1f78b2348086"
+      "805355048":
         name: "install.sh"
         size: 22979
         sha256pre: "69a1c21c950bf752"
-      "787208833":
-        name: "nimbus-verify.sh"
-        size: 8827
-        sha256pre: "747bbf9a63bacc87"
-      "787208834":
-        name: "SHA256SUMS.asc"
-        size: 228
-        sha256pre: "1e846bdeb860e90e"
-      "787208836":
-        name: "nimbus-gateway-linux-x64.sha256"
-        size: 64
-        sha256pre: "8e9fe97c05e806b0"
-      "787208837":
-        name: "nimbus-cli-macos-arm64"
-        size: 93288066
-        sha256pre: "4acc3d26b4df50e7"
-      "787208838":
-        name: "nimbus-gateway-windows-x64.exe"
-        size: 154456064
-        sha256pre: "8cba54ecdf40096a"
-      "787208839":
-        name: "nimbus-cli-linux-x64"
-        size: 113313968
-        sha256pre: "cc131cd46585a401"
-      "787208840":
-        name: "nimbus-headless-11.12.0-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "f0708a092f58f20f"
-      "787208843":
-        name: "install.ps1"
-        size: 32493
-        sha256pre: "211bdd20aa62a655"
-      "787208844":
-        name: "Nimbus-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "f0708a092f58f20f"
-      "787208845":
-        name: "nimbus-gateway-macos-x64"
-        size: 156627248
-        sha256pre: "d000410ea2e33f69"
-      "787208846":
-        name: "nimbus-headless-macos-arm64.tar.gz"
-        size: 96715120
-        sha256pre: "a2d4a51365801035"
-      "787208848":
-        name: "nimbus-cli-windows-x64.exe"
-        size: 119475200
-        sha256pre: "3eb98dede99511df"
-      "787213751":
+      "805358747":
         name: "latest.json"
         size: 1422
-        sha256pre: "874c4e7e30d3c91a"
-  "456991020":
-    tag: "v11.13.0"
-    published_at: "2026-11-24T15:54:05Z"
+        sha256pre: "4f03d1089ebc1540"
+  "462491607":
+    tag: "v11.23.1"
+    published_at: "2026-11-29T16:29:41Z"
     prerelease: false
     assets:
-      "787826488":
-        name: "Nimbus-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "5d2dc58008d4576d"
-      "787826491":
-        name: "nimbus-verify.sh"
-        size: 8827
-        sha256pre: "747bbf9a63bacc87"
-      "787826492":
-        name: "nimbus-headless-11.13.0-x86_64.rpm"
-        size: 51292066
-        sha256pre: "3977c021e1aa88ff"
-      "787826495":
-        name: "nimbus-gateway-macos-arm64"
-        size: 144442242
-        sha256pre: "53bbf592dcc5c9d9"
-      "787826496":
-        name: "nimbus-headless-11.13.0-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "5d2dc58008d4576d"
-      "787826498":
-        name: "nimbus_amd64.deb.asc"
-        size: 228
-        sha256pre: "ce4b41c649f9fdd8"
-      "787826499":
-        name: "nimbus-headless-windows-x64.zip"
-        size: 120440525
-        sha256pre: "67440df8145cca8c"
-      "787826501":
-        name: "nimbus-gateway-windows-x64.exe"
-        size: 154470912
-        sha256pre: "505ea488460fd9b2"
-      "787826502":
-        name: "uninstall.sh"
-        size: 1666
-        sha256pre: "0dbe93fd2d96c79b"
-      "787826503":
-        name: "nimbus-gateway-linux-x64.sig"
-        size: 88
-        sha256pre: "e8a330f102203173"
-      "787826504":
-        name: "nimbus-headless-linux-amd64-v11.13.0.tar.gz"
-        size: 117894572
-        sha256pre: "a4a4d01610e4cccf"
-      "787826505":
-        name: "nimbus-headless-macos-arm64.pkg"
-        size: 96677292
-        sha256pre: "506e3dd78f62af8c"
-      "787826507":
-        name: "nimbus-cli-windows-x64.exe"
-        size: 119476736
-        sha256pre: "d89356ac8d05c3ae"
-      "787826508":
-        name: "nimbus-headless-macos-arm64.tar.gz"
-        size: 96715866
-        sha256pre: "e1ba31592baca506"
-      "787826509":
-        name: "nimbus-headless-macos-x64.tar.gz"
-        size: 103534234
-        sha256pre: "92f1f20df64c9866"
-      "787826510":
-        name: "install.ps1"
-        size: 32493
-        sha256pre: "211bdd20aa62a655"
-      "787826511":
-        name: "nimbus-v11.13.0-sbom.cdx.json"
-        size: 2136840
-        sha256pre: "4a333e22d222056e"
-      "787826512":
-        name: "SHA256SUMS.asc"
-        size: 228
-        sha256pre: "ad7d4ff3d3043e2a"
-      "787826513":
+      "809052083":
         name: "nimbus-verify.ps1"
         size: 7256
         sha256pre: "89e0a850a33311d1"
-      "787826514":
-        name: "Nimbus-x86_64.AppImage"
-        size: 119350464
-        sha256pre: "0944fc834215e55b"
-      "787826515":
-        name: "nimbus-gateway-linux-x64"
-        size: 157817008
-        sha256pre: "8342400226b98398"
-      "787826516":
-        name: "nimbus-headless-11.13.0-x86_64.AppImage"
-        size: 119350464
-        sha256pre: "0944fc834215e55b"
-      "787826517":
-        name: "nimbus-headless-linux-amd64-v11.13.0.tar.gz.asc"
-        size: 228
-        sha256pre: "e8591fccb797cdd0"
-      "787826518":
-        name: "nimbus-headless-macos-x64.pkg"
-        size: 103497153
-        sha256pre: "19a9299e5b921122"
-      "787826519":
-        name: "nimbus-gateway-linux-x64.asc"
-        size: 228
-        sha256pre: "db6933a4e12d250e"
-      "787826520":
-        name: "nimbus-headless_11.13.0_amd64.deb.asc"
-        size: 228
-        sha256pre: "ce4b41c649f9fdd8"
-      "787826521":
-        name: "nimbus-gateway-linux-x64.sha256"
-        size: 64
-        sha256pre: "e73c0816c97a79c9"
-      "787826522":
-        name: "nimbus-cli-macos-arm64"
-        size: 93288066
-        sha256pre: "afdb39be39df8c55"
-      "787826523":
-        name: "nimbus_amd64.deb"
-        size: 93142780
-        sha256pre: "29367f17df28ce3d"
-      "787826524":
-        name: "nimbus-headless-11.13.0-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "86869bcecb66f30b"
-      "787826525":
-        name: "nimbus-headless_11.13.0_amd64.deb"
-        size: 93142780
-        sha256pre: "29367f17df28ce3d"
-      "787826526":
-        name: "nimbus-headless-windows-x64.msi"
-        size: 101605376
-        sha256pre: "4fe3ee031218b6c9"
-      "787826527":
-        name: "SHA256SUMS"
-        size: 3385
-        sha256pre: "d367f2b4ff41e58b"
-      "787826528":
+      "809052084":
         name: "uninstall.ps1"
         size: 7321
         sha256pre: "a419dcdb496e5521"
-      "787826529":
-        name: "nimbus-gateway-macos-x64"
-        size: 156643632
-        sha256pre: "2fc32843c69cab9f"
-      "787826530":
-        name: "nimbus-cli-linux-x64"
-        size: 113313968
-        sha256pre: "86e63106758447c3"
-      "787826531":
+      "809052086":
+        name: "nimbus-gateway-linux-x64.sha256"
+        size: 64
+        sha256pre: "2022b8c73407d77d"
+      "809052087":
+        name: "SHA256SUMS.asc"
+        size: 228
+        sha256pre: "3c177f7678ee7278"
+      "809052088":
+        name: "nimbus-verify.sh"
+        size: 8827
+        sha256pre: "747bbf9a63bacc87"
+      "809052089":
+        name: "nimbus-gateway-linux-x64.asc"
+        size: 228
+        sha256pre: "ec7f83a9ae59af08"
+      "809052090":
+        name: "nimbus-headless-11.23.1-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "09fafefe739571e2"
+      "809052091":
+        name: "uninstall.sh"
+        size: 1666
+        sha256pre: "0dbe93fd2d96c79b"
+      "809052092":
+        name: "nimbus_amd64.deb.asc"
+        size: 228
+        sha256pre: "a24f781f0a27d43e"
+      "809052093":
+        name: "nimbus-headless-11.23.1-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "ba47b902becd635e"
+      "809052094":
+        name: "nimbus-headless_11.23.1_amd64.deb.asc"
+        size: 228
+        sha256pre: "a24f781f0a27d43e"
+      "809052097":
+        name: "nimbus-headless-linux-amd64-v11.23.1.tar.gz.asc"
+        size: 228
+        sha256pre: "58c427db6f216735"
+      "809052098":
+        name: "SHA256SUMS"
+        size: 3385
+        sha256pre: "6c2eb78496b23988"
+      "809052100":
+        name: "nimbus-headless-linux-amd64-v11.23.1.tar.gz"
+        size: 118520275
+        sha256pre: "9b04a5b26a0a4a89"
+      "809052101":
+        name: "nimbus-headless-11.23.1-x86_64.rpm"
+        size: 51675944
+        sha256pre: "806271af73ebd94f"
+      "809052103":
+        name: "nimbus-headless-macos-x64.pkg"
+        size: 104116533
+        sha256pre: "9eb442361b9d3498"
+      "809052104":
+        name: "nimbus-cli-macos-arm64"
+        size: 93420162
+        sha256pre: "b52336a94c591138"
+      "809052105":
+        name: "nimbus-headless-11.23.1-x86_64.AppImage"
+        size: 119985344
+        sha256pre: "1b1c6380be3eaa53"
+      "809052106":
+        name: "nimbus-gateway-macos-arm64"
+        size: 147216258
+        sha256pre: "c84bd82e2403c626"
+      "809052107":
+        name: "nimbus-headless-windows-x64.msi"
+        size: 102121472
+        sha256pre: "93c706839cf32f5a"
+      "809052108":
+        name: "nimbus-gateway-windows-x64.exe"
+        size: 157226496
+        sha256pre: "e9202602d94401bf"
+      "809052109":
+        name: "Nimbus-x86_64.AppImage"
+        size: 119985344
+        sha256pre: "1b1c6380be3eaa53"
+      "809052111":
+        name: "nimbus-headless-macos-arm64.pkg"
+        size: 97324140
+        sha256pre: "c7a38213cab66ac7"
+      "809052112":
         name: "install.sh"
         size: 22979
         sha256pre: "69a1c21c950bf752"
-      "787826532":
+      "809052114":
+        name: "nimbus-cli-linux-x64"
+        size: 113436848
+        sha256pre: "24bfede6db34747b"
+      "809052115":
+        name: "nimbus-gateway-macos-x64"
+        size: 159396144
+        sha256pre: "3cb1e3d7e0ab9c2b"
+      "809052117":
+        name: "nimbus_amd64.deb"
+        size: 93538958
+        sha256pre: "49843b3fbb4231cf"
+      "809052118":
+        name: "nimbus-v11.23.1-sbom.cdx.json"
+        size: 2184537
+        sha256pre: "fbf4d7d92010d204"
+      "809052119":
+        name: "nimbus-cli-windows-x64.exe"
+        size: 119598592
+        sha256pre: "2e80c54bd4140830"
+      "809052120":
+        name: "nimbus-gateway-linux-x64.sig"
+        size: 88
+        sha256pre: "42745ce279403698"
+      "809052121":
+        name: "nimbus-headless-macos-arm64.tar.gz"
+        size: 97358732
+        sha256pre: "86c1b2c569e96fa3"
+      "809052122":
+        name: "nimbus-headless_11.23.1_amd64.deb"
+        size: 93538958
+        sha256pre: "49843b3fbb4231cf"
+      "809052123":
+        name: "Nimbus-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "09fafefe739571e2"
+      "809052124":
+        name: "nimbus-headless-macos-x64.tar.gz"
+        size: 104151115
+        sha256pre: "67f35c7dcccae085"
+      "809052125":
+        name: "nimbus-gateway-linux-x64"
+        size: 160569520
+        sha256pre: "c4c8d7c5f7a920cb"
+      "809052128":
         name: "nimbus-cli-macos-x64"
-        size: 102347056
-        sha256pre: "64578a38dd66862b"
-      "787842003":
+        size: 102478128
+        sha256pre: "8c6e606e050cb22d"
+      "809052130":
+        name: "install.ps1"
+        size: 34451
+        sha256pre: "61b02488eea07813"
+      "809052135":
+        name: "nimbus-headless-windows-x64.zip"
+        size: 121066098
+        sha256pre: "3b09e671b71a05a3"
+      "809058790":
         name: "latest.json"
         size: 1422
-        sha256pre: "182dc4e1ef04f62d"
-  "457292853":
-    tag: "v11.13.1"
-    published_at: "2026-11-24T20:25:14Z"
+        sha256pre: "b463f030cfb5097f"
+  "463023087":
+    tag: "v11.23.2"
+    published_at: "2026-11-30T07:13:56Z"
     prerelease: false
     assets:
-      "788726582":
-        name: "nimbus-headless-11.13.1-x86_64.AppImage"
-        size: 119813312
-        sha256pre: "8894c553ac45635a"
-      "788726583":
-        name: "SHA256SUMS.asc"
-        size: 228
-        sha256pre: "431d5c2f7c2cc221"
-      "788726584":
-        name: "nimbus-cli-macos-arm64"
-        size: 93370626
-        sha256pre: "22d57f99e928e236"
-      "788726585":
-        name: "nimbus-cli-windows-x64.exe"
-        size: 119555072
-        sha256pre: "3f7337731be180f2"
-      "788726587":
-        name: "nimbus_amd64.deb.asc"
-        size: 228
-        sha256pre: "67193e6fddcf3aed"
-      "788726588":
-        name: "nimbus-headless-11.13.1-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "28380374f323eaa2"
-      "788726589":
-        name: "nimbus-gateway-linux-x64"
-        size: 159959216
-        sha256pre: "972185ae2d7e7116"
-      "788726590":
+      "811576749":
+        name: "nimbus-verify.ps1"
+        size: 7256
+        sha256pre: "89e0a850a33311d1"
+      "811576751":
+        name: "nimbus-verify.sh"
+        size: 8827
+        sha256pre: "747bbf9a63bacc87"
+      "811576752":
+        name: "nimbus-headless-windows-x64.msi"
+        size: 102117376
+        sha256pre: "9c8e7cf1e85cf94b"
+      "811576753":
         name: "uninstall.ps1"
         size: 7321
         sha256pre: "a419dcdb496e5521"
-      "788726591":
-        name: "nimbus-headless-macos-arm64.pkg"
-        size: 97153715
-        sha256pre: "28045e8dedf4624b"
-      "788726593":
-        name: "uninstall.sh"
-        size: 1666
-        sha256pre: "0dbe93fd2d96c79b"
-      "788726594":
-        name: "nimbus-headless-macos-x64.tar.gz"
-        size: 103982775
-        sha256pre: "7b6546e6c8572f43"
-      "788726595":
-        name: "install.sh"
-        size: 22979
-        sha256pre: "69a1c21c950bf752"
-      "788726596":
-        name: "nimbus-headless-linux-amd64-v11.13.1.tar.gz.asc"
-        size: 228
-        sha256pre: "93091ec69416e77b"
-      "788726597":
-        name: "nimbus-gateway-linux-x64.sha256"
-        size: 64
-        sha256pre: "9cb7dbaef8d9216c"
-      "788726598":
-        name: "nimbus-headless-11.13.1-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "1b49247bc7c14553"
-      "788726599":
-        name: "nimbus_amd64.deb"
-        size: 93424350
-        sha256pre: "1c87f186dd625e52"
-      "788726600":
-        name: "nimbus-verify.sh"
-        size: 8827
-        sha256pre: "747bbf9a63bacc87"
-      "788726601":
-        name: "Nimbus-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "28380374f323eaa2"
-      "788726602":
-        name: "nimbus-headless_11.13.1_amd64.deb.asc"
-        size: 228
-        sha256pre: "67193e6fddcf3aed"
-      "788726603":
-        name: "nimbus-v11.13.1-sbom.cdx.json"
-        size: 2184485
-        sha256pre: "e9a94e54ed450221"
-      "788726604":
-        name: "SHA256SUMS"
-        size: 3385
-        sha256pre: "b2bc220f9cd4aa71"
-      "788726605":
-        name: "nimbus-cli-macos-x64"
-        size: 102428976
-        sha256pre: "c36f5a684d3f4778"
-      "788726606":
-        name: "nimbus-gateway-linux-x64.sig"
-        size: 88
-        sha256pre: "658b809c5a2f47b5"
-      "788726607":
-        name: "nimbus-headless-11.13.1-x86_64.rpm"
-        size: 51553313
-        sha256pre: "156b94541e86d546"
-      "788726608":
-        name: "nimbus-headless-windows-x64.zip"
-        size: 120898420
-        sha256pre: "ed99dcdc5c4e377f"
-      "788726609":
-        name: "nimbus-headless_11.13.1_amd64.deb"
-        size: 93424350
-        sha256pre: "1c87f186dd625e52"
-      "788726611":
-        name: "nimbus-headless-linux-amd64-v11.13.1.tar.gz"
-        size: 118350610
-        sha256pre: "3d11590ce4f9ebdd"
-      "788726612":
-        name: "install.ps1"
-        size: 32493
-        sha256pre: "211bdd20aa62a655"
-      "788726613":
-        name: "nimbus-gateway-macos-arm64"
-        size: 146605314
-        sha256pre: "98f51255cee704eb"
-      "788726614":
-        name: "nimbus-verify.ps1"
-        size: 7256
-        sha256pre: "89e0a850a33311d1"
-      "788726615":
-        name: "nimbus-gateway-linux-x64.asc"
-        size: 228
-        sha256pre: "d1b988ce3ad71cac"
-      "788726616":
-        name: "nimbus-headless-macos-arm64.tar.gz"
-        size: 97193582
-        sha256pre: "f0e02e1d19f7a7ce"
-      "788726617":
-        name: "Nimbus-x86_64.AppImage"
-        size: 119813312
-        sha256pre: "8894c553ac45635a"
-      "788726618":
-        name: "nimbus-gateway-macos-x64"
-        size: 158789936
-        sha256pre: "79fa35fad0593485"
-      "788726619":
+      "811576754":
         name: "nimbus-gateway-windows-x64.exe"
-        size: 156613120
-        sha256pre: "19245033697440ee"
-      "788726620":
+        size: 157239296
+        sha256pre: "aa183471474c35d4"
+      "811576755":
         name: "nimbus-cli-linux-x64"
-        size: 113395888
-        sha256pre: "81643c666e34011a"
-      "788726621":
-        name: "nimbus-headless-macos-x64.pkg"
-        size: 103955167
-        sha256pre: "864aec3a77b23fa6"
-      "788726622":
-        name: "nimbus-headless-windows-x64.msi"
-        size: 101974016
-        sha256pre: "649f7628a1524385"
-      "788731935":
-        name: "latest.json"
-        size: 1422
-        sha256pre: "c0b3469e2f48fc68"
-  "457563011":
-    tag: "v11.14.0"
-    published_at: "2026-11-25T02:07:11Z"
-    prerelease: false
-    assets:
-      "789678995":
-        name: "nimbus_amd64.deb.asc"
-        size: 228
-        sha256pre: "57c9ebe7c2f52246"
-      "789678997":
-        name: "nimbus-headless-windows-x64.zip"
-        size: 120915629
-        sha256pre: "e1cd0fd9f7a1cfbc"
-      "789678998":
-        name: "nimbus-headless-11.14.0-x86_64.rpm"
-        size: 51568402
-        sha256pre: "276008337d5d5993"
-      "789678999":
-        name: "nimbus-headless-macos-arm64.tar.gz"
-        size: 97207229
-        sha256pre: "e3b3094865905d54"
-      "789679000":
-        name: "uninstall.sh"
-        size: 1666
-        sha256pre: "0dbe93fd2d96c79b"
-      "789679001":
-        name: "nimbus-headless_11.14.0_amd64.deb"
-        size: 93430872
-        sha256pre: "83b10b27ec88cff1"
-      "789679002":
-        name: "nimbus-gateway-linux-x64.asc"
-        size: 228
-        sha256pre: "6eeee1baedb69225"
-      "789679003":
-        name: "nimbus-gateway-macos-x64"
-        size: 158855472
-        sha256pre: "d3868cc2ce07e134"
-      "789679004":
-        name: "uninstall.ps1"
-        size: 7321
-        sha256pre: "a419dcdb496e5521"
-      "789679005":
+        size: 113449136
+        sha256pre: "fb84f0aab53fd7a2"
+      "811576756":
         name: "nimbus-gateway-linux-x64"
-        size: 160020656
-        sha256pre: "8019da584cf2effd"
-      "789679006":
-        name: "nimbus-verify.ps1"
-        size: 7256
-        sha256pre: "89e0a850a33311d1"
-      "789679007":
-        name: "nimbus-gateway-windows-x64.exe"
-        size: 156676608
-        sha256pre: "d59fed11dff8268f"
-      "789679008":
-        name: "nimbus-headless-macos-x64.tar.gz"
-        size: 104002621
-        sha256pre: "11c857227fcaccdd"
-      "789679009":
+        size: 160581808
+        sha256pre: "b644ad503fe37384"
+      "811576757":
         name: "SHA256SUMS.asc"
         size: 228
-        sha256pre: "71c2692de67303aa"
-      "789679011":
-        name: "nimbus-headless-windows-x64.msi"
-        size: 101990400
-        sha256pre: "73e6ae31ddac7bd3"
-      "789679012":
-        name: "nimbus-cli-linux-x64"
-        size: 113395888
-        sha256pre: "adcb40aa52313924"
-      "789679013":
-        name: "nimbus_amd64.deb"
-        size: 93430872
-        sha256pre: "83b10b27ec88cff1"
-      "789679014":
+        sha256pre: "331b569ab720667e"
+      "811576759":
         name: "nimbus-gateway-linux-x64.sig"
         size: 88
-        sha256pre: "0450ee04070943e2"
-      "789679015":
-        name: "nimbus-headless-macos-arm64.pkg"
-        size: 97168728
-        sha256pre: "676183a662835e1f"
-      "789679016":
-        name: "nimbus-gateway-macos-arm64"
-        size: 146671362
-        sha256pre: "930a07f05a646d8f"
-      "789679018":
-        name: "nimbus-verify.sh"
-        size: 8827
-        sha256pre: "747bbf9a63bacc87"
-      "789679020":
-        name: "nimbus-gateway-linux-x64.sha256"
-        size: 64
-        sha256pre: "6167285dd99e0101"
-      "789679022":
-        name: "nimbus-headless-linux-amd64-v11.14.0.tar.gz"
-        size: 118365912
-        sha256pre: "270a61370d322df7"
-      "789679023":
+        sha256pre: "fad408253d6e12dc"
+      "811576760":
         name: "Nimbus-x86_64.AppImage.asc"
         size: 228
-        sha256pre: "5ca76c7c5c712f39"
-      "789679024":
-        name: "nimbus-headless_11.14.0_amd64.deb.asc"
-        size: 228
-        sha256pre: "57c9ebe7c2f52246"
-      "789679025":
-        name: "nimbus-cli-macos-arm64"
-        size: 93370626
-        sha256pre: "8cf26dfd708bbefd"
-      "789679026":
-        name: "nimbus-headless-linux-amd64-v11.14.0.tar.gz.asc"
-        size: 228
-        sha256pre: "4496007c75c741bf"
-      "789679027":
-        name: "install.ps1"
-        size: 32493
-        sha256pre: "211bdd20aa62a655"
-      "789679028":
-        name: "install.sh"
-        size: 22979
-        sha256pre: "69a1c21c950bf752"
-      "789679029":
-        name: "nimbus-headless-11.14.0-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "bb95396146382c61"
-      "789679030":
-        name: "nimbus-headless-11.14.0-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "5ca76c7c5c712f39"
-      "789679031":
-        name: "SHA256SUMS"
-        size: 3385
-        sha256pre: "ceceaaabd7a562ee"
-      "789679032":
-        name: "nimbus-headless-macos-x64.pkg"
-        size: 103971947
-        sha256pre: "316b00fceabb21b8"
-      "789679033":
-        name: "nimbus-cli-windows-x64.exe"
-        size: 119555072
-        sha256pre: "401c35e7371babc3"
-      "789679034":
-        name: "nimbus-v11.14.0-sbom.cdx.json"
-        size: 2187518
-        sha256pre: "c35db08801fa75b6"
-      "789679035":
+        sha256pre: "f6bddbd360b3eaa3"
+      "811576761":
+        name: "nimbus-headless-macos-x64.tar.gz"
+        size: 104159605
+        sha256pre: "603b8d900689bf93"
+      "811576762":
         name: "Nimbus-x86_64.AppImage"
-        size: 119817408
-        sha256pre: "b283def551c53464"
-      "789679036":
-        name: "nimbus-headless-11.14.0-x86_64.AppImage"
-        size: 119817408
-        sha256pre: "b283def551c53464"
-      "789679042":
-        name: "nimbus-cli-macos-x64"
-        size: 102428976
-        sha256pre: "f4fa4003c9560337"
-      "789683328":
-        name: "latest.json"
-        size: 1422
-        sha256pre: "260df937e35c142d"
-  "459136138":
-    tag: "v11.15.0"
-    published_at: "2026-11-26T08:32:57Z"
-    prerelease: false
-    assets:
-      "794963940":
-        name: "nimbus-gateway-linux-x64.asc"
+        size: 119997632
+        sha256pre: "c98d567f471be2cb"
+      "811576763":
+        name: "nimbus-headless-macos-x64.pkg"
+        size: 104122236
+        sha256pre: "d4d20e2a6ab23344"
+      "811576764":
+        name: "nimbus-cli-windows-x64.exe"
+        size: 119610368
+        sha256pre: "5278603a15757d1f"
+      "811576765":
+        name: "install.ps1"
+        size: 43249
+        sha256pre: "c44a34ccac8408e8"
+      "811576766":
+        name: "nimbus-headless-11.23.2-x86_64.rpm"
+        size: 51672282
+        sha256pre: "73126d0a6b08acca"
+      "811576767":
+        name: "nimbus-headless-11.23.2-x86_64.rpm.asc"
         size: 228
-        sha256pre: "4c21a72db7aa611b"
-      "794963941":
-        name: "nimbus-headless_11.15.0_amd64.deb.asc"
+        sha256pre: "0ba3677fbfe76f3c"
+      "811576768":
+        name: "nimbus-headless_11.23.2_amd64.deb"
+        size: 93548734
+        sha256pre: "01c77d6df2029609"
+      "811576769":
+        name: "nimbus-headless_11.23.2_amd64.deb.asc"
         size: 228
-        sha256pre: "de6b14f985ba86f3"
-      "794963942":
+        sha256pre: "f2c5f056e4067759"
+      "811576770":
+        name: "nimbus_amd64.deb.asc"
+        size: 228
+        sha256pre: "f2c5f056e4067759"
+      "811576771":
+        name: "nimbus-headless-macos-arm64.pkg"
+        size: 97331307
+        sha256pre: "17905e8bf22e3bb3"
+      "811576772":
         name: "uninstall.sh"
         size: 1666
         sha256pre: "0dbe93fd2d96c79b"
-      "794963943":
-        name: "nimbus-verify.ps1"
-        size: 7256
-        sha256pre: "89e0a850a33311d1"
-      "794963946":
-        name: "nimbus-verify.sh"
-        size: 8827
-        sha256pre: "747bbf9a63bacc87"
-      "794963947":
-        name: "nimbus-headless-linux-amd64-v11.15.0.tar.gz.asc"
+      "811576773":
+        name: "nimbus-headless-11.23.2-x86_64.AppImage.asc"
         size: 228
-        sha256pre: "3e9dd77607a48891"
-      "794963948":
-        name: "nimbus-gateway-linux-x64.sha256"
-        size: 64
-        sha256pre: "dfda7e9da0c619e0"
-      "794963949":
-        name: "nimbus-headless-macos-x64.tar.gz"
-        size: 104018091
-        sha256pre: "e97dceef907e192d"
-      "794963950":
-        name: "Nimbus-x86_64.AppImage.asc"
+        sha256pre: "f6bddbd360b3eaa3"
+      "811576774":
+        name: "nimbus-headless-linux-amd64-v11.23.2.tar.gz.asc"
         size: 228
-        sha256pre: "79a6c812d269e8ae"
-      "794963951":
-        name: "nimbus-headless-windows-x64.zip"
-        size: 120924525
-        sha256pre: "655cb8bf46c1cb71"
-      "794963953":
-        name: "nimbus-cli-macos-arm64"
-        size: 93370626
-        sha256pre: "31b10887488ea8cf"
-      "794963954":
-        name: "uninstall.ps1"
-        size: 7321
-        sha256pre: "a419dcdb496e5521"
-      "794963955":
-        name: "nimbus-cli-macos-x64"
-        size: 102428976
-        sha256pre: "af5f276c7673c4e2"
-      "794963956":
-        name: "install.sh"
-        size: 22979
-        sha256pre: "69a1c21c950bf752"
-      "794963957":
-        name: "SHA256SUMS"
-        size: 3385
-        sha256pre: "fd9bc606c95e4cd5"
-      "794963958":
+        sha256pre: "fbd9071772206d91"
+      "811576775":
         name: "nimbus-headless-macos-arm64.tar.gz"
-        size: 97217464
-        sha256pre: "0b3265060c6153b7"
-      "794963960":
-        name: "nimbus-cli-linux-x64"
-        size: 113399984
-        sha256pre: "fc366445a1debc08"
-      "794963961":
-        name: "nimbus-headless-windows-x64.msi"
-        size: 101994496
-        sha256pre: "0279b810c7e33f7e"
-      "794963963":
-        name: "nimbus-gateway-macos-arm64"
-        size: 146687874
-        sha256pre: "fa395e4800cdc337"
-      "794963964":
-        name: "nimbus-headless-11.15.0-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "6e15d2b56c03bda0"
-      "794963967":
-        name: "nimbus-gateway-linux-x64"
-        size: 160045232
-        sha256pre: "0cf4ad509e0a0476"
-      "794963968":
-        name: "nimbus_amd64.deb"
-        size: 93442708
-        sha256pre: "eaebcc443090c73f"
-      "794963969":
-        name: "nimbus-headless_11.15.0_amd64.deb"
-        size: 93442708
-        sha256pre: "eaebcc443090c73f"
-      "794963970":
+        size: 97372182
+        sha256pre: "ac11b884083b4049"
+      "811576776":
+        name: "nimbus-headless-windows-x64.zip"
+        size: 121074790
+        sha256pre: "a159119c1019702f"
+      "811576777":
         name: "nimbus-gateway-macos-x64"
-        size: 158871856
-        sha256pre: "3f670d4796050176"
-      "794963972":
-        name: "nimbus-gateway-windows-x64.exe"
-        size: 156701696
-        sha256pre: "32d8af594fea3adb"
-      "794963973":
-        name: "nimbus_amd64.deb.asc"
-        size: 228
-        sha256pre: "de6b14f985ba86f3"
-      "794963974":
-        name: "nimbus-headless-11.15.0-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "79a6c812d269e8ae"
-      "794963975":
-        name: "nimbus-headless-11.15.0-x86_64.AppImage"
-        size: 119841984
-        sha256pre: "9403a9534613fed6"
-      "794963976":
-        name: "nimbus-headless-linux-amd64-v11.15.0.tar.gz"
-        size: 118385430
-        sha256pre: "c30b219123eca45f"
-      "794963977":
-        name: "nimbus-headless-macos-x64.pkg"
-        size: 103976611
-        sha256pre: "b148967623cbf026"
-      "794963978":
-        name: "nimbus-cli-windows-x64.exe"
-        size: 119559680
-        sha256pre: "aba00e7811b5b775"
-      "794963980":
-        name: "nimbus-v11.15.0-sbom.cdx.json"
-        size: 2182326
-        sha256pre: "681afca4891c81bc"
-      "794963981":
-        name: "nimbus-gateway-linux-x64.sig"
-        size: 88
-        sha256pre: "c11d0349fd1d039d"
-      "794963982":
-        name: "install.ps1"
-        size: 32493
-        sha256pre: "211bdd20aa62a655"
-      "794963983":
-        name: "SHA256SUMS.asc"
-        size: 228
-        sha256pre: "51a5145d5c0ae6f6"
-      "794963985":
-        name: "nimbus-headless-macos-arm64.pkg"
-        size: 97180989
-        sha256pre: "a74b7f52b67b5f7b"
-      "794963986":
-        name: "nimbus-headless-11.15.0-x86_64.rpm"
-        size: 51570099
-        sha256pre: "acaef8934bec8457"
-      "794963988":
-        name: "Nimbus-x86_64.AppImage"
-        size: 119841984
-        sha256pre: "9403a9534613fed6"
-      "794968784":
-        name: "latest.json"
-        size: 1422
-        sha256pre: "ee1672ed9378fd0b"
-  "459784999":
-    tag: "v11.16.0"
-    published_at: "2026-11-26T18:40:54Z"
-    prerelease: false
-    assets:
-      "797230542":
-        name: "nimbus-verify.sh"
-        size: 8827
-        sha256pre: "747bbf9a63bacc87"
-      "797230543":
-        name: "nimbus-headless-11.16.0-x86_64.AppImage"
-        size: 119862464
-        sha256pre: "0d55ca20676f96da"
-      "797230544":
-        name: "SHA256SUMS"
-        size: 3385
-        sha256pre: "b90bf2d3fad03f86"
-      "797230545":
-        name: "nimbus-headless-11.16.0-x86_64.rpm"
-        size: 51589353
-        sha256pre: "c4223415c89f56e1"
-      "797230546":
-        name: "uninstall.sh"
-        size: 1666
-        sha256pre: "0dbe93fd2d96c79b"
-      "797230547":
-        name: "nimbus-headless-11.16.0-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "03b347fe9a495e23"
-      "797230548":
-        name: "nimbus-gateway-windows-x64.exe"
-        size: 156784640
-        sha256pre: "4bc65626069e8a43"
-      "797230549":
-        name: "nimbus-headless-11.16.0-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "49cb232afbc2c3dc"
-      "797230550":
-        name: "nimbus-gateway-linux-x64.sig"
-        size: 88
-        sha256pre: "c8c8278f81bb4938"
-      "797230551":
-        name: "nimbus-headless-macos-x64.pkg"
-        size: 104001088
-        sha256pre: "28a0f185ddbd4901"
-      "797230553":
-        name: "SHA256SUMS.asc"
-        size: 228
-        sha256pre: "ab1e6b8b9a4f7316"
-      "797230556":
-        name: "nimbus-headless-linux-amd64-v11.16.0.tar.gz.asc"
-        size: 228
-        sha256pre: "b8799877a724802c"
-      "797230557":
+        size: 159412528
+        sha256pre: "6f1c189639bd8dee"
+      "811576778":
+        name: "nimbus-gateway-macos-arm64"
+        size: 147232770
+        sha256pre: "31b510fbe0518541"
+      "811576779":
         name: "nimbus-gateway-linux-x64.asc"
         size: 228
-        sha256pre: "5a39b9a2ae262302"
-      "797230558":
-        name: "nimbus-cli-linux-x64"
-        size: 113420464
-        sha256pre: "c82361cceaaa7182"
-      "797230559":
-        name: "nimbus-verify.ps1"
-        size: 7256
-        sha256pre: "89e0a850a33311d1"
-      "797230560":
-        name: "nimbus_amd64.deb.asc"
-        size: 228
-        sha256pre: "73831a3a7ebb5e2a"
-      "797230562":
-        name: "nimbus-headless_11.16.0_amd64.deb"
-        size: 93461546
-        sha256pre: "bb5e6ceb710db3a6"
-      "797230563":
+        sha256pre: "910faef9394c6389"
+      "811576781":
         name: "nimbus-gateway-linux-x64.sha256"
         size: 64
-        sha256pre: "4cfb34691a744abb"
-      "797230564":
-        name: "nimbus-gateway-macos-arm64"
-        size: 146770434
-        sha256pre: "c6e8cbb1081b81e7"
-      "797230565":
-        name: "nimbus-cli-windows-x64.exe"
-        size: 119581184
-        sha256pre: "b7bd90621aaaafa4"
-      "797230566":
-        name: "nimbus-v11.16.0-sbom.cdx.json"
+        sha256pre: "64401ff5a1672292"
+      "811576782":
+        name: "nimbus-headless-11.23.2-x86_64.AppImage"
+        size: 119997632
+        sha256pre: "c98d567f471be2cb"
+      "811576783":
+        name: "nimbus_amd64.deb"
+        size: 93548734
+        sha256pre: "01c77d6df2029609"
+      "811576784":
+        name: "nimbus-headless-linux-amd64-v11.23.2.tar.gz"
+        size: 118527169
+        sha256pre: "66cd500a8942a92b"
+      "811576785":
+        name: "nimbus-v11.23.2-sbom.cdx.json"
         size: 2183994
-        sha256pre: "01fee91f76741e09"
-      "797230567":
-        name: "nimbus_amd64.deb"
-        size: 93461546
-        sha256pre: "bb5e6ceb710db3a6"
-      "797230568":
-        name: "Nimbus-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "03b347fe9a495e23"
-      "797230569":
-        name: "nimbus-headless-macos-arm64.tar.gz"
-        size: 97245648
-        sha256pre: "5b6b3eeaef02c573"
-      "797230570":
-        name: "nimbus-headless-macos-arm64.pkg"
-        size: 97210204
-        sha256pre: "3c217c1de829a33e"
-      "797230571":
-        name: "Nimbus-x86_64.AppImage"
-        size: 119862464
-        sha256pre: "0d55ca20676f96da"
-      "797230572":
-        name: "nimbus-gateway-linux-x64"
-        size: 160127152
-        sha256pre: "9653b7bc0b407978"
-      "797230573":
-        name: "nimbus-headless_11.16.0_amd64.deb.asc"
-        size: 228
-        sha256pre: "73831a3a7ebb5e2a"
-      "797230574":
-        name: "install.ps1"
-        size: 32493
-        sha256pre: "211bdd20aa62a655"
-      "797230575":
-        name: "nimbus-gateway-macos-x64"
-        size: 158953776
-        sha256pre: "32eb377622e769d9"
-      "797230576":
-        name: "nimbus-cli-macos-x64"
-        size: 102461744
-        sha256pre: "95445123c6a2813a"
-      "797230577":
-        name: "nimbus-headless-macos-x64.tar.gz"
-        size: 104040166
-        sha256pre: "02bf61c9ab047214"
-      "797230578":
-        name: "nimbus-cli-macos-arm64"
-        size: 93403650
-        sha256pre: "b97c5c75c6732939"
-      "797230579":
-        name: "nimbus-headless-windows-x64.zip"
-        size: 120952569
-        sha256pre: "6e0683f86a011f86"
-      "797230580":
+        sha256pre: "6dcd7733eb47e6de"
+      "811576786":
         name: "install.sh"
         size: 22979
         sha256pre: "69a1c21c950bf752"
-      "797230583":
-        name: "nimbus-headless-linux-amd64-v11.16.0.tar.gz"
-        size: 118406387
-        sha256pre: "ad9ea7a676e090da"
-      "797230584":
-        name: "nimbus-headless-windows-x64.msi"
-        size: 102010880
-        sha256pre: "e6c2055c93a67e49"
-      "797230585":
+      "811576788":
+        name: "nimbus-cli-macos-x64"
+        size: 102478128
+        sha256pre: "9cdeb83492554b8a"
+      "811576789":
+        name: "nimbus-cli-macos-arm64"
+        size: 93420162
+        sha256pre: "d34597f9a0d670d3"
+      "811576790":
+        name: "SHA256SUMS"
+        size: 3385
+        sha256pre: "1384559f176cde7f"
+      "811582124":
+        name: "latest.json"
+        size: 1422
+        sha256pre: "8600ad8ea56c251f"
+  "463217497":
+    tag: "v11.24.0"
+    published_at: "2026-11-30T10:34:40Z"
+    prerelease: false
+    assets:
+      "812226052":
+        name: "SHA256SUMS"
+        size: 3385
+        sha256pre: "357c9ef2d5195661"
+      "812226053":
+        name: "nimbus-headless-11.24.0-x86_64.rpm"
+        size: 51696396
+        sha256pre: "83e133daf2355eb8"
+      "812226054":
+        name: "nimbus-gateway-linux-x64"
+        size: 160594096
+        sha256pre: "e14332dbea307965"
+      "812226055":
+        name: "nimbus-gateway-windows-x64.exe"
+        size: 157249024
+        sha256pre: "0d17f8b3bcc8d29c"
+      "812226056":
+        name: "Nimbus-x86_64.AppImage"
+        size: 119997632
+        sha256pre: "abccf31007f0970c"
+      "812226057":
+        name: "nimbus-headless-macos-x64.tar.gz"
+        size: 104161430
+        sha256pre: "28281e220cc1ca58"
+      "812226058":
         name: "uninstall.ps1"
         size: 7321
         sha256pre: "a419dcdb496e5521"
-      "797236446":
-        name: "latest.json"
-        size: 1422
-        sha256pre: "31383aefe851bebc"
-  "459919507":
-    tag: "v11.17.0"
-    published_at: "2026-11-26T21:28:06Z"
-    prerelease: false
-    assets:
-      "797766819":
-        name: "nimbus-headless-linux-amd64-v11.17.0.tar.gz.asc"
+      "812226060":
+        name: "nimbus-cli-macos-x64"
+        size: 102478128
+        sha256pre: "f5f792133d4a3b09"
+      "812226061":
+        name: "nimbus-headless-windows-x64.zip"
+        size: 121077181
+        sha256pre: "cc094e3bb1cef141"
+      "812226062":
+        name: "nimbus-gateway-macos-x64"
+        size: 159428912
+        sha256pre: "3882252f76b398cb"
+      "812226063":
+        name: "nimbus-headless-11.24.0-x86_64.AppImage.asc"
         size: 228
-        sha256pre: "4f1d91776174a581"
-      "797766820":
-        name: "nimbus_amd64.deb"
-        size: 93465668
-        sha256pre: "a4a98321fa169a0b"
-      "797766822":
-        name: "nimbus-v11.17.0-sbom.cdx.json"
+        sha256pre: "86a6ea4cf232d189"
+      "812226064":
+        name: "nimbus-v11.24.0-sbom.cdx.json"
         size: 2182326
-        sha256pre: "dbb3e1709a464ba5"
-      "797766823":
+        sha256pre: "45398b86c95461ab"
+      "812226066":
         name: "nimbus-headless-macos-x64.pkg"
-        size: 104018223
-        sha256pre: "3c8c0f36b07c02d1"
-      "797766824":
-        name: "nimbus-gateway-macos-arm64"
-        size: 146819970
-        sha256pre: "9e7ed8d984ee78a5"
-      "797766826":
-        name: "nimbus-gateway-linux-x64.sha256"
-        size: 64
-        sha256pre: "ec3e249b88e30e55"
-      "797766827":
-        name: "install.ps1"
-        size: 32493
-        sha256pre: "211bdd20aa62a655"
-      "797766829":
-        name: "SHA256SUMS.asc"
+        size: 104124478
+        sha256pre: "84df89465d2746a6"
+      "812226067":
+        name: "nimbus-gateway-linux-x64.asc"
         size: 228
-        sha256pre: "3e3991ba159c0287"
-      "797766830":
+        sha256pre: "f9b070fe72053136"
+      "812226068":
         name: "nimbus-verify.sh"
         size: 8827
         sha256pre: "747bbf9a63bacc87"
-      "797766831":
-        name: "uninstall.ps1"
-        size: 7321
-        sha256pre: "a419dcdb496e5521"
-      "797766832":
-        name: "nimbus-gateway-linux-x64"
-        size: 160172208
-        sha256pre: "e3815d1df02bd12b"
-      "797766833":
-        name: "nimbus-cli-macos-x64"
-        size: 102461744
-        sha256pre: "19d77b73fb2b3f1c"
-      "797766834":
-        name: "nimbus-cli-windows-x64.exe"
-        size: 119588864
-        sha256pre: "46231f52565e8e26"
-      "797766835":
-        name: "nimbus-gateway-linux-x64.asc"
+      "812226069":
+        name: "nimbus-headless-11.24.0-x86_64.AppImage"
+        size: 119997632
+        sha256pre: "abccf31007f0970c"
+      "812226070":
+        name: "nimbus_amd64.deb.asc"
         size: 228
-        sha256pre: "02de690205387544"
-      "797766836":
-        name: "nimbus-headless-windows-x64.zip"
-        size: 120965839
-        sha256pre: "f68479c02ec1be2e"
-      "797766837":
+        sha256pre: "817c380c6021fd78"
+      "812226071":
+        name: "nimbus_amd64.deb"
+        size: 93548490
+        sha256pre: "dc22b399c87152c6"
+      "812226073":
+        name: "nimbus-cli-linux-x64"
+        size: 113449136
+        sha256pre: "895a37910f5f307c"
+      "812226074":
+        name: "nimbus-headless_11.24.0_amd64.deb.asc"
+        size: 228
+        sha256pre: "817c380c6021fd78"
+      "812226075":
+        name: "nimbus-headless-linux-amd64-v11.24.0.tar.gz"
+        size: 118529822
+        sha256pre: "621e360ba7e59dd5"
+      "812226076":
+        name: "nimbus-headless-macos-arm64.pkg"
+        size: 97334498
+        sha256pre: "39660c0095ff6ced"
+      "812226077":
+        name: "nimbus-headless_11.24.0_amd64.deb"
+        size: 93548490
+        sha256pre: "dc22b399c87152c6"
+      "812226078":
+        name: "nimbus-gateway-macos-arm64"
+        size: 147249282
+        sha256pre: "a84c62fe0d0b9484"
+      "812226079":
         name: "nimbus-verify.ps1"
         size: 7256
         sha256pre: "89e0a850a33311d1"
-      "797766838":
-        name: "nimbus-cli-linux-x64"
-        size: 113428656
-        sha256pre: "55c787dbff9e02a5"
-      "797766839":
+      "812226080":
+        name: "SHA256SUMS.asc"
+        size: 228
+        sha256pre: "281381e46f61367e"
+      "812226081":
         name: "Nimbus-x86_64.AppImage.asc"
         size: 228
-        sha256pre: "20a38d4fb43a9be2"
-      "797766840":
+        sha256pre: "86a6ea4cf232d189"
+      "812226082":
+        name: "nimbus-headless-windows-x64.msi"
+        size: 102121472
+        sha256pre: "996d18c435bfbe48"
+      "812226083":
+        name: "nimbus-headless-macos-arm64.tar.gz"
+        size: 97375225
+        sha256pre: "b91e207ec8d13b14"
+      "812226084":
+        name: "nimbus-gateway-linux-x64.sha256"
+        size: 64
+        sha256pre: "02acf8b37ad22869"
+      "812226085":
+        name: "nimbus-gateway-linux-x64.sig"
+        size: 88
+        sha256pre: "b6a57514695564e7"
+      "812226086":
+        name: "nimbus-headless-11.24.0-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "f931cb22d333fdb2"
+      "812226087":
+        name: "nimbus-headless-linux-amd64-v11.24.0.tar.gz.asc"
+        size: 228
+        sha256pre: "7e5e8a3ec8a6e744"
+      "812226089":
+        name: "install.ps1"
+        size: 43249
+        sha256pre: "c44a34ccac8408e8"
+      "812226092":
+        name: "nimbus-cli-macos-arm64"
+        size: 93420162
+        sha256pre: "f8a24d7504da2b16"
+      "812226093":
+        name: "uninstall.sh"
+        size: 1666
+        sha256pre: "0dbe93fd2d96c79b"
+      "812226094":
         name: "install.sh"
         size: 22979
         sha256pre: "69a1c21c950bf752"
-      "797766841":
-        name: "nimbus-headless-windows-x64.msi"
-        size: 102023168
-        sha256pre: "1fbe5ecd62e78a22"
-      "797766842":
-        name: "uninstall.sh"
-        size: 1666
-        sha256pre: "0dbe93fd2d96c79b"
-      "797766843":
-        name: "nimbus-headless-11.17.0-x86_64.rpm"
-        size: 51597368
-        sha256pre: "b26f99ff65fa0226"
-      "797766844":
-        name: "nimbus-headless-macos-x64.tar.gz"
-        size: 104053419
-        sha256pre: "150ea0ac413bf3ba"
-      "797766845":
-        name: "nimbus-gateway-macos-x64"
-        size: 159002928
-        sha256pre: "36213336bd6ccf6b"
-      "797766847":
-        name: "nimbus-headless-macos-arm64.tar.gz"
-        size: 97260854
-        sha256pre: "4ee98721c3d3a5ac"
-      "797766848":
-        name: "nimbus-headless-11.17.0-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "9b6b1bec0be9dd93"
-      "797766849":
-        name: "Nimbus-x86_64.AppImage"
-        size: 119874752
-        sha256pre: "6f6ced1bd9d8ac8c"
-      "797766850":
-        name: "nimbus-headless-linux-amd64-v11.17.0.tar.gz"
-        size: 118415494
-        sha256pre: "5775971966c3a7e0"
-      "797766851":
-        name: "nimbus-headless_11.17.0_amd64.deb.asc"
-        size: 228
-        sha256pre: "a5f1a8bfb917a6e0"
-      "797766852":
-        name: "nimbus-gateway-linux-x64.sig"
-        size: 88
-        sha256pre: "bffdc9e5df34e776"
-      "797766853":
-        name: "nimbus-gateway-windows-x64.exe"
-        size: 156827136
-        sha256pre: "abf8b0ceb15a1c24"
-      "797766854":
-        name: "nimbus-headless-11.17.0-x86_64.AppImage"
-        size: 119874752
-        sha256pre: "6f6ced1bd9d8ac8c"
-      "797766855":
-        name: "SHA256SUMS"
-        size: 3385
-        sha256pre: "70c983ca881ffc70"
-      "797766856":
-        name: "nimbus_amd64.deb.asc"
-        size: 228
-        sha256pre: "a5f1a8bfb917a6e0"
-      "797766857":
-        name: "nimbus-headless-macos-arm64.pkg"
-        size: 97223953
-        sha256pre: "6f3ea4e9434164c4"
-      "797766858":
-        name: "nimbus-headless-11.17.0-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "20a38d4fb43a9be2"
-      "797766859":
-        name: "nimbus-headless_11.17.0_amd64.deb"
-        size: 93465668
-        sha256pre: "a4a98321fa169a0b"
-      "797766860":
-        name: "nimbus-cli-macos-arm64"
-        size: 93403650
-        sha256pre: "781956c8125f1d3e"
-      "797772218":
+      "812226096":
+        name: "nimbus-cli-windows-x64.exe"
+        size: 119610368
+        sha256pre: "5cfd8d88bf185c8d"
+      "812232598":
         name: "latest.json"
         size: 1422
-        sha256pre: "99a98e8e38f4ecf3"
-  "460326363":
-    tag: "v11.18.0"
-    published_at: "2026-11-27T08:22:31Z"
+        sha256pre: "a74e3814da959984"
+  "467397448":
+    tag: "v11.25.0"
+    published_at: "2026-12-03T07:39:53Z"
     prerelease: false
     assets:
-      "799611658":
+      "826106637":
+        name: "nimbus-gateway-linux-x64.asc"
+        size: 228
+        sha256pre: "9708067a437e8d62"
+      "826106638":
+        name: "nimbus-headless-macos-x64.tar.gz"
+        size: 104238787
+        sha256pre: "00946f2247bc7ccd"
+      "826106639":
+        name: "nimbus-gateway-linux-x64.sha256"
+        size: 64
+        sha256pre: "2d8725d1dde645d0"
+      "826106640":
+        name: "nimbus_amd64.deb.asc"
+        size: 228
+        sha256pre: "d78bd4a59c430034"
+      "826106641":
         name: "uninstall.sh"
         size: 1666
         sha256pre: "0dbe93fd2d96c79b"
-      "799611661":
-        name: "nimbus_amd64.deb.asc"
+      "826106642":
+        name: "nimbus-headless-macos-x64.pkg"
+        size: 104206927
+        sha256pre: "2ee0d08ec5a09f1f"
+      "826106643":
+        name: "nimbus-headless-11.25.0-x86_64.rpm.asc"
         size: 228
-        sha256pre: "775d634aca347c36"
-      "799611662":
+        sha256pre: "230ccb455d5e8a6d"
+      "826106644":
+        name: "install.sh"
+        size: 22979
+        sha256pre: "69a1c21c950bf752"
+      "826106645":
+        name: "nimbus-v11.25.0-sbom.cdx.json"
+        size: 2178462
+        sha256pre: "103a2d5211ee73af"
+      "826106646":
+        name: "nimbus-gateway-macos-arm64"
+        size: 147546498
+        sha256pre: "ee7ddd1ed1ea1758"
+      "826106647":
+        name: "nimbus-verify.ps1"
+        size: 7256
+        sha256pre: "89e0a850a33311d1"
+      "826106648":
+        name: "nimbus-gateway-linux-x64.sig"
+        size: 88
+        sha256pre: "eb4711b5cee4d1e3"
+      "826106649":
+        name: "nimbus-gateway-linux-x64"
+        size: 160897200
+        sha256pre: "a3b60cbe6da712fd"
+      "826106650":
+        name: "nimbus-headless-11.25.0-x86_64.AppImage"
+        size: 120087744
+        sha256pre: "5f91e1f0130d4897"
+      "826106651":
+        name: "nimbus-cli-macos-arm64"
+        size: 93403650
+        sha256pre: "c4cef4e1457e535a"
+      "826106652":
+        name: "nimbus-cli-windows-x64.exe"
+        size: 119594496
+        sha256pre: "58f67c42ed45ae3b"
+      "826106653":
+        name: "nimbus-cli-macos-x64"
+        size: 102461744
+        sha256pre: "b0acc63694319231"
+      "826106654":
+        name: "install.ps1"
+        size: 43249
+        sha256pre: "c44a34ccac8408e8"
+      "826106657":
+        name: "nimbus_amd64.deb"
+        size: 93598032
+        sha256pre: "321e40cbd86d3b1a"
+      "826106658":
+        name: "uninstall.ps1"
+        size: 7321
+        sha256pre: "a419dcdb496e5521"
+      "826106661":
+        name: "nimbus-cli-linux-x64"
+        size: 113432752
+        sha256pre: "8a33b54b5f6453b3"
+      "826106662":
+        name: "nimbus-headless-11.25.0-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "e99a5d4b0b0530f4"
+      "826106663":
+        name: "nimbus-headless-linux-amd64-v11.25.0.tar.gz.asc"
+        size: 228
+        sha256pre: "80fd3893a0a80e38"
+      "826106664":
+        name: "nimbus-headless_11.25.0_amd64.deb"
+        size: 93598032
+        sha256pre: "321e40cbd86d3b1a"
+      "826106665":
+        name: "nimbus-headless-11.25.0-x86_64.rpm"
+        size: 51726269
+        sha256pre: "3dd10d46bd9d691b"
+      "826106666":
+        name: "nimbus-gateway-macos-x64"
+        size: 159723824
+        sha256pre: "842e8f453eff1831"
+      "826106667":
+        name: "Nimbus-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "e99a5d4b0b0530f4"
+      "826106668":
+        name: "nimbus-headless_11.25.0_amd64.deb.asc"
+        size: 228
+        sha256pre: "d78bd4a59c430034"
+      "826106669":
         name: "nimbus-verify.sh"
         size: 8827
         sha256pre: "747bbf9a63bacc87"
-      "799611664":
-        name: "nimbus-headless_11.18.0_amd64.deb.asc"
-        size: 228
-        sha256pre: "775d634aca347c36"
-      "799611666":
-        name: "nimbus-gateway-linux-x64.sha256"
-        size: 64
-        sha256pre: "a3ba6bb0f1b874bc"
-      "799611668":
+      "826106670":
+        name: "nimbus-headless-macos-arm64.pkg"
+        size: 97412293
+        sha256pre: "8f315096d6a3198f"
+      "826106671":
         name: "nimbus-headless-windows-x64.zip"
-        size: 120976150
-        sha256pre: "7531a6e9cc8afa3e"
-      "799611670":
-        name: "nimbus-headless-linux-amd64-v11.18.0.tar.gz.asc"
-        size: 228
-        sha256pre: "c61c4db6ae1eb5bd"
-      "799611671":
-        name: "nimbus-headless_11.18.0_amd64.deb"
-        size: 93473322
-        sha256pre: "8dd61ba95ca16e24"
-      "799611672":
+        size: 121154588
+        sha256pre: "18edd7d7deb86037"
+      "826106672":
         name: "nimbus-gateway-windows-x64.exe"
-        size: 156870656
-        sha256pre: "a62e45ded8d6070d"
-      "799611673":
-        name: "nimbus-cli-linux-x64"
-        size: 113428656
-        sha256pre: "8038895743aca04c"
-      "799611674":
-        name: "nimbus-gateway-macos-arm64"
-        size: 146869506
-        sha256pre: "ece38d3725797f31"
-      "799611676":
-        name: "nimbus-cli-macos-x64"
-        size: 102461744
-        sha256pre: "16b3626c7e896f77"
-      "799611677":
-        name: "nimbus-headless-11.18.0-x86_64.AppImage"
-        size: 119895232
-        sha256pre: "e8f8de41ffd4d8f0"
-      "799611678":
-        name: "nimbus-gateway-linux-x64.asc"
+        size: 157552640
+        sha256pre: "4cd1c28ea13c9cdc"
+      "826106673":
+        name: "nimbus-headless-macos-arm64.tar.gz"
+        size: 97455330
+        sha256pre: "901bf5fcc35a5051"
+      "826106676":
+        name: "nimbus-headless-windows-x64.msi"
+        size: 102182912
+        sha256pre: "75834d2429007157"
+      "826106677":
+        name: "Nimbus-x86_64.AppImage"
+        size: 120087744
+        sha256pre: "5f91e1f0130d4897"
+      "826106679":
+        name: "SHA256SUMS.asc"
         size: 228
-        sha256pre: "60684b3cecd404dd"
-      "799611679":
-        name: "install.ps1"
-        size: 32493
-        sha256pre: "211bdd20aa62a655"
-      "799611680":
-        name: "nimbus-cli-windows-x64.exe"
-        size: 119591424
-        sha256pre: "7f594accf4ef4c50"
-      "799611681":
-        name: "nimbus-verify.ps1"
-        size: 7256
-        sha256pre: "89e0a850a33311d1"
-      "799611684":
-        name: "Nimbus-x86_64.AppImage.asc"
+        sha256pre: "ff1e53f2cbbcfc75"
+      "826106682":
+        name: "SHA256SUMS"
+        size: 3385
+        sha256pre: "5002c8b410063119"
+      "826106684":
+        name: "nimbus-headless-linux-amd64-v11.25.0.tar.gz"
+        size: 118609365
+        sha256pre: "d95eb09e9fb26b8e"
+      "826111654":
+        name: "latest.json"
+        size: 1422
+        sha256pre: "1ba1aba7090e4b9a"
+  "467986899":
+    tag: "v12.0.0"
+    published_at: "2026-12-03T15:58:02Z"
+    prerelease: false
+    assets:
+      "827896153":
+        name: "nimbus-headless-12.0.0-x86_64.rpm.asc"
         size: 228
-        sha256pre: "3fd170a3ac000cd7"
-      "799611685":
-        name: "nimbus-headless-macos-x64.pkg"
-        size: 104028041
-        sha256pre: "dc5ebbcaa03f3932"
-      "799611686":
+        sha256pre: "8269d22303c6f6ff"
+      "827896154":
+        name: "nimbus-verify.sh"
+        size: 8827
+        sha256pre: "747bbf9a63bacc87"
+      "827896155":
         name: "uninstall.ps1"
         size: 7321
         sha256pre: "a419dcdb496e5521"
-      "799611687":
-        name: "SHA256SUMS"
-        size: 3385
-        sha256pre: "4ae621238227836c"
-      "799611688":
+      "827896157":
+        name: "nimbus-verify.ps1"
+        size: 7256
+        sha256pre: "89e0a850a33311d1"
+      "827896158":
         name: "nimbus_amd64.deb"
-        size: 93473322
-        sha256pre: "8dd61ba95ca16e24"
-      "799611690":
-        name: "nimbus-headless-11.18.0-x86_64.AppImage.asc"
+        size: 93630912
+        sha256pre: "2045a565d2444d28"
+      "827896159":
+        name: "nimbus-v12.0.0-sbom.cdx.json"
+        size: 2180267
+        sha256pre: "29d58b3c5bd1a14a"
+      "827896160":
+        name: "nimbus-headless-windows-x64.msi"
+        size: 102191104
+        sha256pre: "fe7f024b3edf389b"
+      "827896161":
+        name: "nimbus-gateway-linux-x64.asc"
         size: 228
-        sha256pre: "3fd170a3ac000cd7"
-      "799611691":
-        name: "Nimbus-x86_64.AppImage"
-        size: 119895232
-        sha256pre: "e8f8de41ffd4d8f0"
-      "799611692":
-        name: "nimbus-headless-linux-amd64-v11.18.0.tar.gz"
-        size: 118432001
-        sha256pre: "978cfffb61794ee0"
-      "799611693":
-        name: "nimbus-v11.18.0-sbom.cdx.json"
-        size: 2182326
-        sha256pre: "cb6230363ca518a1"
-      "799611695":
-        name: "nimbus-headless-macos-arm64.pkg"
-        size: 97234489
-        sha256pre: "7cbd5410eed3a405"
-      "799611697":
+        sha256pre: "25241bf06bedd183"
+      "827896162":
+        name: "nimbus-headless-linux-amd64-v12.0.0.tar.gz.asc"
+        size: 228
+        sha256pre: "f152dc019014d15d"
+      "827896163":
+        name: "nimbus-headless_12.0.0_amd64.deb"
+        size: 93630912
+        sha256pre: "2045a565d2444d28"
+      "827896164":
+        name: "nimbus-headless_12.0.0_amd64.deb.asc"
+        size: 228
+        sha256pre: "d8612f10ea62bc82"
+      "827896165":
+        name: "nimbus-gateway-linux-x64"
+        size: 160917680
+        sha256pre: "c8aa3c8532a3a360"
+      "827896166":
+        name: "nimbus-cli-windows-x64.exe"
+        size: 119603712
+        sha256pre: "75dbe5b6680d9713"
+      "827896167":
+        name: "nimbus-headless-12.0.0-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "821b4486e0093ebe"
+      "827896168":
+        name: "nimbus_amd64.deb.asc"
+        size: 228
+        sha256pre: "d8612f10ea62bc82"
+      "827896169":
+        name: "nimbus-gateway-macos-arm64"
+        size: 147563010
+        sha256pre: "48ed2d86b355519a"
+      "827896170":
+        name: "nimbus-headless-macos-x64.tar.gz"
+        size: 104251142
+        sha256pre: "454d4fdb3978077f"
+      "827896171":
+        name: "nimbus-gateway-linux-x64.sha256"
+        size: 64
+        sha256pre: "e869e28ff6d1daba"
+      "827896172":
+        name: "uninstall.sh"
+        size: 1666
+        sha256pre: "0dbe93fd2d96c79b"
+      "827896173":
+        name: "nimbus-gateway-windows-x64.exe"
+        size: 157572608
+        sha256pre: "356e82370a582fa3"
+      "827896174":
+        name: "nimbus-cli-macos-x64"
+        size: 102478128
+        sha256pre: "56f6238c8bd042b2"
+      "827896175":
         name: "nimbus-gateway-linux-x64.sig"
         size: 88
-        sha256pre: "93a7a8f4009389c7"
-      "799611699":
+        sha256pre: "f04a2a5ebb172ede"
+      "827896176":
+        name: "Nimbus-x86_64.AppImage"
+        size: 120091840
+        sha256pre: "052a328ca0f15ef0"
+      "827896177":
+        name: "nimbus-gateway-macos-x64"
+        size: 159740208
+        sha256pre: "b051d0dee24a1314"
+      "827896178":
+        name: "nimbus-headless-linux-amd64-v12.0.0.tar.gz"
+        size: 118620487
+        sha256pre: "af17e2b8e195eeb0"
+      "827896179":
+        name: "nimbus-headless-macos-arm64.pkg"
+        size: 97422538
+        sha256pre: "c6054224ea55f75d"
+      "827896180":
+        name: "SHA256SUMS.asc"
+        size: 228
+        sha256pre: "72685afbd2f059d6"
+      "827896182":
+        name: "nimbus-headless-12.0.0-x86_64.rpm"
+        size: 51733067
+        sha256pre: "12673ec53d5a5faf"
+      "827896184":
+        name: "Nimbus-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "821b4486e0093ebe"
+      "827896185":
         name: "install.sh"
         size: 22979
         sha256pre: "69a1c21c950bf752"
-      "799611700":
-        name: "nimbus-headless-11.18.0-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "afff9dae3f1ed27f"
-      "799611701":
-        name: "nimbus-headless-windows-x64.msi"
-        size: 102031360
-        sha256pre: "ed55fff5605806f9"
-      "799611704":
+      "827896186":
+        name: "nimbus-headless-macos-arm64.tar.gz"
+        size: 97458746
+        sha256pre: "a5d632789249994a"
+      "827896187":
+        name: "nimbus-headless-12.0.0-x86_64.AppImage"
+        size: 120091840
+        sha256pre: "052a328ca0f15ef0"
+      "827896188":
+        name: "nimbus-cli-linux-x64"
+        size: 113445040
+        sha256pre: "e42853260038e67c"
+      "827896189":
+        name: "nimbus-headless-macos-x64.pkg"
+        size: 104211299
+        sha256pre: "6766cf6600668993"
+      "827896190":
+        name: "SHA256SUMS"
+        size: 3376
+        sha256pre: "b98780ccd60514cf"
+      "827896191":
+        name: "install.ps1"
+        size: 43249
+        sha256pre: "c44a34ccac8408e8"
+      "827896192":
+        name: "nimbus-headless-windows-x64.zip"
+        size: 121162684
+        sha256pre: "e7abf3f13bc34a42"
+      "827896195":
         name: "nimbus-cli-macos-arm64"
-        size: 93403650
-        sha256pre: "aca10d08b9a47bf6"
-      "799611705":
+        size: 93420162
+        sha256pre: "330b44584022d7b0"
+      "827903378":
+        name: "latest.json"
+        size: 1417
+        sha256pre: "817160fe48a2baa9"
+  "468515712":
+    tag: "v12.1.0"
+    published_at: "2026-12-04T00:09:06Z"
+    prerelease: false
+    assets:
+      "829676797":
+        name: "SHA256SUMS"
+        size: 3376
+        sha256pre: "cdd5b6dc8772aee0"
+      "829676798":
+        name: "nimbus-headless-linux-amd64-v12.1.0.tar.gz"
+        size: 118619390
+        sha256pre: "d767b630b13429c1"
+      "829676799":
+        name: "uninstall.sh"
+        size: 1666
+        sha256pre: "0dbe93fd2d96c79b"
+      "829676800":
+        name: "nimbus_amd64.deb"
+        size: 93609218
+        sha256pre: "8326a13407baa605"
+      "829676801":
+        name: "uninstall.ps1"
+        size: 7321
+        sha256pre: "a419dcdb496e5521"
+      "829676802":
+        name: "nimbus-gateway-macos-x64"
+        size: 159772976
+        sha256pre: "8805172f8affbedd"
+      "829676803":
+        name: "nimbus-headless-12.1.0-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "ec93b6a6792c62db"
+      "829676804":
+        name: "nimbus-headless-linux-amd64-v12.1.0.tar.gz.asc"
+        size: 228
+        sha256pre: "44da1467820be4ff"
+      "829676805":
+        name: "nimbus-headless-windows-x64.zip"
+        size: 121168642
+        sha256pre: "407b9c1f40287965"
+      "829676806":
+        name: "nimbus-cli-windows-x64.exe"
+        size: 119609344
+        sha256pre: "1d5b6077ec52db4f"
+      "829676807":
+        name: "nimbus-headless-macos-x64.tar.gz"
+        size: 104257676
+        sha256pre: "89a763c6f102b0c0"
+      "829676808":
+        name: "nimbus-gateway-linux-x64"
+        size: 160938160
+        sha256pre: "310f1246045d84cb"
+      "829676809":
+        name: "nimbus-gateway-macos-arm64"
+        size: 147596034
+        sha256pre: "7d2a5293ee24aa83"
+      "829676810":
+        name: "nimbus-verify.sh"
+        size: 8827
+        sha256pre: "747bbf9a63bacc87"
+      "829676811":
+        name: "nimbus-headless_12.1.0_amd64.deb"
+        size: 93609218
+        sha256pre: "8326a13407baa605"
+      "829676812":
+        name: "nimbus-headless-windows-x64.msi"
+        size: 102187008
+        sha256pre: "c37ffbb04fc37196"
+      "829676814":
+        name: "nimbus-verify.ps1"
+        size: 7256
+        sha256pre: "89e0a850a33311d1"
+      "829676815":
+        name: "nimbus-headless-macos-arm64.tar.gz"
+        size: 97465311
+        sha256pre: "8af4a2b2cc71917c"
+      "829676816":
+        name: "nimbus-headless_12.1.0_amd64.deb.asc"
+        size: 228
+        sha256pre: "4421930d826ff1e2"
+      "829676817":
+        name: "nimbus-headless-12.1.0-x86_64.rpm"
+        size: 51739477
+        sha256pre: "8b6088ed8f8b6842"
+      "829676818":
+        name: "nimbus-headless-12.1.0-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "1e8319bf9a4f8dd9"
+      "829676819":
+        name: "nimbus_amd64.deb.asc"
+        size: 228
+        sha256pre: "4421930d826ff1e2"
+      "829676820":
+        name: "nimbus-headless-macos-x64.pkg"
+        size: 104217214
+        sha256pre: "e892ab9579dff190"
+      "829676821":
         name: "SHA256SUMS.asc"
         size: 228
-        sha256pre: "0f9930db67259108"
-      "799611707":
-        name: "nimbus-headless-macos-arm64.tar.gz"
-        size: 97272096
-        sha256pre: "808cecd8aebc5d80"
-      "799611711":
-        name: "nimbus-gateway-linux-x64"
-        size: 160217264
-        sha256pre: "46046949a2a730d7"
-      "799611712":
-        name: "nimbus-headless-macos-x64.tar.gz"
-        size: 104060933
-        sha256pre: "62b4e4dde725e0e1"
-      "799611713":
-        name: "nimbus-headless-11.18.0-x86_64.rpm"
-        size: 51626943
-        sha256pre: "ad72da56991f6fc3"
-      "799611716":
-        name: "nimbus-gateway-macos-x64"
-        size: 159035696
-        sha256pre: "ddfc97fb2ed18d51"
-      "799617214":
+        sha256pre: "ebf317a5414a1e8e"
+      "829676822":
+        name: "nimbus-gateway-linux-x64.sha256"
+        size: 64
+        sha256pre: "2362d2f88c6cfab4"
+      "829676824":
+        name: "nimbus-v12.1.0-sbom.cdx.json"
+        size: 2184478
+        sha256pre: "bf782af30a868a2f"
+      "829676825":
+        name: "nimbus-gateway-linux-x64.asc"
+        size: 228
+        sha256pre: "fa380ae27b590d71"
+      "829676826":
+        name: "nimbus-cli-macos-arm64"
+        size: 93420162
+        sha256pre: "b9b2c525db3069c2"
+      "829676827":
+        name: "nimbus-cli-macos-x64"
+        size: 102478128
+        sha256pre: "b6fde4499e6b1a32"
+      "829676828":
+        name: "Nimbus-x86_64.AppImage"
+        size: 120075456
+        sha256pre: "5bf22fcc34bbac32"
+      "829676829":
+        name: "nimbus-headless-macos-arm64.pkg"
+        size: 97430704
+        sha256pre: "f877341ce33eefe6"
+      "829676830":
+        name: "nimbus-gateway-linux-x64.sig"
+        size: 88
+        sha256pre: "88c5c6d18db6f63c"
+      "829676831":
+        name: "Nimbus-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "ec93b6a6792c62db"
+      "829676832":
+        name: "nimbus-cli-linux-x64"
+        size: 113449136
+        sha256pre: "3a287fa524faa22d"
+      "829676833":
+        name: "nimbus-gateway-windows-x64.exe"
+        size: 157592576
+        sha256pre: "d4a7d97ee50ecffc"
+      "829676834":
+        name: "nimbus-headless-12.1.0-x86_64.AppImage"
+        size: 120075456
+        sha256pre: "5bf22fcc34bbac32"
+      "829676835":
+        name: "install.sh"
+        size: 22979
+        sha256pre: "69a1c21c950bf752"
+      "829676837":
+        name: "install.ps1"
+        size: 43249
+        sha256pre: "c44a34ccac8408e8"
+      "829681506":
         name: "latest.json"
-        size: 1422
-        sha256pre: "598079dc79d656a7"
+        size: 1417
+        sha256pre: "c6e4181cf5078a75"
+  "468965357":
+    tag: "v12.2.0"
+    published_at: "2026-12-04T09:56:11Z"
+    prerelease: false
+    assets:
+      "831518732":
+        name: "nimbus-headless-macos-arm64.pkg"
+        size: 97440485
+        sha256pre: "2b8f4abe21f7f6c9"
+      "831518733":
+        name: "nimbus-verify.sh"
+        size: 8827
+        sha256pre: "747bbf9a63bacc87"
+      "831518734":
+        name: "nimbus-headless-linux-amd64-v12.2.0.tar.gz"
+        size: 118634853
+        sha256pre: "91d2ccd5b84b714c"
+      "831518736":
+        name: "nimbus-verify.ps1"
+        size: 7256
+        sha256pre: "89e0a850a33311d1"
+      "831518737":
+        name: "nimbus-headless-windows-x64.zip"
+        size: 121180562
+        sha256pre: "e50656031cebf859"
+      "831518738":
+        name: "uninstall.ps1"
+        size: 7321
+        sha256pre: "a419dcdb496e5521"
+      "831518740":
+        name: "nimbus-gateway-linux-x64.asc"
+        size: 228
+        sha256pre: "78bc67df138c79e9"
+      "831518741":
+        name: "nimbus-headless_12.2.0_amd64.deb.asc"
+        size: 228
+        sha256pre: "970f4613f4e93fdf"
+      "831518742":
+        name: "SHA256SUMS"
+        size: 3376
+        sha256pre: "c0ccba660c5eb565"
+      "831518743":
+        name: "nimbus-headless-windows-x64.msi"
+        size: 102211584
+        sha256pre: "c7d70146365cdf34"
+      "831518744":
+        name: "nimbus-gateway-linux-x64"
+        size: 160991408
+        sha256pre: "c92162e638016ec2"
+      "831518745":
+        name: "nimbus-cli-macos-arm64"
+        size: 93420162
+        sha256pre: "200e59cd6befc43f"
+      "831518746":
+        name: "install.ps1"
+        size: 43249
+        sha256pre: "c44a34ccac8408e8"
+      "831518747":
+        name: "nimbus-headless-12.2.0-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "64c702ed9728d410"
+      "831518748":
+        name: "SHA256SUMS.asc"
+        size: 228
+        sha256pre: "ab2a54233dfeacb1"
+      "831518749":
+        name: "Nimbus-x86_64.AppImage"
+        size: 120095936
+        sha256pre: "346453a0504d7d41"
+      "831518750":
+        name: "uninstall.sh"
+        size: 1666
+        sha256pre: "0dbe93fd2d96c79b"
+      "831518751":
+        name: "Nimbus-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "64c702ed9728d410"
+      "831518754":
+        name: "nimbus-headless-12.2.0-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "13e1e8e660d60279"
+      "831518755":
+        name: "nimbus-headless-12.2.0-x86_64.rpm"
+        size: 51744723
+        sha256pre: "01727d15f84b2015"
+      "831518756":
+        name: "nimbus-cli-windows-x64.exe"
+        size: 119609344
+        sha256pre: "61b0dfe7efc2b7e4"
+      "831518757":
+        name: "nimbus-gateway-linux-x64.sig"
+        size: 88
+        sha256pre: "7ac9315a4a2d2802"
+      "831518758":
+        name: "nimbus-headless-macos-x64.tar.gz"
+        size: 104265546
+        sha256pre: "f907273dc42ad5b5"
+      "831518759":
+        name: "nimbus-cli-macos-x64"
+        size: 102478128
+        sha256pre: "01d17f77bf14a8dd"
+      "831518760":
+        name: "nimbus-gateway-macos-arm64"
+        size: 147645570
+        sha256pre: "dd407d6be02fd592"
+      "831518761":
+        name: "nimbus-v12.2.0-sbom.cdx.json"
+        size: 2184478
+        sha256pre: "b5b965750771a36b"
+      "831518762":
+        name: "nimbus-headless_12.2.0_amd64.deb"
+        size: 93647770
+        sha256pre: "545ee55c4bdaab62"
+      "831518763":
+        name: "nimbus-gateway-linux-x64.sha256"
+        size: 64
+        sha256pre: "99337c2174a5d9c7"
+      "831518764":
+        name: "nimbus-gateway-macos-x64"
+        size: 159822128
+        sha256pre: "fd5a2e706a9015f9"
+      "831518765":
+        name: "nimbus_amd64.deb"
+        size: 93647770
+        sha256pre: "545ee55c4bdaab62"
+      "831518766":
+        name: "nimbus-headless-macos-x64.pkg"
+        size: 104230859
+        sha256pre: "fccbab6d4cfcf7c3"
+      "831518767":
+        name: "nimbus-cli-linux-x64"
+        size: 113449136
+        sha256pre: "b1a8aec54669bd95"
+      "831518769":
+        name: "nimbus-headless-macos-arm64.tar.gz"
+        size: 97480130
+        sha256pre: "ded1d9792724a6fd"
+      "831518770":
+        name: "install.sh"
+        size: 22979
+        sha256pre: "69a1c21c950bf752"
+      "831518771":
+        name: "nimbus-headless-linux-amd64-v12.2.0.tar.gz.asc"
+        size: 228
+        sha256pre: "8cabeade5c24585a"
+      "831518772":
+        name: "nimbus-gateway-windows-x64.exe"
+        size: 157645824
+        sha256pre: "9fa4f6c53e4343df"
+      "831518773":
+        name: "nimbus-headless-12.2.0-x86_64.AppImage"
+        size: 120095936
+        sha256pre: "346453a0504d7d41"
+      "831518779":
+        name: "nimbus_amd64.deb.asc"
+        size: 228
+        sha256pre: "970f4613f4e93fdf"
+      "831523865":
+        name: "latest.json"
+        size: 1417
+        sha256pre: "180341079823f3db"

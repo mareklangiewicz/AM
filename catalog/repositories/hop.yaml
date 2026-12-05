@@ -1,181 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1215001317
 repository: "golbin/hop"
-observed_at: "2026-11-27T12:29:28Z"
+observed_at: "2026-12-05T01:54:38Z"
 history_complete: true
 releases:
-  "378567427":
-    tag: "v0.4.3"
-    title: "HOP v0.4.3"
-    published_at: "2026-08-28T15:21:20Z"
-    prerelease: false
-    assets:
-      "533962874":
-        name: "HOP-linux-x64.AppImage"
-        size: 110082552
-        sha256pre: "040d0b4bf6f973da"
-      "533962875":
-        name: "HOP-linux-x64.AppImage.sig"
-        size: 412
-        sha256pre: "41a5e30de50b2d87"
-      "533962876":
-        name: "HOP-linux-x64.deb"
-        size: 33653770
-        sha256pre: "e42c937438cdd95c"
-      "533962877":
-        name: "HOP-linux-arm64.deb.sig"
-        size: 408
-        sha256pre: "9d320ea2ac981868"
-      "533962878":
-        name: "HOP-linux-arm64.deb"
-        size: 33359646
-        sha256pre: "0ed1f0056704fcf4"
-      "533962884":
-        name: "HOP-linux-x64.deb.sig"
-        size: 408
-        sha256pre: "70f74c781ccba9fb"
-      "533962887":
-        name: "HOP-linux-x64.rpm"
-        size: 33655121
-        sha256pre: "ada0ee3e18b31eda"
-      "533962890":
-        name: "HOP-linux-x64.rpm.sig"
-        size: 412
-        sha256pre: "546406eafe380824"
-      "533962936":
-        name: "HOP-macos-arm64.dmg"
-        size: 74044045
-        sha256pre: "a74446f8fc9813ee"
-      "533962956":
-        name: "HOP-macos-x64.dmg"
-        size: 78398290
-        sha256pre: "d2a9d4a2f9ef895e"
-      "533962962":
-        name: "HOP-updater-macos-arm64.app.tar.gz"
-        size: 75893747
-        sha256pre: "4d9316bff868ed0d"
-      "533962976":
-        name: "HOP-updater-macos-arm64.app.tar.gz.sig"
-        size: 400
-        sha256pre: "f2d73908e32a428a"
-      "533962980":
-        name: "HOP-updater-macos-x64.app.tar.gz"
-        size: 79730564
-        sha256pre: "c9e263c799b74770"
-      "533963010":
-        name: "HOP-updater-macos-x64.app.tar.gz.sig"
-        size: 400
-        sha256pre: "7d6808205d89012c"
-      "533963017":
-        name: "HOP-windows-x64.exe"
-        size: 28061729
-        sha256pre: "f98f9b3d2035a427"
-      "533963035":
-        name: "HOP-windows-x64.exe.sig"
-        size: 412
-        sha256pre: "86db1c92ac951b68"
-      "533963037":
-        name: "HOP-windows-x64.msi"
-        size: 31252480
-        sha256pre: "0d55d1375d9adb5e"
-      "533963043":
-        name: "HOP-windows-x64.msi.sig"
-        size: 412
-        sha256pre: "69598c972e1abc6b"
-      "533963044":
-        name: "SHA256SUMS.txt"
-        size: 1748
-        sha256pre: "9b94aa24f494b61f"
-      "533963055":
-        name: "latest.json"
-        size: 7373
-        sha256pre: "b345c41e08cc5b72"
-  "378686261":
-    tag: "v0.4.4"
-    title: "HOP v0.4.4"
-    published_at: "2026-08-28T18:26:30Z"
-    prerelease: false
-    assets:
-      "534189489":
-        name: "HOP-linux-x64.AppImage.sig"
-        size: 412
-        sha256pre: "33364c1d2094a970"
-      "534189490":
-        name: "HOP-linux-arm64.deb"
-        size: 33361860
-        sha256pre: "a98904f59fe8c37e"
-      "534189491":
-        name: "HOP-linux-arm64.deb.sig"
-        size: 408
-        sha256pre: "c6d29f9b67dd5337"
-      "534189492":
-        name: "HOP-linux-x64.deb"
-        size: 33655018
-        sha256pre: "ac2ac986321092d7"
-      "534189493":
-        name: "HOP-linux-x64.AppImage"
-        size: 110078456
-        sha256pre: "60c9cd49e40315dc"
-      "534189508":
-        name: "HOP-linux-x64.deb.sig"
-        size: 408
-        sha256pre: "c7d268418d17c8b2"
-      "534189509":
-        name: "HOP-linux-x64.rpm"
-        size: 33656242
-        sha256pre: "5c8a3404d571023e"
-      "534189511":
-        name: "HOP-linux-x64.rpm.sig"
-        size: 412
-        sha256pre: "04e99e203aa33b1b"
-      "534189532":
-        name: "HOP-macos-arm64.dmg"
-        size: 74047823
-        sha256pre: "a2a7b86c6aa0194a"
-      "534189642":
-        name: "HOP-macos-x64.dmg"
-        size: 78396325
-        sha256pre: "9f1508aee70c3f82"
-      "534189863":
-        name: "HOP-updater-macos-arm64.app.tar.gz"
-        size: 75901830
-        sha256pre: "c055808b6d1ef659"
-      "534189949":
-        name: "HOP-updater-macos-x64.app.tar.gz"
-        size: 79729281
-        sha256pre: "37c0cf36560375d5"
-      "534189952":
-        name: "HOP-updater-macos-arm64.app.tar.gz.sig"
-        size: 400
-        sha256pre: "ae19e812c8af9516"
-      "534189964":
-        name: "HOP-updater-macos-x64.app.tar.gz.sig"
-        size: 400
-        sha256pre: "147bd5ddae002d0e"
-      "534189988":
-        name: "HOP-windows-x64.exe"
-        size: 28058625
-        sha256pre: "cdc90edd3c030e6e"
-      "534190036":
-        name: "HOP-windows-x64.exe.sig"
-        size: 412
-        sha256pre: "28f81ca6857f10fe"
-      "534190044":
-        name: "HOP-windows-x64.msi"
-        size: 31256576
-        sha256pre: "bbcc0318c853b8e7"
-      "534190295":
-        name: "HOP-windows-x64.msi.sig"
-        size: 412
-        sha256pre: "96ab56b4088c8ee5"
-      "534190304":
-        name: "SHA256SUMS.txt"
-        size: 1748
-        sha256pre: "60a287c2bc763042"
-      "534190322":
-        name: "latest.json"
-        size: 7373
-        sha256pre: "c543fc6d5cb4a431"
   "406479344":
     tag: "v0.4.5"
     title: "HOP v0.4.5"
@@ -692,3 +520,175 @@ releases:
         name: "latest.json"
         size: 7373
         sha256pre: "7e12fd9e6f5b2161"
+  "462999684":
+    tag: "v0.5.5"
+    title: "HOP v0.5.5"
+    published_at: "2026-11-30T08:09:53Z"
+    prerelease: false
+    assets:
+      "811729408":
+        name: "HOP-linux-x64.AppImage.sig"
+        size: 412
+        sha256pre: "b060be2e96ed7d07"
+      "811729411":
+        name: "HOP-linux-x64.deb"
+        size: 40617598
+        sha256pre: "703400de924be198"
+      "811729413":
+        name: "HOP-linux-x64.AppImage"
+        size: 116537848
+        sha256pre: "c81ada2ecf707b2f"
+      "811729418":
+        name: "HOP-linux-arm64.deb"
+        size: 39709008
+        sha256pre: "4fd84d8aa40ffc4a"
+      "811729422":
+        name: "HOP-linux-arm64.deb.sig"
+        size: 408
+        sha256pre: "38d65da87258d188"
+      "811729466":
+        name: "HOP-linux-x64.deb.sig"
+        size: 408
+        sha256pre: "a2e6f877d82086ab"
+      "811729483":
+        name: "HOP-linux-x64.rpm"
+        size: 40617825
+        sha256pre: "9d46fc01ccb1d095"
+      "811729507":
+        name: "HOP-linux-x64.rpm.sig"
+        size: 412
+        sha256pre: "66a516923280eaf8"
+      "811729519":
+        name: "HOP-macos-arm64.dmg"
+        size: 54748711
+        sha256pre: "15f8fa119d2286d5"
+      "811729549":
+        name: "HOP-macos-x64.dmg"
+        size: 57018641
+        sha256pre: "9db711e380310619"
+      "811729554":
+        name: "HOP-updater-macos-arm64.app.tar.gz"
+        size: 55916694
+        sha256pre: "0ff3fc492232706c"
+      "811729579":
+        name: "HOP-updater-macos-arm64.app.tar.gz.sig"
+        size: 400
+        sha256pre: "60a5c14794770304"
+      "811729608":
+        name: "HOP-updater-macos-x64.app.tar.gz"
+        size: 57847934
+        sha256pre: "e34eab40872690c2"
+      "811729632":
+        name: "HOP-updater-macos-x64.app.tar.gz.sig"
+        size: 400
+        sha256pre: "12e21900f5b47039"
+      "811729641":
+        name: "HOP-windows-x64.exe"
+        size: 35171649
+        sha256pre: "b1614f359761a074"
+      "811729646":
+        name: "HOP-windows-x64.exe.sig"
+        size: 412
+        sha256pre: "95aa2da7f05386f7"
+      "811729657":
+        name: "HOP-windows-x64.msi"
+        size: 36380672
+        sha256pre: "aac6ecb48c83b04a"
+      "811729666":
+        name: "HOP-windows-x64.msi.sig"
+        size: 412
+        sha256pre: "25ecc33faf14c60d"
+      "811729668":
+        name: "SHA256SUMS.txt"
+        size: 1748
+        sha256pre: "39057c4be1935be9"
+      "811729702":
+        name: "latest.json"
+        size: 7373
+        sha256pre: "60b762c84c04652f"
+  "464330358":
+    tag: "v0.5.6"
+    title: "HOP v0.5.6"
+    published_at: "2026-12-01T07:33:16Z"
+    prerelease: false
+    assets:
+      "816283926":
+        name: "HOP-linux-x64.deb"
+        size: 40619850
+        sha256pre: "bc8122bd369a9eb9"
+      "816283934":
+        name: "HOP-linux-x64.AppImage.sig"
+        size: 412
+        sha256pre: "84e7bd6b7905667b"
+      "816283939":
+        name: "HOP-linux-arm64.deb.sig"
+        size: 408
+        sha256pre: "204f9e3031578244"
+      "816283941":
+        name: "HOP-linux-arm64.deb"
+        size: 39703768
+        sha256pre: "c665b195428fbe66"
+      "816283946":
+        name: "HOP-linux-x64.AppImage"
+        size: 116525560
+        sha256pre: "fb13360711bbdcc7"
+      "816283980":
+        name: "HOP-linux-x64.deb.sig"
+        size: 408
+        sha256pre: "c691122cb4a7f460"
+      "816283987":
+        name: "HOP-linux-x64.rpm"
+        size: 40620065
+        sha256pre: "b50e47ab91f22637"
+      "816284024":
+        name: "HOP-linux-x64.rpm.sig"
+        size: 412
+        sha256pre: "255ebf4ac0e85032"
+      "816284060":
+        name: "HOP-macos-arm64.dmg"
+        size: 54747117
+        sha256pre: "48cc76af39f07887"
+      "816284084":
+        name: "HOP-updater-macos-arm64.app.tar.gz"
+        size: 55916756
+        sha256pre: "28141a042153b45f"
+      "816284088":
+        name: "HOP-macos-x64.dmg"
+        size: 57025227
+        sha256pre: "cc82573ddcb87c99"
+      "816284122":
+        name: "HOP-updater-macos-arm64.app.tar.gz.sig"
+        size: 400
+        sha256pre: "0589995afbeb1bde"
+      "816284161":
+        name: "HOP-updater-macos-x64.app.tar.gz"
+        size: 57850380
+        sha256pre: "98e776c2c6f4e397"
+      "816284229":
+        name: "HOP-updater-macos-x64.app.tar.gz.sig"
+        size: 400
+        sha256pre: "d852c91b18d32074"
+      "816284246":
+        name: "HOP-windows-x64.exe"
+        size: 35159209
+        sha256pre: "060170b7b2883931"
+      "816284278":
+        name: "HOP-windows-x64.msi"
+        size: 36364288
+        sha256pre: "6e31056f4f3d34c7"
+      "816284279":
+        name: "HOP-windows-x64.exe.sig"
+        size: 412
+        sha256pre: "512518ac5955c965"
+      "816284301":
+        name: "HOP-windows-x64.msi.sig"
+        size: 412
+        sha256pre: "21ad00f6473004e3"
+      "816284304":
+        name: "SHA256SUMS.txt"
+        size: 1748
+        sha256pre: "43dd9ee3977629b4"
+      "816284328":
+        name: "latest.json"
+        size: 7373
+        sha256pre: "ce7ef583470cef6d"

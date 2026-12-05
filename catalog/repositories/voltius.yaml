@@ -1,1441 +1,777 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1213693437
 repository: "VoltiusApp/voltius"
-observed_at: "2026-11-27T12:29:14Z"
+observed_at: "2026-12-05T01:54:26Z"
 history_complete: false
 releases:
-  "457195081":
-    tag: "v0.84.0"
-    title: "Voltius v0.84.0"
-    published_at: "2026-11-24T19:17:45Z"
+  "464090080":
+    tag: "v0.89.0"
+    title: "Voltius v0.89.0"
+    published_at: "2026-12-01T00:13:40Z"
     prerelease: false
     assets:
-      "788467177":
-        name: "Voltius_0.84.0_amd64.deb"
-        size: 19378828
-        sha256pre: "e843ac0691bdfd15"
-      "788467240":
-        name: "Voltius_0.84.0_amd64.deb.sig"
-        size: 432
-        sha256pre: "0644d8681e5372a3"
-      "788467260":
-        name: "Voltius-0.84.0-1.x86_64.rpm"
-        size: 19383449
-        sha256pre: "52660cf81b2a38ac"
-      "788467310":
-        name: "Voltius-0.84.0-1.x86_64.rpm.sig"
-        size: 436
-        sha256pre: "31a851299c4b006d"
-      "788467344":
-        name: "Voltius_0.84.0_amd64.AppImage"
-        size: 96602616
-        sha256pre: "bb940cc3cae5944e"
-      "788467506":
-        name: "Voltius_0.84.0_amd64.AppImage.sig"
-        size: 440
-        sha256pre: "087098476b2b40a5"
-      "788467523":
-        name: "voltius_linux_x64"
-        size: 40056440
-        sha256pre: "1a790d283c169489"
-      "788474643":
-        name: "Voltius_0.84.0_arm64.deb"
-        size: 18695994
-        sha256pre: "82f38decf1de7443"
-      "788474713":
-        name: "Voltius_0.84.0_arm64.deb.sig"
-        size: 432
-        sha256pre: "890a07263fc1e31c"
-      "788474744":
-        name: "Voltius-0.84.0-1.aarch64.rpm"
-        size: 18702942
-        sha256pre: "2932f851dd6d1c22"
-      "788474803":
-        name: "Voltius-0.84.0-1.aarch64.rpm.sig"
-        size: 440
-        sha256pre: "6b122ae4e8fb5f45"
-      "788474826":
-        name: "Voltius_0.84.0_aarch64.AppImage"
-        size: 93850120
-        sha256pre: "4126df8a066aa01b"
-      "788475069":
-        name: "Voltius_0.84.0_aarch64.AppImage.sig"
-        size: 444
-        sha256pre: "1e63d81272e865ce"
-      "788475113":
-        name: "voltius_linux_arm64"
-        size: 35807376
-        sha256pre: "7d3d8ea573b760a2"
-      "788480247":
-        name: "Voltius_0.84.0_aarch64.apk"
-        size: 32417013
-        sha256pre: "1990fdcb57f75a54"
-      "788488274":
-        name: "Voltius_0.84.0_x64_en-US.msi"
-        size: 19652608
-        sha256pre: "958f32b87b12997d"
-      "788488414":
-        name: "Voltius_0.84.0_x64_en-US.msi.sig"
-        size: 440
-        sha256pre: "87c6f9d2119e1e44"
-      "788488459":
-        name: "Voltius_0.84.0_x64-setup.exe"
-        size: 14409569
-        sha256pre: "3c283208422ba789"
-      "788488513":
-        name: "Voltius_0.84.0_x64-setup.exe.sig"
-        size: 440
-        sha256pre: "64de7c11267f0b72"
-      "788488534":
-        name: "voltius_windows_x64.exe"
-        size: 47490560
-        sha256pre: "314914dd9fa90acb"
-      "788492600":
-        name: "Voltius_0.84.0_x64.dmg"
-        size: 18515742
-        sha256pre: "d157c2c68742f5c5"
-      "788492663":
-        name: "Voltius_0.84.0_x64.app.tar.gz"
-        size: 18433820
-        sha256pre: "5595f5b649e16806"
-      "788492733":
-        name: "Voltius_0.84.0_x64.app.tar.gz.sig"
+      "815003925":
+        name: "Voltius_0.89.0_x64.dmg"
+        size: 18694123
+        sha256pre: "7203cea7d40d28bd"
+      "815003994":
+        name: "Voltius_0.89.0_x64.app.tar.gz"
+        size: 18613758
+        sha256pre: "dc67510dae14042e"
+      "815004059":
+        name: "Voltius_0.89.0_x64.app.tar.gz.sig"
         size: 424
-        sha256pre: "856573c615a4de99"
-      "788492762":
+        sha256pre: "25c760c459719b92"
+      "815004086":
         name: "voltius_darwin_x64"
-        size: 34888544
-        sha256pre: "ac0a152837d343e3"
-      "788493062":
-        name: "Voltius_0.84.0_arm64_en-US.msi"
-        size: 18472960
-        sha256pre: "1a5db8f76428bb66"
-      "788493130":
-        name: "Voltius_0.84.0_arm64_en-US.msi.sig"
-        size: 440
-        sha256pre: "8afd5899218fe99d"
-      "788493162":
-        name: "Voltius_0.84.0_arm64-setup.exe"
-        size: 12885117
-        sha256pre: "3f2eef40a1569fc2"
-      "788493199":
-        name: "Voltius_0.84.0_arm64-setup.exe.sig"
-        size: 440
-        sha256pre: "919a89de6936e1b0"
-      "788493241":
-        name: "voltius_windows_arm64.exe"
-        size: 41062912
-        sha256pre: "3d5a6174a2cb6d2f"
-      "788509882":
-        name: "Voltius_0.84.0_aarch64.dmg"
-        size: 17127136
-        sha256pre: "87b601437a39feb8"
-      "788509971":
-        name: "Voltius_0.84.0_aarch64.app.tar.gz"
-        size: 17204400
-        sha256pre: "0395e51db80c82df"
-      "788510057":
-        name: "Voltius_0.84.0_aarch64.app.tar.gz.sig"
+        size: 35229392
+        sha256pre: "630c1a6ae33d1a07"
+      "815006153":
+        name: "Voltius_0.89.0_aarch64.dmg"
+        size: 17292407
+        sha256pre: "73e0916344da8997"
+      "815006301":
+        name: "Voltius_0.89.0_aarch64.app.tar.gz"
+        size: 17372384
+        sha256pre: "60f62f95a15339c4"
+      "815006417":
+        name: "Voltius_0.89.0_aarch64.app.tar.gz.sig"
         size: 424
-        sha256pre: "2f7c15f030fa2103"
-      "788510088":
+        sha256pre: "93074cfaf81e48e7"
+      "815006450":
         name: "voltius_darwin_aarch64"
-        size: 32207472
-        sha256pre: "31b02bc0c6da3d11"
-      "788511427":
+        size: 32538256
+        sha256pre: "ad68c11e289842e9"
+      "815009380":
+        name: "Voltius_0.89.0_amd64.deb"
+        size: 19561372
+        sha256pre: "49cba1b7f11cb302"
+      "815009442":
+        name: "Voltius_0.89.0_amd64.deb.sig"
+        size: 432
+        sha256pre: "a3aabee9b47e6c5d"
+      "815009487":
+        name: "Voltius-0.89.0-1.x86_64.rpm"
+        size: 19567789
+        sha256pre: "f215f26e3cc3937f"
+      "815009571":
+        name: "Voltius-0.89.0-1.x86_64.rpm.sig"
+        size: 436
+        sha256pre: "75597332dbc8fbd1"
+      "815009597":
+        name: "Voltius_0.89.0_amd64.AppImage"
+        size: 96770552
+        sha256pre: "a0bc7f09ab05c818"
+      "815009912":
+        name: "Voltius_0.89.0_amd64.AppImage.sig"
+        size: 440
+        sha256pre: "d61a5de817e57777"
+      "815009958":
+        name: "voltius_linux_x64"
+        size: 40410744
+        sha256pre: "b125ee4dccb5c7b6"
+      "815013864":
+        name: "Voltius_0.89.0_aarch64.apk"
+        size: 32563033
+        sha256pre: "cd0de4aafc25ec4d"
+      "815013988":
+        name: "Voltius_0.89.0_arm64.deb"
+        size: 18873472
+        sha256pre: "2c75f61a023d708b"
+      "815014056":
+        name: "Voltius_0.89.0_arm64.deb.sig"
+        size: 432
+        sha256pre: "b33e16e010989a29"
+      "815014080":
+        name: "Voltius-0.89.0-1.aarch64.rpm"
+        size: 18880736
+        sha256pre: "1cd984a8beff1b03"
+      "815014147":
+        name: "Voltius-0.89.0-1.aarch64.rpm.sig"
+        size: 440
+        sha256pre: "f23f94990b32e569"
+      "815014169":
+        name: "Voltius_0.89.0_aarch64.AppImage"
+        size: 94013960
+        sha256pre: "8103b5e21edbba92"
+      "815014297":
+        name: "Voltius_0.89.0_aarch64.AppImage.sig"
+        size: 444
+        sha256pre: "3ee661c01b00ee62"
+      "815014313":
+        name: "voltius_linux_arm64"
+        size: 36135056
+        sha256pre: "4d4f67ed7fecf776"
+      "815021833":
+        name: "Voltius_0.89.0_x64_en-US.msi"
+        size: 19804160
+        sha256pre: "4cfa2dc3dfa28e4c"
+      "815021913":
+        name: "Voltius_0.89.0_x64_en-US.msi.sig"
+        size: 440
+        sha256pre: "d381017c9c6c9453"
+      "815021940":
+        name: "Voltius_0.89.0_x64-setup.exe"
+        size: 14524470
+        sha256pre: "b1e4345e81644a9e"
+      "815022158":
+        name: "Voltius_0.89.0_x64-setup.exe.sig"
+        size: 440
+        sha256pre: "bda6fa6ea9f2857c"
+      "815022182":
+        name: "voltius_windows_x64.exe"
+        size: 47837184
+        sha256pre: "cb52b890a8566c68"
+      "815026124":
+        name: "Voltius_0.89.0_arm64_en-US.msi"
+        size: 18620416
+        sha256pre: "669ebe3a57a026fe"
+      "815026167":
+        name: "Voltius_0.89.0_arm64_en-US.msi.sig"
+        size: 440
+        sha256pre: "58e79656be575370"
+      "815026197":
+        name: "Voltius_0.89.0_arm64-setup.exe"
+        size: 12983039
+        sha256pre: "f88b340c9a5bbafa"
+      "815026240":
+        name: "Voltius_0.89.0_arm64-setup.exe.sig"
+        size: 440
+        sha256pre: "869a7f83022206ab"
+      "815026260":
+        name: "voltius_windows_arm64.exe"
+        size: 41375744
+        sha256pre: "bfe90e691d5269da"
+      "815027062":
         name: "latest.json"
-        size: 11197
-        sha256pre: "1058db61c197d845"
-      "788513012":
+        size: 11520
+        sha256pre: "ba4090fdfb769299"
+      "815029265":
         name: "plugin-catalog.json"
         size: 2555
-        sha256pre: "fed349a065390d52"
-      "788513730":
-        name: "Voltius_0.84.0_aarch64.AppImage.sha256"
+        sha256pre: "a8ebaf24b7142b68"
+      "815029888":
+        name: "Voltius_0.89.0_aarch64.AppImage.sha256"
         size: 98
-        sha256pre: "dd8d6cc15026f3ea"
-      "788513732":
-        name: "Voltius-0.84.0-1.x86_64.rpm.sha256"
+        sha256pre: "991a805f97de8d5b"
+      "815029889":
+        name: "Voltius_0.89.0_aarch64.apk.sha256"
+        size: 93
+        sha256pre: "2163436ee2572fa6"
+      "815029890":
+        name: "Voltius-0.89.0-1.x86_64.rpm.sha256"
         size: 94
-        sha256pre: "660a079f9197484e"
-      "788513733":
-        name: "Voltius_0.84.0_aarch64.app.tar.gz.sha256"
+        sha256pre: "55151ff2a3874fc8"
+      "815029891":
+        name: "Voltius_0.89.0_aarch64.app.tar.gz.sha256"
         size: 100
-        sha256pre: "49ae057ad5ed702c"
-      "788513734":
-        name: "Voltius_0.84.0_aarch64.apk.sha256"
+        sha256pre: "eb3172fdfbaa220f"
+      "815029892":
+        name: "Voltius-0.89.0-1.aarch64.rpm.sha256"
+        size: 95
+        sha256pre: "e08cb700d96c110e"
+      "815029914":
+        name: "Voltius_0.89.0_aarch64.dmg.sha256"
         size: 93
-        sha256pre: "6edd4ee9d59a9da8"
-      "788513735":
-        name: "Voltius-0.84.0-1.aarch64.rpm.sha256"
-        size: 95
-        sha256pre: "250e699a4f196754"
-      "788513763":
-        name: "Voltius_0.84.0_aarch64.dmg.sha256"
-        size: 93
-        sha256pre: "01baaa822c18f41c"
-      "788513764":
-        name: "Voltius_0.84.0_amd64.deb.sha256"
+        sha256pre: "e0a3a8b9e214d89f"
+      "815029915":
+        name: "Voltius_0.89.0_amd64.deb.sha256"
         size: 91
-        sha256pre: "53c603953480eb8d"
-      "788513765":
-        name: "Voltius_0.84.0_amd64.AppImage.sha256"
-        size: 96
-        sha256pre: "3def411354c18ff4"
-      "788513771":
-        name: "Voltius_0.84.0_arm64-setup.exe.sha256"
+        sha256pre: "58fbba7ab881f279"
+      "815029916":
+        name: "Voltius_0.89.0_arm64-setup.exe.sha256"
         size: 97
-        sha256pre: "caafa721790be763"
-      "788513773":
-        name: "Voltius_0.84.0_arm64.deb.sha256"
+        sha256pre: "030ab3ab457bb792"
+      "815029918":
+        name: "Voltius_0.89.0_amd64.AppImage.sha256"
+        size: 96
+        sha256pre: "15cc803d5b2dcca8"
+      "815029921":
+        name: "Voltius_0.89.0_arm64.deb.sha256"
         size: 91
-        sha256pre: "da0003faaad0858e"
-      "788513788":
-        name: "Voltius_0.84.0_arm64_en-US.msi.sha256"
+        sha256pre: "00f83bd63018e4cc"
+      "815029941":
+        name: "Voltius_0.89.0_arm64_en-US.msi.sha256"
         size: 97
-        sha256pre: "d8837153f9cc2641"
-      "788513789":
-        name: "Voltius_0.84.0_x64-setup.exe.sha256"
-        size: 95
-        sha256pre: "661c27b6e86bfc43"
-      "788513790":
-        name: "Voltius_0.84.0_x64.app.tar.gz.sha256"
+        sha256pre: "2602c6f7cf247cea"
+      "815029947":
+        name: "Voltius_0.89.0_x64.app.tar.gz.sha256"
         size: 96
-        sha256pre: "26548bc5e42de244"
-      "788513791":
-        name: "Voltius_0.84.0_x64_en-US.msi.sha256"
+        sha256pre: "c19ab845f022eb9a"
+      "815029949":
+        name: "Voltius_0.89.0_x64-setup.exe.sha256"
         size: 95
-        sha256pre: "3a3c2ef5c3f113d2"
-      "788513793":
-        name: "Voltius_0.84.0_x64.dmg.sha256"
+        sha256pre: "800cb1aac2e79cbf"
+      "815029952":
+        name: "Voltius_0.89.0_x64.dmg.sha256"
         size: 89
-        sha256pre: "4c50ba7f0cb324dc"
-      "788513831":
-        name: "voltius_darwin_aarch64.sha256"
-        size: 89
-        sha256pre: "0f1ca92f1a675f53"
-      "788513833":
+        sha256pre: "840b981992136d4b"
+      "815029961":
         name: "plugin-catalog.json.sha256"
         size: 86
-        sha256pre: "49da2572e70fb4c4"
-      "788513835":
+        sha256pre: "5d844d64e29ab6a8"
+      "815029966":
+        name: "Voltius_0.89.0_x64_en-US.msi.sha256"
+        size: 95
+        sha256pre: "9df27a298e634c5c"
+      "815029973":
+        name: "voltius_darwin_aarch64.sha256"
+        size: 89
+        sha256pre: "ecc82f8979a67de3"
+      "815029978":
         name: "voltius_darwin_x64.sha256"
         size: 85
-        sha256pre: "4fe18763256e9d46"
-      "788513836":
+        sha256pre: "0dd38997bdb33bbb"
+      "815029979":
         name: "voltius_linux_arm64.sha256"
         size: 86
-        sha256pre: "0bed1c4bd3bbed1e"
-      "788513837":
+        sha256pre: "a70f7debc9751b9e"
+      "815029981":
         name: "voltius_linux_x64.sha256"
         size: 84
-        sha256pre: "abd3e349cba28e49"
-      "788513871":
+        sha256pre: "2e88bfe964379928"
+      "815029997":
         name: "voltius_windows_arm64.exe.sha256"
         size: 92
-        sha256pre: "4475e62561dd60f9"
-      "788513872":
+        sha256pre: "2c0ff097ea62a798"
+      "815030005":
         name: "voltius_windows_x64.exe.sha256"
         size: 90
-        sha256pre: "cf197c4a4866c9c4"
-  "457241503":
-    tag: "v0.84.1"
-    title: "Voltius v0.84.1"
-    published_at: "2026-11-24T19:58:06Z"
+        sha256pre: "be01d66ffc2b3626"
+  "468261993":
+    tag: "v0.90.0"
+    title: "Voltius v0.90.0"
+    published_at: "2026-12-03T20:53:33Z"
     prerelease: false
     assets:
-      "788603877":
-        name: "Voltius_0.84.1_amd64.deb"
-        size: 19381510
-        sha256pre: "7414095a223b81ed"
-      "788604012":
-        name: "Voltius_0.84.1_amd64.deb.sig"
+      "828826141":
+        name: "Voltius_0.90.0_amd64.deb"
+        size: 21769370
+        sha256pre: "895459cf2edd4701"
+      "828826233":
+        name: "Voltius_0.90.0_amd64.deb.sig"
         size: 432
-        sha256pre: "1fe2f7fe0620c2cf"
-      "788604059":
-        name: "Voltius-0.84.1-1.x86_64.rpm"
-        size: 19386504
-        sha256pre: "f416347df3296b53"
-      "788604133":
-        name: "Voltius-0.84.1-1.x86_64.rpm.sig"
+        sha256pre: "f4e35da35a6453fd"
+      "828826271":
+        name: "Voltius-0.90.0-1.x86_64.rpm"
+        size: 21775642
+        sha256pre: "9c024425fc840bdc"
+      "828826420":
+        name: "Voltius-0.90.0-1.x86_64.rpm.sig"
         size: 436
-        sha256pre: "58e8635973aa83f9"
-      "788604165":
-        name: "Voltius_0.84.1_amd64.AppImage"
-        size: 96602616
-        sha256pre: "4b1c5a75b3788f63"
-      "788604550":
-        name: "Voltius_0.84.1_amd64.AppImage.sig"
+        sha256pre: "a36a443835efefd6"
+      "828826457":
+        name: "Voltius_0.90.0_amd64.AppImage"
+        size: 98769400
+        sha256pre: "b420c9ca8a5f3f90"
+      "828826672":
+        name: "Voltius_0.90.0_amd64.AppImage.sig"
         size: 440
-        sha256pre: "ebdd79aa57a67632"
-      "788604602":
+        sha256pre: "4cfa6dd053be302d"
+      "828826705":
         name: "voltius_linux_x64"
-        size: 40056440
-        sha256pre: "7d96c7ae2a884fb2"
-      "788611174":
-        name: "Voltius_0.84.1_arm64.deb"
-        size: 18696862
-        sha256pre: "4e028806bae4c933"
-      "788611256":
-        name: "Voltius_0.84.1_arm64.deb.sig"
+        size: 45039128
+        sha256pre: "eb8d1cf97e8d386a"
+      "828834278":
+        name: "Voltius_0.90.0_arm64.deb"
+        size: 20987674
+        sha256pre: "0f2d4c87005a98a6"
+      "828834392":
+        name: "Voltius_0.90.0_arm64.deb.sig"
         size: 432
-        sha256pre: "e8c12c4785f4bcbf"
-      "788611294":
-        name: "Voltius-0.84.1-1.aarch64.rpm"
-        size: 18704662
-        sha256pre: "70dd9eabe2f379a5"
-      "788611359":
-        name: "Voltius-0.84.1-1.aarch64.rpm.sig"
+        sha256pre: "7f17951603a67117"
+      "828834441":
+        name: "Voltius-0.90.0-1.aarch64.rpm"
+        size: 20993552
+        sha256pre: "0fef8587dfd3d654"
+      "828834524":
+        name: "Voltius-0.90.0-1.aarch64.rpm.sig"
         size: 440
-        sha256pre: "b83294c54ca5402e"
-      "788611381":
-        name: "Voltius_0.84.1_aarch64.AppImage"
-        size: 93850120
-        sha256pre: "9b98b550aaa4002d"
-      "788611596":
-        name: "Voltius_0.84.1_aarch64.AppImage.sig"
+        sha256pre: "154a27a92705d399"
+      "828834584":
+        name: "Voltius_0.90.0_aarch64.AppImage"
+        size: 95889928
+        sha256pre: "d3b5c9b033d50e63"
+      "828834927":
+        name: "Voltius_0.90.0_aarch64.AppImage.sig"
         size: 444
-        sha256pre: "d64adf0b338c48a8"
-      "788611622":
+        sha256pre: "76c51f75656c68ad"
+      "828834984":
         name: "voltius_linux_arm64"
-        size: 35807376
-        sha256pre: "891858000e7deeb6"
-      "788619562":
-        name: "Voltius_0.84.1_aarch64.apk"
-        size: 32417013
-        sha256pre: "ee2ba5ee634eec1c"
-      "788629828":
-        name: "Voltius_0.84.1_x64_en-US.msi"
-        size: 19652608
-        sha256pre: "4a3bf3c0239ec1a8"
-      "788629929":
-        name: "Voltius_0.84.1_x64_en-US.msi.sig"
+        size: 40202256
+        sha256pre: "a59b5c38e8a0d4b9"
+      "828837272":
+        name: "Voltius_0.90.0_arm64_en-US.msi"
+        size: 20815872
+        sha256pre: "00e6b0dd57e775cd"
+      "828837379":
+        name: "Voltius_0.90.0_arm64_en-US.msi.sig"
         size: 440
-        sha256pre: "9776edfb47e937b8"
-      "788629963":
-        name: "Voltius_0.84.1_x64-setup.exe"
-        size: 14412187
-        sha256pre: "9c0b62612c394bef"
-      "788630043":
-        name: "Voltius_0.84.1_x64-setup.exe.sig"
+        sha256pre: "ca9bbcb14c91d23c"
+      "828837411":
+        name: "Voltius_0.90.0_arm64-setup.exe"
+        size: 14457353
+        sha256pre: "853339ad909096f0"
+      "828837515":
+        name: "Voltius_0.90.0_arm64-setup.exe.sig"
         size: 440
-        sha256pre: "ffc550404a01b89e"
-      "788630076":
-        name: "voltius_windows_x64.exe"
-        size: 47490048
-        sha256pre: "ef5175df8cf0b3de"
-      "788630743":
-        name: "Voltius_0.84.1_x64.dmg"
-        size: 18514113
-        sha256pre: "c73c988a2851401e"
-      "788630866":
-        name: "Voltius_0.84.1_x64.app.tar.gz"
-        size: 18434027
-        sha256pre: "4b68ae7df6a38e55"
-      "788630931":
-        name: "Voltius_0.84.1_x64.app.tar.gz.sig"
-        size: 424
-        sha256pre: "c3264dcd5d18f7ba"
-      "788630970":
-        name: "voltius_darwin_x64"
-        size: 34888552
-        sha256pre: "317726471924ce9d"
-      "788634026":
-        name: "Voltius_0.84.1_aarch64.dmg"
-        size: 17124200
-        sha256pre: "eb679bc931a4c988"
-      "788634142":
-        name: "Voltius_0.84.1_aarch64.app.tar.gz"
-        size: 17205207
-        sha256pre: "9b8e414836ab1b7e"
-      "788634311":
-        name: "Voltius_0.84.1_aarch64.app.tar.gz.sig"
-        size: 424
-        sha256pre: "6adebca63dbe2563"
-      "788634340":
-        name: "voltius_darwin_aarch64"
-        size: 32207456
-        sha256pre: "66dc925b1b96ea57"
-      "788635384":
-        name: "Voltius_0.84.1_arm64_en-US.msi"
-        size: 18468864
-        sha256pre: "4f55ec4aef643b1d"
-      "788635635":
-        name: "Voltius_0.84.1_arm64_en-US.msi.sig"
-        size: 440
-        sha256pre: "877ec5b3b25dc52f"
-      "788635667":
-        name: "Voltius_0.84.1_arm64-setup.exe"
-        size: 12885443
-        sha256pre: "96b5bc190197bdf7"
-      "788635722":
-        name: "Voltius_0.84.1_arm64-setup.exe.sig"
-        size: 440
-        sha256pre: "4cadd7eae3fb5caa"
-      "788635747":
+        sha256pre: "18b0cba156436312"
+      "828837582":
         name: "voltius_windows_arm64.exe"
-        size: 41062400
-        sha256pre: "1ca9257ebb2a6784"
-      "788636762":
+        size: 46364672
+        sha256pre: "f992af7ea58dfa1f"
+      "828841542":
+        name: "Voltius_0.90.0_aarch64.apk"
+        size: 36623781
+        sha256pre: "bedf36118d484e02"
+      "828873029":
+        name: "Voltius_0.90.0_x64_en-US.msi"
+        size: 22138880
+        sha256pre: "2c52167eb22e9c9b"
+      "828873130":
+        name: "Voltius_0.90.0_x64_en-US.msi.sig"
+        size: 440
+        sha256pre: "8134d7895f46ae6d"
+      "828873166":
+        name: "Voltius_0.90.0_x64-setup.exe"
+        size: 16187868
+        sha256pre: "67fb16febf2bdf30"
+      "828873239":
+        name: "Voltius_0.90.0_x64-setup.exe.sig"
+        size: 440
+        sha256pre: "4e48c821b06993b0"
+      "828873278":
+        name: "voltius_windows_x64.exe"
+        size: 53603328
+        sha256pre: "54fd688a74d70e1b"
+      "828880133":
+        name: "Voltius_0.90.0_aarch64.dmg"
+        size: 19237286
+        sha256pre: "5aa0927bdb5ee274"
+      "828880220":
+        name: "Voltius_0.90.0_aarch64.app.tar.gz"
+        size: 19388895
+        sha256pre: "2fcd9675d9416654"
+      "828880333":
+        name: "Voltius_0.90.0_aarch64.app.tar.gz.sig"
+        size: 424
+        sha256pre: "7367b53dd971d7e6"
+      "828880395":
+        name: "voltius_darwin_aarch64"
+        size: 36460784
+        sha256pre: "ee0272e74dd4b017"
+      "828990231":
+        name: "Voltius_0.90.0_x64.dmg"
+        size: 20843247
+        sha256pre: "e9582160c64f24a0"
+      "828990318":
+        name: "Voltius_0.90.0_x64.app.tar.gz"
+        size: 20821821
+        sha256pre: "f303e13b9b8e68ab"
+      "828990490":
+        name: "Voltius_0.90.0_x64.app.tar.gz.sig"
+        size: 424
+        sha256pre: "74845d0287c55f91"
+      "828990521":
+        name: "voltius_darwin_x64"
+        size: 39553160
+        sha256pre: "58c6ff301bfc71d3"
+      "828993436":
         name: "latest.json"
-        size: 11107
-        sha256pre: "0db70730142f3ffa"
-      "788638647":
+        size: 14046
+        sha256pre: "91d18cf09506ace0"
+      "828996546":
         name: "plugin-catalog.json"
-        size: 2555
-        sha256pre: "fed349a065390d52"
-      "788639397":
-        name: "Voltius_0.84.1_aarch64.apk.sha256"
-        size: 93
-        sha256pre: "ea6f80998cef96dc"
-      "788639399":
-        name: "Voltius-0.84.1-1.aarch64.rpm.sha256"
-        size: 95
-        sha256pre: "96a900277553e8c7"
-      "788639409":
-        name: "Voltius_0.84.1_aarch64.AppImage.sha256"
-        size: 98
-        sha256pre: "c0e06d843e6e527d"
-      "788639415":
-        name: "Voltius-0.84.1-1.x86_64.rpm.sha256"
+        size: 2569
+        sha256pre: "84364e6248b74290"
+      "828997650":
+        name: "Voltius-0.90.0-1.x86_64.rpm.sha256"
         size: 94
-        sha256pre: "b4dae0187241798f"
-      "788639416":
-        name: "Voltius_0.84.1_aarch64.app.tar.gz.sha256"
-        size: 100
-        sha256pre: "8a8e296feefe89f5"
-      "788639449":
-        name: "Voltius_0.84.1_aarch64.dmg.sha256"
+        sha256pre: "a85aad2d6ed8dd57"
+      "828997651":
+        name: "Voltius_0.90.0_aarch64.AppImage.sha256"
+        size: 98
+        sha256pre: "80400d26cb43b8d3"
+      "828997652":
+        name: "Voltius-0.90.0-1.aarch64.rpm.sha256"
+        size: 95
+        sha256pre: "81ce45b74db01c6d"
+      "828997654":
+        name: "Voltius_0.90.0_aarch64.apk.sha256"
         size: 93
-        sha256pre: "194e8815f764e74e"
-      "788639452":
-        name: "Voltius_0.84.1_amd64.AppImage.sha256"
+        sha256pre: "32365e00e27c2ca1"
+      "828997665":
+        name: "Voltius_0.90.0_aarch64.app.tar.gz.sha256"
+        size: 100
+        sha256pre: "0d42c15d9643c587"
+      "828997684":
+        name: "Voltius_0.90.0_amd64.AppImage.sha256"
         size: 96
-        sha256pre: "8184678e56061a58"
-      "788639459":
-        name: "Voltius_0.84.1_arm64-setup.exe.sha256"
-        size: 97
-        sha256pre: "1aeacf14f8c5bc5f"
-      "788639460":
-        name: "Voltius_0.84.1_amd64.deb.sha256"
+        sha256pre: "52794a5c6dec71a2"
+      "828997686":
+        name: "Voltius_0.90.0_aarch64.dmg.sha256"
+        size: 93
+        sha256pre: "bf3a263a02680360"
+      "828997688":
+        name: "Voltius_0.90.0_amd64.deb.sha256"
         size: 91
-        sha256pre: "7966d7a70a42b222"
-      "788639472":
-        name: "Voltius_0.84.1_arm64.deb.sha256"
-        size: 91
-        sha256pre: "a929f7f4c1305db0"
-      "788639483":
-        name: "Voltius_0.84.1_arm64_en-US.msi.sha256"
+        sha256pre: "56b80a249896c61e"
+      "828997689":
+        name: "Voltius_0.90.0_arm64-setup.exe.sha256"
         size: 97
-        sha256pre: "78183af74c9865a4"
-      "788639492":
-        name: "Voltius_0.84.1_x64-setup.exe.sha256"
+        sha256pre: "6070c64ff78ddcb6"
+      "828997696":
+        name: "Voltius_0.90.0_arm64.deb.sha256"
+        size: 91
+        sha256pre: "a42a7bfd81c4f7b6"
+      "828997726":
+        name: "Voltius_0.90.0_arm64_en-US.msi.sha256"
+        size: 97
+        sha256pre: "c9614085ea731df2"
+      "828997728":
+        name: "Voltius_0.90.0_x64-setup.exe.sha256"
         size: 95
-        sha256pre: "2b6a9b30f9cb99f6"
-      "788639503":
-        name: "Voltius_0.84.1_x64.app.tar.gz.sha256"
+        sha256pre: "bd1a7ab0c125a1c1"
+      "828997731":
+        name: "Voltius_0.90.0_x64.app.tar.gz.sha256"
         size: 96
-        sha256pre: "962d9b4847f9397d"
-      "788639509":
-        name: "Voltius_0.84.1_x64.dmg.sha256"
+        sha256pre: "dbd498c858c73fee"
+      "828997735":
+        name: "Voltius_0.90.0_x64.dmg.sha256"
         size: 89
-        sha256pre: "07d8b2a9cfbd974b"
-      "788639511":
-        name: "Voltius_0.84.1_x64_en-US.msi.sha256"
+        sha256pre: "be84e3318a08fc1c"
+      "828997738":
+        name: "Voltius_0.90.0_x64_en-US.msi.sha256"
         size: 95
-        sha256pre: "c5fa9026a2c986e3"
-      "788639522":
-        name: "plugin-catalog.json.sha256"
-        size: 86
-        sha256pre: "49da2572e70fb4c4"
-      "788639525":
+        sha256pre: "44bafbd59dfa30e1"
+      "828997757":
         name: "voltius_darwin_aarch64.sha256"
         size: 89
-        sha256pre: "6f90c06158f63d92"
-      "788639548":
-        name: "voltius_darwin_x64.sha256"
-        size: 85
-        sha256pre: "d9e2fa78f09d43f9"
-      "788639550":
-        name: "voltius_linux_arm64.sha256"
-        size: 86
-        sha256pre: "2dfc73dbc8b425a1"
-      "788639557":
-        name: "voltius_windows_arm64.exe.sha256"
-        size: 92
-        sha256pre: "3ea02e4850091a38"
-      "788639562":
-        name: "voltius_linux_x64.sha256"
-        size: 84
-        sha256pre: "32d972b806d9f063"
-      "788639565":
-        name: "voltius_windows_x64.exe.sha256"
-        size: 90
-        sha256pre: "9cc6f2a480b5d06e"
-  "459667680":
-    tag: "v0.85.0"
-    title: "Voltius v0.85.0"
-    published_at: "2026-11-26T16:58:25Z"
-    prerelease: false
-    assets:
-      "796827586":
-        name: "Voltius_0.85.0_arm64.deb"
-        size: 18696760
-        sha256pre: "f998fc3da28b50a2"
-      "796827701":
-        name: "Voltius_0.85.0_arm64.deb.sig"
-        size: 432
-        sha256pre: "63e80c076c8db0db"
-      "796827728":
-        name: "Voltius-0.85.0-1.aarch64.rpm"
-        size: 18703821
-        sha256pre: "a189aaf7060a4b30"
-      "796827832":
-        name: "Voltius-0.85.0-1.aarch64.rpm.sig"
-        size: 440
-        sha256pre: "e1467fdddc901a2e"
-      "796827864":
-        name: "Voltius_0.85.0_aarch64.AppImage"
-        size: 93846024
-        sha256pre: "7aebd5f57f58294e"
-      "796827978":
-        name: "Voltius_0.85.0_amd64.deb"
-        size: 19381344
-        sha256pre: "7c742c0248f7c025"
-      "796828057":
-        name: "Voltius_0.85.0_amd64.deb.sig"
-        size: 432
-        sha256pre: "8b8a46c310bbd4ee"
-      "796828087":
-        name: "Voltius-0.85.0-1.x86_64.rpm"
-        size: 19386163
-        sha256pre: "1816ef423f6d6c97"
-      "796828090":
-        name: "Voltius_0.85.0_aarch64.AppImage.sig"
-        size: 444
-        sha256pre: "f090b61019780e92"
-      "796828131":
-        name: "voltius_linux_arm64"
-        size: 35807376
-        sha256pre: "d0598c4ab5b20b04"
-      "796828172":
-        name: "Voltius-0.85.0-1.x86_64.rpm.sig"
-        size: 436
-        sha256pre: "8976d2e29586741a"
-      "796828199":
-        name: "Voltius_0.85.0_amd64.AppImage"
-        size: 96606712
-        sha256pre: "715903f6f01a6d29"
-      "796828401":
-        name: "Voltius_0.85.0_amd64.AppImage.sig"
-        size: 440
-        sha256pre: "ed7c278aea85ad43"
-      "796828457":
-        name: "voltius_linux_x64"
-        size: 40056440
-        sha256pre: "ee3bb5ba78b3b524"
-      "796839574":
-        name: "Voltius_0.85.0_aarch64.apk"
-        size: 32417013
-        sha256pre: "5e7b9ab87b94ea4b"
-      "796840112":
-        name: "Voltius_0.85.0_arm64_en-US.msi"
-        size: 18472960
-        sha256pre: "ae598e4d5f46e414"
-      "796840263":
-        name: "Voltius_0.85.0_arm64_en-US.msi.sig"
-        size: 440
-        sha256pre: "24a4c2de6d35c559"
-      "796840325":
-        name: "Voltius_0.85.0_arm64-setup.exe"
-        size: 12884518
-        sha256pre: "ef05434f66b26b68"
-      "796840399":
-        name: "Voltius_0.85.0_arm64-setup.exe.sig"
-        size: 440
-        sha256pre: "c83be562ee0330b1"
-      "796840449":
-        name: "voltius_windows_arm64.exe"
-        size: 41062400
-        sha256pre: "10e228b798918c50"
-      "796851659":
-        name: "Voltius_0.85.0_aarch64.dmg"
-        size: 17125489
-        sha256pre: "e231d9204e2b85f1"
-      "796851785":
-        name: "Voltius_0.85.0_aarch64.app.tar.gz"
-        size: 17205515
-        sha256pre: "dafc6bdcecb7561d"
-      "796851868":
-        name: "Voltius_0.85.0_aarch64.app.tar.gz.sig"
-        size: 424
-        sha256pre: "d5e29c60e5cfb39d"
-      "796851900":
-        name: "voltius_darwin_aarch64"
-        size: 32207456
-        sha256pre: "dd8c0fb2f850d133"
-      "796853220":
-        name: "Voltius_0.85.0_x64.dmg"
-        size: 18513746
-        sha256pre: "5f0977e1aa05daeb"
-      "796853358":
-        name: "Voltius_0.85.0_x64.app.tar.gz"
-        size: 18433504
-        sha256pre: "5da630c706189fbe"
-      "796853505":
-        name: "Voltius_0.85.0_x64.app.tar.gz.sig"
-        size: 424
-        sha256pre: "cd7b752ffb60ab3a"
-      "796853535":
-        name: "voltius_darwin_x64"
-        size: 34892640
-        sha256pre: "ecfffdde5dc43183"
-      "796854811":
-        name: "Voltius_0.85.0_x64_en-US.msi"
-        size: 19652608
-        sha256pre: "af391b6eb3f1574b"
-      "796854861":
-        name: "Voltius_0.85.0_x64_en-US.msi.sig"
-        size: 440
-        sha256pre: "f76a848213375d0b"
-      "796854889":
-        name: "Voltius_0.85.0_x64-setup.exe"
-        size: 14417251
-        sha256pre: "9436b848f31a300d"
-      "796854955":
-        name: "Voltius_0.85.0_x64-setup.exe.sig"
-        size: 440
-        sha256pre: "32c8f0209c64a9b5"
-      "796854988":
-        name: "voltius_windows_x64.exe"
-        size: 47494144
-        sha256pre: "aabea96bb57216e9"
-      "796856046":
-        name: "latest.json"
-        size: 11408
-        sha256pre: "e9b070ce11c71940"
-      "796857893":
-        name: "plugin-catalog.json"
-        size: 2555
-        sha256pre: "fed349a065390d52"
-      "796858750":
-        name: "Voltius_0.85.0_aarch64.app.tar.gz.sha256"
-        size: 100
-        sha256pre: "d6fcee97c12f6083"
-      "796858751":
-        name: "Voltius-0.85.0-1.aarch64.rpm.sha256"
-        size: 95
-        sha256pre: "e00244a76710bd0f"
-      "796858752":
-        name: "Voltius-0.85.0-1.x86_64.rpm.sha256"
-        size: 94
-        sha256pre: "ba01d6b4f2522884"
-      "796858753":
-        name: "Voltius_0.85.0_aarch64.AppImage.sha256"
-        size: 98
-        sha256pre: "2707fc97f39edfc5"
-      "796858756":
-        name: "Voltius_0.85.0_aarch64.apk.sha256"
-        size: 93
-        sha256pre: "447e934ec454e83e"
-      "796858774":
-        name: "Voltius_0.85.0_aarch64.dmg.sha256"
-        size: 93
-        sha256pre: "5f099cae7d664b13"
-      "796858776":
-        name: "Voltius_0.85.0_amd64.AppImage.sha256"
-        size: 96
-        sha256pre: "04527a3d152c8c86"
-      "796858784":
-        name: "Voltius_0.85.0_arm64-setup.exe.sha256"
-        size: 97
-        sha256pre: "14b05cfc2a776428"
-      "796858788":
-        name: "Voltius_0.85.0_amd64.deb.sha256"
-        size: 91
-        sha256pre: "656fd941bbd8792b"
-      "796858790":
-        name: "Voltius_0.85.0_arm64.deb.sha256"
-        size: 91
-        sha256pre: "f51d77e08dc21dd2"
-      "796858815":
-        name: "Voltius_0.85.0_arm64_en-US.msi.sha256"
-        size: 97
-        sha256pre: "59aeefdbafbb03ae"
-      "796858819":
-        name: "Voltius_0.85.0_x64-setup.exe.sha256"
-        size: 95
-        sha256pre: "788cdc6b96c22bc1"
-      "796858820":
-        name: "Voltius_0.85.0_x64.app.tar.gz.sha256"
-        size: 96
-        sha256pre: "b15216d9d4c3e8d3"
-      "796858821":
-        name: "Voltius_0.85.0_x64.dmg.sha256"
-        size: 89
-        sha256pre: "55df63947d186a6e"
-      "796858824":
-        name: "Voltius_0.85.0_x64_en-US.msi.sha256"
-        size: 95
-        sha256pre: "4b90b11500da0573"
-      "796858851":
+        sha256pre: "36de10db02b83e85"
+      "828997763":
         name: "plugin-catalog.json.sha256"
         size: 86
-        sha256pre: "49da2572e70fb4c4"
-      "796858856":
-        name: "voltius_darwin_x64.sha256"
-        size: 85
-        sha256pre: "dfe882f8e3ea6d48"
-      "796858857":
+        sha256pre: "73cad6c900be2399"
+      "828997784":
         name: "voltius_linux_arm64.sha256"
         size: 86
-        sha256pre: "26d0396f095b0507"
-      "796858862":
+        sha256pre: "ea1dc7f9aac9448b"
+      "828997786":
         name: "voltius_linux_x64.sha256"
         size: 84
-        sha256pre: "391969fbd933d33a"
-      "796858866":
-        name: "voltius_darwin_aarch64.sha256"
-        size: 89
-        sha256pre: "2ab23c5312c7ec2b"
-      "796858887":
-        name: "voltius_windows_x64.exe.sha256"
-        size: 90
-        sha256pre: "e2e90bea7a7feadd"
-      "796858895":
+        sha256pre: "2f8affad8da08661"
+      "828997790":
+        name: "voltius_darwin_x64.sha256"
+        size: 85
+        sha256pre: "9c86e206f76b4220"
+      "828997803":
         name: "voltius_windows_arm64.exe.sha256"
         size: 92
-        sha256pre: "03783462b24e6bc5"
-  "459691050":
-    tag: "plugin-gist-sync-v1.3.7"
-    published_at: "2026-11-26T16:59:24Z"
+        sha256pre: "c9781c33cb51dde9"
+      "828997813":
+        name: "voltius_windows_x64.exe.sha256"
+        size: 90
+        sha256pre: "69cf5ac228c49503"
+  "468332938":
+    tag: "plugin-docker-v1.6.1"
+    published_at: "2026-12-03T20:52:34Z"
     prerelease: false
     assets:
-      "796863115":
+      "828995305":
+        name: "manifest.json"
+        size: 1595
+        sha256pre: "f8ec50feafe65341"
+      "828995314":
         name: "index.js"
-        size: 62973
-        sha256pre: "79f4a2d8115ab890"
-      "796863116":
+        size: 123885
+        sha256pre: "19e0f498f458106c"
+  "468333004":
+    tag: "plugin-gist-sync-v1.3.8"
+    published_at: "2026-12-03T20:52:37Z"
+    prerelease: false
+    assets:
+      "828995441":
         name: "manifest.json"
         size: 470
-        sha256pre: "22b725c51727ca63"
-  "459859292":
-    tag: "tmux-3.8-2"
-    title: "tmux 3.8 (static)"
-    published_at: "2026-11-26T20:11:08Z"
-    prerelease: true
-    assets:
-      "797526853":
-        name: "tmux-3.8-x86_64"
-        size: 1715600
-        sha256pre: "212c66888ba6f05b"
-      "797526858":
-        name: "tmux-3.8-aarch64"
-        size: 1761888
-        sha256pre: "d1e0e54ab877b9c5"
-      "797526861":
-        name: "SHA256SUMS"
-        size: 165
-        sha256pre: "8998cfd677b115b2"
-  "459876886":
-    tag: "v0.85.1"
-    title: "Voltius v0.85.1"
-    published_at: "2026-11-26T20:55:33Z"
+        sha256pre: "726e521bb7e75452"
+      "828995443":
+        name: "index.js"
+        size: 66146
+        sha256pre: "a9fccd40104b4153"
+  "468333064":
+    tag: "plugin-monitoring-v1.3.7"
+    published_at: "2026-12-03T20:52:40Z"
     prerelease: false
     assets:
-      "797624855":
-        name: "Voltius_0.85.1_x64.dmg"
-        size: 18514999
-        sha256pre: "85f47a7955c64833"
-      "797625198":
-        name: "Voltius_0.85.1_x64.app.tar.gz"
-        size: 18433057
-        sha256pre: "d23810a5b906a600"
-      "797625294":
-        name: "Voltius_0.85.1_x64.app.tar.gz.sig"
-        size: 424
-        sha256pre: "2e1ebb29150a9953"
-      "797625321":
-        name: "voltius_darwin_x64"
-        size: 34892648
-        sha256pre: "d897757d39112519"
-      "797635281":
-        name: "Voltius_0.85.1_amd64.deb"
-        size: 19380514
-        sha256pre: "aaab79bf01bf4760"
-      "797635317":
-        name: "Voltius_0.85.1_amd64.deb.sig"
-        size: 432
-        sha256pre: "29ab208e8a18e4e5"
-      "797635335":
-        name: "Voltius-0.85.1-1.x86_64.rpm"
-        size: 19384463
-        sha256pre: "e6b5839479a2cf92"
-      "797635402":
-        name: "Voltius-0.85.1-1.x86_64.rpm.sig"
-        size: 436
-        sha256pre: "fea64eacafbb7ba6"
-      "797635418":
-        name: "Voltius_0.85.1_amd64.AppImage"
-        size: 96606712
-        sha256pre: "cca9779793fe618e"
-      "797635573":
-        name: "Voltius_0.85.1_amd64.AppImage.sig"
-        size: 440
-        sha256pre: "8faea116408a4083"
-      "797635586":
-        name: "voltius_linux_x64"
-        size: 40057336
-        sha256pre: "fb7c7fc25a087378"
-      "797638566":
-        name: "Voltius_0.85.1_arm64.deb"
-        size: 18699056
-        sha256pre: "f86b0aede24be239"
-      "797638627":
-        name: "Voltius_0.85.1_arm64.deb.sig"
-        size: 432
-        sha256pre: "2fdd7383666448b2"
-      "797638654":
-        name: "Voltius-0.85.1-1.aarch64.rpm"
-        size: 18704000
-        sha256pre: "f5827e6ec175770b"
-      "797638724":
-        name: "Voltius-0.85.1-1.aarch64.rpm.sig"
-        size: 440
-        sha256pre: "ae38c18c0331d100"
-      "797638746":
-        name: "Voltius_0.85.1_aarch64.AppImage"
-        size: 93841928
-        sha256pre: "a7321d66167dc471"
-      "797638925":
-        name: "Voltius_0.85.1_aarch64.AppImage.sig"
-        size: 444
-        sha256pre: "8973065bfb40d47e"
-      "797638959":
-        name: "voltius_linux_arm64"
-        size: 35807376
-        sha256pre: "f02c90d67cc4040b"
-      "797639905":
-        name: "Voltius_0.85.1_aarch64.apk"
-        size: 32417333
-        sha256pre: "a253eb481a23b685"
-      "797656124":
-        name: "Voltius_0.85.1_x64_en-US.msi"
-        size: 19656704
-        sha256pre: "cc926f1433ceb65b"
-      "797656200":
-        name: "Voltius_0.85.1_x64_en-US.msi.sig"
-        size: 440
-        sha256pre: "b625a11b86df8aeb"
-      "797656218":
-        name: "Voltius_0.85.1_x64-setup.exe"
-        size: 14417416
-        sha256pre: "b6862b6f67609912"
-      "797656268":
-        name: "Voltius_0.85.1_x64-setup.exe.sig"
-        size: 440
-        sha256pre: "1a883214dedac8bb"
-      "797656281":
-        name: "voltius_windows_x64.exe"
-        size: 47495680
-        sha256pre: "7a2a6e4d1c0b02d9"
-      "797658082":
-        name: "Voltius_0.85.1_aarch64.dmg"
-        size: 17125824
-        sha256pre: "de21ccff29a9bc13"
-      "797658188":
-        name: "Voltius_0.85.1_aarch64.app.tar.gz"
-        size: 17204624
-        sha256pre: "660cadb096c55e8d"
-      "797658703":
-        name: "Voltius_0.85.1_aarch64.app.tar.gz.sig"
-        size: 424
-        sha256pre: "fcca999e744ebc24"
-      "797658723":
-        name: "voltius_darwin_aarch64"
-        size: 32207456
-        sha256pre: "ff290162b2f16d14"
-      "797660988":
-        name: "Voltius_0.85.1_arm64_en-US.msi"
-        size: 18468864
-        sha256pre: "0a86455b1bdf2ba3"
-      "797661041":
-        name: "Voltius_0.85.1_arm64_en-US.msi.sig"
-        size: 440
-        sha256pre: "81b27b7f92de58ab"
-      "797661068":
-        name: "Voltius_0.85.1_arm64-setup.exe"
-        size: 12883871
-        sha256pre: "e2ba0fb40e12f27e"
-      "797661115":
-        name: "Voltius_0.85.1_arm64-setup.exe.sig"
-        size: 440
-        sha256pre: "410d353f6a3f3d22"
-      "797661147":
-        name: "voltius_windows_arm64.exe"
-        size: 41063424
-        sha256pre: "f746f08607992628"
-      "797662004":
-        name: "latest.json"
-        size: 11328
-        sha256pre: "6021446e64040bec"
-      "797663849":
-        name: "plugin-catalog.json"
-        size: 2555
-        sha256pre: "a8ebaf24b7142b68"
-      "797664567":
-        name: "Voltius-0.85.1-1.x86_64.rpm.sha256"
-        size: 94
-        sha256pre: "8cf8f0a4805d0c9b"
-      "797664568":
-        name: "Voltius_0.85.1_aarch64.AppImage.sha256"
-        size: 98
-        sha256pre: "e93d55f67b1e250a"
-      "797664570":
-        name: "Voltius-0.85.1-1.aarch64.rpm.sha256"
-        size: 95
-        sha256pre: "9c32d62ca861fb99"
-      "797664571":
-        name: "Voltius_0.85.1_aarch64.app.tar.gz.sha256"
-        size: 100
-        sha256pre: "045d3228374688a0"
-      "797664572":
-        name: "Voltius_0.85.1_aarch64.apk.sha256"
-        size: 93
-        sha256pre: "275ffbd9ae54ffc1"
-      "797664674":
-        name: "Voltius_0.85.1_aarch64.dmg.sha256"
-        size: 93
-        sha256pre: "356db282d76700d5"
-      "797664692":
-        name: "Voltius_0.85.1_amd64.deb.sha256"
-        size: 91
-        sha256pre: "cae7512199696f1e"
-      "797664695":
-        name: "Voltius_0.85.1_amd64.AppImage.sha256"
-        size: 96
-        sha256pre: "e4717ca211d628b1"
-      "797664703":
-        name: "Voltius_0.85.1_arm64-setup.exe.sha256"
-        size: 97
-        sha256pre: "4c8f6f4c0ac8f195"
-      "797664706":
-        name: "Voltius_0.85.1_arm64.deb.sha256"
-        size: 91
-        sha256pre: "9d387ca092d33b7d"
-      "797664721":
-        name: "Voltius_0.85.1_arm64_en-US.msi.sha256"
-        size: 97
-        sha256pre: "d9028e17ca8d3c95"
-      "797664724":
-        name: "Voltius_0.85.1_x64-setup.exe.sha256"
-        size: 95
-        sha256pre: "c9645d43bb9d8c16"
-      "797664725":
-        name: "Voltius_0.85.1_x64.app.tar.gz.sha256"
-        size: 96
-        sha256pre: "d4a7f1938363146f"
-      "797664728":
-        name: "Voltius_0.85.1_x64.dmg.sha256"
-        size: 89
-        sha256pre: "bc15a9fd6d081557"
-      "797664735":
-        name: "Voltius_0.85.1_x64_en-US.msi.sha256"
-        size: 95
-        sha256pre: "b73ce36c664bf2ae"
-      "797664742":
-        name: "plugin-catalog.json.sha256"
-        size: 86
-        sha256pre: "5d844d64e29ab6a8"
-      "797664743":
-        name: "voltius_darwin_aarch64.sha256"
-        size: 89
-        sha256pre: "940dcde2583f086e"
-      "797664753":
-        name: "voltius_darwin_x64.sha256"
-        size: 85
-        sha256pre: "5c2d090af52cac6c"
-      "797664755":
-        name: "voltius_linux_arm64.sha256"
-        size: 86
-        sha256pre: "c46a0cd1f5568325"
-      "797664765":
-        name: "voltius_linux_x64.sha256"
-        size: 84
-        sha256pre: "0f7d08a019a8af12"
-      "797664780":
-        name: "voltius_windows_arm64.exe.sha256"
-        size: 92
-        sha256pre: "614220ccb7047520"
-      "797664786":
-        name: "voltius_windows_x64.exe.sha256"
-        size: 90
-        sha256pre: "f09a934e3077e3dd"
-  "459993806":
-    tag: "v0.86.0"
-    title: "Voltius v0.86.0"
-    published_at: "2026-11-26T23:46:14Z"
+      "828995559":
+        name: "voltius.css"
+        size: 1656
+        sha256pre: "819fd8c33c897e60"
+      "828995560":
+        name: "manifest.json"
+        size: 351
+        sha256pre: "34bcef3bdcc7a495"
+      "828995561":
+        name: "index.js"
+        size: 98643
+        sha256pre: "22fd7cabe7058da7"
+  "468333107":
+    tag: "plugin-process-manager-v1.3.8"
+    published_at: "2026-12-03T20:52:43Z"
     prerelease: false
     assets:
-      "798143720":
-        name: "Voltius_0.86.0_amd64.deb"
-        size: 19382852
-        sha256pre: "e9edb1029a1e3989"
-      "798143818":
-        name: "Voltius_0.86.0_amd64.deb.sig"
-        size: 432
-        sha256pre: "e05289721c4e9ab6"
-      "798143835":
-        name: "Voltius-0.86.0-1.x86_64.rpm"
-        size: 19387735
-        sha256pre: "a3838572614f88c4"
-      "798143881":
-        name: "Voltius-0.86.0-1.x86_64.rpm.sig"
-        size: 436
-        sha256pre: "8a0c0e9e0f5ac059"
-      "798143900":
-        name: "Voltius_0.86.0_amd64.AppImage"
-        size: 96610808
-        sha256pre: "049ea239a8408099"
-      "798144199":
-        name: "Voltius_0.86.0_amd64.AppImage.sig"
-        size: 440
-        sha256pre: "fba295ca659344b9"
-      "798144231":
-        name: "voltius_linux_x64"
-        size: 40061432
-        sha256pre: "75497ef335a3e8fa"
-      "798153453":
-        name: "Voltius_0.86.0_aarch64.apk"
-        size: 32417365
-        sha256pre: "44fca0e0af39a5d1"
-      "798154301":
-        name: "Voltius_0.86.0_x64.dmg"
-        size: 18515622
-        sha256pre: "b8ee262db2b12c1b"
-      "798154359":
-        name: "Voltius_0.86.0_x64.app.tar.gz"
-        size: 18434638
-        sha256pre: "fb9e8a65c9024cee"
-      "798154429":
-        name: "Voltius_0.86.0_x64.app.tar.gz.sig"
-        size: 424
-        sha256pre: "4aa0cdcbe6b357cc"
-      "798154456":
-        name: "voltius_darwin_x64"
-        size: 34892648
-        sha256pre: "be102afccf909183"
-      "798154528":
-        name: "Voltius_0.86.0_arm64.deb"
-        size: 18698598
-        sha256pre: "ac6934f1567e57c7"
-      "798154648":
-        name: "Voltius_0.86.0_arm64.deb.sig"
-        size: 432
-        sha256pre: "a88e0dd47c3001b4"
-      "798154682":
-        name: "Voltius-0.86.0-1.aarch64.rpm"
-        size: 18703513
-        sha256pre: "a46adeff9ece6c07"
-      "798154750":
-        name: "Voltius-0.86.0-1.aarch64.rpm.sig"
-        size: 440
-        sha256pre: "fbe5468fd100ac5f"
-      "798154777":
-        name: "Voltius_0.86.0_aarch64.AppImage"
-        size: 93854216
-        sha256pre: "dfc2b1052ec4e3f5"
-      "798154963":
-        name: "Voltius_0.86.0_aarch64.AppImage.sig"
-        size: 444
-        sha256pre: "d3b2f6e8f5cafc86"
-      "798154985":
-        name: "voltius_linux_arm64"
-        size: 35807376
-        sha256pre: "0cd29ffbe12cc38f"
-      "798161759":
-        name: "Voltius_0.86.0_x64_en-US.msi"
-        size: 19652608
-        sha256pre: "edf71da191ae867a"
-      "798161807":
-        name: "Voltius_0.86.0_x64_en-US.msi.sig"
-        size: 440
-        sha256pre: "3ba511137720f704"
-      "798161834":
-        name: "Voltius_0.86.0_x64-setup.exe"
-        size: 14420215
-        sha256pre: "1985072bbf7dd86c"
-      "798161870":
-        name: "Voltius_0.86.0_x64-setup.exe.sig"
-        size: 440
-        sha256pre: "eccf42455f0d1b41"
-      "798161889":
-        name: "voltius_windows_x64.exe"
-        size: 47494656
-        sha256pre: "7e89de4f6a5da8ab"
-      "798167588":
-        name: "Voltius_0.86.0_aarch64.dmg"
-        size: 17127447
-        sha256pre: "f0fce6b77099dffc"
-      "798167684":
-        name: "Voltius_0.86.0_aarch64.app.tar.gz"
-        size: 17207332
-        sha256pre: "5acd0aae109d6aac"
-      "798167727":
-        name: "Voltius_0.86.0_aarch64.app.tar.gz.sig"
-        size: 424
-        sha256pre: "36c5744a6c8bdf7d"
-      "798167766":
-        name: "voltius_darwin_aarch64"
-        size: 32207472
-        sha256pre: "1cfbe7500daf41c0"
-      "798172325":
-        name: "Voltius_0.86.0_arm64_en-US.msi"
-        size: 18468864
-        sha256pre: "34979d50e7b6ba16"
-      "798172374":
-        name: "Voltius_0.86.0_arm64_en-US.msi.sig"
-        size: 440
-        sha256pre: "7bac70b4ed034652"
-      "798172400":
-        name: "Voltius_0.86.0_arm64-setup.exe"
-        size: 12885722
-        sha256pre: "a5da4130b49b0ae6"
-      "798172450":
-        name: "Voltius_0.86.0_arm64-setup.exe.sig"
-        size: 440
-        sha256pre: "3ca01073cb7ae95d"
-      "798172477":
-        name: "voltius_windows_arm64.exe"
-        size: 41063424
-        sha256pre: "f1b1a7bb6f69ecc5"
-      "798173283":
-        name: "latest.json"
-        size: 11226
-        sha256pre: "37077155c855dc9b"
-      "798175725":
-        name: "plugin-catalog.json"
-        size: 2555
-        sha256pre: "a8ebaf24b7142b68"
-      "798176080":
-        name: "Voltius_0.86.0_aarch64.AppImage.sha256"
-        size: 98
-        sha256pre: "038e3b8e13e9734b"
-      "798176081":
-        name: "Voltius_0.86.0_aarch64.app.tar.gz.sha256"
-        size: 100
-        sha256pre: "d4b471dc4543c620"
-      "798176082":
-        name: "Voltius_0.86.0_aarch64.apk.sha256"
-        size: 93
-        sha256pre: "302d514fc253f0e8"
-      "798176083":
-        name: "Voltius-0.86.0-1.x86_64.rpm.sha256"
-        size: 94
-        sha256pre: "d78a796559918fb8"
-      "798176084":
-        name: "Voltius-0.86.0-1.aarch64.rpm.sha256"
-        size: 95
-        sha256pre: "bd5e92ae0a70c734"
-      "798176104":
-        name: "Voltius_0.86.0_aarch64.dmg.sha256"
-        size: 93
-        sha256pre: "4b9a9d6ebde5cff1"
-      "798176105":
-        name: "Voltius_0.86.0_amd64.AppImage.sha256"
-        size: 96
-        sha256pre: "37b58ff0682c4643"
-      "798176106":
-        name: "Voltius_0.86.0_amd64.deb.sha256"
-        size: 91
-        sha256pre: "3c6b144b1a5a003c"
-      "798176108":
-        name: "Voltius_0.86.0_arm64-setup.exe.sha256"
-        size: 97
-        sha256pre: "77dd6b0c8ec3e0c0"
-      "798176114":
-        name: "Voltius_0.86.0_arm64.deb.sha256"
-        size: 91
-        sha256pre: "68419f074e3392e8"
-      "798176117":
-        name: "Voltius_0.86.0_arm64_en-US.msi.sha256"
-        size: 97
-        sha256pre: "6a0182f65295996b"
-      "798176118":
-        name: "Voltius_0.86.0_x64-setup.exe.sha256"
-        size: 95
-        sha256pre: "89c1aced5a6d81bf"
-      "798176123":
-        name: "Voltius_0.86.0_x64.app.tar.gz.sha256"
-        size: 96
-        sha256pre: "54dc21808f4d9e67"
-      "798176131":
-        name: "Voltius_0.86.0_x64.dmg.sha256"
-        size: 89
-        sha256pre: "e0593923cd091dec"
-      "798176133":
-        name: "Voltius_0.86.0_x64_en-US.msi.sha256"
-        size: 95
-        sha256pre: "8a3316ab9d0675c6"
-      "798176147":
-        name: "plugin-catalog.json.sha256"
-        size: 86
-        sha256pre: "5d844d64e29ab6a8"
-      "798176148":
-        name: "voltius_darwin_aarch64.sha256"
-        size: 89
-        sha256pre: "b15b29ad5cbb902b"
-      "798176150":
-        name: "voltius_darwin_x64.sha256"
-        size: 85
-        sha256pre: "22c10f17edc14c62"
-      "798176152":
-        name: "voltius_linux_x64.sha256"
-        size: 84
-        sha256pre: "88261c71203e8c7c"
-      "798176154":
-        name: "voltius_linux_arm64.sha256"
-        size: 86
-        sha256pre: "b0b90e195f98e442"
-      "798176168":
-        name: "voltius_windows_arm64.exe.sha256"
-        size: 92
-        sha256pre: "95f9cd6305e5855d"
-      "798176172":
-        name: "voltius_windows_x64.exe.sha256"
-        size: 90
-        sha256pre: "7e2b856c9826f859"
-  "460530389":
-    tag: "v0.87.0"
-    title: "Voltius v0.87.0"
-    published_at: "2026-11-27T12:18:24Z"
+      "828995691":
+        name: "manifest.json"
+        size: 365
+        sha256pre: "4dedd642701f2bf7"
+      "828995692":
+        name: "index.js"
+        size: 60590
+        sha256pre: "0c7d6abe162a1c62"
+  "468333158":
+    tag: "plugin-proxmox-v1.3.7"
+    published_at: "2026-12-03T20:52:45Z"
     prerelease: false
     assets:
-      "800308052":
-        name: "Voltius_0.87.0_aarch64.apk"
-        size: 32553685
-        sha256pre: "c49093f442776230"
-      "800312892":
-        name: "Voltius_0.87.0_amd64.deb"
-        size: 19519028
-        sha256pre: "54f7930291e5e8dc"
-      "800312993":
-        name: "Voltius_0.87.0_amd64.deb.sig"
+      "828995837":
+        name: "manifest.json"
+        size: 425
+        sha256pre: "9c74ff2a7e62a058"
+      "828995838":
+        name: "index.js"
+        size: 47975
+        sha256pre: "0041f838f0e15993"
+  "468401581":
+    tag: "v0.90.1"
+    title: "Voltius v0.90.1"
+    published_at: "2026-12-03T22:34:50Z"
+    prerelease: false
+    assets:
+      "829282045":
+        name: "Voltius_0.90.1_aarch64.apk"
+        size: 36626437
+        sha256pre: "9d230812991cc8db"
+      "829285808":
+        name: "Voltius_0.90.1_amd64.deb"
+        size: 21766174
+        sha256pre: "5c1b190e5b87605d"
+      "829285954":
+        name: "Voltius_0.90.1_amd64.deb.sig"
         size: 432
-        sha256pre: "e28fe625e6b63374"
-      "800313016":
-        name: "Voltius-0.87.0-1.x86_64.rpm"
-        size: 19525639
-        sha256pre: "61eb5a6b3a3cb6e7"
-      "800313081":
-        name: "Voltius-0.87.0-1.x86_64.rpm.sig"
+        sha256pre: "6f47c5a1bfc0d311"
+      "829285991":
+        name: "Voltius-0.90.1-1.x86_64.rpm"
+        size: 21772465
+        sha256pre: "a268faba5d7ab6d9"
+      "829286111":
+        name: "Voltius-0.90.1-1.x86_64.rpm.sig"
         size: 436
-        sha256pre: "b3644ac123eb954f"
-      "800313118":
-        name: "Voltius_0.87.0_amd64.AppImage"
-        size: 96733688
-        sha256pre: "03e5f61b2ed599b4"
-      "800313236":
-        name: "Voltius_0.87.0_amd64.AppImage.sig"
+        sha256pre: "4d45d3b28cdcbeb8"
+      "829286152":
+        name: "Voltius_0.90.1_amd64.AppImage"
+        size: 98773496
+        sha256pre: "e1dccf8769116ba4"
+      "829286427":
+        name: "Voltius_0.90.1_amd64.AppImage.sig"
         size: 440
-        sha256pre: "bc19a543cfa9a1e3"
-      "800313253":
+        sha256pre: "f06b873d1925eb21"
+      "829286464":
         name: "voltius_linux_x64"
-        size: 40326648
-        sha256pre: "9907536e50c32194"
-      "800319416":
-        name: "Voltius_0.87.0_arm64.deb"
-        size: 18829632
-        sha256pre: "862755d25509c8ce"
-      "800319521":
-        name: "Voltius_0.87.0_arm64.deb.sig"
+        size: 45042584
+        sha256pre: "62965c9bad4b2123"
+      "829297573":
+        name: "Voltius_0.90.1_arm64.deb"
+        size: 20985240
+        sha256pre: "5c9ef421073d0f9c"
+      "829297663":
+        name: "Voltius_0.90.1_arm64.deb.sig"
         size: 432
-        sha256pre: "70de6032233d9f8c"
-      "800319550":
-        name: "Voltius-0.87.0-1.aarch64.rpm"
-        size: 18834666
-        sha256pre: "4b0d7f56e693f56b"
-      "800319603":
-        name: "Voltius-0.87.0-1.aarch64.rpm.sig"
+        sha256pre: "468a269b9adef614"
+      "829297708":
+        name: "Voltius-0.90.1-1.aarch64.rpm"
+        size: 20990237
+        sha256pre: "1ebe12b2ad7fcbdd"
+      "829297822":
+        name: "Voltius-0.90.1-1.aarch64.rpm.sig"
         size: 440
-        sha256pre: "9d0c1f035a1a678f"
-      "800319643":
-        name: "Voltius_0.87.0_aarch64.AppImage"
-        size: 93956616
-        sha256pre: "b400bc0a145a1dfb"
-      "800319838":
-        name: "Voltius_0.87.0_aarch64.AppImage.sig"
+        sha256pre: "36567dad3350e71a"
+      "829297857":
+        name: "Voltius_0.90.1_aarch64.AppImage"
+        size: 95894024
+        sha256pre: "3fb31f6ff91bbdeb"
+      "829298147":
+        name: "Voltius_0.90.1_aarch64.AppImage.sig"
         size: 444
-        sha256pre: "23b79251a3344671"
-      "800319859":
+        sha256pre: "7dc63b22b5fcf2f3"
+      "829298283":
         name: "voltius_linux_arm64"
-        size: 36003984
-        sha256pre: "0376d44a68f407cf"
-      "800333777":
-        name: "Voltius_0.87.0_x64_en-US.msi"
-        size: 19779584
-        sha256pre: "8f16a7c82ab8a1ec"
-      "800333835":
-        name: "Voltius_0.87.0_x64_en-US.msi.sig"
+        size: 40202256
+        sha256pre: "e7626790ca73fae7"
+      "829333205":
+        name: "Voltius_0.90.1_x64_en-US.msi"
+        size: 22134784
+        sha256pre: "57dc33add7a9eb73"
+      "829333336":
+        name: "Voltius_0.90.1_x64_en-US.msi.sig"
         size: 440
-        sha256pre: "13585b4a472d0f4c"
-      "800333878":
-        name: "Voltius_0.87.0_x64-setup.exe"
-        size: 14505713
-        sha256pre: "93575d0174ca8160"
-      "800333924":
-        name: "Voltius_0.87.0_x64-setup.exe.sig"
+        sha256pre: "2288a8c113de4d11"
+      "829333391":
+        name: "Voltius_0.90.1_x64-setup.exe"
+        size: 16186491
+        sha256pre: "91aa60c06b49bb9a"
+      "829333530":
+        name: "Voltius_0.90.1_x64-setup.exe.sig"
         size: 440
-        sha256pre: "a2772b9c6c783c15"
-      "800333973":
+        sha256pre: "44e1433ace42d817"
+      "829333567":
         name: "voltius_windows_x64.exe"
-        size: 47800832
-        sha256pre: "a5d8994f30b1b07d"
-      "800342602":
-        name: "Voltius_0.87.0_x64.dmg"
-        size: 18651781
-        sha256pre: "9d39f467ffde6134"
-      "800342722":
-        name: "Voltius_0.87.0_x64.app.tar.gz"
-        size: 18569691
-        sha256pre: "cabfe2060c4dd8a6"
-      "800342790":
-        name: "Voltius_0.87.0_x64.app.tar.gz.sig"
+        size: 53605888
+        sha256pre: "2035bedb1e8b2b45"
+      "829335125":
+        name: "Voltius_0.90.1_aarch64.dmg"
+        size: 19238833
+        sha256pre: "66b7187c511b4f5c"
+      "829335268":
+        name: "Voltius_0.90.1_aarch64.app.tar.gz"
+        size: 19391173
+        sha256pre: "ddc4291704f0acd5"
+      "829335364":
+        name: "Voltius_0.90.1_aarch64.app.tar.gz.sig"
         size: 424
-        sha256pre: "a18cc69fe25d1959"
-      "800342830":
-        name: "voltius_darwin_x64"
-        size: 35147168
-        sha256pre: "4c61340ef85d7b86"
-      "800358431":
-        name: "Voltius_0.87.0_arm64_en-US.msi"
-        size: 18595840
-        sha256pre: "59b33f12b0dce162"
-      "800358546":
-        name: "Voltius_0.87.0_arm64_en-US.msi.sig"
-        size: 440
-        sha256pre: "3f54c6fb20de2d29"
-      "800358602":
-        name: "Voltius_0.87.0_arm64-setup.exe"
-        size: 12968240
-        sha256pre: "d4523368bc7647c7"
-      "800358691":
-        name: "Voltius_0.87.0_arm64-setup.exe.sig"
-        size: 440
-        sha256pre: "3c5bf4462c0142d8"
-      "800358726":
-        name: "voltius_windows_arm64.exe"
-        size: 41345024
-        sha256pre: "6b1f867e40601405"
-      "800367701":
-        name: "Voltius_0.87.0_aarch64.dmg"
-        size: 17250411
-        sha256pre: "e3a5f171275bd177"
-      "800367845":
-        name: "Voltius_0.87.0_aarch64.app.tar.gz"
-        size: 17329827
-        sha256pre: "043c49f910ff201d"
-      "800367914":
-        name: "Voltius_0.87.0_aarch64.app.tar.gz.sig"
-        size: 424
-        sha256pre: "c022d971464a4d28"
-      "800367939":
+        sha256pre: "a17204b8dca89710"
+      "829335416":
         name: "voltius_darwin_aarch64"
-        size: 32455536
-        sha256pre: "25c52eb7fa504586"
-      "800371574":
+        size: 36460800
+        sha256pre: "aca92c5f2845c915"
+      "829346035":
+        name: "Voltius_0.90.1_arm64_en-US.msi"
+        size: 20819968
+        sha256pre: "885dd4bd172fbfc6"
+      "829346140":
+        name: "Voltius_0.90.1_arm64_en-US.msi.sig"
+        size: 440
+        sha256pre: "f3411a2b0749a4fd"
+      "829346168":
+        name: "Voltius_0.90.1_arm64-setup.exe"
+        size: 14458647
+        sha256pre: "55e9d4daf7e44018"
+      "829346237":
+        name: "Voltius_0.90.1_arm64-setup.exe.sig"
+        size: 440
+        sha256pre: "ead123cf9da60586"
+      "829346273":
+        name: "voltius_windows_arm64.exe"
+        size: 46367744
+        sha256pre: "3974211be198d793"
+      "829367782":
+        name: "Voltius_0.90.1_x64.dmg"
+        size: 20847692
+        sha256pre: "54014a0202a3a523"
+      "829367868":
+        name: "Voltius_0.90.1_x64.app.tar.gz"
+        size: 20824000
+        sha256pre: "da187e75549c0fed"
+      "829367947":
+        name: "Voltius_0.90.1_x64.app.tar.gz.sig"
+        size: 424
+        sha256pre: "59bc10433941f05a"
+      "829367988":
+        name: "voltius_darwin_x64"
+        size: 39557256
+        sha256pre: "c9407edd3cc8ec76"
+      "829372465":
         name: "latest.json"
-        size: 12050
-        sha256pre: "bf88318ab6971df4"
-      "800373734":
+        size: 11204
+        sha256pre: "32fa0c491381816f"
+      "829374738":
         name: "plugin-catalog.json"
-        size: 2555
-        sha256pre: "a8ebaf24b7142b68"
-      "800374372":
-        name: "Voltius_0.87.0_aarch64.app.tar.gz.sha256"
-        size: 100
-        sha256pre: "dc7dc4a031750e42"
-      "800374373":
-        name: "Voltius-0.87.0-1.aarch64.rpm.sha256"
-        size: 95
-        sha256pre: "7c2db5542fc5499d"
-      "800374375":
-        name: "Voltius-0.87.0-1.x86_64.rpm.sha256"
-        size: 94
-        sha256pre: "a23797197e35749d"
-      "800374376":
-        name: "Voltius_0.87.0_aarch64.apk.sha256"
+        size: 2569
+        sha256pre: "84364e6248b74290"
+      "829375292":
+        name: "Voltius_0.90.1_aarch64.apk.sha256"
         size: 93
-        sha256pre: "2e937be1831067e0"
-      "800374378":
-        name: "Voltius_0.87.0_aarch64.AppImage.sha256"
+        sha256pre: "76ca98ab488ad503"
+      "829375293":
+        name: "Voltius_0.90.1_aarch64.AppImage.sha256"
         size: 98
-        sha256pre: "2848fd8cf24f430f"
-      "800374407":
-        name: "Voltius_0.87.0_aarch64.dmg.sha256"
+        sha256pre: "b146856d9796ecb3"
+      "829375294":
+        name: "Voltius-0.90.1-1.aarch64.rpm.sha256"
+        size: 95
+        sha256pre: "e8dc98d780597f4d"
+      "829375295":
+        name: "Voltius_0.90.1_aarch64.app.tar.gz.sha256"
+        size: 100
+        sha256pre: "29f354f215044efe"
+      "829375296":
+        name: "Voltius-0.90.1-1.x86_64.rpm.sha256"
+        size: 94
+        sha256pre: "65119ecfe8797206"
+      "829375324":
+        name: "Voltius_0.90.1_amd64.AppImage.sha256"
+        size: 96
+        sha256pre: "150aa692ed6f10f2"
+      "829375326":
+        name: "Voltius_0.90.1_aarch64.dmg.sha256"
         size: 93
-        sha256pre: "2f78157f566b41f9"
-      "800374408":
-        name: "Voltius_0.87.0_amd64.AppImage.sha256"
-        size: 96
-        sha256pre: "9f7472f621727125"
-      "800374410":
-        name: "Voltius_0.87.0_amd64.deb.sha256"
+        sha256pre: "a1c71d56b0b39c72"
+      "829375327":
+        name: "Voltius_0.90.1_amd64.deb.sha256"
         size: 91
-        sha256pre: "513d5a430fa98644"
-      "800374411":
-        name: "Voltius_0.87.0_arm64-setup.exe.sha256"
-        size: 97
-        sha256pre: "fdbd4a8f33d4d3ef"
-      "800374414":
-        name: "Voltius_0.87.0_arm64.deb.sha256"
+        sha256pre: "44e5b9d5d037ccc4"
+      "829375334":
+        name: "Voltius_0.90.1_arm64.deb.sha256"
         size: 91
-        sha256pre: "4e0767975afcc5c3"
-      "800374444":
-        name: "Voltius_0.87.0_arm64_en-US.msi.sha256"
+        sha256pre: "33f9fdad6a0e80be"
+      "829375335":
+        name: "Voltius_0.90.1_arm64-setup.exe.sha256"
         size: 97
-        sha256pre: "f6c93ddc69a0b6dc"
-      "800374446":
-        name: "Voltius_0.87.0_x64-setup.exe.sha256"
+        sha256pre: "f5c31ce3c5b016ce"
+      "829375349":
+        name: "Voltius_0.90.1_arm64_en-US.msi.sha256"
+        size: 97
+        sha256pre: "d7384883670f0d47"
+      "829375353":
+        name: "Voltius_0.90.1_x64-setup.exe.sha256"
         size: 95
-        sha256pre: "3b99f899d11a5064"
-      "800374450":
-        name: "Voltius_0.87.0_x64.app.tar.gz.sha256"
+        sha256pre: "2a4754e6b337f5f5"
+      "829375357":
+        name: "Voltius_0.90.1_x64.app.tar.gz.sha256"
         size: 96
-        sha256pre: "8090f3d800bdd434"
-      "800374452":
-        name: "Voltius_0.87.0_x64.dmg.sha256"
+        sha256pre: "e945678d63ac37b2"
+      "829375360":
+        name: "Voltius_0.90.1_x64.dmg.sha256"
         size: 89
-        sha256pre: "0cd0fd3d07a7eb5f"
-      "800374453":
-        name: "Voltius_0.87.0_x64_en-US.msi.sha256"
+        sha256pre: "abdc66a63e220e59"
+      "829375367":
+        name: "Voltius_0.90.1_x64_en-US.msi.sha256"
         size: 95
-        sha256pre: "77aa81e38d85c3c0"
-      "800374463":
+        sha256pre: "02ead78adf311a12"
+      "829375373":
         name: "plugin-catalog.json.sha256"
         size: 86
-        sha256pre: "5d844d64e29ab6a8"
-      "800374466":
-        name: "voltius_darwin_x64.sha256"
-        size: 85
-        sha256pre: "78d591d3f5fb04dc"
-      "800374469":
+        sha256pre: "73cad6c900be2399"
+      "829375380":
         name: "voltius_darwin_aarch64.sha256"
         size: 89
-        sha256pre: "d6460992506a6639"
-      "800374470":
+        sha256pre: "170fcf52f8d9fc51"
+      "829375382":
+        name: "voltius_darwin_x64.sha256"
+        size: 85
+        sha256pre: "f330e1743d4427e4"
+      "829375385":
         name: "voltius_linux_arm64.sha256"
         size: 86
-        sha256pre: "b98ab5c955529a65"
-      "800374474":
+        sha256pre: "cf0c64c78cfe8c55"
+      "829375389":
         name: "voltius_linux_x64.sha256"
         size: 84
-        sha256pre: "4ab402585bb2413d"
-      "800374489":
+        sha256pre: "cc0590588559f08f"
+      "829375401":
         name: "voltius_windows_arm64.exe.sha256"
         size: 92
-        sha256pre: "cb80e65eafbc5270"
-      "800374492":
+        sha256pre: "028eddc0e88fc3c0"
+      "829375411":
         name: "voltius_windows_x64.exe.sha256"
         size: 90
-        sha256pre: "42d9db7d62e6d744"
+        sha256pre: "7f893e01998c3ee6"
