@@ -1,9 +1,43 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 473346449
 repository: "eclipse-esmf/esmf-aspect-model-editor"
-observed_at: "2026-12-01T02:13:54Z"
+observation: "apps"
 history_complete: true
 releases:
+  "306009133":
+    tag: "v6.0.2"
+    published_at: "2026-04-07T09:40:14Z"
+    prerelease: false
+    assets:
+      "390690905":
+        name: "aspect-model-editor-v6.0.2-linux-glibc-v2.39.tar.gz"
+        size: 240182952
+        sha256pre: "348e730a1f384601"
+      "390698957":
+        name: "aspect-model-editor-v6.0.2-win.zip"
+        size: 264596909
+        sha256pre: "8948b64bd2a1796b"
+      "390699495":
+        name: "aspect-model-editor-v6.0.2-mac.zip"
+        size: 249868260
+        sha256pre: "119b7c100db3bfa3"
+  "312162627":
+    tag: "v6.0.3"
+    published_at: "2026-04-22T10:45:05Z"
+    prerelease: false
+    assets:
+      "402411747":
+        name: "aspect-model-editor-v6.0.3-linux-glibc-v2.39.tar.gz"
+        size: 240210058
+        sha256pre: "db083eb371eb3ac1"
+      "402424928":
+        name: "aspect-model-editor-v6.0.3-win.zip"
+        size: 264737212
+        sha256pre: "ceebbcbf211d214c"
+      "402425040":
+        name: "aspect-model-editor-v6.0.3-mac.zip"
+        size: 249485437
+        sha256pre: "b28e8dc6b4509a00"
   "350344375":
     tag: "v6.0.4"
     published_at: "2026-07-07T13:45:50Z"
@@ -72,23 +106,6 @@ releases:
         name: "aspect-model-editor-v6.1.2-win.zip"
         size: 431909852
         sha256pre: "fa00194b941277b2"
-  "398320843":
-    tag: "v6.2.0-rc4"
-    published_at: "2026-09-28T14:18:06Z"
-    prerelease: true
-    assets:
-      "595587453":
-        name: "aspect-model-editor-v6.2.0-rc4-linux-glibc-v2.39.tar.gz"
-        size: 396801870
-        sha256pre: "f34b6f65c05b9283"
-      "595598864":
-        name: "aspect-model-editor-v6.2.0-rc4-mac.zip"
-        size: 385290215
-        sha256pre: "d528588a772e130d"
-      "595608044":
-        name: "aspect-model-editor-v6.2.0-rc4-win.zip"
-        size: 447995782
-        sha256pre: "1be2fa0071ba838f"
   "403518061":
     tag: "v6.2.0"
     published_at: "2026-10-05T08:37:13Z"
@@ -106,53 +123,28 @@ releases:
         name: "aspect-model-editor-v6.2.0-win.zip"
         size: 447997266
         sha256pre: "3c6f34ac2e538901"
-  "405148667":
-    tag: "v6.3.0-rc1"
-    published_at: "2026-10-06T21:24:49Z"
-    prerelease: true
+  "466348387":
+    tag: "v6.3.0"
+    published_at: "2026-12-02T13:52:38Z"
+    prerelease: false
     assets:
-      "616691445":
-        name: "aspect-model-editor-v6.3.0-rc1-mac-arm64.dmg"
-        size: 237354752
-        sha256pre: "60aea2d678ee5cf8"
-      "616692065":
-        name: "aspect-model-editor-v6.3.0-rc1-linux-glibc-v2.39.AppImage"
-        size: 316488184
-        sha256pre: "4754ae232fbd7979"
-      "616692069":
-        name: "aspect-model-editor-v6.3.0-rc1-linux-amd64.deb"
-        size: 243930936
-        sha256pre: "4b01e5396b4264c2"
-      "616697758":
-        name: "aspect-model-editor-v6.3.0-rc1-mac-x64.dmg"
-        size: 239228505
-        sha256pre: "d1bba5b3864aa0eb"
-      "616701035":
-        name: "aspect-model-editor-v6.3.0-rc1-win.exe"
-        size: 230365008
-        sha256pre: "ffc9ce08d45a999f"
-  "449874824":
-    tag: "v6.3.0-rc2"
-    published_at: "2026-11-18T11:24:46Z"
-    prerelease: true
-    assets:
-      "763096133":
-        name: "aspect-model-editor-v6.3.0-rc2-mac-arm64.dmg"
-        size: 237334520
-        sha256pre: "301922578e800003"
-      "763105708":
-        name: "aspect-model-editor-v6.3.0-rc2-linux-amd64.deb"
-        size: 243904368
-        sha256pre: "588f8d1de0b2c88e"
-      "763105709":
-        name: "aspect-model-editor-v6.3.0-rc2-linux-glibc-v2.35.AppImage"
-        size: 318990840
-        sha256pre: "f114eedb1450582c"
-      "763119519":
-        name: "aspect-model-editor-v6.3.0-rc2-mac-x64.dmg"
-        size: 239199826
-        sha256pre: "ff5dbe4a5006e53c"
-      "763126395":
-        name: "aspect-model-editor-v6.3.0-rc2-win.exe"
-        size: 230374792
-        sha256pre: "721044f7f7d77844"
+      "822399997":
+        name: "aspect-model-editor-v6.3.0-mac-arm64.dmg"
+        size: 237325661
+        sha256pre: "36e983ca1c3c668f"
+      "822417683":
+        name: "aspect-model-editor-v6.3.0-linux-glibc-v2.35.AppImage"
+        size: 318986744
+        sha256pre: "d81977ed79d394e9"
+      "822417685":
+        name: "aspect-model-editor-v6.3.0-linux-amd64.deb"
+        size: 243908196
+        sha256pre: "94bd01100c6f7b21"
+      "822456985":
+        name: "aspect-model-editor-v6.3.0-mac-x64.dmg"
+        size: 239211728
+        sha256pre: "b11251fdf2d5539d"
+      "822477897":
+        name: "aspect-model-editor-v6.3.0-win.exe"
+        size: 230372520
+        sha256pre: "2b362d5e86a18f76"

@@ -1,36 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 707886912
 repository: "pkgforge-dev/Dolphin-emu-AppImage"
-observed_at: "2026-12-01T19:26:22Z"
+observation: "apps"
 history_complete: false
 releases:
-  "379119659":
-    tag: "2606a@2026-08-29_1788042911"
-    title: "Dolphin_Emulator: 2606a"
-    url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/tag/2606a%402026-08-29_1788042911"
-    published_at: "2026-08-29T22:35:13Z"
-    prerelease: false
-    assets:
-      "535821732":
-        name: "Dolphin_Emulator-2606a-anylinux-x86_64.AppImage.zsync"
-        url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2606a%402026-08-29_1788042911/Dolphin_Emulator-2606a-anylinux-x86_64.AppImage.zsync"
-        size: 228377
-        sha256pre: "900bdbcd81dd6728"
-      "535821733":
-        name: "Dolphin_Emulator-2606a-anylinux-aarch64.AppImage.zsync"
-        url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2606a%402026-08-29_1788042911/Dolphin_Emulator-2606a-anylinux-aarch64.AppImage.zsync"
-        size: 222051
-        sha256pre: "d71e06c4b3bbe9dc"
-      "535821734":
-        name: "Dolphin_Emulator-2606a-anylinux-aarch64.AppImage"
-        url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2606a%402026-08-29_1788042911/Dolphin_Emulator-2606a-anylinux-aarch64.AppImage"
-        size: 64898416
-        sha256pre: "8b926dc527df0a9e"
-      "535821736":
-        name: "Dolphin_Emulator-2606a-anylinux-x86_64.AppImage"
-        url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2606a%402026-08-29_1788042911/Dolphin_Emulator-2606a-anylinux-x86_64.AppImage"
-        size: 66750075
-        sha256pre: "78f1fc57a6a542b5"
   "380643220":
     tag: "2606a@2026-09-01_1788278367"
     title: "Dolphin_Emulator: 2606a"
@@ -244,6 +217,7 @@ releases:
     title: "Nightly Build (2026-11-28_1795874864)"
     published_at: "2026-11-28T14:07:53Z"
     prerelease: true
+    observed_at: "2026-12-01T19:26:22Z"
     assets:
       "804783450":
         name: "Dolphin_Emulator_Nightly-44a1e006d1-anylinux-x86_64.AppImage"
@@ -261,3 +235,52 @@ releases:
         name: "Dolphin_Emulator_Nightly-44a1e006d1-anylinux-aarch64.AppImage"
         size: 62794030
         sha256pre: "98290c798dddf2b0"
+  "465956497":
+    tag: "2609b@2026-12-02_1796196889"
+    title: "Dolphin_Emulator: 2609b"
+    url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/tag/2609b%402026-12-02_1796196889"
+    published_at: "2026-12-02T07:34:51Z"
+    prerelease: false
+    assets:
+      "821147950":
+        name: "Dolphin_Emulator-2609b-anylinux-aarch64.AppImage.zsync"
+        url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2609b%402026-12-02_1796196889/Dolphin_Emulator-2609b-anylinux-aarch64.AppImage.zsync"
+        size: 214190
+        sha256pre: "0e713f35a684cca5"
+      "821147952":
+        name: "Dolphin_Emulator-2609b-anylinux-x86_64.AppImage.zsync"
+        url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2609b%402026-12-02_1796196889/Dolphin_Emulator-2609b-anylinux-x86_64.AppImage.zsync"
+        size: 210709
+        sha256pre: "66ea8550dec64ab1"
+      "821147953":
+        name: "Dolphin_Emulator-2609b-anylinux-aarch64.AppImage"
+        url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2609b%402026-12-02_1796196889/Dolphin_Emulator-2609b-anylinux-aarch64.AppImage"
+        size: 62598270
+        sha256pre: "c8712c211f97e675"
+      "821147954":
+        name: "Dolphin_Emulator-2609b-anylinux-x86_64.AppImage"
+        url: "https://github.com/pkgforge-dev/Dolphin-emu-AppImage/releases/download/2609b%402026-12-02_1796196889/Dolphin_Emulator-2609b-anylinux-x86_64.AppImage"
+        size: 61580823
+        sha256pre: "13e43bef88014e87"
+  "469259509":
+    tag: "nightly"
+    title: "Nightly Build (2026-12-04_1796393942)"
+    published_at: "2026-12-04T14:19:12Z"
+    prerelease: true
+    assets:
+      "832481390":
+        name: "Dolphin_Emulator_Nightly-2787b29f8b-anylinux-aarch64.AppImage"
+        size: 62837486
+        sha256pre: "7fe5d68945706c95"
+      "832481398":
+        name: "Dolphin_Emulator_Nightly-2787b29f8b-anylinux-aarch64.AppImage.zsync"
+        size: 215035
+        sha256pre: "db7464e9c1e9562c"
+      "832481399":
+        name: "Dolphin_Emulator_Nightly-2787b29f8b-anylinux-x86_64.AppImage"
+        size: 61862858
+        sha256pre: "02bc9db6ab3b3aed"
+      "832481400":
+        name: "Dolphin_Emulator_Nightly-2787b29f8b-anylinux-x86_64.AppImage.zsync"
+        size: 211701
+        sha256pre: "f0e1d07a3ce4074a"

@@ -1,21 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 585528056
 repository: "SZXC-WG/LocalGen-new"
-observed_at: "2026-12-01T02:16:57Z"
+observation: "apps"
 history_complete: true
 releases:
-  "172873605":
-    tag: "v4.2.5D"
-    title: "v4.2.5 (dev)"
-    published_at: "2024-08-31T03:45:37Z"
-    prerelease: true
-    assets:
-      "189508048":
-        name: "LGen_v4.2.5D_win64.7z"
-        size: 1132265
-      "189508052":
-        name: "LGen_v4.2.5D_win64.zip"
-        size: 1489511
   "217839720":
     tag: "v4.3.0D"
     title: "v4.3.0 (dev)"
@@ -97,7 +85,7 @@ releases:
   "352706509":
     tag: "v6.0.0-beta.3"
     published_at: "2026-07-12T08:42:37Z"
-    prerelease: false
+    prerelease: true
     assets:
       "474235562":
         name: "LocalGen-v6.0.0-beta.3-windows-x86_64.zip"
@@ -123,3 +111,32 @@ releases:
         name: "LocalGen-v6.0.0-beta.3-linux-arm64.AppImage"
         size: 31857160
         sha256pre: "2ca9bfd733ead7eb"
+  "467249730":
+    tag: "v6.0.0-beta.4"
+    published_at: "2026-12-03T04:21:17Z"
+    prerelease: false
+    assets:
+      "825487285":
+        name: "LocalGen-v6.0.0-beta.4-windows-x86_64.zip"
+        size: 15173796
+        sha256pre: "47f6edb6d918fa66"
+      "825487654":
+        name: "LocalGen-v6.0.0-beta.4-windows-arm64.zip"
+        size: 36693343
+        sha256pre: "a273df0550c8fbbb"
+      "825488121":
+        name: "LocalGen-v6.0.0-beta.4-macos-x86_64.dmg"
+        size: 27897516
+        sha256pre: "f95132b7affd2ff2"
+      "825488316":
+        name: "LocalGen-v6.0.0-beta.4-macos-arm64.dmg"
+        size: 27534947
+        sha256pre: "a95f94c815d6b7fa"
+      "825488523":
+        name: "LocalGen-v6.0.0-beta.4-linux-x86_64.AppImage"
+        size: 33036792
+        sha256pre: "c41d9f5bbe91b686"
+      "825488801":
+        name: "LocalGen-v6.0.0-beta.4-linux-arm64.AppImage"
+        size: 31857160
+        sha256pre: "d740555317aff376"

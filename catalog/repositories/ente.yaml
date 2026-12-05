@@ -1,22 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 560284721
 repository: "ente/ente"
-observed_at: "2026-12-01T02:16:03Z"
+observation: "apps"
 history_complete: false
 releases:
-  "434336517":
-    tag: "locker-v1.0.12"
-    published_at: "2026-11-09T08:15:10Z"
-    prerelease: false
-    assets:
-      "710597714":
-        name: "ente-locker-v1.0.12.apk"
-        size: 221820220
-        sha256pre: "71ce32095b51d20c"
-      "710602006":
-        name: "SHA256SUMS"
-        size: 90
-        sha256pre: "3d44f93d781eb47a"
   "441426276":
     tag: "auth-v4.4.27"
     published_at: "2026-11-19T05:30:35Z"
@@ -192,3 +179,36 @@ releases:
         name: "SHA256SUMS"
         size: 90
         sha256pre: "d8d8c54dfd4b0fca"
+  "466152452":
+    tag: "ente-cli-v0.4.7"
+    published_at: "2026-12-02T10:40:54Z"
+    prerelease: false
+    assets:
+      "821778665":
+        name: "ente-cli-v0.4.7-macos-amd64.tar.gz"
+        size: 7410062
+        sha256pre: "396b3dece51df915"
+      "821778666":
+        name: "ente-cli-v0.4.7-linux-arm64.tar.gz"
+        size: 10100655
+        sha256pre: "be217b1f2a8bc87a"
+      "821778668":
+        name: "ente-cli-v0.4.7-macos-arm64.tar.gz"
+        size: 6799876
+        sha256pre: "e7f3bec31fd8310a"
+      "821778670":
+        name: "ente-cli-v0.4.7-linux-amd64.tar.gz"
+        size: 10233463
+        sha256pre: "21303c2f49ac9f9c"
+      "821778678":
+        name: "SHA256SUMS"
+        size: 604
+        sha256pre: "078ce6d4e83fe317"
+      "821778717":
+        name: "ente-cli-v0.4.7-windows-amd64.zip"
+        size: 8803704
+        sha256pre: "28234969b5a0f0b4"
+      "821778753":
+        name: "ente-cli-v0.4.7-windows-arm64.zip"
+        size: 7878626
+        sha256pre: "e25ec97f82cf0009"

@@ -1,612 +1,550 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 643445235
 repository: "lobehub/lobehub"
-observed_at: "2026-12-01T02:18:36Z"
+observation: "apps"
 history_complete: false
 releases:
-  "456762563":
-    tag: "v2.3.6"
-    title: "🚀 Release v2.3.6"
-    published_at: "2026-11-24T12:54:17Z"
+  "465913514":
+    tag: "v0.0.0-nightly.pr24217.42789"
+    title: "PR Build v0.0.0-nightly.pr24217.42789"
+    published_at: "2026-12-02T06:44:58Z"
+    prerelease: true
+    assets:
+      "820993071":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24217.42789.x86_64.rpm"
+        size: 129645336
+        sha256pre: "2ff3cd10f44df457"
+      "820993093":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-arm64.dmg"
+        size: 170362176
+        sha256pre: "b7a937c825ac35e6"
+      "820993103":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-mac.zip"
+        size: 187234323
+        sha256pre: "2f6e331aa0bcf714"
+      "820993108":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-arm64-mac.zip"
+        size: 179352988
+        sha256pre: "d47deb68209c0e27"
+      "820993109":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-setup.exe.blockmap"
+        size: 167397
+        sha256pre: "4ac0ca72343877e2"
+      "820993110":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-arm64.dmg.blockmap"
+        size: 179489
+        sha256pre: "18430fd0ede70cd4"
+      "820993111":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24217.42789_amd64.deb"
+        size: 148359352
+        sha256pre: "af857c0037ec393c"
+      "820993114":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-setup.exe"
+        size: 158804418
+        sha256pre: "4ccc730d013ea6c5"
+      "820993121":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789.AppImage"
+        size: 185673861
+        sha256pre: "f9f45c0f042c3849"
+      "820993122":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24217.42789_amd64.snap"
+        size: 160256000
+        sha256pre: "778edb10c944aef1"
+      "820993123":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-x64.dmg.blockmap"
+        size: 185480
+        sha256pre: "77370d5bb9045b7b"
+      "820993128":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-x64.dmg"
+        size: 176932898
+        sha256pre: "c98e0189cc018862"
+      "820993130":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-arm64-mac.zip.blockmap"
+        size: 187920
+        sha256pre: "014f146e52e363cc"
+      "820993131":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24217.42789.tar.gz"
+        size: 176227479
+        sha256pre: "32999920b4ce8853"
+      "820993135":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.42789-mac.zip.blockmap"
+        size: 196608
+        sha256pre: "95968ec2b13f5166"
+  "467360197":
+    tag: "v0.0.0-nightly.pr24217.43032"
+    title: "PR Build v0.0.0-nightly.pr24217.43032"
+    published_at: "2026-12-03T06:55:30Z"
+    prerelease: true
+    assets:
+      "825957112":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-arm64.dmg.blockmap"
+        size: 179656
+        sha256pre: "82a507cfbe158c16"
+      "825957118":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-x64.dmg"
+        size: 176937937
+        sha256pre: "ca7ac40035b28e6a"
+      "825957123":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-arm64.dmg"
+        size: 170403960
+        sha256pre: "1c9c56261308c6d6"
+      "825957129":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-mac.zip"
+        size: 187247864
+        sha256pre: "88b57633a76bdc64"
+      "825957132":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-arm64-mac.zip.blockmap"
+        size: 187954
+        sha256pre: "6aee8e043b905b73"
+      "825957180":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032.AppImage"
+        size: 185682732
+        sha256pre: "ac00a09f2e325e46"
+      "825957187":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-mac.zip.blockmap"
+        size: 196123
+        sha256pre: "bb984ad673e59746"
+      "825957189":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-setup.exe"
+        size: 158822870
+        sha256pre: "8f44b18e9da5a1b6"
+      "825957192":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24217.43032_amd64.snap"
+        size: 160276480
+        sha256pre: "fc29d774add60f03"
+      "825957200":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24217.43032.tar.gz"
+        size: 176251955
+        sha256pre: "6de35f1e81869b8b"
+      "825957202":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-x64.dmg.blockmap"
+        size: 185778
+        sha256pre: "a8ae0cb18120bf2d"
+      "825957203":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-setup.exe.blockmap"
+        size: 166973
+        sha256pre: "2960439bb5e1c46b"
+      "825957207":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24217.43032-arm64-mac.zip"
+        size: 179374006
+        sha256pre: "80610f73fd963591"
+      "825957225":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24217.43032_amd64.deb"
+        size: 148388384
+        sha256pre: "2ed0ac046666f2c5"
+      "825957232":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24217.43032.x86_64.rpm"
+        size: 129657496
+        sha256pre: "c5e72210d1d6faed"
+  "467393002":
+    tag: "v0.0.0-nightly.pr24338.43042"
+    title: "PR Build v0.0.0-nightly.pr24338.43042"
+    published_at: "2026-12-03T07:34:31Z"
+    prerelease: true
+    assets:
+      "826089335":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-x64.dmg"
+        size: 176956455
+        sha256pre: "5e4c90ab32105025"
+      "826089398":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24338.43042_amd64.deb"
+        size: 148395612
+        sha256pre: "ec1d7154b345fe59"
+      "826089408":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-x64.dmg.blockmap"
+        size: 185685
+        sha256pre: "a00a77d179372c7f"
+      "826089410":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-mac.zip"
+        size: 187253725
+        sha256pre: "4ccb0ed701175512"
+      "826089412":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-arm64.dmg"
+        size: 170408103
+        sha256pre: "03d7efed1fd5d7c9"
+      "826089422":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042.AppImage"
+        size: 185682668
+        sha256pre: "d47b85e88d8932ab"
+      "826089423":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-mac.zip.blockmap"
+        size: 196704
+        sha256pre: "46853cf530b1a849"
+      "826089424":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-arm64.dmg.blockmap"
+        size: 178568
+        sha256pre: "306cde9ddf8567bd"
+      "826089426":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-arm64-mac.zip.blockmap"
+        size: 188730
+        sha256pre: "4600771e79a67cef"
+      "826089431":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24338.43042.x86_64.rpm"
+        size: 129658724
+        sha256pre: "8c52e9048e271e68"
+      "826089446":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24338.43042_amd64.snap"
+        size: 160280576
+        sha256pre: "e8f10a9dcea9f1d8"
+      "826089453":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-setup.exe"
+        size: 158816215
+        sha256pre: "7e48720fadc36927"
+      "826089463":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-arm64-mac.zip"
+        size: 179373710
+        sha256pre: "e79f9125c3de4f63"
+      "826089464":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24338.43042-setup.exe.blockmap"
+        size: 166807
+        sha256pre: "df873c44bd3d1926"
+      "826089465":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24338.43042.tar.gz"
+        size: 176251320
+        sha256pre: "1606a1d74262768f"
+  "467537441":
+    tag: "v0.0.0-nightly.pr24188.43059"
+    title: "PR Build v0.0.0-nightly.pr24188.43059"
+    published_at: "2026-12-03T09:53:57Z"
+    prerelease: true
+    assets:
+      "826565373":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24188.43059.x86_64.rpm"
+        size: 129681028
+        sha256pre: "04b910d01c1d7b50"
+      "826565375":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059.AppImage"
+        size: 185686544
+        sha256pre: "57115dd646a555a9"
+      "826565419":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-x64.dmg.blockmap"
+        size: 184437
+        sha256pre: "b3a8c4e3634e0189"
+      "826565421":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-setup.exe.blockmap"
+        size: 167061
+        sha256pre: "6f66bc1168de9752"
+      "826565425":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-mac.zip.blockmap"
+        size: 195738
+        sha256pre: "60758116dfdcc76b"
+      "826565428":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-x64.dmg"
+        size: 176960987
+        sha256pre: "00001190848005cb"
+      "826565431":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-arm64-mac.zip"
+        size: 179394706
+        sha256pre: "6c4e31e940f31746"
+      "826565435":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-arm64.dmg"
+        size: 170432694
+        sha256pre: "967f60aa60b5f689"
+      "826565438":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24188.43059_amd64.snap"
+        size: 160296960
+        sha256pre: "c0d6e4e9cde5e9a7"
+      "826565444":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24188.43059_amd64.deb"
+        size: 148418404
+        sha256pre: "23ab4d49ee921a7c"
+      "826565448":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-setup.exe"
+        size: 158834350
+        sha256pre: "06cde52827b30439"
+      "826565449":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-arm64.dmg.blockmap"
+        size: 179457
+        sha256pre: "bcdc863983b012d7"
+      "826565450":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-arm64-mac.zip.blockmap"
+        size: 188329
+        sha256pre: "8d4c521ab6004075"
+      "826565456":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24188.43059-mac.zip"
+        size: 187278756
+        sha256pre: "10e490286261396a"
+      "826565459":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24188.43059.tar.gz"
+        size: 176275530
+        sha256pre: "9ee864af63d58941"
+  "467741601":
+    tag: "v2.3.7"
+    title: "🚀 Release v2.3.7"
+    published_at: "2026-12-03T12:52:47Z"
     prerelease: false
     assets:
-      "787199135":
-        name: "desktop-sources.v1.json"
+      "827182417":
+        name: "desktop-sources.failed-run-47107653321.json"
         size: 301
-        sha256pre: "2ca904af33672e1d"
-      "787332518":
+        sha256pre: "d62c99c1de2cab69"
+      "827184424":
+        name: "desktop-sources.v1.json"
+        size: 564
+        sha256pre: "d77c0045d18dc756"
+      "827352651":
+        name: "LobeHub-2.3.7-mac.zip"
+        size: 186918351
+        sha256pre: "81e530447f6856fe"
+      "827352652":
+        name: "LobeHub-2.3.7-arm64-mac.zip.blockmap"
+        size: 189539
+        sha256pre: "68ca4e281f41cc28"
+      "827352653":
+        name: "LobeHub-2.3.7-arm64.dmg"
+        size: 170568018
+        sha256pre: "40b58eab53fad641"
+      "827352654":
         name: "latest-mac.yml"
-        size: 7031
-        sha256pre: "67c64335700b8e38"
-      "787332519":
-        name: "latest-mac-x64.yml"
-        size: 6407
-        sha256pre: "7feeced8e7e312a4"
-      "787332523":
+        size: 10237
+        sha256pre: "f6f90a41159cd20c"
+      "827352655":
         name: "latest-mac-arm64.yml"
-        size: 6425
-        sha256pre: "2ea76a3df5b414fb"
-      "787332524":
+        size: 9631
+        sha256pre: "fbe088d9497ef3aa"
+      "827352657":
         name: "latest.yml"
-        size: 5955
-        sha256pre: "776d4b3909dcb127"
-      "787332525":
-        name: "LobeHub-2.3.6-x64.dmg.blockmap"
-        size: 182006
-        sha256pre: "036b109955cd6053"
-      "787332526":
-        name: "LobeHub-2.3.6-arm64.dmg"
-        size: 169422712
-        sha256pre: "79dab4f31d17ecf3"
-      "787332528":
-        name: "LobeHub-2.3.6-arm64.dmg.blockmap"
-        size: 177017
-        sha256pre: "d45dd7785b2dcbce"
-      "787332530":
-        name: "LobeHub-2.3.6-mac.zip.blockmap"
-        size: 193694
-        sha256pre: "a369823ab76741c4"
-      "787332531":
-        name: "LobeHub-2.3.6-x64.dmg"
-        size: 174612799
-        sha256pre: "3281d8916f02b77a"
-      "787332532":
+        size: 9161
+        sha256pre: "988a03ff091b0bef"
+      "827352658":
+        name: "LobeHub-2.3.7-mac.zip.blockmap"
+        size: 194762
+        sha256pre: "0aabac4099d6eae9"
+      "827352659":
+        name: "LobeHub-2.3.7-x64.dmg"
+        size: 175809335
+        sha256pre: "1d6ce88bb00f263c"
+      "827352661":
         name: "latest-linux.yml"
-        size: 6953
-        sha256pre: "98bb99b0a7f778dd"
-      "787332535":
-        name: "LobeHub-2.3.6.AppImage"
-        size: 184255444
-        sha256pre: "bb505161da5eb18e"
-      "787332537":
-        name: "LobeHub-2.3.6-arm64-mac.zip.blockmap"
-        size: 188183
-        sha256pre: "6e206a96d6d32529"
-      "787332540":
-        name: "LobeHub-2.3.6-setup.exe.blockmap"
-        size: 166260
-        sha256pre: "5868201838a10a3a"
-      "787332541":
-        name: "LobeHub-2.3.6-mac.zip"
-        size: 185618314
-        sha256pre: "6cfbbd18b5c0edec"
-      "787332543":
-        name: "lobehub-desktop-2.3.6.tar.gz"
-        size: 174961688
-        sha256pre: "224a9bfe02884312"
-      "787332544":
-        name: "LobeHub-2.3.6-setup.exe"
-        size: 157654378
-        sha256pre: "b75c16ac8098bed6"
-      "787332545":
-        name: "lobehub-desktop_2.3.6_amd64.deb"
-        size: 147202160
-        sha256pre: "1795e30c74d388a6"
-      "787332548":
-        name: "lobehub-desktop-2.3.6.x86_64.rpm"
-        size: 128630830
-        sha256pre: "a26c626dff36545a"
-      "787332549":
-        name: "LobeHub-2.3.6-arm64-mac.zip"
-        size: 179342705
-        sha256pre: "71a0067f3ad8aea1"
-      "787332550":
-        name: "lobehub-desktop_2.3.6_amd64.snap"
-        size: 158994432
-        sha256pre: "4c1ddc38b54345c1"
-      "787374452":
+        size: 10159
+        sha256pre: "9c34c058530728ff"
+      "827352662":
+        name: "LobeHub-2.3.7-arm64-mac.zip"
+        size: 180637729
+        sha256pre: "4ec4879802ea4ad7"
+      "827352663":
+        name: "LobeHub-2.3.7.AppImage"
+        size: 185650397
+        sha256pre: "ba5dd9c5c1864862"
+      "827352664":
+        name: "lobehub-desktop-2.3.7.x86_64.rpm"
+        size: 129617094
+        sha256pre: "3dd1591af3b03716"
+      "827352665":
+        name: "lobehub-desktop_2.3.7_amd64.snap"
+        size: 160243712
+        sha256pre: "49f35e78cd8f6690"
+      "827352666":
+        name: "LobeHub-2.3.7-arm64.dmg.blockmap"
+        size: 177999
+        sha256pre: "c71cdabb1930c485"
+      "827352668":
+        name: "LobeHub-2.3.7-setup.exe.blockmap"
+        size: 166408
+        sha256pre: "2d43527e006bab3f"
+      "827352671":
+        name: "LobeHub-2.3.7-setup.exe"
+        size: 158723422
+        sha256pre: "14e855ceb3aa1e3a"
+      "827352674":
+        name: "lobehub-desktop-2.3.7.tar.gz"
+        size: 176249467
+        sha256pre: "d05835c4c64b1bc3"
+      "827352675":
+        name: "LobeHub-2.3.7-x64.dmg.blockmap"
+        size: 184590
+        sha256pre: "0eb8103e39ae16d0"
+      "827352679":
+        name: "lobehub-desktop_2.3.7_amd64.deb"
+        size: 147898852
+        sha256pre: "e8518e2f3d851dc2"
+      "827352681":
+        name: "latest-mac-x64.yml"
+        size: 9613
+        sha256pre: "7bd0d7a9fc7c2006"
+      "827403220":
         name: "desktop-published.v1.json"
         size: 492
-        sha256pre: "1f475f8172b03329"
-  "459597457":
-    tag: "v0.0.0-nightly.pr23962.42080"
-    title: "PR Build v0.0.0-nightly.pr23962.42080"
-    published_at: "2026-11-26T15:31:34Z"
+        sha256pre: "c34f55f9bcc768b7"
+  "467814225":
+    tag: "v2.3.8-canary.1"
+    title: "Desktop Canary v2.3.8-canary.1"
+    published_at: "2026-12-03T13:50:49Z"
     prerelease: true
     assets:
-      "796526514":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-mac.zip"
-        size: 186796356
-        sha256pre: "c963bf704138e26e"
-      "796526518":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-arm64.dmg"
-        size: 169961844
-        sha256pre: "99f28a8fd481f10a"
-      "796526524":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-x64.dmg"
-        size: 176749864
-        sha256pre: "411d618551f579b6"
-      "796526581":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-arm64.dmg.blockmap"
-        size: 178690
-        sha256pre: "7fee3f5de13f94fb"
-      "796526606":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-setup.exe"
-        size: 158419616
-        sha256pre: "1d7e368c422d8425"
-      "796526627":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-mac.zip.blockmap"
-        size: 195706
-        sha256pre: "4bd619781c1ac63b"
-      "796526628":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-setup.exe.blockmap"
-        size: 166635
-        sha256pre: "e3df73cd6729cfae"
-      "796526630":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23962.42080_amd64.snap"
-        size: 159813632
-        sha256pre: "fd5887b5a7203f91"
-      "796526632":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-arm64-mac.zip.blockmap"
-        size: 188255
-        sha256pre: "87ce3ef512baa55d"
-      "796526641":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-arm64-mac.zip"
-        size: 178915394
-        sha256pre: "ee979ab476950509"
-      "796526642":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080.AppImage"
-        size: 185190074
-        sha256pre: "87eac6c18b52acd1"
-      "796526645":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23962.42080-x64.dmg.blockmap"
-        size: 185597
-        sha256pre: "d6574db430c545fc"
-      "796526653":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23962.42080_amd64.deb"
-        size: 147769964
-        sha256pre: "2593df4cc736acde"
-      "796526662":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23962.42080.tar.gz"
-        size: 175790731
-        sha256pre: "25a7657ad4709d31"
-      "796526666":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23962.42080.x86_64.rpm"
-        size: 129279072
-        sha256pre: "a2206069a42df895"
-  "459708251":
-    tag: "v0.0.0-nightly.pr23959.42092"
-    title: "PR Build v0.0.0-nightly.pr23959.42092"
-    published_at: "2026-11-26T17:16:24Z"
+      "827404437":
+        name: "lobehub-desktop-canary-2.3.8-canary.1.x86_64.rpm"
+        size: 129631894
+        sha256pre: "ea7fe27218753760"
+      "827404495":
+        name: "LobeHub-2.3.8-canary.1-arm64.dmg.blockmap"
+        size: 179323
+        sha256pre: "856f01a76fb0e7fb"
+      "827404500":
+        name: "LobeHub-2.3.8-canary.1-setup.exe.blockmap"
+        size: 166867
+        sha256pre: "e75578b627a21b29"
+      "827404506":
+        name: "LobeHub-2.3.8-canary.1.AppImage"
+        size: 185645080
+        sha256pre: "abfc17b495e6d6e8"
+      "827404520":
+        name: "LobeHub-2.3.8-canary.1-setup.exe"
+        size: 158704703
+        sha256pre: "27b41cbd043dfe92"
+      "827404537":
+        name: "lobehub-desktop-canary_2.3.8-canary.1_amd64.deb"
+        size: 148339016
+        sha256pre: "e8314b62f56c12ba"
+      "827404542":
+        name: "LobeHub-2.3.8-canary.1-arm64-mac.zip"
+        size: 180645429
+        sha256pre: "68c64bac4e41bacd"
+      "827404549":
+        name: "lobehub-desktop-canary_2.3.8-canary.1_amd64.snap"
+        size: 160260096
+        sha256pre: "3d4ffbe880cf9184"
+      "827404556":
+        name: "LobeHub-2.3.8-canary.1-arm64.dmg"
+        size: 170530228
+        sha256pre: "41a3d15234b839bb"
+      "827404560":
+        name: "LobeHub-2.3.8-canary.1-arm64-mac.zip.blockmap"
+        size: 189845
+        sha256pre: "82d7e706a96f2284"
+      "827404565":
+        name: "lobehub-desktop-canary-2.3.8-canary.1.tar.gz"
+        size: 176258624
+        sha256pre: "b364bbb210af455c"
+  "468809946":
+    tag: "v0.0.0-nightly.pr24389.43158"
+    title: "PR Build v0.0.0-nightly.pr24389.43158"
+    published_at: "2026-12-04T07:16:29Z"
     prerelease: true
     assets:
-      "796927842":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-arm64.dmg.blockmap"
-        size: 178645
-        sha256pre: "f8c878f46b02a3cc"
-      "796927853":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-x64.dmg"
-        size: 176815569
-        sha256pre: "b0a7d58f3fbcc844"
-      "796927901":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-setup.exe"
-        size: 158406104
-        sha256pre: "25b703c6a20b3475"
-      "796927915":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-arm64-mac.zip"
-        size: 178934628
-        sha256pre: "21db9828b5e40b68"
-      "796927917":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-x64.dmg.blockmap"
-        size: 184746
-        sha256pre: "b82ddb75a7617b48"
-      "796927926":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-arm64-mac.zip.blockmap"
-        size: 187980
-        sha256pre: "d57d75da79fd9370"
-      "796927927":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23959.42092.tar.gz"
-        size: 175809316
-        sha256pre: "e1210da70a198ced"
-      "796927937":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23959.42092_amd64.snap"
-        size: 159817728
-        sha256pre: "ef570d23f3153681"
-      "796927941":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092.AppImage"
-        size: 185189884
-        sha256pre: "8d23d59cf446bbbf"
-      "796927946":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-setup.exe.blockmap"
-        size: 166760
-        sha256pre: "73f50323a899e91e"
-      "796927950":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23959.42092.x86_64.rpm"
-        size: 129292644
-        sha256pre: "8c2d0b96c9a7a508"
-      "796927952":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-mac.zip"
-        size: 186810313
-        sha256pre: "fcebfeec25f4ad84"
-      "796927959":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-mac.zip.blockmap"
-        size: 195561
-        sha256pre: "6959cafb65c29331"
-      "796927960":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23959.42092_amd64.deb"
-        size: 147783804
-        sha256pre: "c0656eee9dd07bd5"
-      "796927972":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42092-arm64.dmg"
-        size: 169978061
-        sha256pre: "3790f0b534fff385"
-  "459767999":
-    tag: "v0.0.0-nightly.pr23959.42106"
-    title: "PR Build v0.0.0-nightly.pr23959.42106"
-    published_at: "2026-11-26T18:21:00Z"
+      "830966805":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24389.43158_amd64.deb"
+        size: 148433804
+        sha256pre: "32f688d062a71560"
+      "830966823":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-arm64-mac.zip.blockmap"
+        size: 188663
+        sha256pre: "6fd5ac2470f77086"
+      "830966825":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-setup.exe.blockmap"
+        size: 167284
+        sha256pre: "67476b30503f3678"
+      "830966831":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-arm64-mac.zip"
+        size: 179426258
+        sha256pre: "04b97aad12d030e2"
+      "830966834":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24389.43158.x86_64.rpm"
+        size: 129705920
+        sha256pre: "91199b859371cb0e"
+      "830966838":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-arm64.dmg"
+        size: 170507437
+        sha256pre: "15f0b193105ff075"
+      "830966845":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-mac.zip.blockmap"
+        size: 196175
+        sha256pre: "dddbb6abbeddd60c"
+      "830966846":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-arm64.dmg.blockmap"
+        size: 178642
+        sha256pre: "bc193512f7cf1547"
+      "830966847":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-x64.dmg"
+        size: 176997180
+        sha256pre: "b68bf6043d866d45"
+      "830966854":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-x64.dmg.blockmap"
+        size: 183839
+        sha256pre: "63add375adb17716"
+      "830966856":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24389.43158_amd64.snap"
+        size: 160321536
+        sha256pre: "be8c13dcf476f68f"
+      "830966863":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24389.43158.tar.gz"
+        size: 176302253
+        sha256pre: "f46826071a9f0104"
+      "830966866":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-mac.zip"
+        size: 187303576
+        sha256pre: "74b5bec6c62965dc"
+      "830966871":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158-setup.exe"
+        size: 158858336
+        sha256pre: "fae89740a14191d4"
+      "830966873":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43158.AppImage"
+        size: 185723436
+        sha256pre: "548c0d00b7b0e449"
+  "470113944":
+    tag: "v0.0.0-nightly.pr24389.43330"
+    title: "PR Build v0.0.0-nightly.pr24389.43330"
+    published_at: "2026-12-05T07:21:56Z"
     prerelease: true
     assets:
-      "797162197":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-mac.zip"
-        size: 186813883
-        sha256pre: "b23b46ffa3a6c098"
-      "797162205":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-x64.dmg.blockmap"
-        size: 185333
-        sha256pre: "80b67a8d0183c42c"
-      "797162206":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23959.42106_amd64.snap"
-        size: 159821824
-        sha256pre: "14d667027a6baeab"
-      "797162208":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-arm64-mac.zip.blockmap"
-        size: 188408
-        sha256pre: "6117d06c33bb60b3"
-      "797162216":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23959.42106.tar.gz"
-        size: 175815302
-        sha256pre: "310408c949582c97"
-      "797162224":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23959.42106_amd64.deb"
-        size: 147791068
-        sha256pre: "8c543114ea8dca8f"
-      "797162261":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-mac.zip.blockmap"
-        size: 195980
-        sha256pre: "b149c6601d901cfe"
-      "797162262":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-setup.exe.blockmap"
-        size: 166527
-        sha256pre: "1c83cde1a7131867"
-      "797162271":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-setup.exe"
-        size: 158408451
-        sha256pre: "22e7986fd4afff22"
-      "797162276":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-arm64.dmg"
-        size: 169980982
-        sha256pre: "07a547170af899b4"
-      "797162281":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23959.42106.x86_64.rpm"
-        size: 129301524
-        sha256pre: "889cf9ae86de0890"
-      "797162288":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-arm64.dmg.blockmap"
-        size: 178803
-        sha256pre: "033cba8860efd79e"
-      "797162292":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106.AppImage"
-        size: 185190339
-        sha256pre: "f3ecd573dbdaa935"
-      "797162297":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-arm64-mac.zip"
-        size: 178931240
-        sha256pre: "9aaf0141c20540a1"
-      "797162316":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42106-x64.dmg"
-        size: 176819462
-        sha256pre: "692913e748ee2673"
-  "459884238":
-    tag: "v2.3.7-canary.2"
-    title: "Desktop Canary v2.3.7-canary.2"
-    published_at: "2026-11-26T20:42:52Z"
-    prerelease: true
-    assets:
-      "797626016":
-        name: "LobeHub-2.3.7-canary.2-arm64.dmg"
-        size: 170508120
-        sha256pre: "be71d6d26a99dcc1"
-      "797626031":
-        name: "LobeHub-2.3.7-canary.2-arm64.dmg.blockmap"
-        size: 178172
-        sha256pre: "1fd023f773862a48"
-      "797626037":
-        name: "lobehub-desktop-canary_2.3.7-canary.2_amd64.snap"
-        size: 159854592
-        sha256pre: "c7fefd8eb3f0ab47"
-      "797626038":
-        name: "LobeHub-2.3.7-canary.2-setup.exe.blockmap"
-        size: 167020
-        sha256pre: "6d60669fa553ba0f"
-      "797626047":
-        name: "LobeHub-2.3.7-canary.2-setup.exe"
-        size: 158393518
-        sha256pre: "6f9b6bc1dcd14118"
-      "797626054":
-        name: "LobeHub-2.3.7-canary.2.AppImage"
-        size: 185240174
-        sha256pre: "6fc430f315b11336"
-      "797626056":
-        name: "LobeHub-2.3.7-canary.2-arm64-mac.zip.blockmap"
-        size: 189122
-        sha256pre: "5cb758f6f49756d5"
-      "797626059":
-        name: "LobeHub-2.3.7-canary.2-arm64-mac.zip"
-        size: 180263315
-        sha256pre: "5807f5813d585980"
-      "797626075":
-        name: "lobehub-desktop-canary_2.3.7-canary.2_amd64.deb"
-        size: 147831004
-        sha256pre: "efb5eacdfc112cf5"
-      "797626076":
-        name: "lobehub-desktop-canary-2.3.7-canary.2.x86_64.rpm"
-        size: 129303946
-        sha256pre: "398c4568ebe6bbcc"
-      "797626080":
-        name: "lobehub-desktop-canary-2.3.7-canary.2.tar.gz"
-        size: 175876749
-        sha256pre: "2b8fab47767eb719"
-  "460149502":
-    tag: "v0.0.0-nightly.pr23959.42151"
-    title: "PR Build v0.0.0-nightly.pr23959.42151"
-    published_at: "2026-11-27T03:58:50Z"
-    prerelease: true
-    assets:
-      "798882367":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-setup.exe"
-        size: 158491953
-        sha256pre: "235ce2c4166de374"
-      "798882398":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23959.42151_amd64.deb"
-        size: 147931100
-        sha256pre: "58f09f45f19c2824"
-      "798882399":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-x64.dmg.blockmap"
-        size: 184980
-        sha256pre: "ebbe186730ce02dd"
-      "798882401":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-arm64.dmg.blockmap"
-        size: 178044
-        sha256pre: "2ce232c413fb8d8e"
-      "798882402":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-setup.exe.blockmap"
-        size: 167170
-        sha256pre: "d21a3688ff16816d"
-      "798882403":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-mac.zip.blockmap"
-        size: 196210
-        sha256pre: "c94367dc082e9796"
-      "798882408":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-arm64-mac.zip"
-        size: 179015423
-        sha256pre: "941c30d2f51c7178"
-      "798882416":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-x64.dmg"
-        size: 176644148
-        sha256pre: "716a3acc12cd4e90"
-      "798882417":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151.AppImage"
-        size: 185284883
-        sha256pre: "696921bee1d66c0e"
-      "798882422":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23959.42151.tar.gz"
-        size: 175897137
-        sha256pre: "815409989e44fd66"
-      "798882423":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-arm64-mac.zip.blockmap"
-        size: 188038
-        sha256pre: "e914d13639426dcf"
-      "798882433":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23959.42151.x86_64.rpm"
-        size: 129353400
-        sha256pre: "0467bcd52c1f6e54"
-      "798882438":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-mac.zip"
-        size: 186896999
-        sha256pre: "85fbd337cd867960"
-      "798882448":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23959.42151-arm64.dmg"
-        size: 169847117
-        sha256pre: "38870a7a986e288f"
-      "798882453":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23959.42151_amd64.snap"
-        size: 159911936
-        sha256pre: "81db41bfff562f03"
-  "460261808":
-    tag: "v0.0.0-nightly.pr23994.42167"
-    title: "PR Build v0.0.0-nightly.pr23994.42167"
-    published_at: "2026-11-27T07:02:12Z"
-    prerelease: true
-    assets:
-      "799363688":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-x64.dmg"
-        size: 176650381
-        sha256pre: "318456f796351a8b"
-      "799363690":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-mac.zip.blockmap"
-        size: 196464
-        sha256pre: "faf713cdae2ec7c2"
-      "799363694":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-arm64.dmg"
-        size: 169868469
-        sha256pre: "14b1eea4426e9be5"
-      "799363695":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-x64.dmg.blockmap"
-        size: 183546
-        sha256pre: "c1c81c3d4bb11fd7"
-      "799363705":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23994.42167_amd64.deb"
-        size: 147926236
-        sha256pre: "0dc3469d51afba66"
-      "799363710":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-arm64-mac.zip"
-        size: 179017481
-        sha256pre: "a4a6652705523277"
-      "799363732":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-arm64-mac.zip.blockmap"
-        size: 188194
-        sha256pre: "282489d93f84f84f"
-      "799363733":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-setup.exe.blockmap"
-        size: 167293
-        sha256pre: "a49703f01281ac1e"
-      "799363734":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-arm64.dmg.blockmap"
-        size: 179105
-        sha256pre: "03579e91ce1c4a10"
-      "799363742":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167.AppImage"
-        size: 185288455
-        sha256pre: "9dd8fb86092bd286"
-      "799363748":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23994.42167_amd64.snap"
-        size: 159911936
-        sha256pre: "35c9d7107d55295d"
-      "799363754":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-mac.zip"
-        size: 186895013
-        sha256pre: "00cd0c13f86ee1f2"
-      "799363756":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23994.42167.x86_64.rpm"
-        size: 129343520
-        sha256pre: "3c20a8440505a3a0"
-      "799363765":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42167-setup.exe"
-        size: 158489149
-        sha256pre: "5843fc4935cff834"
-      "799363771":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23994.42167.tar.gz"
-        size: 175897204
-        sha256pre: "35e7d8be6f402a06"
-  "461371313":
-    tag: "v0.0.0-nightly.pr23994.42324"
-    title: "PR Build v0.0.0-nightly.pr23994.42324"
-    published_at: "2026-11-28T07:05:48Z"
-    prerelease: true
-    assets:
-      "803611579":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-arm64.dmg"
-        size: 170257977
-        sha256pre: "dd89128450cf4a1a"
-      "803611584":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-arm64-mac.zip"
-        size: 179320592
-        sha256pre: "c041a933aa880bd4"
-      "803611591":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-mac.zip"
-        size: 187200254
-        sha256pre: "3b9ce5bcc8ede64a"
-      "803611597":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-x64.dmg.blockmap"
-        size: 186871
-        sha256pre: "12def53695bcb607"
-      "803611598":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-arm64-mac.zip.blockmap"
-        size: 188619
-        sha256pre: "0be504ecca6b1221"
-      "803611600":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-mac.zip.blockmap"
-        size: 195985
-        sha256pre: "2b4003475bc1797c"
-      "803611601":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-x64.dmg"
-        size: 176940411
-        sha256pre: "34c5a2ac91c263ec"
-      "803611610":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23994.42324_amd64.deb"
-        size: 148331944
-        sha256pre: "0d2f2987521842b3"
-      "803611630":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-arm64.dmg.blockmap"
-        size: 179268
-        sha256pre: "8c59d360982cc675"
-      "803611635":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23994.42324.tar.gz"
-        size: 176191826
-        sha256pre: "9925445e13816b39"
-      "803611640":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23994.42324.x86_64.rpm"
-        size: 129614060
-        sha256pre: "fd5a76a2b60c36ba"
-      "803611648":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23994.42324_amd64.snap"
-        size: 160198656
-        sha256pre: "f4ce42fedd4fc4bf"
-      "803611656":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324.AppImage"
-        size: 185605124
-        sha256pre: "5e5d89950db8c30a"
-      "803611657":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-setup.exe.blockmap"
-        size: 166729
-        sha256pre: "3a9dc18f226899e1"
-      "803611658":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23994.42324-setup.exe"
-        size: 158743380
-        sha256pre: "b52e46a192176ef5"
-  "463278045":
-    tag: "v0.0.0-nightly.pr23282.42592"
-    title: "PR Build v0.0.0-nightly.pr23282.42592"
-    published_at: "2026-11-30T11:29:35Z"
-    prerelease: true
-    assets:
-      "812406138":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23282.42592_amd64.deb"
-        size: 148451512
-        sha256pre: "2d28899e77a4ee25"
-      "812406157":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-x64.dmg.blockmap"
-        size: 187793
-        sha256pre: "953c447dbbc29727"
-      "812406162":
-        name: "lobehub-desktop-nightly_0.0.0-nightly.pr23282.42592_amd64.snap"
-        size: 160301056
-        sha256pre: "0a2d52c5771f624d"
-      "812406173":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-arm64-mac.zip"
-        size: 179414821
-        sha256pre: "5ffa789f15218167"
-      "812406175":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23282.42592.x86_64.rpm"
-        size: 129688480
-        sha256pre: "888bf45037ed7fd4"
-      "812406178":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-arm64.dmg"
-        size: 170448714
-        sha256pre: "d389b5c7650e178c"
-      "812406183":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-setup.exe"
-        size: 158854972
-        sha256pre: "2510096202b08e77"
-      "812406190":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-arm64.dmg.blockmap"
-        size: 180450
-        sha256pre: "986916615f0b732f"
-      "812406191":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-mac.zip"
-        size: 187298274
-        sha256pre: "094dc5002619bae4"
-      "812406193":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-setup.exe.blockmap"
-        size: 166859
-        sha256pre: "7437f8dac0be28de"
-      "812406195":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-arm64-mac.zip.blockmap"
-        size: 188440
-        sha256pre: "8c3c33f13384115a"
-      "812406196":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-x64.dmg"
-        size: 176886986
-        sha256pre: "a6867dd0e8287c42"
-      "812406200":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592-mac.zip.blockmap"
-        size: 196205
-        sha256pre: "1e131ad158f44539"
-      "812406201":
-        name: "LobeHub-Nightly-0.0.0-nightly.pr23282.42592.AppImage"
-        size: 185710814
-        sha256pre: "9538bd7a69229752"
-      "812406210":
-        name: "lobehub-desktop-nightly-0.0.0-nightly.pr23282.42592.tar.gz"
-        size: 176303447
-        sha256pre: "bff8c15a970fca95"
+      "835694492":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24389.43330_amd64.deb"
+        size: 148458788
+        sha256pre: "17b4d9031409fed9"
+      "835694494":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-arm64-mac.zip.blockmap"
+        size: 188776
+        sha256pre: "8e7d47c11c27cb1a"
+      "835694496":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-mac.zip"
+        size: 187345216
+        sha256pre: "19d7d93ebbe83cac"
+      "835694500":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-x64.dmg"
+        size: 177192124
+        sha256pre: "a79ef6660980c126"
+      "835694502":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-x64.dmg.blockmap"
+        size: 186344
+        sha256pre: "df3f79adaf129632"
+      "835694508":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-setup.exe.blockmap"
+        size: 167995
+        sha256pre: "f2fdf3dfce85bbb6"
+      "835694509":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330.AppImage"
+        size: 185760894
+        sha256pre: "37cb6850bc8b4b95"
+      "835694513":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24389.43330.x86_64.rpm"
+        size: 129730304
+        sha256pre: "cd614e510bfda3bc"
+      "835694521":
+        name: "lobehub-desktop-nightly_0.0.0-nightly.pr24389.43330_amd64.snap"
+        size: 160366592
+        sha256pre: "2d8fcb1209e7e3d0"
+      "835694525":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-setup.exe"
+        size: 158880945
+        sha256pre: "ef2619c20e43085e"
+      "835694535":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-mac.zip.blockmap"
+        size: 196185
+        sha256pre: "14c65a8bf88bcedc"
+      "835694540":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-arm64-mac.zip"
+        size: 179465917
+        sha256pre: "213299ec47137045"
+      "835694549":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-arm64.dmg"
+        size: 170467133
+        sha256pre: "932f3c46d4ac66fb"
+      "835694552":
+        name: "LobeHub-Nightly-0.0.0-nightly.pr24389.43330-arm64.dmg.blockmap"
+        size: 180556
+        sha256pre: "c9cecb3fc858dbd0"
+      "835694556":
+        name: "lobehub-desktop-nightly-0.0.0-nightly.pr24389.43330.tar.gz"
+        size: 176339615
+        sha256pre: "f3113005d0d2588e"
