@@ -1,27 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1158079492
 repository: "utajum/g-helper-linux"
-observed_at: "2026-12-04T19:08:10Z"
+observation: "apps"
 history_complete: false
 releases:
-  "419994327":
-    tag: "v1.0.96"
-    title: "Release v1.0.96"
-    published_at: "2026-10-21T19:55:45Z"
-    prerelease: false
-    assets:
-      "663626295":
-        name: "ghelper"
-        size: 16851988
-        sha256pre: "462900e634b81496"
-      "663626296":
-        name: "GHelper-x86_64.AppImage"
-        size: 17811960
-        sha256pre: "6f68ed9880fdcbbd"
-      "663626297":
-        name: "90-ghelper.rules"
-        size: 19006
-        sha256pre: "f6cb60d8e804428d"
   "421139689":
     tag: "v1.0.97"
     title: "Release v1.0.97"
@@ -115,6 +97,7 @@ releases:
     title: "v1.0.103-beta.656"
     published_at: "2026-12-02T23:27:39Z"
     prerelease: true
+    observed_at: "2026-12-04T19:08:10Z"
     assets:
       "824581973":
         name: "GHelper-beta-x86_64.AppImage"
@@ -124,3 +107,17 @@ releases:
         name: "ghelper-beta"
         size: 59263352
         sha256pre: "3c1ebbd61e57d780"
+  "470643826":
+    tag: "beta-670"
+    title: "v1.0.103-beta.670"
+    published_at: "2026-12-05T20:43:36Z"
+    prerelease: true
+    assets:
+      "838180320":
+        name: "GHelper-beta-x86_64.AppImage"
+        size: 23280120
+        sha256pre: "9013c7d8cec499b0"
+      "838180321":
+        name: "ghelper-beta"
+        size: 59371080
+        sha256pre: "cb8c141a4d41a42d"

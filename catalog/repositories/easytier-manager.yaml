@@ -1,7 +1,7 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 876150732
 repository: "EasyTier/easytier-manager"
-observed_at: "2026-12-01T19:30:39Z"
+observation: "apps"
 history_complete: true
 releases:
   "181887059":
@@ -52,24 +52,6 @@ releases:
       "201657815":
         name: "easytier-manager-win7-x64_2.1.1.zip"
         size: 138686734
-  "290914121":
-    tag: "v3.2.7"
-    title: "EasyTier 管理器 Pro v3.2.7"
-    published_at: "2026-02-26T14:11:45Z"
-    prerelease: true
-    assets:
-      "362854184":
-        name: "easytier-manager-pro.zip"
-        size: 17102840
-        sha256pre: "ea6f255367d074f5"
-      "362854185":
-        name: "easytier-manager-pro_3.2.7_x64-setup.exe"
-        size: 17071498
-        sha256pre: "ad87bdf770d172f8"
-      "362854186":
-        name: "easytier-manager-pro_3.2.7_x64_zh-CN.msi"
-        size: 19148800
-        sha256pre: "f1423e989218e442"
   "311106187":
     tag: "v3.3.0"
     title: "EasyTier 管理器 Pro v3.3.0"
@@ -209,3 +191,32 @@ releases:
         name: "easytier-manager-pro_x64-setup.exe"
         size: 17397798
         sha256pre: "5b6016c14b8aa94a"
+  "462478430":
+    tag: "v3.8.0"
+    published_at: "2026-12-04T15:24:24Z"
+    prerelease: false
+    assets:
+      "808987673":
+        name: "easytier-manager-pro-aarch64.dmg"
+        size: 19472935
+        sha256pre: "52d51c2e3ec22d49"
+      "832663134":
+        name: "easytier-manager-pro-x64.dmg"
+        size: 19290497
+        sha256pre: "73d970528b22b046"
+      "832663136":
+        name: "easytier-manager-pro-arm64.dmg"
+        size: 18843219
+        sha256pre: "6bf7d3f8c8885b37"
+      "832663167":
+        name: "easytier-manager-pro.zip"
+        size: 17070568
+        sha256pre: "e364f88845b306fd"
+      "832663185":
+        name: "easytier-manager-pro_x64-setup.exe"
+        size: 17392810
+        sha256pre: "760805aa6630fdda"
+      "832663187":
+        name: "easytier-manager-pro_x64_en-US.msi"
+        size: 19464192
+        sha256pre: "96cfc15917b95752"

@@ -1,29 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1168072728
 repository: "greenfield-inc/Pane"
-observed_at: "2026-12-04T19:09:54Z"
+observation: "apps"
 history_complete: false
 releases:
-  "465296722":
-    tag: "qa-assets-2"
-    title: "QA evidence assets 2"
-    published_at: "2026-12-01T19:16:32Z"
-    prerelease: true
-    assets: {}
-  "465459508":
-    tag: "android-latest"
-    title: "Pane for Android"
-    published_at: "2026-12-01T21:29:26Z"
-    prerelease: true
-    assets:
-      "829236473":
-        name: "pane-android.apk.sha256"
-        size: 83
-        sha256pre: "da2b5ac4ddf31d65"
-      "829236484":
-        name: "pane-android.apk"
-        size: 72051384
-        sha256pre: "b9ee6161bb6ca2a3"
   "465617812":
     tag: "v2.4.268"
     title: "2.4.268"
@@ -780,3 +760,255 @@ releases:
         name: "pane-relay-win32-x64.exe"
         size: 13477888
         sha256pre: "2fcda2181d277225"
+  "470021721":
+    tag: "v2.4.274"
+    title: "2.4.274"
+    published_at: "2026-12-05T04:41:19Z"
+    prerelease: false
+    assets:
+      "835259277":
+        name: "Pane-2.4.274-linux-x86_64.AppImage"
+        size: 181925700
+        sha256pre: "5fbb557e1eb67c93"
+      "835260079":
+        name: "Pane-2.4.274-linux-arm64.AppImage"
+        size: 182736522
+        sha256pre: "73d2f54fea37ef96"
+      "835260415":
+        name: "Pane-2.4.274-linux-amd64.deb"
+        size: 144816708
+        sha256pre: "8fb99863d747a992"
+      "835260592":
+        name: "latest-linux.yml"
+        size: 551
+        sha256pre: "2c623f49bbed0931"
+      "835263444":
+        name: "Pane-2.4.274-linux-arm64.deb"
+        size: 137561984
+        sha256pre: "cfc1187b3a057c03"
+      "835263669":
+        name: "latest-linux-arm64.yml"
+        size: 549
+        sha256pre: "688c62f90d1beb84"
+      "835276493":
+        name: "Pane-2.4.274-macOS-x64.dmg"
+        size: 181805148
+        sha256pre: "9ebe7cc624b6c9d7"
+      "835276495":
+        name: "Pane-2.4.274-macOS-arm64.zip"
+        size: 168344109
+        sha256pre: "d9c75415672b3cd6"
+      "835276496":
+        name: "Pane-2.4.274-macOS-arm64.zip.blockmap"
+        size: 172971
+        sha256pre: "231d6c8f296cc78e"
+      "835276497":
+        name: "Pane-2.4.274-macOS-arm64.dmg"
+        size: 174564785
+        sha256pre: "12b9a29ebd9e1f45"
+      "835276498":
+        name: "Pane-2.4.274-macOS-arm64.dmg.blockmap"
+        size: 182967
+        sha256pre: "7c8e2c90e3507b10"
+      "835276515":
+        name: "Pane-2.4.274-macOS-x64.dmg.blockmap"
+        size: 190586
+        sha256pre: "ec3d371acf058647"
+      "835276518":
+        name: "Pane-2.4.274-macOS-x64.zip"
+        size: 175578492
+        sha256pre: "5edb62641ef091e4"
+      "835276527":
+        name: "Pane-2.4.274-macOS-x64.zip.blockmap"
+        size: 180531
+        sha256pre: "3e12534e8a92c803"
+      "835276541":
+        name: "latest-mac.yml"
+        size: 828
+        sha256pre: "937d71af7a9e4105"
+      "835276554":
+        name: "Pane-2.4.274-Windows-arm64.exe"
+        size: 156728392
+        sha256pre: "1f1b228176794177"
+      "835276742":
+        name: "Pane-2.4.274-Windows-arm64.exe.blockmap"
+        size: 161437
+        sha256pre: "bc1fff8bd0bb0fb1"
+      "835276774":
+        name: "Pane-2.4.274-Windows-x64.exe"
+        size: 156764001
+        sha256pre: "9dddbdfa31ff37d6"
+      "835276785":
+        name: "Pane-2.4.274-Windows-x64.exe.blockmap"
+        size: 160611
+        sha256pre: "2337d17dd4f51e13"
+      "835276807":
+        name: "latest.yml"
+        size: 516
+        sha256pre: "0e213bdf263b97bf"
+      "835276813":
+        name: "SHA256SUMS.txt"
+        size: 959
+        sha256pre: "303255cd6f6114ea"
+      "835276837":
+        name: "continuity.json"
+        size: 1494
+        sha256pre: "ae349b813f2a95cc"
+      "835276846":
+        name: "pane-relay-darwin-arm64"
+        size: 11547312
+        sha256pre: "af6602f1c6c6fde8"
+      "835276847":
+        name: "compose.yaml"
+        size: 979
+        sha256pre: "4130a5020d7719ed"
+      "835276865":
+        name: "pane-relay-darwin-x64"
+        size: 12032784
+        sha256pre: "84f4749c48e01f0b"
+      "835276876":
+        name: "pane-relay-linux-arm64"
+        size: 11517600
+        sha256pre: "f40a6460a128b51a"
+      "835276891":
+        name: "pane-relay-linux-x64"
+        size: 13074632
+        sha256pre: "442b59d802f0248f"
+      "835276902":
+        name: "pane-relay-win32-arm64.exe"
+        size: 11618816
+        sha256pre: "79ed1ed7f04e21cc"
+      "835276903":
+        name: "pane-relay-sha256.txt"
+        size: 538
+        sha256pre: "5d5b94d5e8dfc6c0"
+      "835276913":
+        name: "pane-relay-win32-x64.exe"
+        size: 13477888
+        sha256pre: "e9e587fdfdeb92a9"
+  "470094669":
+    tag: "v2.4.275"
+    title: "2.4.275"
+    published_at: "2026-12-05T07:07:06Z"
+    prerelease: false
+    assets:
+      "835589522":
+        name: "Pane-2.4.275-linux-arm64.AppImage"
+        size: 182764975
+        sha256pre: "7c106553c80a0654"
+      "835590162":
+        name: "Pane-2.4.275-linux-x86_64.AppImage"
+        size: 181954465
+        sha256pre: "a3b6ed36e1acc308"
+      "835591218":
+        name: "Pane-2.4.275-linux-amd64.deb"
+        size: 144838656
+        sha256pre: "844b23c1a2a81894"
+      "835591487":
+        name: "latest-linux.yml"
+        size: 551
+        sha256pre: "e96dac18144a6233"
+      "835592846":
+        name: "Pane-2.4.275-linux-arm64.deb"
+        size: 137582832
+        sha256pre: "8439e1a8c48cb6f1"
+      "835593182":
+        name: "latest-linux-arm64.yml"
+        size: 549
+        sha256pre: "c732c5cf23d2c20c"
+      "835650832":
+        name: "Pane-2.4.275-macOS-arm64.dmg"
+        size: 174607224
+        sha256pre: "7fee143f1fda5680"
+      "835650833":
+        name: "Pane-2.4.275-macOS-x64.dmg"
+        size: 181823922
+        sha256pre: "bdc6d87452cf9453"
+      "835650834":
+        name: "Pane-2.4.275-macOS-arm64.dmg.blockmap"
+        size: 182277
+        sha256pre: "fa76f4f3fed3a2ef"
+      "835650835":
+        name: "Pane-2.4.275-macOS-arm64.zip"
+        size: 168370764
+        sha256pre: "dd35a3bb89d49dd1"
+      "835650836":
+        name: "Pane-2.4.275-macOS-arm64.zip.blockmap"
+        size: 173229
+        sha256pre: "7e50cf309792caa5"
+      "835650855":
+        name: "Pane-2.4.275-macOS-x64.zip"
+        size: 175605258
+        sha256pre: "ec564b505a476181"
+      "835650857":
+        name: "Pane-2.4.275-macOS-x64.dmg.blockmap"
+        size: 192580
+        sha256pre: "b3e41d03e5e2f571"
+      "835650862":
+        name: "Pane-2.4.275-macOS-x64.zip.blockmap"
+        size: 180865
+        sha256pre: "1df1e68a5b79a021"
+      "835650897":
+        name: "latest-mac.yml"
+        size: 828
+        sha256pre: "e2a2044ca10869e9"
+      "835650925":
+        name: "Pane-2.4.275-Windows-arm64.exe"
+        size: 156754412
+        sha256pre: "c1a4ce238124a360"
+      "835651089":
+        name: "Pane-2.4.275-Windows-arm64.exe.blockmap"
+        size: 160520
+        sha256pre: "abb16cf61b71dc55"
+      "835651114":
+        name: "Pane-2.4.275-Windows-x64.exe"
+        size: 156793162
+        sha256pre: "19a17a8056fb1d73"
+      "835651150":
+        name: "Pane-2.4.275-Windows-x64.exe.blockmap"
+        size: 159879
+        sha256pre: "32ed583bb1d84a53"
+      "835651154":
+        name: "latest.yml"
+        size: 516
+        sha256pre: "b26ac945f733cd66"
+      "835651163":
+        name: "SHA256SUMS.txt"
+        size: 959
+        sha256pre: "4dbdd9f5e5c79889"
+      "835651176":
+        name: "continuity.json"
+        size: 1494
+        sha256pre: "b49224dc3d65c959"
+      "835651179":
+        name: "compose.yaml"
+        size: 979
+        sha256pre: "4d1baea412070124"
+      "835651183":
+        name: "pane-relay-darwin-arm64"
+        size: 11547312
+        sha256pre: "af6602f1c6c6fde8"
+      "835651191":
+        name: "pane-relay-darwin-x64"
+        size: 12032784
+        sha256pre: "84f4749c48e01f0b"
+      "835651195":
+        name: "pane-relay-linux-arm64"
+        size: 11517600
+        sha256pre: "f40a6460a128b51a"
+      "835651198":
+        name: "pane-relay-linux-x64"
+        size: 13074632
+        sha256pre: "442b59d802f0248f"
+      "835651208":
+        name: "pane-relay-sha256.txt"
+        size: 538
+        sha256pre: "b25ff8718cc95b81"
+      "835651217":
+        name: "pane-relay-win32-arm64.exe"
+        size: 11618816
+        sha256pre: "b6daf24d72a9dea9"
+      "835651231":
+        name: "pane-relay-win32-x64.exe"
+        size: 13477888
+        sha256pre: "ce89d5337d28a5af"

@@ -1,162 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1133707766
 repository: "multica-ai/multica"
-observed_at: "2026-12-04T09:44:33Z"
+observation: "apps"
 history_complete: false
 releases:
-  "444052572":
-    tag: "v0.9.0"
-    published_at: "2026-11-13T09:41:04Z"
-    prerelease: false
-    assets:
-      "743095978":
-        name: "multica_linux_amd64.tar.gz"
-        size: 8144564
-        sha256pre: "f9689733e715d07e"
-      "743095990":
-        name: "multica_darwin_arm64.tar.gz"
-        size: 7679991
-        sha256pre: "107cfffef0ff8713"
-      "743095991":
-        name: "multica_darwin_amd64.tar.gz"
-        size: 8343986
-        sha256pre: "3c7a88447b869912"
-      "743095992":
-        name: "multica_linux_arm64.tar.gz"
-        size: 7338633
-        sha256pre: "c61dfab02db9439b"
-      "743096108":
-        name: "multica_windows_arm64.zip"
-        size: 7453717
-        sha256pre: "0006067bd552aa12"
-      "743096114":
-        name: "multica-cli-0.9.0-darwin-arm64.tar.gz"
-        size: 7679991
-        sha256pre: "107cfffef0ff8713"
-      "743096115":
-        name: "multica_windows_amd64.zip"
-        size: 8377480
-        sha256pre: "1213ff117348bd3e"
-      "743096118":
-        name: "multica-cli-0.9.0-windows-amd64.zip"
-        size: 8377480
-        sha256pre: "1213ff117348bd3e"
-      "743096181":
-        name: "multica-cli-0.9.0-windows-arm64.zip"
-        size: 7453717
-        sha256pre: "0006067bd552aa12"
-      "743096192":
-        name: "multica-cli-0.9.0-linux-amd64.tar.gz"
-        size: 8144564
-        sha256pre: "f9689733e715d07e"
-      "743096193":
-        name: "multica-cli-0.9.0-linux-arm64.tar.gz"
-        size: 7338633
-        sha256pre: "c61dfab02db9439b"
-      "743096222":
-        name: "multica-cli-0.9.0-darwin-amd64.tar.gz"
-        size: 8343986
-        sha256pre: "3c7a88447b869912"
-      "743096242":
-        name: "checksums.txt"
-        size: 1176
-        sha256pre: "d0e1467656419076"
-      "743107652":
-        name: "multica-desktop-0.9.0-linux-x86_64.AppImage"
-        size: 250809736
-        sha256pre: "c4bb15325c387acd"
-      "743110092":
-        name: "multica-desktop-0.9.0-linux-amd64.deb"
-        size: 183125796
-        sha256pre: "260bd8b3537b0bf9"
-      "743113158":
-        name: "multica-desktop-0.9.0-windows-x64.exe"
-        size: 198423785
-        sha256pre: "1518ffea885bc220"
-      "743113161":
-        name: "multica-desktop-0.9.0-windows-x64.exe.blockmap"
-        size: 208690
-        sha256pre: "cdcb502121c5764f"
-      "743113546":
-        name: "latest.yml"
-        size: 371
-        sha256pre: "3c4586cffb3173f3"
-      "743115955":
-        name: "multica-desktop-0.9.0-linux-x86_64.rpm"
-        size: 155101639
-        sha256pre: "8c71ea4a8a915e3c"
-      "743116184":
-        name: "latest-linux.yml"
-        size: 745
-        sha256pre: "bc358df21629a6cd"
-      "743123039":
-        name: "multica-desktop-0.9.0-linux-arm64.AppImage"
-        size: 250624652
-        sha256pre: "0c30dee6563585b9"
-      "743124532":
-        name: "multica-desktop-0.9.0-windows-arm64.exe.blockmap"
-        size: 207174
-        sha256pre: "dfddcce8c3248625"
-      "743124533":
-        name: "multica-desktop-0.9.0-windows-arm64.exe"
-        size: 197795886
-        sha256pre: "c597c82c3965f5c7"
-      "743124599":
-        name: "multica-desktop-0.9.0-linux-arm64.deb"
-        size: 176254360
-        sha256pre: "3880b2616e9af05a"
-      "743124856":
-        name: "latest-arm64.yml"
-        size: 375
-        sha256pre: "12e3d2e8eac2279a"
-      "743129472":
-        name: "multica-desktop-0.9.0-linux-aarch64.rpm"
-        size: 149151311
-        sha256pre: "6d9053ece506fca4"
-      "743129818":
-        name: "latest-linux-arm64.yml"
-        size: 744
-        sha256pre: "ec9c7756a3bc072c"
-      "743155701":
-        name: "multica-desktop-0.9.0-mac-arm64.dmg.blockmap"
-        size: 260772
-        sha256pre: "def49d39db0c8387"
-      "743155704":
-        name: "multica-desktop-0.9.0-mac-arm64.dmg"
-        size: 249722464
-        sha256pre: "e0fa5be7070a29d6"
-      "743158264":
-        name: "multica-desktop-0.9.0-mac-arm64.zip"
-        size: 240048078
-        sha256pre: "7307224139237553"
-      "743158265":
-        name: "multica-desktop-0.9.0-mac-arm64.zip.blockmap"
-        size: 250290
-        sha256pre: "dae94d27c9e8ea39"
-      "743160275":
-        name: "latest-mac.yml"
-        size: 562
-        sha256pre: "a718f411be55b565"
-      "743207754":
-        name: "multica-desktop-0.9.0-mac-x64.dmg.blockmap"
-        size: 270085
-        sha256pre: "807ba7f5ac508072"
-      "743207756":
-        name: "multica-desktop-0.9.0-mac-x64.dmg"
-        size: 258032268
-        sha256pre: "06c7634c95124a37"
-      "743212178":
-        name: "multica-desktop-0.9.0-mac-x64.zip"
-        size: 248338184
-        sha256pre: "0fc6ad882366ddc5"
-      "743212261":
-        name: "multica-desktop-0.9.0-mac-x64.zip.blockmap"
-        size: 258617
-        sha256pre: "be6104d20bf6b79a"
-      "743270652":
-        name: "latest-x64-mac.yml"
-        size: 556
-        sha256pre: "4c56aa6888f0a9d2"
   "446890529":
     tag: "v0.10.0"
     published_at: "2026-11-16T10:30:22Z"
@@ -1228,3 +1075,156 @@ releases:
         name: "latest-mac.yml"
         size: 566
         sha256pre: "825825e6b5e245fa"
+  "468980783":
+    tag: "v0.14.1"
+    published_at: "2026-12-04T10:10:07Z"
+    prerelease: false
+    assets:
+      "831570859":
+        name: "multica_darwin_arm64.tar.gz"
+        size: 8085495
+        sha256pre: "f952be53b012c70f"
+      "831570860":
+        name: "multica_linux_amd64.tar.gz"
+        size: 8577734
+        sha256pre: "48969c8b75d12e8d"
+      "831570862":
+        name: "multica_darwin_amd64.tar.gz"
+        size: 8786411
+        sha256pre: "36b7cef862460c5d"
+      "831570865":
+        name: "multica_linux_arm64.tar.gz"
+        size: 7733859
+        sha256pre: "049037b26b8db7c7"
+      "831570924":
+        name: "multica_windows_arm64.zip"
+        size: 7861448
+        sha256pre: "ef0078d4caee31f7"
+      "831570934":
+        name: "multica-cli-0.14.1-linux-arm64.tar.gz"
+        size: 7733859
+        sha256pre: "049037b26b8db7c7"
+      "831570940":
+        name: "multica_windows_amd64.zip"
+        size: 8829005
+        sha256pre: "3980ca2acd37cf44"
+      "831570982":
+        name: "multica-cli-0.14.1-linux-amd64.tar.gz"
+        size: 8577734
+        sha256pre: "48969c8b75d12e8d"
+      "831570991":
+        name: "multica-cli-0.14.1-darwin-amd64.tar.gz"
+        size: 8786411
+        sha256pre: "36b7cef862460c5d"
+      "831570999":
+        name: "multica-cli-0.14.1-darwin-arm64.tar.gz"
+        size: 8085495
+        sha256pre: "f952be53b012c70f"
+      "831571011":
+        name: "multica-cli-0.14.1-windows-arm64.zip"
+        size: 7861448
+        sha256pre: "ef0078d4caee31f7"
+      "831571037":
+        name: "multica-cli-0.14.1-windows-amd64.zip"
+        size: 8829005
+        sha256pre: "3980ca2acd37cf44"
+      "831571053":
+        name: "checksums.txt"
+        size: 1182
+        sha256pre: "375a08f899b1e17a"
+      "831583016":
+        name: "multica-desktop-0.14.1-linux-x86_64.AppImage"
+        size: 264955866
+        sha256pre: "ad27f22289ca88e2"
+      "831585843":
+        name: "multica-desktop-0.14.1-linux-amd64.deb"
+        size: 193712820
+        sha256pre: "d4daf5a5279f83d9"
+      "831592637":
+        name: "multica-desktop-0.14.1-linux-x86_64.rpm"
+        size: 164372540
+        sha256pre: "e67ed885cb4c6f3f"
+      "831592867":
+        name: "latest-linux.yml"
+        size: 750
+        sha256pre: "f530ef713f61a3b6"
+      "831599966":
+        name: "multica-desktop-0.14.1-linux-arm64.AppImage"
+        size: 267370096
+        sha256pre: "eff51ecdeeed5b9c"
+      "831600353":
+        name: "multica-desktop-0.14.1-windows-x64.exe.blockmap"
+        size: 216174
+        sha256pre: "3381c6c64a86edcb"
+      "831600356":
+        name: "multica-desktop-0.14.1-windows-x64.exe"
+        size: 206338549
+        sha256pre: "925c35f1ab6d1d1a"
+      "831601038":
+        name: "latest.yml"
+        size: 374
+        sha256pre: "cdeaddb1997d4ce3"
+      "831602745":
+        name: "multica-desktop-0.14.1-linux-arm64.deb"
+        size: 188835840
+        sha256pre: "4e85132c3fbe2762"
+      "831609444":
+        name: "multica-desktop-0.14.1-linux-aarch64.rpm"
+        size: 159858520
+        sha256pre: "91fd14271ee1aadf"
+      "831609772":
+        name: "latest-linux-arm64.yml"
+        size: 749
+        sha256pre: "9219688841145858"
+      "831621176":
+        name: "multica-desktop-0.14.1-windows-arm64.exe"
+        size: 205791173
+        sha256pre: "0da7c2d7e1c69891"
+      "831621177":
+        name: "multica-desktop-0.14.1-windows-arm64.exe.blockmap"
+        size: 215409
+        sha256pre: "9e5c773aa0d940f4"
+      "831621613":
+        name: "latest-arm64.yml"
+        size: 378
+        sha256pre: "04cb2d62a204d90e"
+      "831644690":
+        name: "multica-desktop-0.14.1-mac-arm64.zip.blockmap"
+        size: 263317
+        sha256pre: "49aba40966ddac1d"
+      "831644691":
+        name: "multica-desktop-0.14.1-mac-arm64.dmg.blockmap"
+        size: 272454
+        sha256pre: "0b3c88d90aaaf7ec"
+      "831644692":
+        name: "multica-desktop-0.14.1-mac-arm64.dmg"
+        size: 262504358
+        sha256pre: "24fb311783e83906"
+      "831644729":
+        name: "multica-desktop-0.14.1-mac-arm64.zip"
+        size: 252387369
+        sha256pre: "4d24e81e34a46311"
+      "831644732":
+        name: "multica-desktop-0.14.1-mac-x64.dmg"
+        size: 272283041
+        sha256pre: "5cfe9b9db3eb57c1"
+      "831644921":
+        name: "multica-desktop-0.14.1-mac-x64.zip"
+        size: 262128332
+        sha256pre: "4908c5d44522f85a"
+      "831644941":
+        name: "multica-desktop-0.14.1-mac-x64.dmg.blockmap"
+        size: 286452
+        sha256pre: "70e27d2be6c4b9eb"
+      "831645021":
+        name: "multica-desktop-0.14.1-mac-x64.zip.blockmap"
+        size: 274197
+        sha256pre: "261260594ed955e1"
+      "831660995":
+        name: "latest-x64-mac.yml"
+        size: 560
+        sha256pre: "a5870dcd52feaba2"
+      "831660996":
+        name: "latest-mac.yml"
+        size: 566
+        sha256pre: "49f9afa6c501dd71"

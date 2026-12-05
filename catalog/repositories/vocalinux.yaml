@@ -1,62 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 964931785
 repository: "VocaHQ/vocalinux"
-observed_at: "2026-12-02T16:13:10Z"
+observation: "apps"
 history_complete: true
 releases:
-  "406536044":
-    tag: "v0.18.1"
-    published_at: "2026-10-08T07:20:58Z"
-    prerelease: false
-    assets:
-      "621073602":
-        name: "vocalinux-0.18.1.tar.gz"
-        size: 4068189
-        sha256pre: "a1c7fa3c64926c07"
-      "621073606":
-        name: "Vocalinux-0.18.1-x86_64.AppImage"
-        size: 109926904
-        sha256pre: "cd28ba97405d4631"
-      "621073607":
-        name: "vocalinux-0.18.1-py3-none-any.whl"
-        size: 3040092
-        sha256pre: "60e4a3361201e6ef"
-      "621074819":
-        name: "vocalinux-0.18.1-1.x86_64.rpm"
-        size: 10495349
-        sha256pre: "8d69aa49198164c8"
-      "621074821":
-        name: "vocalinux_0.18.1-1_amd64.deb"
-        size: 10499034
-        sha256pre: "1625f3781b0ae6d0"
-      "621074916":
-        name: "vocalinux-0.18.1-1.aarch64.rpm"
-        size: 9756687
-        sha256pre: "10037bb3398d18d7"
-      "621074918":
-        name: "vocalinux_0.18.1-1_arm64.deb"
-        size: 9756042
-        sha256pre: "1219906dc18aa8db"
-      "621077939":
-        name: "Vocalinux-0.18.1-aarch64.AppImage"
-        size: 101849608
-        sha256pre: "37baf4222f861c6f"
-      "621079285":
-        name: "Vocalinux-0.18.1-x86_64.flatpak"
-        size: 33200160
-        sha256pre: "f65de8006696bea0"
-      "621079294":
-        name: "Vocalinux-0.18.1-aarch64.flatpak"
-        size: 32044408
-        sha256pre: "375a75824f0eed45"
-      "621082449":
-        name: "vocalinux_0.18.1_amd64.snap"
-        size: 73801728
-        sha256pre: "7cd6dcbe3c7c7d82"
-      "621083849":
-        name: "SHA256SUMS"
-        size: 1063
-        sha256pre: "8059ef3f0760ddce"
   "411382572":
     tag: "v0.18.2"
     published_at: "2026-10-13T07:02:57Z"
@@ -322,55 +269,109 @@ releases:
         name: "SHA256SUMS"
         size: 1063
         sha256pre: "b5fab5ef1b28de9e"
-  "463275063":
-    tag: "nightly-2026-11-30"
-    title: "Nightly Build - 0.18.6.dev20261130+e8f9951"
-    published_at: "2026-11-30T11:26:41Z"
+  "467370497":
+    tag: "v0.19.0"
+    title: "Vocalinux v0.19.0"
+    published_at: "2026-12-03T07:08:16Z"
+    prerelease: false
+    assets:
+      "825999149":
+        name: "vocalinux-0.19.0.tar.gz"
+        size: 4308523
+        sha256pre: "ab89b32b6f83beda"
+      "825999151":
+        name: "vocalinux-0.19.0-py3-none-any.whl"
+        size: 3118423
+        sha256pre: "c3e60979ca422a0a"
+      "825999161":
+        name: "Vocalinux-0.19.0-x86_64.AppImage"
+        size: 110553592
+        sha256pre: "52851e5e66fbb3ef"
+      "826003026":
+        name: "vocalinux-0.19.0-1.aarch64.rpm"
+        size: 10254994
+        sha256pre: "a417a680c3499bc5"
+      "826003029":
+        name: "vocalinux_0.19.0-1_arm64.deb"
+        size: 10253538
+        sha256pre: "2406e03a019abea9"
+      "826003568":
+        name: "vocalinux-0.19.0-1.x86_64.rpm"
+        size: 10461720
+        sha256pre: "d8cf72f678ebcecd"
+      "826003569":
+        name: "vocalinux_0.19.0-1_amd64.deb"
+        size: 10453462
+        sha256pre: "3fd40564e99598c9"
+      "826007649":
+        name: "Vocalinux-0.19.0-aarch64.AppImage"
+        size: 102545928
+        sha256pre: "0ae4dbf29cd88cea"
+      "826009151":
+        name: "Vocalinux-0.19.0-x86_64.flatpak"
+        size: 61285000
+        sha256pre: "ac801c5465dcee2b"
+      "826009153":
+        name: "Vocalinux-0.19.0-aarch64.flatpak"
+        size: 55313504
+        sha256pre: "af8e668db6c47ab6"
+      "826016122":
+        name: "vocalinux_0.19.0_amd64.snap"
+        size: 59879424
+        sha256pre: "51522fa7b06bd802"
+      "826017611":
+        name: "SHA256SUMS"
+        size: 1063
+        sha256pre: "087561d20c85505d"
+  "468631146":
+    tag: "nightly-2026-12-04"
+    title: "Nightly Build - 0.19.0.dev20261204+d69dbcf"
+    published_at: "2026-12-04T03:00:35Z"
     prerelease: true
     assets:
-      "812397247":
-        name: "Vocalinux-0.18.6.dev20261130+e8f9951-x86_64.AppImage"
-        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-11-30/Vocalinux-0.18.6.dev20261130%2Be8f9951-x86_64.AppImage"
-        size: 110549496
-        sha256pre: "64f5350ad88d8db4"
-      "812397248":
-        name: "vocalinux-0.18.6.dev20261130+e8f9951-py3-none-any.whl"
-        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-11-30/vocalinux-0.18.6.dev20261130%2Be8f9951-py3-none-any.whl"
-        size: 3115161
-        sha256pre: "06ea65bbd36cab59"
-      "812397249":
-        name: "vocalinux-0.18.6.dev20261130+e8f9951.tar.gz"
-        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-11-30/vocalinux-0.18.6.dev20261130%2Be8f9951.tar.gz"
-        size: 4301365
-        sha256pre: "f67fa2de1609277a"
-      "812404773":
-        name: "Vocalinux-0.18.6.dev20261130+e8f9951-aarch64.AppImage"
-        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-11-30/Vocalinux-0.18.6.dev20261130%2Be8f9951-aarch64.AppImage"
-        size: 102537736
-        sha256pre: "b2beded70abfa0d2"
-  "465258776":
-    tag: "nightly-2026-12-01"
-    title: "Nightly Build - 0.18.6.dev20261201+e8f9951"
-    published_at: "2026-12-01T18:56:48Z"
+      "830191289":
+        name: "Vocalinux-0.19.0.dev20261204+d69dbcf-x86_64.AppImage"
+        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-04/Vocalinux-0.19.0.dev20261204%2Bd69dbcf-x86_64.AppImage"
+        size: 110553592
+        sha256pre: "433132c2da931b9a"
+      "830191290":
+        name: "vocalinux-0.19.0.dev20261204+d69dbcf.tar.gz"
+        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-04/vocalinux-0.19.0.dev20261204%2Bd69dbcf.tar.gz"
+        size: 4310326
+        sha256pre: "0f5ab88aacdd29e7"
+      "830191294":
+        name: "vocalinux-0.19.0.dev20261204+d69dbcf-py3-none-any.whl"
+        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-04/vocalinux-0.19.0.dev20261204%2Bd69dbcf-py3-none-any.whl"
+        size: 3118709
+        sha256pre: "7eac3d9c24b77f0d"
+      "830198386":
+        name: "Vocalinux-0.19.0.dev20261204+d69dbcf-aarch64.AppImage"
+        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-04/Vocalinux-0.19.0.dev20261204%2Bd69dbcf-aarch64.AppImage"
+        size: 102545928
+        sha256pre: "cdb20771323e03a2"
+  "470223608":
+    tag: "nightly-2026-12-05"
+    title: "Nightly Build - 0.19.0.dev20261205+d69dbcf"
+    published_at: "2026-12-05T10:26:36Z"
     prerelease: true
     assets:
-      "818780022":
-        name: "vocalinux-0.18.6.dev20261201+e8f9951-py3-none-any.whl"
-        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-01/vocalinux-0.18.6.dev20261201%2Be8f9951-py3-none-any.whl"
-        size: 3115163
-        sha256pre: "e893ccc9493431f7"
-      "818780023":
-        name: "vocalinux-0.18.6.dev20261201+e8f9951.tar.gz"
-        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-01/vocalinux-0.18.6.dev20261201%2Be8f9951.tar.gz"
-        size: 4301277
-        sha256pre: "1ae1ffc4dcb09477"
-      "818780024":
-        name: "Vocalinux-0.18.6.dev20261201+e8f9951-x86_64.AppImage"
-        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-01/Vocalinux-0.18.6.dev20261201%2Be8f9951-x86_64.AppImage"
-        size: 110549496
-        sha256pre: "c7ed9fc1927eaee3"
-      "818789440":
-        name: "Vocalinux-0.18.6.dev20261201+e8f9951-aarch64.AppImage"
-        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-01/Vocalinux-0.18.6.dev20261201%2Be8f9951-aarch64.AppImage"
-        size: 102541832
-        sha256pre: "0624654aaf6e378d"
+      "836234961":
+        name: "vocalinux-0.19.0.dev20261205+d69dbcf-py3-none-any.whl"
+        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-05/vocalinux-0.19.0.dev20261205%2Bd69dbcf-py3-none-any.whl"
+        size: 3118710
+        sha256pre: "3e824b67c5692a4a"
+      "836234964":
+        name: "vocalinux-0.19.0.dev20261205+d69dbcf.tar.gz"
+        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-05/vocalinux-0.19.0.dev20261205%2Bd69dbcf.tar.gz"
+        size: 4310584
+        sha256pre: "095040f71c9d85a6"
+      "836234966":
+        name: "Vocalinux-0.19.0.dev20261205+d69dbcf-x86_64.AppImage"
+        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-05/Vocalinux-0.19.0.dev20261205%2Bd69dbcf-x86_64.AppImage"
+        size: 110553592
+        sha256pre: "d7013923d2cbdb9f"
+      "836242868":
+        name: "Vocalinux-0.19.0.dev20261205+d69dbcf-aarch64.AppImage"
+        url: "https://github.com/VocaHQ/vocalinux/releases/download/nightly-2026-12-05/Vocalinux-0.19.0.dev20261205%2Bd69dbcf-aarch64.AppImage"
+        size: 102545928
+        sha256pre: "29ee1e38d928bf90"

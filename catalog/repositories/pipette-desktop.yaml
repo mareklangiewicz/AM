@@ -1,27 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1160076503
 repository: "darakuneko/pipette-desktop"
-observed_at: "2026-12-04T19:08:31Z"
+observation: "apps"
 history_complete: true
 releases:
-  "418039282":
-    tag: "updater-manifest"
-    title: "Update manifests"
-    published_at: "2026-10-20T05:32:04Z"
-    prerelease: true
-    assets:
-      "658445910":
-        name: "staging.json"
-        size: 3821
-        sha256pre: "9e40ff519ce33b2c"
-      "778257754":
-        name: "stable.json"
-        size: 3700
-        sha256pre: "d05b468d78d05baa"
-      "778260917":
-        name: "beta.json"
-        size: 3700
-        sha256pre: "d05b468d78d05baa"
   "418057733":
     tag: "v0.5.0-beta.3"
     published_at: "2026-10-20T06:10:00Z"
@@ -309,3 +291,44 @@ releases:
         name: "Pipette-win-x64.exe"
         size: 12225593
         sha256pre: "8ea7ccc8ac5e68a3"
+  "470068605":
+    tag: "v0.6.0"
+    published_at: "2026-12-05T06:48:40Z"
+    prerelease: false
+    assets:
+      "835484795":
+        name: "Pipette-mac-arm64.dmg"
+        size: 19558254
+        sha256pre: "434ca1170b573c69"
+      "835484797":
+        name: "Pipette-linux-x86_64.AppImage"
+        size: 97409528
+        sha256pre: "8119ea0596e9e822"
+      "835484798":
+        name: "Pipette-linux-x86_64.AppImage.zsync"
+        size: 333177
+        sha256pre: "50d3432d95cc4b47"
+      "835484799":
+        name: "Pipette-mac-arm64.app.tar.gz.sig"
+        size: 424
+        sha256pre: "7c95ce1082d8fa64"
+      "835484800":
+        name: "Pipette-win-x64.exe"
+        size: 13355865
+        sha256pre: "aa7093a7aa5c7775"
+      "835484801":
+        name: "Pipette-win-x64.exe.sig"
+        size: 436
+        sha256pre: "e49838dad01f4b11"
+      "835484803":
+        name: "latest.json"
+        size: 3700
+        sha256pre: "c1ccaa0761126b29"
+      "835484804":
+        name: "Pipette-linux-x86_64.AppImage.sig"
+        size: 440
+        sha256pre: "6167f5a7ffde0a33"
+      "835484805":
+        name: "Pipette-mac-arm64.app.tar.gz"
+        size: 18832110
+        sha256pre: "dc3db18f84f4d9d5"

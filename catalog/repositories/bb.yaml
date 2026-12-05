@@ -1,67 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1166119443
 repository: "get-bb/bb"
-observed_at: "2026-12-04T19:09:36Z"
+observation: "apps"
 history_complete: true
 releases:
-  "413961713":
-    tag: "desktop-v0.46.1"
-    title: "bb desktop 0.46.1"
-    published_at: "2026-10-15T15:17:47Z"
-    prerelease: false
-    assets:
-      "644264416":
-        name: "desktop-version-linux.json"
-        size: 609
-        sha256pre: "17daeae99197f6c4"
-      "644264421":
-        name: "desktop-version-windows.json"
-        size: 595
-        sha256pre: "b6e792c588be42a5"
-      "644264424":
-        name: "desktop-version.json"
-        size: 782
-        sha256pre: "c5b00867d61395b8"
-      "644264425":
-        name: "latest-linux.yml"
-        size: 373
-        sha256pre: "3fb9324d8facc676"
-      "644264430":
-        name: "bb-0.46.1-x86_64.AppImage"
-        size: 183683563
-        sha256pre: "27104d59e26cef4e"
-      "644264468":
-        name: "latest.yml"
-        size: 332
-        sha256pre: "549f10fb658c8096"
-      "644264470":
-        name: "bb-0.46.1-x64.exe"
-        size: 181596876
-        sha256pre: "2800aa4eda9d1a3f"
-      "644264478":
-        name: "bb-0.46.1-x64.exe.blockmap"
-        size: 189955
-        sha256pre: "a93bb8042fafba28"
-      "644264508":
-        name: "bb-0.46.1-arm64.dmg"
-        size: 199441175
-        sha256pre: "b0d0e723f110d54c"
-      "644264515":
-        name: "latest-mac.yml"
-        size: 513
-        sha256pre: "10cae1efd85202ce"
-      "644264534":
-        name: "bb-0.46.1-arm64.zip"
-        size: 194672688
-        sha256pre: "6a834dc0a6a57f29"
-      "644264561":
-        name: "bb-0.46.1-arm64.dmg.blockmap"
-        size: 208798
-        sha256pre: "1821428f6e031c75"
-      "644264616":
-        name: "bb-0.46.1-arm64.zip.blockmap"
-        size: 205923
-        sha256pre: "34ed5696a689c582"
   "422353171":
     tag: "desktop-v0.47.0"
     title: "bb desktop 0.47.0"
@@ -468,3 +410,17 @@ releases:
         name: "bb-0.51.0-arm64.zip.blockmap"
         size: 214596
         sha256pre: "109e6c5c452b7f63"
+  "469882179":
+    tag: "bb-box-main"
+    title: "bb box (main)"
+    published_at: "2026-12-05T00:26:57Z"
+    prerelease: true
+    assets:
+      "837240815":
+        name: "bb-box.tgz"
+        size: 13240883
+        sha256pre: "51fd153ea91e4592"
+      "837240889":
+        name: "bb-box.json"
+        size: 296
+        sha256pre: "1226724b8f6646f0"

@@ -1,91 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 976776792
 repository: "f-io/LIVI"
-observed_at: "2026-12-02T16:13:39Z"
+observation: "apps"
 history_complete: true
 releases:
-  "421299565":
-    tag: "v10.0.1"
-    title: "v10.0.1 (2026-10-23)"
-    published_at: "2026-10-22T23:43:15Z"
-    prerelease: false
-    assets:
-      "667387221":
-        name: "LIVI-10.0.1-macos-arm64.dmg"
-        size: 65144832
-        sha256pre: "c2b7a742b091c3d9"
-      "667387222":
-        name: "ax520_aic8800d80.firmware.json"
-        size: 182
-        sha256pre: "9ad2bb1cfeff2136"
-      "667387224":
-        name: "livi-link-provision-macos-arm64"
-        size: 70844368
-        sha256pre: "288be683fcc6c955"
-      "667387225":
-        name: "imx6ul_rtl8822bs.firmware.json"
-        size: 194
-        sha256pre: "de3e82890e7fb581"
-      "667387226":
-        name: "LIVI-10.0.1-linux-arm64.AppImage"
-        size: 116963848
-        sha256pre: "dda4e1d4f672b094"
-      "667387240":
-        name: "LIVI-10.0.1-macos-x64.dmg"
-        size: 67002880
-        sha256pre: "91a1583eec7a865a"
-      "667387243":
-        name: "livi-link-imx6ull-rtl8822bs.lfwb"
-        size: 4606217
-        sha256pre: "404f771bd6c0d9ff"
-      "667387323":
-        name: "LIVI-10.0.1-linux-x64.AppImage"
-        size: 123922936
-        sha256pre: "4eb0e0dc4bacdf70"
-      "667387356":
-        name: "v821b_aic8800d80.firmware.json"
-        size: 182
-        sha256pre: "da04a5737910a710"
-      "667387359":
-        name: "livi-link-ax520.lfwb"
-        size: 4582426
-        sha256pre: "c7a69478390ee06c"
-      "667387361":
-        name: "livi-link-imx6ull.lfwb"
-        size: 5069746
-        sha256pre: "72bdb5455c9d3fd2"
-      "667387367":
-        name: "imx6ul_iw416.firmware.json"
-        size: 184
-        sha256pre: "0e666c8cb1d8693b"
-      "667387397":
-        name: "livi-link-v821b.lfwb"
-        size: 5599264
-        sha256pre: "21b7748687816b09"
-      "667387403":
-        name: "livi-link-provision-linux-arm64"
-        size: 70992208
-        sha256pre: "b1e41523fd15e2c4"
-      "667387410":
-        name: "livi-link-x1600.lfwb"
-        size: 5623454
-        sha256pre: "94d1713800408138"
-      "667387422":
-        name: "livi-link-imx6ull-rtl8822cs.lfwb"
-        size: 4670761
-        sha256pre: "4b835a44871fbede"
-      "667387432":
-        name: "livi-link-provision-linux-x64"
-        size: 71191736
-        sha256pre: "af72566397ed8c9f"
-      "667387439":
-        name: "x1600_aic8800d80.firmware.json"
-        size: 182
-        sha256pre: "e9051341298374ba"
-      "667387443":
-        name: "imx6ul_rtl8822cs.firmware.json"
-        size: 194
-        sha256pre: "011b7ce2123969af"
   "423525940":
     tag: "v10.1.0"
     title: "v10.1.0 (2026-10-25)"
@@ -378,42 +296,6 @@ releases:
         name: "gstreamer-ios-arm64-cd8d75524b9aa3a0.tar.gz"
         size: 16126751
         sha256pre: "cd8d75524b9aa3a0"
-      "788849431":
-        name: "livi-link-provision-macos-x64-8947b2c6056e1b01"
-        size: 60735688
-        sha256pre: "8947b2c6056e1b01"
-      "792015944":
-        name: "livi-link-provision-linux-arm64-a4adbc9e55293399"
-        size: 60326728
-        sha256pre: "a4adbc9e55293399"
-      "792016129":
-        name: "livi-link-provision-linux-x64-f0bedc37e20f28f0"
-        size: 61282040
-        sha256pre: "f0bedc37e20f28f0"
-      "792016489":
-        name: "livi-link-provision-macos-arm64-8cfc68836f885c90"
-        size: 60145840
-        sha256pre: "8cfc68836f885c90"
-      "792016716":
-        name: "livi-link-provision-macos-x64-58074caab389e9c1"
-        size: 60735688
-        sha256pre: "58074caab389e9c1"
-      "792431389":
-        name: "livi-link-provision-linux-arm64-0b0651587a0bbfb9"
-        size: 60328752
-        sha256pre: "0b0651587a0bbfb9"
-      "792431534":
-        name: "livi-link-provision-linux-x64-34d160a52946bab2"
-        size: 61292960
-        sha256pre: "34d160a52946bab2"
-      "792431719":
-        name: "livi-link-provision-macos-arm64-31fdf33d8cfcbc61"
-        size: 60151488
-        sha256pre: "31fdf33d8cfcbc61"
-      "792431992":
-        name: "livi-link-provision-macos-x64-5ccd8f93e04bd85d"
-        size: 60748832
-        sha256pre: "5ccd8f93e04bd85d"
       "808695256":
         name: "livi-link-ax520-8275f3b2d705f87e.lfwb"
         size: 4555543
@@ -582,6 +464,190 @@ releases:
         name: "livi-os-f133-45a8efa52b7aa07e.lfwb"
         size: 15515694
         sha256pre: "45a8efa52b7aa07e"
+      "828699991":
+        name: "gstreamer-macos-arm64-f9d4e9972e96f43f.tar.gz"
+        size: 42932471
+        sha256pre: "f9d4e9972e96f43f"
+      "828700211":
+        name: "gstreamer-linux-x64-8c2998369bf4c4cc.tar.gz"
+        size: 103265989
+        sha256pre: "8c2998369bf4c4cc"
+      "828700675":
+        name: "gstreamer-linux-arm64-389b395af5d3e946.tar.gz"
+        size: 96270762
+        sha256pre: "389b395af5d3e946"
+      "828701081":
+        name: "gstreamer-android-arm64-37699109e49b17f8.tar.gz"
+        size: 16417715
+        sha256pre: "37699109e49b17f8"
+      "828701207":
+        name: "gstreamer-ios-arm64-a93eaa9a4bf02758.tar.gz"
+        size: 16467927
+        sha256pre: "a93eaa9a4bf02758"
+      "829282540":
+        name: "gstreamer-macos-arm64-dbc1942c1bea7ec3.tar.gz"
+        size: 43456761
+        sha256pre: "dbc1942c1bea7ec3"
+      "829282971":
+        name: "gstreamer-linux-x64-5d5eeb7a57bc1cf6.tar.gz"
+        size: 103532098
+        sha256pre: "5d5eeb7a57bc1cf6"
+      "829283350":
+        name: "gstreamer-linux-arm64-f095f08e21f0df7c.tar.gz"
+        size: 96504600
+        sha256pre: "f095f08e21f0df7c"
+      "829283736":
+        name: "gstreamer-android-arm64-60e4e2328e242175.tar.gz"
+        size: 16600943
+        sha256pre: "60e4e2328e242175"
+      "829283861":
+        name: "gstreamer-ios-arm64-af4cba3199887ba8.tar.gz"
+        size: 16647130
+        sha256pre: "af4cba3199887ba8"
+      "832626705":
+        name: "livi-os-f133-dc55336520c15340.lfwb"
+        size: 15736878
+        sha256pre: "dc55336520c15340"
+      "832660564":
+        name: "livi-link-ax520-a6ca6b1a11b954d7.lfwb"
+        size: 4555247
+        sha256pre: "a6ca6b1a11b954d7"
+      "832660736":
+        name: "livi-link-imx6ull-bcm4354-5fe32de3922fd8a0.lfwb"
+        size: 4922252
+        sha256pre: "5fe32de3922fd8a0"
+      "832660884":
+        name: "livi-link-imx6ull-3d882a8a46089b95.lfwb"
+        size: 5059907
+        sha256pre: "3d882a8a46089b95"
+      "832661080":
+        name: "livi-link-imx6ull-rtl8822bs-3a79a1292b439487.lfwb"
+        size: 4596038
+        sha256pre: "3a79a1292b439487"
+      "832661304":
+        name: "livi-link-imx6ull-rtl8822cs-bc6b44c49cc6a5c2.lfwb"
+        size: 4666598
+        sha256pre: "bc6b44c49cc6a5c2"
+      "832661514":
+        name: "livi-link-v821b-7761afb5e3c72a53.lfwb"
+        size: 5566517
+        sha256pre: "7761afb5e3c72a53"
+      "832661956":
+        name: "livi-link-provision-linux-arm64-c490db86067039d9"
+        size: 60329000
+        sha256pre: "c490db86067039d9"
+      "832662235":
+        name: "livi-link-provision-linux-x64-3758195d03a933a6"
+        size: 61273576
+        sha256pre: "3758195d03a933a6"
+      "832662527":
+        name: "livi-link-provision-macos-x64-830ae5a03ad8d6ad"
+        size: 60752680
+        sha256pre: "830ae5a03ad8d6ad"
+      "833894472":
+        name: "livi-link-ax520-682e7244578b97d7.lfwb"
+        size: 4558495
+        sha256pre: "682e7244578b97d7"
+      "833894623":
+        name: "livi-link-imx6ull-bcm4354-e99e4079ae8adbe3.lfwb"
+        size: 4924668
+        sha256pre: "e99e4079ae8adbe3"
+      "833894747":
+        name: "livi-link-imx6ull-119cf75bd54391ec.lfwb"
+        size: 5066963
+        sha256pre: "119cf75bd54391ec"
+      "833894996":
+        name: "livi-link-imx6ull-rtl8822bs-e117c442f97760b3.lfwb"
+        size: 4598046
+        sha256pre: "e117c442f97760b3"
+      "833895142":
+        name: "livi-link-imx6ull-rtl8822cs-48d00d43fe8b9191.lfwb"
+        size: 4667062
+        sha256pre: "48d00d43fe8b9191"
+      "833895264":
+        name: "livi-link-v821b-e82cfa9482dd331f.lfwb"
+        size: 5566517
+        sha256pre: "e82cfa9482dd331f"
+      "833895602":
+        name: "livi-link-provision-linux-arm64-231b927b76833faa"
+        size: 60392400
+        sha256pre: "231b927b76833faa"
+      "833895982":
+        name: "livi-link-provision-linux-x64-469ea5d4c6b06f65"
+        size: 61316504
+        sha256pre: "469ea5d4c6b06f65"
+      "833896278":
+        name: "livi-link-provision-macos-arm64-7b5a4b43ebc81a35"
+        size: 60203456
+        sha256pre: "7b5a4b43ebc81a35"
+      "833910429":
+        name: "livi-link-provision-macos-x64-27d16baf56b25ff4"
+        size: 60780592
+        sha256pre: "27d16baf56b25ff4"
+      "833976716":
+        name: "livi-os-f133-70a72e47fc943a5d.lfwb"
+        size: 15728686
+        sha256pre: "70a72e47fc943a5d"
+      "834012615":
+        name: "livi-link-ax520-f5dd90bb7fa0828a.lfwb"
+        size: 4555383
+        sha256pre: "f5dd90bb7fa0828a"
+      "834012737":
+        name: "livi-link-imx6ull-87d4d831be2076ca.lfwb"
+        size: 5059883
+        sha256pre: "87d4d831be2076ca"
+      "834012845":
+        name: "livi-link-v821b-0543192676061014.lfwb"
+        size: 5566517
+        sha256pre: "0543192676061014"
+      "834013080":
+        name: "livi-link-provision-linux-arm64-9836d2b976cad349"
+        size: 60326856
+        sha256pre: "9836d2b976cad349"
+      "834013272":
+        name: "livi-link-provision-linux-x64-ac11e6d373b0d89c"
+        size: 61296032
+        sha256pre: "ac11e6d373b0d89c"
+      "834051291":
+        name: "livi-link-ax520-8700144df79d308d.lfwb"
+        size: 4558743
+        sha256pre: "8700144df79d308d"
+      "834051353":
+        name: "livi-link-imx6ull-bcm4354-baf2f317dd7c5eb2.lfwb"
+        size: 4924796
+        sha256pre: "baf2f317dd7c5eb2"
+      "834051458":
+        name: "livi-link-imx6ull-d99b1a28ff7a5df6.lfwb"
+        size: 5066915
+        sha256pre: "d99b1a28ff7a5df6"
+      "834051555":
+        name: "livi-link-imx6ull-rtl8822bs-7d62d80a8594be0a.lfwb"
+        size: 4599302
+        sha256pre: "7d62d80a8594be0a"
+      "834051633":
+        name: "livi-link-imx6ull-rtl8822cs-d36a94db9a44d92d.lfwb"
+        size: 4665870
+        sha256pre: "d36a94db9a44d92d"
+      "834051716":
+        name: "livi-link-v821b-db7c6b12e58ebc04.lfwb"
+        size: 5566517
+        sha256pre: "db7c6b12e58ebc04"
+      "834051958":
+        name: "livi-link-provision-linux-arm64-de047c337f4631c3"
+        size: 60392392
+        sha256pre: "de047c337f4631c3"
+      "834052097":
+        name: "livi-link-provision-linux-x64-44cdaedc6faadef1"
+        size: 61316504
+        sha256pre: "44cdaedc6faadef1"
+      "834052301":
+        name: "livi-link-provision-macos-arm64-fb9b41fb4ecfcfc3"
+        size: 60203456
+        sha256pre: "fb9b41fb4ecfcfc3"
+      "834052577":
+        name: "livi-link-provision-macos-x64-7e24516360e15fa9"
+        size: 60780592
+        sha256pre: "7e24516360e15fa9"
   "432475162":
     tag: "v10.3.0"
     title: "v10.3.0 (2026-11-03)"
@@ -692,19 +758,65 @@ releases:
         sha256pre: "eda5b232c8dbe00d"
   "466251303":
     tag: "nightly"
-    title: "Nightly #2821 · dev (2f504e1)"
+    title: "Nightly #2838 · dev (60dd746)"
     published_at: "2026-12-02T12:09:40Z"
     prerelease: true
     assets:
-      "822084145":
-        name: "nightly.json"
-        size: 305
-        sha256pre: "9f48057067f73c7e"
-      "822084149":
+      "834135880":
         name: "LIVI-10.7.0-linux-x64.AppImage"
-        size: 124783096
-        sha256pre: "60a14040452101fe"
-      "822084155":
+        size: 125671928
+        sha256pre: "698ab8bce5d8059e"
+      "834135881":
+        name: "LIVI-10.7.0-android-arm64.apk"
+        size: 111071985
+        sha256pre: "bb2b463482f6db0f"
+      "834135883":
+        name: "LIVI-10.7.0-macos-arm64.dmg"
+        size: 69171200
+        sha256pre: "4062e7a6a5bba92f"
+      "834135887":
+        name: "LIVI-10.7.0-ios-arm64.ipa"
+        size: 40642976
+        sha256pre: "20d66d3a04411d79"
+      "834135890":
         name: "LIVI-10.7.0-linux-arm64.AppImage"
-        size: 118118920
-        sha256pre: "6689fa091b4812ff"
+        size: 119044616
+        sha256pre: "7b02bf1fe15e9b97"
+      "834136053":
+        name: "LIVI-10.7.0-macos-x64.dmg"
+        size: 71149056
+        sha256pre: "54c74f24c8d7623a"
+      "834136117":
+        name: "nightly.json"
+        size: 855
+        sha256pre: "d97a75415d64bb05"
+  "470294044":
+    tag: "v10.7.0"
+    title: "v10.7.0 (2026-12-05)"
+    published_at: "2026-12-05T12:44:32Z"
+    prerelease: false
+    assets:
+      "836559770":
+        name: "LIVI-10.7.0-linux-x64.AppImage"
+        size: 125671928
+        sha256pre: "76f5842e86b14ee1"
+      "836559771":
+        name: "LIVI-10.7.0-macos-arm64.dmg"
+        size: 69198848
+        sha256pre: "9c569e2709f74ee0"
+      "836559774":
+        name: "LIVI-10.7.0-linux-arm64.AppImage"
+        size: 119044616
+        sha256pre: "a0d669b3b1d26799"
+      "836559775":
+        name: "LIVI-10.7.0-ios-arm64.ipa"
+        size: 40642977
+        sha256pre: "14ef1ba59ca780cb"
+      "836559776":
+        name: "LIVI-10.7.0-android-arm64.apk"
+        size: 111071985
+        sha256pre: "37d124e872179f5b"
+      "836559962":
+        name: "LIVI-10.7.0-macos-x64.dmg"
+        size: 71164416
+        sha256pre: "347be793064d422c"

@@ -1,47 +1,71 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1159599063
 repository: "AutomataNexus/NexusFlight-Suite"
-observed_at: "2026-12-04T19:08:26Z"
+observation: "apps"
 history_complete: true
 releases:
-  "287507001":
-    tag: "coredrive-v0.3.2"
-    title: "CoreDrive v0.3.2 — FOC ESC Firmware"
-    published_at: "2026-02-18T03:56:13Z"
+  "287025173":
+    tag: "v0.1.0"
+    title: "NexusFlight Suite v0.1.0"
+    published_at: "2026-02-16T23:34:15Z"
+    prerelease: false
+    assets: {}
+  "287079515":
+    tag: "nexuscore-v0.2.0"
+    title: "NexusCore v0.2.0 — Flight Algorithms Library"
+    published_at: "2026-02-17T05:00:48Z"
     prerelease: false
     assets:
-      "357729089":
-        name: "coredrive-g071-app.bin"
-        size: 42638
-        sha256pre: "19e2ae9b4861097d"
-      "357729091":
-        name: "coredrive-f051-full.bin"
-        size: 41711
-        sha256pre: "579f6db66983f6a8"
-      "357729092":
-        name: "coredrive-g071-full.bin"
-        size: 50830
-        sha256pre: "0f41a1253869ebf0"
-      "357729094":
-        name: "coredrive-gd32-full.bin"
-        size: 29104
-        sha256pre: "80dd5302d637b384"
-      "357729095":
-        name: "coredrive-at32-full.bin"
-        size: 40752
-        sha256pre: "3ece08bf15a4ced8"
-      "357729096":
-        name: "coredrive-at32-app.bin"
-        size: 32560
-        sha256pre: "66288c6bec24641c"
-      "357729098":
-        name: "coredrive-f051-app.bin"
-        size: 37615
-        sha256pre: "650ea4076d2af63b"
-      "357729099":
-        name: "coredrive-gd32-app.bin"
-        size: 25008
-        sha256pre: "174457f90b5bfbfc"
+      "357117639":
+        name: "nexus-core-docs.tar.gz"
+        size: 256842
+        sha256pre: "405a1c37d665ae3d"
+  "287079584":
+    tag: "nexusground-v0.2.0"
+    title: "NexusGround v0.2.0 — Desktop Configurator"
+    published_at: "2026-02-17T05:03:42Z"
+    prerelease: false
+    assets:
+      "357117687":
+        name: "NexusGround_0.2.0_amd64.deb"
+        size: 20514252
+        sha256pre: "3414f0a0bd05e1ef"
+      "357117688":
+        name: "NexusGround-0.2.0-1.x86_64.rpm"
+        size: 20514410
+        sha256pre: "f30f82301176cc32"
+      "357117689":
+        name: "NexusGround_0.2.0_amd64.AppImage"
+        size: 92047864
+        sha256pre: "4226080b02548e4d"
+  "287082550":
+    tag: "v0.2.0"
+    title: "NexusFlight Suite v0.2.0"
+    published_at: "2026-02-17T05:05:45Z"
+    prerelease: false
+    assets: {}
+  "287502406":
+    tag: "nexusground-v0.3.2"
+    title: "NexusGround Configurator v0.3.2"
+    published_at: "2026-02-18T03:27:16Z"
+    prerelease: false
+    assets:
+      "358258362":
+        name: "NexusGround_0.3.2_amd64.deb"
+        size: 20598400
+        sha256pre: "0d35f29a41b7b7ab"
+      "358258363":
+        name: "NexusGround_0.3.2_x64-setup.exe"
+        size: 19748781
+        sha256pre: "d019dd5483ff81bd"
+      "358258365":
+        name: "NexusGround_0.3.2_amd64.AppImage"
+        size: 92137976
+        sha256pre: "cf8c9c3934c0eb68"
+      "358258366":
+        name: "NexusGround-0.3.2-1.x86_64.rpm"
+        size: 20598612
+        sha256pre: "668f8d520ed6b2d4"
   "287958340":
     tag: "nexusground-v0.4.1"
     title: "NexusGround v0.4.1"
@@ -86,178 +110,6 @@ releases:
         name: "NexusGround_0.4.2_x64-setup.exe"
         size: 19786051
         sha256pre: "5691a6a85b96290c"
-  "288477674":
-    tag: "nexusflight-v0.3.3"
-    title: "NexusFlight Firmware v0.3.3"
-    published_at: "2026-02-19T22:29:44Z"
-    prerelease: false
-    assets:
-      "358816279":
-        name: "nexusflight-flywoo_f405s_aio.bin"
-        size: 146504
-        sha256pre: "9d4dac2d0c3bb42f"
-      "358816281":
-        name: "nexusflight-betafpv_f411.bin"
-        size: 134660
-        sha256pre: "a184d4ea16741d0e"
-      "358816282":
-        name: "nexusflight-flywoo_f722_pro_v2.bin"
-        size: 148056
-        sha256pre: "8d4371e90a0ed68b"
-      "358816283":
-        name: "nexusflight-betafpv_g473.bin"
-        size: 136808
-        sha256pre: "e5205d8a7e59c8ed"
-      "358816284":
-        name: "nexusflight-geprc_f405.bin"
-        size: 140976
-        sha256pre: "58a245226542896d"
-      "358816288":
-        name: "nexusflight-geprc_f722_aio.bin"
-        size: 141704
-        sha256pre: "1f0441bc4b6efb49"
-      "358816290":
-        name: "nexusflight-geprc_taker_f411.bin"
-        size: 134660
-        sha256pre: "a184d4ea16741d0e"
-      "358816292":
-        name: "nexusflight-happymodel_crazybee_f405.bin"
-        size: 140960
-        sha256pre: "e7a70a520ff891c6"
-      "358816293":
-        name: "nexusflight-geprc_taker_g473_aio.bin"
-        size: 136808
-        sha256pre: "0ada2744e19ebbca"
-      "358816294":
-        name: "nexusflight-geprc_taker_h743.bin"
-        size: 156304
-        sha256pre: "f8f65fca36d1be52"
-      "358816296":
-        name: "nexusflight-happymodel_crazybee_f4dx.bin"
-        size: 134660
-        sha256pre: "a184d4ea16741d0e"
-      "358816298":
-        name: "nexusflight-happymodel_crazybee_g473.bin"
-        size: 130472
-        sha256pre: "acceeb9e6585dce1"
-      "358816299":
-        name: "nexusflight-happymodel_superf405.bin"
-        size: 134736
-        sha256pre: "1641ac53ac862877"
-      "358816300":
-        name: "nexusflight-hdzero_aio15.bin"
-        size: 136808
-        sha256pre: "0ada2744e19ebbca"
-      "358816302":
-        name: "nexusflight-hdzero_aio5_f411.bin"
-        size: 134660
-        sha256pre: "a184d4ea16741d0e"
-      "358816303":
-        name: "nexusflight-hdzero_gamma_45a.bin"
-        size: 136808
-        sha256pre: "0ada2744e19ebbca"
-      "358816305":
-        name: "nexusflight-hdzero_halo_h743.bin"
-        size: 149784
-        sha256pre: "88c52c94477ff946"
-      "358816308":
-        name: "nexusflight-iflight_blitz_h7_pro.bin"
-        size: 156304
-        sha256pre: "f8f65fca36d1be52"
-      "358816314":
-        name: "nexusflight-matek_f405_wing_v2.bin"
-        size: 146504
-        sha256pre: "9d4dac2d0c3bb42f"
-      "358816316":
-        name: "nexusflight-matek_h743.bin"
-        size: 156304
-        sha256pre: "f8f65fca36d1be52"
-      "358816318":
-        name: "nexusflight-sequre_h7_v2.bin"
-        size: 156304
-        sha256pre: "f8f65fca36d1be52"
-      "358816324":
-        name: "nexusflight-sequre_h7_v1.bin"
-        size: 156304
-        sha256pre: "f8f65fca36d1be52"
-      "358816327":
-        name: "nexusflight-speedybee_f405_aio.bin"
-        size: 140960
-        sha256pre: "e7a70a520ff891c6"
-      "358816329":
-        name: "nexusflight-speedybee_f405_mini.bin"
-        size: 134736
-        sha256pre: "1641ac53ac862877"
-      "358816333":
-        name: "nexusflight-speedybee_f405_v3.bin"
-        size: 146504
-        sha256pre: "9d4dac2d0c3bb42f"
-      "358816338":
-        name: "nexusflight-speedybee_f405_v4.bin"
-        size: 140960
-        sha256pre: "e7a70a520ff891c6"
-      "358816339":
-        name: "nexusflight-speedybee_f405_wing.bin"
-        size: 140528
-        sha256pre: "c991b05e79ad3bee"
-      "358816349":
-        name: "nexusflight-tmotor_pacer_h743.bin"
-        size: 156304
-        sha256pre: "f8f65fca36d1be52"
-      "358891833":
-        name: "nexusflight-tmotor_f411.bin"
-        size: 134676
-        sha256pre: "f076924db4b48663"
-  "288478410":
-    tag: "nexusground-v0.4.3"
-    title: "NexusGround v0.4.3"
-    published_at: "2026-02-19T22:34:48Z"
-    prerelease: false
-    assets:
-      "358817175":
-        name: "NexusGround-0.4.3-1.x86_64.rpm"
-        size: 23393840
-        sha256pre: "23f7aa4963efd699"
-      "358817176":
-        name: "NexusGround_0.4.3_amd64.AppImage"
-        size: 93305336
-        sha256pre: "ed07a5b29cd42d95"
-      "358817177":
-        name: "NexusGround_0.4.3_amd64.deb"
-        size: 23392132
-        sha256pre: "d2518f11a4c0ff65"
-      "358893696":
-        name: "NexusGround_0.4.3_x64-setup.exe"
-        size: 19961679
-        sha256pre: "0571a078e3a1bc57"
-  "459695830":
-    tag: "coredrive-8051-v0.4.0"
-    title: "CoreDrive-8051 v0.4.0"
-    published_at: "2026-11-26T17:04:04Z"
-    prerelease: false
-    assets:
-      "796881000":
-        name: "coredrive-8051_A_X_05_96_v0.4.0.hex"
-        size: 22460
-        sha256pre: "5a4b93fedc6dc5da"
-      "796881006":
-        name: "SHA256SUMS"
-        size: 104
-        sha256pre: "9c130b873434c93a"
-  "459695889":
-    tag: "nexusflight-v0.4.0"
-    title: "NexusFlight Firmware v0.4.0"
-    published_at: "2026-11-26T17:04:07Z"
-    prerelease: false
-    assets:
-      "796881205":
-        name: "nexusflight-betafpv_g473_v2.bin"
-        size: 418624
-        sha256pre: "4e526841cea8a491"
-      "796881209":
-        name: "SHA256SUMS"
-        size: 100
-        sha256pre: "bace4f0ef46ca7b6"
   "459695957":
     tag: "nexusground-v0.5.0"
     title: "NexusGround v0.5.0"

@@ -1,67 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1182194959
 repository: "liliMozi/openhanako"
-observed_at: "2026-12-04T19:12:36Z"
+observation: "apps"
 history_complete: false
 releases:
-  "465823426":
-    tag: "v1.6.9-beta"
-    title: "HanaAgent 1.6.9-beta"
-    published_at: "2026-12-02T04:51:32Z"
-    prerelease: true
-    assets:
-      "820636161":
-        name: "HanaAgent-1.6.9-beta-macOS-arm64.dmg"
-        size: 389235654
-        sha256pre: "13872c841c898e65"
-      "820639419":
-        name: "HanaAgent-1.6.9-beta-Windows-x64.exe"
-        size: 409100379
-        sha256pre: "898ebdc15df1ae8e"
-      "820639617":
-        name: "HanaAgent-1.6.9-beta-macOS-arm64.zip"
-        size: 381243519
-        sha256pre: "33c7beee4b9e7386"
-      "820639995":
-        name: "beta.yml"
-        size: 374
-        sha256pre: "b3a6323df6e54453"
-      "820640040":
-        name: "HanaAgent-1.6.9-beta-Windows-x64.exe.blockmap"
-        size: 429125
-        sha256pre: "5a2b4b6729b6546f"
-      "820640077":
-        name: "release-digest.v1.json"
-        size: 11158
-        sha256pre: "99e6f1461642ba1e"
-      "820640112":
-        name: "HanaAgent-1.6.9-beta-Linux-amd64.deb"
-        size: 372508596
-        sha256pre: "eb76f5690588a493"
-      "820640623":
-        name: "HanaAgent-1.6.9-beta-Linux-x86_64.AppImage"
-        size: 405632372
-        sha256pre: "dc05a060d3e91956"
-      "820641123":
-        name: "beta-linux.yml"
-        size: 578
-        sha256pre: "7eab9cf6e2e06bcd"
-      "820642773":
-        name: "HanaAgent-1.6.9-beta-macOS-arm64.dmg.blockmap"
-        size: 403741
-        sha256pre: "1f9c6876ab0cf783"
-      "820642949":
-        name: "HanaAgent-1.6.9-beta-macOS-arm64.zip.blockmap"
-        size: 398168
-        sha256pre: "40c8241b3b5a2a84"
-      "820643117":
-        name: "beta-mac.yml"
-        size: 570
-        sha256pre: "a556bbe4c2c25d3c"
-      "820644212":
-        name: "SHA256SUMS.txt"
-        size: 1181
-        sha256pre: "573961ab6e473ae7"
   "467198409":
     tag: "v1.6.13"
     title: "HanaAgent 1.6.13"
@@ -144,84 +86,6 @@ releases:
         name: "SHA256SUMS.txt"
         size: 501
         sha256pre: "e4b912ca762aba1b"
-  "467206415":
-    tag: "train-latest-16"
-    published_at: "2026-12-03T03:18:34Z"
-    prerelease: true
-    assets:
-      "825296274":
-        name: "renderer-delta-1.6.13.tar.gz"
-        size: 4104606
-        sha256pre: "27b89bc918f56df7"
-      "825296276":
-        name: "renderer-1.6.13.tar.gz"
-        size: 50128307
-        sha256pre: "71d434668eb9c837"
-      "825296278":
-        name: "server-app-delta-1.6.13.tar.gz"
-        size: 11097894
-        sha256pre: "2a56504d5c0b89ec"
-      "825296279":
-        name: "server-deps-darwin-arm64-d111c7b183d4.tar.gz"
-        size: 84612699
-        sha256pre: "4df0f2939c679b9e"
-      "825296287":
-        name: "server-app-1.6.13.tar.gz"
-        size: 88942985
-        sha256pre: "a869b090f819600a"
-      "825296334":
-        name: "server-deps-linux-x64-646098a9d698.tar.gz"
-        size: 90990883
-        sha256pre: "4575ca5fe415a8da"
-      "825296369":
-        name: "server-deps-win32-x64-3579e8513a36.tar.gz"
-        size: 93040606
-        sha256pre: "cd3d16e997d2e6b7"
-      "825296477":
-        name: "train.json"
-        size: 7888
-        sha256pre: "99307a852658fa88"
-      "825296501":
-        name: "train.json.sig"
-        size: 64
-        sha256pre: "8f0ef4d2c0c75a58"
-  "467212046":
-    tag: "train-beta-56"
-    published_at: "2026-12-03T03:25:52Z"
-    prerelease: true
-    assets:
-      "825322510":
-        name: "server-deps-darwin-arm64-d111c7b183d4.tar.gz"
-        size: 84612699
-        sha256pre: "4df0f2939c679b9e"
-      "825322511":
-        name: "renderer-1.6.13.tar.gz"
-        size: 50128307
-        sha256pre: "71d434668eb9c837"
-      "825322512":
-        name: "renderer-delta-1.6.13.tar.gz"
-        size: 4101020
-        sha256pre: "afc10cbbe968ea7b"
-      "825322513":
-        name: "server-app-1.6.13.tar.gz"
-        size: 88942985
-        sha256pre: "a869b090f819600a"
-      "825322514":
-        name: "server-app-delta-1.6.13.tar.gz"
-        size: 10882832
-        sha256pre: "513e66f7b6bd4658"
-      "825322547":
-        name: "server-deps-win32-x64-3579e8513a36.tar.gz"
-        size: 93040606
-        sha256pre: "cd3d16e997d2e6b7"
-      "825322559":
-        name: "train.json"
-        size: 7957
-        sha256pre: "1149d41d23b6b643"
-      "825322579":
-        name: "train.json.sig"
-        size: 64
-        sha256pre: "b001e96eecf45a0d"
   "468169797":
     tag: "v1.6.16-beta"
     title: "HanaAgent 1.6.16-beta"
@@ -415,3 +279,192 @@ releases:
         name: "train.json.sig"
         size: 64
         sha256pre: "e521a1ebe4248e8a"
+  "469985794":
+    tag: "v1.6.20-beta"
+    title: "HanaAgent v1.6.20-beta"
+    published_at: "2026-12-05T04:10:17Z"
+    prerelease: true
+    assets:
+      "835081116":
+        name: "HanaAgent-1.6.20-beta-Windows-x64.exe"
+        size: 409447157
+        sha256pre: "7a3cbf51dd700f78"
+      "835081648":
+        name: "beta.yml"
+        size: 377
+        sha256pre: "624fe7959afe1175"
+      "835081698":
+        name: "HanaAgent-1.6.20-beta-Windows-x64.exe.blockmap"
+        size: 429074
+        sha256pre: "7d46905938d46bf3"
+      "835081744":
+        name: "release-digest.v1.json"
+        size: 9428
+        sha256pre: "07a781300c0d9dbc"
+      "835081791":
+        name: "HanaAgent-1.6.20-beta-Linux-amd64.deb"
+        size: 372845704
+        sha256pre: "0af8df1f9253fed0"
+      "835082175":
+        name: "HanaAgent-1.6.20-beta-Linux-x86_64.AppImage"
+        size: 405989812
+        sha256pre: "7117078e9dbab53e"
+      "835082674":
+        name: "beta-linux.yml"
+        size: 582
+        sha256pre: "b4b4ed2f57113835"
+      "835164604":
+        name: "HanaAgent-1.6.20-beta-macOS-arm64.dmg"
+        size: 389585463
+        sha256pre: "51eb7d6f9af80427"
+      "835168518":
+        name: "HanaAgent-1.6.20-beta-macOS-arm64.zip"
+        size: 381588667
+        sha256pre: "a42de91eb2bf03c5"
+      "835173510":
+        name: "HanaAgent-1.6.20-beta-macOS-arm64.dmg.blockmap"
+        size: 405228
+        sha256pre: "5823442f1f655740"
+      "835173752":
+        name: "HanaAgent-1.6.20-beta-macOS-arm64.zip.blockmap"
+        size: 400277
+        sha256pre: "d6fe4e3c7b1d8af4"
+      "835173932":
+        name: "beta-mac.yml"
+        size: 574
+        sha256pre: "69d13b98a6a83549"
+      "835174110":
+        name: "SHA256SUMS.txt"
+        size: 1189
+        sha256pre: "10166a0421906698"
+  "470008738":
+    tag: "train-beta-59"
+    published_at: "2026-12-05T04:09:54Z"
+    prerelease: true
+    assets:
+      "835196005":
+        name: "server-app-delta-1.6.20-beta.tar.gz"
+        size: 9899521
+        sha256pre: "ea910232d1b347a7"
+      "835196006":
+        name: "server-app-1.6.20-beta.tar.gz"
+        size: 89089294
+        sha256pre: "cb950c723d830a47"
+      "835196007":
+        name: "server-deps-darwin-arm64-4cdc0630470c.tar.gz"
+        size: 84612749
+        sha256pre: "d4223a6104be90b2"
+      "835196008":
+        name: "renderer-1.6.20-beta.tar.gz"
+        size: 50243904
+        sha256pre: "4a025cc0ca2b63c0"
+      "835196010":
+        name: "renderer-delta-1.6.20-beta.tar.gz"
+        size: 2912296
+        sha256pre: "95847bc0df317681"
+      "835196050":
+        name: "server-deps-win32-x64-537b71bbf990.tar.gz"
+        size: 93040584
+        sha256pre: "6ca7cee4c38a84cf"
+      "835196060":
+        name: "train.json"
+        size: 5528
+        sha256pre: "faf62731da97736b"
+      "835196072":
+        name: "train.json.sig"
+        size: 64
+        sha256pre: "a0ff7953abbe4c3d"
+  "470190143":
+    tag: "v1.6.22-beta"
+    published_at: "2026-12-05T09:45:26Z"
+    prerelease: true
+    assets:
+      "836082872":
+        name: "HanaAgent-1.6.22-beta-macOS-arm64.dmg"
+        size: 388266284
+        sha256pre: "5084d41df45606cf"
+      "836086785":
+        name: "HanaAgent-1.6.22-beta-macOS-arm64.zip"
+        size: 380371483
+        sha256pre: "2cae58485af2b99d"
+      "836087159":
+        name: "HanaAgent-1.6.22-beta-Windows-x64.exe"
+        size: 408600281
+        sha256pre: "c8091b80dc6a3120"
+      "836087723":
+        name: "beta.yml"
+        size: 377
+        sha256pre: "676d9bc69677f746"
+      "836087772":
+        name: "HanaAgent-1.6.22-beta-Windows-x64.exe.blockmap"
+        size: 427980
+        sha256pre: "757fa21e459e536d"
+      "836087815":
+        name: "release-digest.v1.json"
+        size: 10971
+        sha256pre: "3cc45dc36873c2f6"
+      "836087838":
+        name: "HanaAgent-1.6.22-beta-Linux-amd64.deb"
+        size: 371906772
+        sha256pre: "bf0659dfd09276ad"
+      "836088249":
+        name: "HanaAgent-1.6.22-beta-Linux-x86_64.AppImage"
+        size: 404660854
+        sha256pre: "c6bba7c77903d362"
+      "836088903":
+        name: "beta-linux.yml"
+        size: 582
+        sha256pre: "9d88a3da4cec9c0f"
+      "836090031":
+        name: "HanaAgent-1.6.22-beta-macOS-arm64.dmg.blockmap"
+        size: 403249
+        sha256pre: "da4274e1d128a544"
+      "836090246":
+        name: "HanaAgent-1.6.22-beta-macOS-arm64.zip.blockmap"
+        size: 396277
+        sha256pre: "535a4bdf54c6a6ce"
+      "836090409":
+        name: "beta-mac.yml"
+        size: 574
+        sha256pre: "e8e580fb94f70781"
+      "836091795":
+        name: "SHA256SUMS.txt"
+        size: 1189
+        sha256pre: "6606557aedd6ced2"
+  "470197154":
+    tag: "train-beta-60"
+    published_at: "2026-12-05T09:45:04Z"
+    prerelease: true
+    assets:
+      "836110921":
+        name: "renderer-delta-1.6.22-beta.tar.gz"
+        size: 4048719
+        sha256pre: "949e7f6414e7fcb2"
+      "836110928":
+        name: "server-deps-darwin-arm64-1d55d248621d.tar.gz"
+        size: 84612691
+        sha256pre: "31c1e0bf905b8e7b"
+      "836110931":
+        name: "server-app-delta-1.6.22-beta.tar.gz"
+        size: 8785908
+        sha256pre: "8bba6730119ae8d5"
+      "836110932":
+        name: "server-app-1.6.22-beta.tar.gz"
+        size: 89084919
+        sha256pre: "a9941166de846003"
+      "836110933":
+        name: "renderer-1.6.22-beta.tar.gz"
+        size: 50229611
+        sha256pre: "54d3a110824cb4d3"
+      "836110994":
+        name: "server-deps-win32-x64-cc238512458b.tar.gz"
+        size: 93040585
+        sha256pre: "ef1501ef6f1940a1"
+      "836111023":
+        name: "train.json"
+        size: 10004
+        sha256pre: "bed0e2373a1c1adb"
+      "836111054":
+        name: "train.json.sig"
+        size: 64
+        sha256pre: "ed739722634b55e0"

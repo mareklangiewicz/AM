@@ -1,204 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 975734319
 repository: "anomalyco/opencode"
-observed_at: "2026-12-02T16:13:36Z"
+observation: "apps"
 history_complete: false
 releases:
-  "447752835":
-    tag: "process-daemon-v0.6.0"
-    title: "process-daemon v0.6.0"
-    published_at: "2026-11-16T23:36:04Z"
-    prerelease: false
-    assets:
-      "756873503":
-        name: "opencode-pty-0.6.0-aarch64-unknown-linux-gnu.tar.gz"
-        size: 1348411
-        sha256pre: "4e5c8fed5b166867"
-      "756873505":
-        name: "opencode-pty-0.6.0-aarch64-unknown-linux-musl.tar.gz"
-        size: 1375529
-        sha256pre: "39de05542477fbeb"
-      "756873506":
-        name: "opencode-pty-0.6.0-aarch64-apple-darwin.tar.gz"
-        size: 1160155
-        sha256pre: "e6cf840d0a680f53"
-      "756873507":
-        name: "opencode-pty-0.6.0-x86_64-apple-darwin.tar.gz"
-        size: 1249826
-        sha256pre: "2556704be7fad127"
-      "756873518":
-        name: "opencode-pty-0.6.0-aarch64-pc-windows-msvc.tar.gz"
-        size: 1181283
-        sha256pre: "3c8a10422f11433c"
-      "756873550":
-        name: "opencode-pty-0.6.0-x86_64-pc-windows-msvc.tar.gz"
-        size: 1277734
-        sha256pre: "84d7752b3c9b7eb6"
-      "756873553":
-        name: "opencode-pty-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-        size: 1465832
-        sha256pre: "82ded72e3a5eb551"
-      "756873557":
-        name: "opencode-pty-0.6.0-x86_64-unknown-linux-musl.tar.gz"
-        size: 1525865
-        sha256pre: "4b81a36832bc8b5c"
-      "756873581":
-        name: "SHA256SUMS"
-        size: 1016
-        sha256pre: "46934b75f4b56ca7"
-      "756873588":
-        name: "release-manifest.json"
-        size: 1750
-        sha256pre: "2eb09da5da66c319"
-  "448257298":
-    tag: "v1.19.6"
-    published_at: "2026-11-17T07:21:32Z"
-    prerelease: false
-    assets:
-      "757980626":
-        name: "opencode-linux-x64-baseline-musl.tar.gz"
-        size: 79891355
-        sha256pre: "bc6b0d702163d859"
-      "757980715":
-        name: "opencode-linux-x64.tar.gz"
-        size: 79862500
-        sha256pre: "47734e08968b30cc"
-      "757980732":
-        name: "opencode-linux-arm64-musl.tar.gz"
-        size: 78461019
-        sha256pre: "45407388777dfc18"
-      "757980758":
-        name: "opencode-linux-arm64.tar.gz"
-        size: 78729407
-        sha256pre: "5b68c1f4c5e75b41"
-      "757980855":
-        name: "opencode-linux-x64-baseline.tar.gz"
-        size: 79862500
-        sha256pre: "8443113b3f3dfebf"
-      "757981201":
-        name: "opencode-linux-x64-musl.tar.gz"
-        size: 79891356
-        sha256pre: "2a22da39d0b69681"
-      "758001727":
-        name: "opencode-windows-arm64.zip"
-        size: 75991503
-        sha256pre: "dc72cf0cc9d5b434"
-      "758001732":
-        name: "opencode-windows-x64.zip"
-        size: 81943749
-        sha256pre: "fa31c9ec0bac7611"
-      "758001787":
-        name: "opencode-windows-x64-baseline.zip"
-        size: 81943750
-        sha256pre: "d4fc63f09bd14ee2"
-      "758015643":
-        name: "opencode-darwin-arm64.zip"
-        size: 64493115
-        sha256pre: "c0be3f34dde2fdcb"
-      "758015644":
-        name: "opencode-darwin-x64-baseline.zip"
-        size: 69315248
-        sha256pre: "5f08d3f7d7555fde"
-      "758015668":
-        name: "opencode-darwin-x64.zip"
-        size: 69315249
-        sha256pre: "39aabb10005059f8"
-      "758046534":
-        name: "opencode-desktop-win-arm64.exe"
-        size: 118940968
-        sha256pre: "c63e539602960d05"
-      "758046535":
-        name: "opencode-desktop-mac-x64.dmg.blockmap"
-        size: 165364
-        sha256pre: "aa965ef957f51d29"
-      "758046536":
-        name: "opencode-desktop-mac-arm64.dmg.blockmap"
-        size: 160757
-        sha256pre: "91da22e9e8b88503"
-      "758046537":
-        name: "opencode-desktop-win-x64.exe"
-        size: 126419768
-        sha256pre: "13da6af6d1db8b06"
-      "758046538":
-        name: "opencode-desktop-mac-arm64.zip.blockmap"
-        size: 158442
-        sha256pre: "f65ff061000c6004"
-      "758046552":
-        name: "opencode-desktop-mac-x64.zip.blockmap"
-        size: 162640
-        sha256pre: "d15ab69e0d29f03b"
-      "758046554":
-        name: "opencode-desktop-win-arm64.exe.blockmap"
-        size: 124946
-        sha256pre: "17d907f8187558c6"
-      "758046571":
-        name: "opencode-desktop-win-x64.exe.blockmap"
-        size: 133828
-        sha256pre: "186a68fb7f24b84f"
-      "758046581":
-        name: "opencode-desktop-mac-arm64.dmg"
-        size: 151458609
-        sha256pre: "c7fd0a1967be6d45"
-      "758046586":
-        name: "opencode-desktop-mac-x64.dmg"
-        size: 156337751
-        sha256pre: "ebda6005febab9be"
-      "758046600":
-        name: "opencode-desktop-mac-arm64.zip"
-        size: 150082627
-        sha256pre: "4b0b300ed506a8ec"
-      "758046708":
-        name: "opencode-desktop-mac-x64.zip"
-        size: 155021330
-        sha256pre: "e7cc1915e6e9c3e0"
-      "758046720":
-        name: "opencode-desktop-linux-arm64.AppImage"
-        size: 158039920
-        sha256pre: "2aa72af443f351da"
-      "758046783":
-        name: "opencode-desktop-linux-x86_64.AppImage"
-        size: 159558715
-        sha256pre: "9ee1953b50463763"
-      "758046848":
-        name: "opencode-desktop-linux-amd64.deb"
-        size: 123346588
-        sha256pre: "05c31f1f33ca01d8"
-      "758046892":
-        name: "opencode-desktop-linux-arm64.deb"
-        size: 116751184
-        sha256pre: "0c42ad761075aa6c"
-      "758046902":
-        name: "opencode-desktop-linux-aarch64.rpm"
-        size: 100127613
-        sha256pre: "a7bd8cc9ae151bba"
-      "758046947":
-        name: "opencode-desktop-linux-x86_64.rpm"
-        size: 106398133
-        sha256pre: "243966e167ade97a"
-      "758046997":
-        name: "opencode-desktop-mac-arm64.app.tar.gz"
-        size: 152251312
-        sha256pre: "f0f69e3205a6dd8e"
-      "758047033":
-        name: "opencode-desktop-mac-x64.app.tar.gz"
-        size: 157284530
-        sha256pre: "7025b0b6b2f4bb18"
-      "758055866":
-        name: "latest.yml"
-        size: 383
-        sha256pre: "6fe5055d7c8a39c9"
-      "758055910":
-        name: "latest-linux.yml"
-        size: 584
-        sha256pre: "dbb26e11a1ff831f"
-      "758055951":
-        name: "latest-linux-arm64.yml"
-        size: 584
-        sha256pre: "cef86c5790269037"
-      "758055991":
-        name: "latest-mac.yml"
-        size: 703
-        sha256pre: "f9646747e81316ea"
   "449357915":
     tag: "v2.3.1"
     published_at: "2026-11-18T00:17:57Z"
@@ -877,3 +682,229 @@ releases:
         name: "opencode-windows-x64.zip"
         size: 132301057
         sha256pre: "4b78df40b66b70bb"
+  "467087641":
+    tag: "v2.4.4"
+    published_at: "2026-12-03T00:37:51Z"
+    prerelease: false
+    assets:
+      "824789390":
+        name: "opencode-darwin-arm64.zip"
+        size: 115557588
+        sha256pre: "c625fe4af6a9351b"
+      "824789391":
+        name: "opencode-desktop-linux-aarch64.rpm"
+        size: 219133325
+        sha256pre: "2bd36b4497944c54"
+      "824789392":
+        name: "SHA256SUMS"
+        size: 2544
+        sha256pre: "9a756ad71f399201"
+      "824789393":
+        name: "opencode-darwin-x64-baseline.zip"
+        size: 115685811
+        sha256pre: "b1e114feb0a9cac3"
+      "824789399":
+        name: "opencode-darwin-x64.zip"
+        size: 115685816
+        sha256pre: "388128cce52ff78f"
+      "824789418":
+        name: "opencode-desktop-linux-amd64.deb"
+        size: 259244200
+        sha256pre: "dcc684f49be67ac9"
+      "824789643":
+        name: "opencode-desktop-linux-arm64.AppImage"
+        size: 325122290
+        sha256pre: "aab91bbf816de08b"
+      "824789654":
+        name: "opencode-desktop-linux-arm64.deb"
+        size: 248980496
+        sha256pre: "079bbe9d5deccbc1"
+      "824789670":
+        name: "opencode-desktop-linux-x86_64.AppImage"
+        size: 325592218
+        sha256pre: "ebcd41b3e9f931e6"
+      "824789871":
+        name: "opencode-desktop-linux-x86_64.rpm"
+        size: 228824097
+        sha256pre: "5dd5916538003849"
+      "824789909":
+        name: "opencode-desktop-mac-arm64.app.tar.gz"
+        size: 312430828
+        sha256pre: "61281b602c1a3aa5"
+      "824790073":
+        name: "opencode-desktop-mac-arm64.dmg"
+        size: 345074252
+        sha256pre: "5c41827c20dbd330"
+      "824790178":
+        name: "opencode-desktop-mac-arm64.zip"
+        size: 312548340
+        sha256pre: "3ef8666a62363510"
+      "824790192":
+        name: "opencode-desktop-mac-x64.app.tar.gz"
+        size: 319551779
+        sha256pre: "4cbf16c37ae02664"
+      "824790193":
+        name: "opencode-desktop-mac-x64.dmg"
+        size: 354328882
+        sha256pre: "fbaafc39a6cdd959"
+      "824790300":
+        name: "opencode-desktop-mac-x64.zip"
+        size: 319673134
+        sha256pre: "c0ecadf211aaf98a"
+      "824790603":
+        name: "opencode-desktop-win-arm64.exe"
+        size: 262361152
+        sha256pre: "e34b43f94113cedf"
+      "824790610":
+        name: "opencode-desktop-win-x64.exe"
+        size: 275639992
+        sha256pre: "7c04e403e8882740"
+      "824790631":
+        name: "opencode-linux-arm64-musl.tar.gz"
+        size: 128013638
+        sha256pre: "3ef28ed19de51dac"
+      "824790641":
+        name: "opencode-linux-arm64.tar.gz"
+        size: 129267632
+        sha256pre: "dabc62db332545a4"
+      "824790686":
+        name: "opencode-linux-x64-baseline-musl.tar.gz"
+        size: 130474391
+        sha256pre: "c7c28b97a13c04e6"
+      "824790915":
+        name: "opencode-linux-x64-baseline.tar.gz"
+        size: 131047963
+        sha256pre: "c70a43cb2fbbf972"
+      "824790958":
+        name: "opencode-linux-x64-musl.tar.gz"
+        size: 130474391
+        sha256pre: "c7c28b97a13c04e6"
+      "824791086":
+        name: "opencode-linux-x64.tar.gz"
+        size: 131047963
+        sha256pre: "c70a43cb2fbbf972"
+      "824791095":
+        name: "opencode-windows-arm64.zip"
+        size: 125738679
+        sha256pre: "49cad4a0b338f173"
+      "824791107":
+        name: "opencode-windows-x64-baseline.zip"
+        size: 132938534
+        sha256pre: "d4bfb040fc558f7f"
+      "824791117":
+        name: "opencode-windows-x64.zip"
+        size: 132938540
+        sha256pre: "17b890858f5d13a1"
+  "469857796":
+    tag: "v2.4.5"
+    published_at: "2026-12-04T23:55:08Z"
+    prerelease: false
+    assets:
+      "834488954":
+        name: "opencode-desktop-linux-aarch64.rpm"
+        size: 220315861
+        sha256pre: "d53d4cd5bd28781f"
+      "834488955":
+        name: "opencode-darwin-x64-baseline.zip"
+        size: 117664044
+        sha256pre: "c57a442a1ccc2a3e"
+      "834488956":
+        name: "SHA256SUMS"
+        size: 2544
+        sha256pre: "70ab7357220ac062"
+      "834488957":
+        name: "opencode-darwin-arm64.zip"
+        size: 117406524
+        sha256pre: "97077ee772f5ec5f"
+      "834488959":
+        name: "opencode-darwin-x64.zip"
+        size: 117664049
+        sha256pre: "22dd67fc7d02acae"
+      "834488992":
+        name: "opencode-desktop-linux-amd64.deb"
+        size: 260941208
+        sha256pre: "a26e0cb1602ce0b1"
+      "834489165":
+        name: "opencode-desktop-linux-arm64.AppImage"
+        size: 327175550
+        sha256pre: "b261930ba2ee8284"
+      "834489196":
+        name: "opencode-desktop-linux-arm64.deb"
+        size: 250456984
+        sha256pre: "86fb4ff8c161899e"
+      "834489225":
+        name: "opencode-desktop-linux-x86_64.AppImage"
+        size: 327966363
+        sha256pre: "deeff26d752d8044"
+      "834489394":
+        name: "opencode-desktop-linux-x86_64.rpm"
+        size: 230364437
+        sha256pre: "f27d6108027ac8f0"
+      "834489435":
+        name: "opencode-desktop-mac-arm64.app.tar.gz"
+        size: 314325237
+        sha256pre: "c879e2cee0b30fc8"
+      "834489581":
+        name: "opencode-desktop-mac-arm64.dmg"
+        size: 347158197
+        sha256pre: "26bc952d6917311e"
+      "834489671":
+        name: "opencode-desktop-mac-arm64.zip"
+        size: 314436846
+        sha256pre: "d81b3fc80a6aa23c"
+      "834489677":
+        name: "opencode-desktop-mac-x64.app.tar.gz"
+        size: 321584970
+        sha256pre: "8605459fdd57402a"
+      "834489716":
+        name: "opencode-desktop-mac-x64.dmg"
+        size: 356525294
+        sha256pre: "b7e160eb543405db"
+      "834489909":
+        name: "opencode-desktop-mac-x64.zip"
+        size: 321701928
+        sha256pre: "30da9de7a933ddb1"
+      "834490097":
+        name: "opencode-desktop-win-arm64.exe"
+        size: 263776760
+        sha256pre: "7011ef56088ac929"
+      "834490116":
+        name: "opencode-desktop-win-x64.exe"
+        size: 277201944
+        sha256pre: "ed8be847b4338d86"
+      "834490151":
+        name: "opencode-linux-arm64-musl.tar.gz"
+        size: 130131124
+        sha256pre: "77e69cecf7386093"
+      "834490201":
+        name: "opencode-linux-arm64.tar.gz"
+        size: 131209032
+        sha256pre: "d9728b0090362497"
+      "834490289":
+        name: "opencode-linux-x64-baseline-musl.tar.gz"
+        size: 132826503
+        sha256pre: "1e6462599dc1ba45"
+      "834490417":
+        name: "opencode-linux-x64-baseline.tar.gz"
+        size: 133365866
+        sha256pre: "51a439e5522d4dd0"
+      "834490425":
+        name: "opencode-linux-x64-musl.tar.gz"
+        size: 132826503
+        sha256pre: "1e6462599dc1ba45"
+      "834490463":
+        name: "opencode-linux-x64.tar.gz"
+        size: 133365866
+        sha256pre: "51a439e5522d4dd0"
+      "834490549":
+        name: "opencode-windows-arm64.zip"
+        size: 127532222
+        sha256pre: "17c6f93af9dd4029"
+      "834490622":
+        name: "opencode-windows-x64-baseline.zip"
+        size: 134846215
+        sha256pre: "ed2ae9dc00d7f268"
+      "834490623":
+        name: "opencode-windows-x64.zip"
+        size: 134846213
+        sha256pre: "81c16317fe4edc8c"
