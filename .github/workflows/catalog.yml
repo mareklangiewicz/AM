@@ -37,7 +37,7 @@ jobs:
       - name: Read GitHub and commit catalog/ to main-marek
         env:
           GH_TOKEN: ${{ github.token }}
-          # Unset: catalog_run.BATCH_SIZE.
+          # An explicit override uses the standard batch limits.
           BATCH: ${{ vars.CATALOG_BATCH_SIZE }}
           LARGE_BATCH: ${{ inputs.large_batch }}
           SHARED_CLOCK: ${{ vars.CATALOG_SHARED_CLOCK }}
@@ -50,6 +50,8 @@ jobs:
             args+=(--large-batch)
           elif [[ -n "$BATCH" ]]; then
             args+=(--batch-size "$BATCH")
+          elif [[ "$GITHUB_EVENT_NAME" = schedule ]]; then
+            args+=(--scheduled)
           fi
           # The job's token as an HTTP header, as actions/checkout passes it:
           # never in the remote URL, the scratch repository's config or a log.

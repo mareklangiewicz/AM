@@ -38,10 +38,9 @@ ROOT = Path(__file__).resolve().parents[2]
 BRANCH = 'main-marek'
 PUSH_ATTEMPTS = 5
 BATCH_SIZE = 500
+SCHEDULED_BATCH_SIZE = 2000
 LARGE_BATCH_SIZE = 3000
-LARGE_BATCH_PROFILE = dict(source_cap=host_catalog.SOURCE_CAP, request_cap=LARGE_BATCH_SIZE + 8,
-                           total_cap=5 * 1024**3 // 2, seconds_cap=35 * 60,
-                           reserve=host_catalog.RATE_RESERVE, response_cap=host_catalog.RESPONSE_CAP)
+GIT_REQUEST_ALLOWANCE = 8
 DOCUMENT_BYTE_LIMIT = 2 * 1024 * 1024
 LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
 # host_catalog's stop reasons, when they stopped a run before every selected repository was read.
@@ -53,15 +52,19 @@ def utc():
     return datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
 
 
-def require_large_batch_quota():
+def core_requests_remaining():
     result = subprocess.run(['gh', 'api', '--hostname', 'github.com', 'rate_limit', '--jq', '.resources.core'],
                             capture_output=True, text=True, check=True)
     quota = json.loads(result.stdout)
-    required = LARGE_BATCH_PROFILE['request_cap'] + LARGE_BATCH_PROFILE['reserve']
     reset = datetime.fromtimestamp(quota['reset'], timezone.utc).isoformat()
     print(f"core quota before collection: {quota['remaining']}/{quota['limit']}, resets {reset}", flush=True)
-    if quota['remaining'] < required:
-        raise SystemExit(f'Large catalog batch requires {required} available core requests.')
+    return quota['remaining']
+
+
+def batch_profile(batch_size, *, total_cap, seconds_cap):
+    return dict(source_cap=host_catalog.SOURCE_CAP, request_cap=batch_size + GIT_REQUEST_ALLOWANCE,
+                total_cap=total_cap, seconds_cap=seconds_cap, reserve=host_catalog.RATE_RESERVE,
+                response_cap=host_catalog.RESPONSE_CAP)
 
 
 def attempted_at(top):
@@ -108,7 +111,7 @@ def collect(args, candidate):
     metrics, acquisitions = {}, {}
     report = host_catalog.collect(retained, args.evidence, batch_size=min(args.batch_size, len(sources)),
                                   metrics=metrics, acquisitions=acquisitions, root=checkout,
-                                  profile=LARGE_BATCH_PROFILE if args.large_batch else None)
+                                  profile=args.profile)
     changed = {}
     use_shared_clock = args.shared_clock or old_default is not None
     default = started_at if use_shared_clock and acquisitions else old_default
@@ -167,9 +170,9 @@ def collect(args, candidate):
                    acquisition_milliseconds=int(metrics['acquisition_seconds']*1000),
                    command_milliseconds=int((time.monotonic()-started)*1000))
     stop = metrics['stop_reason']
-    if stop in STOPS and (len(report) < selected or args.large_batch and stop != 'request_limit'):
+    if stop in STOPS and (len(report) < selected or args.profile and stop != 'request_limit'):
         summary['stop_reason'] = STOPS[stop]
-    if args.large_batch:
+    if args.profile:
         for key in ('rate_first', 'rate_last'):
             if key in metrics:
                 print(f'{key}: {metrics[key]}', flush=True)
@@ -294,15 +297,29 @@ def main(argv=None):
     parser.add_argument('--evidence', help='saved GitHub answers instead of the network (tests)')
     batch = parser.add_mutually_exclusive_group()
     batch.add_argument('--batch-size', type=int, default=BATCH_SIZE)
+    batch.add_argument('--scheduled', action='store_true', help='size the scheduled batch from live core quota')
     batch.add_argument('--large-batch', action='store_true', help='read up to 3,000 repositories with a separate run budget')
     parser.add_argument('--now', help='the run time (tests)')
     parser.add_argument('--started-at', help='the run start time (tests)')
     parser.add_argument('--shared-clock', action='store_true', help='start storing observation times in apps.yaml')
     args = parser.parse_args(argv)
+    args.profile = None
     if args.large_batch:
         args.batch_size = LARGE_BATCH_SIZE
+        args.profile = batch_profile(args.batch_size, total_cap=5 * 1024**3 // 2, seconds_cap=35 * 60)
+        required = args.profile['request_cap'] + args.profile['reserve']
+        if not args.evidence and core_requests_remaining() < required:
+            raise SystemExit(f'Large catalog batch requires {required} available core requests.')
+    elif args.scheduled:
+        args.batch_size = SCHEDULED_BATCH_SIZE
         if not args.evidence:
-            require_large_batch_quota()
+            available = core_requests_remaining() - host_catalog.RATE_RESERVE - GIT_REQUEST_ALLOWANCE
+            args.batch_size = min(args.batch_size, available)
+            if args.batch_size < 1:
+                print('Scheduled catalog batch skipped: no core requests available above reserve and Git allowance.')
+                return
+        args.profile = batch_profile(args.batch_size, total_cap=2 * 1024**3, seconds_cap=30 * 60)
+        print(f'Scheduled catalog batch: up to {args.batch_size} repositories', flush=True)
     args.scratch.mkdir(parents=True)
     candidate = args.scratch/'candidate'
     summary, removed, base_hash = collect(args, candidate)

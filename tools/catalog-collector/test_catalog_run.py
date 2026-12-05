@@ -115,6 +115,31 @@ class LargeBatch(unittest.TestCase):
         collect.assert_not_called()
 
 
+class ScheduledBatch(unittest.TestCase):
+    def test_scheduled_collection_fits_live_quota_and_preserves_its_reserve(self):
+        for remaining, selected in ((5000, 2000), (1000, 892), (109, 1), (108, 0)):
+            with self.subTest(remaining=remaining), tempfile.TemporaryDirectory() as directory:
+                scratch = Path(directory)/'scratch'
+                with patch.object(catalog_run, 'core_requests_remaining', return_value=remaining), \
+                        patch.object(catalog_run, 'collect', return_value=({}, [], None)) as collect, \
+                        patch.object(catalog_run, 'publish') as publish:
+                    catalog_run.main(['--checkout', '.', '--remote', '.', '--scratch', str(scratch),
+                                      '--run-id', '302', '--attempt', '1', '--scheduled'])
+                if not selected:
+                    collect.assert_not_called()
+                    publish.assert_not_called()
+                    self.assertFalse(scratch.exists())
+                    continue
+                args = collect.call_args.args[0]
+                self.assertEqual(args.batch_size, selected)
+                self.assertEqual(args.profile['request_cap'], selected + 8)
+                self.assertEqual(args.profile['reserve'], 100)
+                self.assertEqual(args.profile['seconds_cap'], 1800)
+                self.assertEqual(args.profile['total_cap'], 2 * 1024**3)
+                self.assertEqual(args.profile['response_cap'], 16 * 1024**2)
+                publish.assert_called_once()
+
+
 class SharedObservationClock(unittest.TestCase):
     def test_migration_then_success_skip_failure_and_enrollment_race(self):
         with tempfile.TemporaryDirectory() as directory:
