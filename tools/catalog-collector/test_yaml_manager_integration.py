@@ -14,7 +14,6 @@ import fixture_manager as harness
 from fixture_manager import ROOT, NOW
 import documents
 import fixture_catalog
-import pinned_recipes
 
 SOURCE='https://raw.githubusercontent.com/selected-owner/selected.repo/feature/catalog'
 OLD='2026-11-11T15:18:01Z'  # 15 days after NOW, when the fixture's releases were seen
@@ -33,9 +32,7 @@ class YAMLManager(unittest.TestCase):
         self.root=self.path/'root'; self.module_dir=self.root/'opt/am/modules'
         self.module_dir.mkdir(parents=True)
         for name in RUNTIME:
-            source = (pinned_recipes.policy_module() if name == 'catalog-yaml-policy.am' and not self.live
-                      else ROOT/'modules'/name)
-            shutil.copyfile(source,self.module_dir/name)
+            shutil.copyfile(ROOT/'modules'/name,self.module_dir/name)
         self.clock=NOW
         self.script('date', '''import datetime,json,os,pathlib,sys
 p=pathlib.Path(os.environ['FIXTURE'])/'clock-sequence'

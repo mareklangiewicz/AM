@@ -2,6 +2,7 @@
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import tempfile
 import unittest
@@ -41,6 +42,8 @@ class AppImagesCase(unittest.TestCase):
 
     def setUp(self):
         integration.YAMLManager.setUp(self)
+        if not self.live:
+            shutil.copyfile(pinned_recipes.policy_module(),self.module_dir/'catalog-yaml-policy.am')
 
     def policy(self, recipe, facts, tool='mawk', **env):
         return subprocess.run([*(['busybox','awk'] if tool=='busybox' else [tool]),
