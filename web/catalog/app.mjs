@@ -1,7 +1,6 @@
-import delivery from './delivery.mjs';
 import {Catalog,releaseFacts,gitFacts,guess,failure} from './catalog.mjs';
 import {installKeyboard} from './keyboard.mjs';
-const $=id=>document.getElementById(id),client=new Catalog(fetch,{review:delivery}),names={A:'Directory',B:'Explorer',C:'Release desk'};
+const $=id=>document.getElementById(id),client=new Catalog(),names={A:'Directory',B:'Explorer',C:'Release desk'};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const link=(url,label)=>/^https:\/\//.test(url??'')?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>`:esc(label);
 const ARCHES=['x86_64','aarch64','i686','armv7l'],OLD_DAYS=14;
@@ -33,7 +32,6 @@ const HOW=[
 ];
 const LABELS={declaration:'Reviewed installer',script:'Recipe script, read it before installing'};
 const helpButton=topic=>`<button type="button" class="context-help" data-help="${topic}" aria-label="About ${esc(helpTopics[topic][0].toLowerCase())}" aria-haspopup="dialog">?</button>`;
-if(delivery){$('review-notice').hidden=false;$('review-notice').textContent=`Preview · ${delivery.label}`;}
 let helpOrigin;
 document.addEventListener('click',e=>{
  const button=e.target.closest('[data-help]');if(!button)return;

@@ -1,4 +1,5 @@
 import {test,expect} from '@playwright/test';
+import {catalog,example} from './catalog-fixture.mjs';
 const app=process.env.CATALOG_APP||'example';
 const errors=[];
 test.beforeEach(async({page})=>{
@@ -8,6 +9,7 @@ test.beforeEach(async({page})=>{
 test.afterEach(()=>expect(errors).toEqual([]));
 
 test('browse, search, releases, help and history in all three views',async({page},info)=>{
+ if(!process.env.CATALOG_BASE_URL)await catalog(page);
  await page.goto('web/catalog/');
  await expect(page.locator('#content [data-app]').first()).toBeVisible();
  await expect(page.locator('#error')).toBeEmpty();
@@ -45,6 +47,7 @@ test('browse, search, releases, help and history in all three views',async({page
 });
 
 test('directory fits the viewport and hides source-only controls',async({page},info)=>{
+ if(!process.env.CATALOG_BASE_URL)await catalog(page);
  await page.goto('web/catalog/');
  await expect(page.locator('#content [data-app]').first()).toBeVisible();
  await expect(page.locator('#source-search')).not.toBeVisible();
@@ -69,10 +72,15 @@ test('directory fits the viewport and hides source-only controls',async({page},i
 test('source fetch failure keeps directory usable and retry reads the same file',async({page})=>{
  test.skip(Boolean(process.env.CATALOG_BASE_URL),'Failure injection belongs to the local fixture run');
  let failedURL;
- await page.route('**/repositories/example.yaml',async route=>{
-  if(!failedURL){failedURL=route.request().url();await route.abort('failed');}
-  else{expect(route.request().url()).toBe(failedURL);await route.continue();}
- });
+ await catalog(page,{source:async route=>{
+  if(failedURL){
+   expect(route.request().url()).toBe(failedURL);
+   return false;
+  }
+  failedURL=route.request().url();
+  await route.abort('failed');
+  return true;
+ }});
  await page.goto('web/catalog/?app=example');
  await expect(page.locator('#error')).not.toBeEmpty();
  await expect(page.locator('#content [data-app]').first()).toBeVisible();
@@ -82,12 +90,14 @@ test('source fetch failure keeps directory usable and retry reads the same file'
 });
 
 test('Git refs and file contents show safely',async({page})=>{
- await page.route('**/repositories/example.yaml',async route=>{
-  const response=await route.fetch(),raw=await response.text();
+ test.skip(Boolean(process.env.CATALOG_BASE_URL),'File content substitution uses the local fixture');
+ await catalog(page,{source:async route=>{
+  const raw=await example('repository');
   const body=raw.replace('content: "1.0\\n"','content: "<script>bad()</script>\\n1.2\\n"');
   expect(body).not.toBe(raw);
-  await route.fulfill({response,body});
- });
+  await route.fulfill({contentType:'text/plain',body});
+  return true;
+ }});
  await page.goto('web/catalog/?app=example');
  await expect(page.locator('.git-observations h3')).toHaveText('Git refs');
  await page.getByText('refs/heads/main',{exact:true}).click();

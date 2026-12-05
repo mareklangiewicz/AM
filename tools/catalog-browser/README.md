@@ -22,10 +22,7 @@ python3 tools/catalog-browser/stage.py /tmp/am-catalog-public
 
 The artifact is the allowlist in `stage.py` (the page, its stylesheet and
 modules, `parse.mjs`, `schema.mjs`, `platforms.json`) at their source paths,
-plus a root redirect keeping query and hash, and `.nojekyll`. `--review-data DIR`
-also bundles hash-checked `catalog/` files the page reads instead of
-`main-marek`, for reviewing a page against saved data; `delivery.mjs` is then
-the one generated file.
+plus a root redirect keeping query and hash, and `.nojekyll`.
 
 `.github/workflows/catalog-pages.yml` runs the browser checks on pushes to
 `browser-review` that touch the catalog page or its inputs, and on dispatch
@@ -50,13 +47,13 @@ npm run test:e2e
 ```
 
 Nine journeys (`e2e/`) run in headless Chromium at desktop 1280×900 and mobile
-390×844 against a staged artifact with small fixture `catalog/` files served
-over intercepted HTTP: browse, search, releases, help and history in all three
-views; directory layout; a source fetch failure and its retry; Git refs and file
-contents; release links and Back/Forward; an obsolete failure not replacing a
-newer selection; recipe labels, shared apps and catalog health; a never-collected
-repository; and data older than 14 days. Screenshots and traces are kept on
-failure; there are no pixel baselines or accessibility-score gates.
+390×844 against the staged public artifact. Playwright intercepts catalog requests
+and responds with the checked-in YAML examples from the catalog contract. The
+suite exercises browsing, search, keyboard navigation, layout, release links,
+and browser history. It also checks fetch failure and retry, obsolete requests,
+Git refs and file contents, recipe labels, shared apps, catalog health, and how
+the page displays stale and never-collected repositories. The suite keeps
+screenshots and traces on failure.
 
 Against the public site after a deployment:
 

@@ -47,11 +47,10 @@ export function gitFacts(source,query='') {
 }
 
 export class Catalog {
- // review: a staged build's saved files instead of the live catalog (stage.py).
- constructor(fetcher=fetch,{review=null,retryDelay=2000}={}){
-  this.fetcher=fetcher.bind(globalThis);this.cache=new Map();this.review=review;this.retryDelay=retryDelay;
+ constructor(fetcher=fetch,{retryDelay=2000}={}){
+  this.fetcher=fetcher.bind(globalThis);this.cache=new Map();this.retryDelay=retryDelay;
  }
- url(path){return this.review?new URL(`../../review-data/catalog/${path}`,import.meta.url).href:RAW+path;}
+ url(path){return RAW+path;}
  async doc(path,kind,observation){
   if(this.cache.has(path))return this.cache.get(path);
   let response;
