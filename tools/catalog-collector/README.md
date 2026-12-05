@@ -12,15 +12,15 @@ The collector maintains the facts. Hand edits enroll or retire apps.
 ## A collector run
 
 `.github/workflows/catalog.yml` runs hourly (`17 * * * *`; GitHub fired it only
-2 to 4 times a day in November 2026) and on dispatch, never two at once. It is
-two commands of `catalog_run.py`:
+2 to 4 times a day in November 2026) and on dispatch, never two at once. One
+job runs both commands of `catalog_run.py` with `contents: write`:
 
-- `collect` (read-only job) on a checkout of `main-marek`'s tip: reads
+- `collect` on a checkout of `main-marek`'s tip: reads
   `catalog/`, picks the repositories whose data is oldest (the newer of
   `observed_at` and `failed_at`; never-read first), reads one page of releases
-  for each, and writes a candidate: the changed documents, `removed.json` and
-  `run.json`.
-- `publish` (write job, the same code): checks every candidate document with
+  for each, and writes the changed documents, `removed.json` and `run.json`
+  to a temporary directory on the runner.
+- `publish` checks every candidate document with
   the host's reader, commits `catalog/` on top of `main-marek`'s tip and pushes
   with the job's `GITHUB_TOKEN`. A push rejected by a newer commit is redone on
   the new tip, up to 5 times. A candidate that fails the reader commits only its

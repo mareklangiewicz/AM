@@ -27,9 +27,11 @@ also bundles hash-checked `catalog/` files the page reads instead of
 `main-marek`, for reviewing a page against saved data; `delivery.mjs` is then
 the one generated file.
 
-`.github/workflows/catalog-pages.yml` builds, tests and deploys to
-https://mareklangiewicz.pl/AM/: on a push to `browser-review`, or dispatched on
-`main-marek` with `deploy=true`:
+`.github/workflows/catalog-pages.yml` runs the browser checks on pushes to
+`browser-review` that touch the catalog page or its inputs, and on dispatch
+from `browser-review` or `main-marek`. It stages and uploads the Pages bundle
+for deployment to https://mareklangiewicz.pl/AM/ when dispatched on
+`main-marek` with `deploy=true` and `CATALOG_BROWSER_ENABLED=true`:
 
 ```
 gh workflow run catalog-pages.yml --ref main-marek -f deploy=true

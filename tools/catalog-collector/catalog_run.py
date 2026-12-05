@@ -3,13 +3,13 @@
     catalog_run.py collect --checkout DIR --output CANDIDATE --run-id N --attempt N [--evidence DIR]
     catalog_run.py publish --candidate CANDIDATE --remote URL --scratch DIR --run-id N --attempt N
 
-collect runs without write access. It reads catalog/ from a checkout of
+collect reads catalog/ from a checkout of
 main-marek: the apps in apps.yaml are enrolled, each through the repository
 file it points to. It reads the repositories whose data is oldest (never-read
 and newest-failure counted by the newer of observed_at and failed_at), and
 writes a candidate: the documents it changed under catalog/ (apps.yaml with
 fresh labels, never another set of apps), removed.json (repository files no
-app points to) and run.json (this run's summary).
+app points to) and run.json (this run's summary) on the runner.
 
 publish checks every candidate document with the host's reader
 (modules/catalog-parser.am), then commits catalog/ on top of main-marek's tip
