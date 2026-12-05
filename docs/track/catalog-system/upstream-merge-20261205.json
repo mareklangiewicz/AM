@@ -1,0 +1,297 @@
+{
+ "format": 2,
+ "ours": "e471d6000109edc661332b80d4562ed784b00705",
+ "upstream": "7b7b3677d6bf9f4410ca313e0606be22d0e6e2d3",
+ "base": "ba061a639a50260b6be405b15b22be10be328264",
+ "counts": {
+  "untouched": 11682,
+  "taken from upstream": 1011,
+  "fork-owned kept": 10,
+  "deleted": 85,
+  "fell back": 4,
+  "re-converted": 5
+ },
+ "files": {
+  "modules/catalog-yaml-policy.am": "e3f8f37ac4d4b221335009e0db2408a2cf4a31a0b750e2c1e10fe3bd682beb92",
+  "programs/aarch64-apps": "013cee0bba0e124f8af6e725eca64889ead3070a7615101db260cf43cac353d4",
+  "programs/x86_64-apps": "48e370c717deeb0c458d3b2a1fb41847b7c58c694f45d9a80e4deb00d6fc7641",
+  "tools/catalog-collector/collection-recipes.txt": "27fffcae3f7e8bc13ac7ee0b75c1919e1fc161d20c26dcdbff79295265046645"
+ },
+ "hand_merged": [
+  "APP-MANAGER",
+  "modules/install.am",
+  "README.md"
+ ],
+ "attention": {
+  "fell_back": [
+   {
+    "path": "programs/aarch64/omniget",
+    "form_before": "declaration",
+    "form_after": "original",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "source alias mismatch"
+     },
+     {
+      "form": "long",
+      "reason": "unverified selection source: tonhowtf/omniget"
+     }
+    ]
+   },
+   {
+    "path": "programs/x86_64/godothub",
+    "form_before": "declaration",
+    "form_after": "original",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "source alias mismatch"
+     },
+     {
+      "form": "long",
+      "reason": "unverified selection source: rykode/godothub"
+     }
+    ]
+   },
+   {
+    "path": "programs/x86_64/imagemagick",
+    "form_before": "declaration",
+    "form_after": "original",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "not an instance of a reviewed AppImage template"
+     },
+     {
+      "form": "long",
+      "reason": "no verified identity for source: imagemagick/imagemagick"
+     }
+    ]
+   },
+   {
+    "path": "programs/x86_64/omniget",
+    "form_before": "declaration",
+    "form_after": "original",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "source alias mismatch"
+     },
+     {
+      "form": "long",
+      "reason": "unverified selection source: tonhowtf/omniget"
+     }
+    ]
+   }
+  ],
+  "hand_edits_ended": [],
+  "fork_owned_upstream_changes": [],
+  "sources_to_retire": [
+   {
+    "repository_id": 608333928,
+    "repository": "DeepNotesApp/DeepNotes"
+   },
+   {
+    "repository_id": 622903599,
+    "repository": "kodjodevf/mangayomi"
+   },
+   {
+    "repository_id": 856065472,
+    "repository": "Spencer0187/Spencer-Macro-Utilities"
+   },
+   {
+    "repository_id": 1080698155,
+    "repository": "yumiaura/myCat"
+   },
+   {
+    "repository_id": 1098141092,
+    "repository": "rosesmall2010/xmmusic"
+   },
+   {
+    "repository_id": 1099657841,
+    "repository": "AmirArshad/meeting-transcriber"
+   },
+   {
+    "repository_id": 1107348698,
+    "repository": "chainlesschain/chainlesschain"
+   },
+   {
+    "repository_id": 1125664314,
+    "repository": "NookieAI/PS5-Game-Scraper"
+   },
+   {
+    "repository_id": 1126194606,
+    "repository": "NookieAI/PS4-Game-Scraper"
+   },
+   {
+    "repository_id": 1145002220,
+    "repository": "nstfn/agent-loom"
+   },
+   {
+    "repository_id": 1149975054,
+    "repository": "the-banana-tool/king-louie"
+   },
+   {
+    "repository_id": 1158172618,
+    "repository": "xt0n1-t3ch/Pulse-Analytics"
+   },
+   {
+    "repository_id": 1184011029,
+    "repository": "NookieAI/kura"
+   },
+   {
+    "repository_id": 1189419750,
+    "repository": "abduznik/Freegosy"
+   },
+   {
+    "repository_id": 1196626979,
+    "repository": "Porabuild/Poracode"
+   },
+   {
+    "repository_id": 1212552738,
+    "repository": "Cloudgeni-ai/opengeni"
+   },
+   {
+    "repository_id": 1216494520,
+    "repository": "khoyga007/Rimworld-Mod-Manager"
+   },
+   {
+    "repository_id": 1230768535,
+    "repository": "Felix-Helleckes/ICQ"
+   },
+   {
+    "repository_id": 1234153384,
+    "repository": "wiktorekdev/geohelper"
+   },
+   {
+    "repository_id": 1234181532,
+    "repository": "FernandoS27/WhiteoutFlakes"
+   },
+   {
+    "repository_id": 1236542058,
+    "repository": "ivenos/avet"
+   },
+   {
+    "repository_id": 1250663183,
+    "repository": "iamextasy/Lolzteam-Launcher"
+   },
+   {
+    "repository_id": 1250766524,
+    "repository": "duhbbx/SkylerX"
+   },
+   {
+    "repository_id": 1252288186,
+    "repository": "Haiko333/burnr"
+   },
+   {
+    "repository_id": 1274004010,
+    "repository": "agentjp/bdinfo-rs"
+   },
+   {
+    "repository_id": 1276421551,
+    "repository": "iput-object/GitSwitch"
+   },
+   {
+    "repository_id": 1277622652,
+    "repository": "hannes-wan/rtsp-inspector-official"
+   },
+   {
+    "repository_id": 1277622727,
+    "repository": "hannes-wan/bus-scope-official"
+   },
+   {
+    "repository_id": 1277622816,
+    "repository": "hannes-wan/pcap-surgery-official"
+   },
+   {
+    "repository_id": 1277622914,
+    "repository": "hannes-wan/dental-ark-official"
+   },
+   {
+    "repository_id": 1277623299,
+    "repository": "hannes-wan/lowend-forge-official"
+   },
+   {
+    "repository_id": 1277623391,
+    "repository": "hannes-wan/session-craft-official"
+   },
+   {
+    "repository_id": 1277623726,
+    "repository": "hannes-wan/practice-rack-official"
+   },
+   {
+    "repository_id": 1277623790,
+    "repository": "hannes-wan/fretboard-lab-official"
+   },
+   {
+    "repository_id": 1291488478,
+    "repository": "NookieAI/PSP-Game-Scraper"
+   },
+   {
+    "repository_id": 1291488510,
+    "repository": "NookieAI/PS3-Game-Scraper"
+   },
+   {
+    "repository_id": 1291488544,
+    "repository": "NookieAI/Switch-Game-Scraper"
+   },
+   {
+    "repository_id": 1291488572,
+    "repository": "NookieAI/Xbox360-Game-Scraper"
+   },
+   {
+    "repository_id": 1305241966,
+    "repository": "MyLittlePrimordia/IEM-Tool"
+   },
+   {
+    "repository_id": 1308901979,
+    "repository": "ikunshare/kunyin-desktop"
+   },
+   {
+    "repository_id": 1311664525,
+    "repository": "KitionAI/kition"
+   },
+   {
+    "repository_id": 1325212025,
+    "repository": "emberr-app/Emberr"
+   },
+   {
+    "repository_id": 1333036607,
+    "repository": "PiBOH/vivi-music-de"
+   },
+   {
+    "repository_id": 1339503128,
+    "repository": "Goddv/Zervo"
+   },
+   {
+    "repository_id": 1349354292,
+    "repository": "MetaMask-AI/metamask-desktop"
+   },
+   {
+    "repository_id": 1374276407,
+    "repository": "huystr/socorin"
+   },
+   {
+    "repository_id": 1377235029,
+    "repository": "Odrannnn/MetroidPrimePort"
+   },
+   {
+    "repository_id": 1378011070,
+    "repository": "overyonder/openzt2"
+   },
+   {
+    "repository_id": 1385407777,
+    "repository": "zeghostwriter/ZeroNet"
+   },
+   {
+    "repository_id": 1397300773,
+    "repository": "xxx-holic/wishtoken-desktop"
+   }
+  ]
+ },
+ "recipes_sha256": "605b1c26b259ed17a88036ecb3deb084b0c48e2433cf206f2cfa8999673f11c1",
+ "unmerged_after_apply": [
+  "APP-MANAGER"
+ ]
+}

@@ -132,6 +132,37 @@ esac
         self.assertEqual((self.home/'apps/demo/icons/demo').read_text(),'fixture-icon')
         self.assertTrue((self.home/'links/demo').is_symlink())
 
+    def test_updating_and_reinstalling_preserve_am11_appimage_launcher(self):
+        (self.members/'demo.desktop').write_text(entry('main'))
+        result=self.install()
+        self.assertEqual(result.returncode,0,result.stderr)
+        app=self.home/'apps/demo'
+        launcher=app/'demo'
+        launcher.rename(app/'demo.real')
+        script(launcher,'exec "${0%/*}/demo.real" "$@"\n')
+        wrapper=launcher.read_bytes()
+        (app/'demo.env').write_text('export DEMO=custom\n')
+        (app/'demo.sandbox').write_text('# sandbox settings\n')
+        (app/'demo.real').chmod(0o644)
+        (app/'version').write_text('old release\n')
+        payload=self.home/'payload'
+        with payload.open('a') as source:
+            source.write('# updated release\n')
+
+        result=subprocess.run([str(app/'AM-updater')],env=self.env,capture_output=True,timeout=20)
+        self.assertEqual(result.returncode,0,result.stderr)
+        self.assertEqual((app/'demo.real').read_bytes(),payload.read_bytes())
+        self.assertFalse(os.access(app/'demo.real',os.X_OK))
+        self.assertEqual(launcher.read_bytes(),wrapper)
+
+        result=self.install()
+        self.assertEqual(result.returncode,0,result.stderr)
+        self.assertEqual((app/'demo.real').read_bytes(),payload.read_bytes())
+        self.assertFalse(os.access(app/'demo.real',os.X_OK))
+        self.assertEqual(launcher.read_bytes(),wrapper)
+        self.assertEqual((app/'demo.env').read_text(),'export DEMO=custom\n')
+        self.assertEqual((app/'demo.sandbox').read_text(),'# sandbox settings\n')
+
     def test_symlinked_launchers_resolve_and_two_links_to_one_entry_install_once(self):
         (self.members/'usr/share/applications').mkdir(parents=True)
         (self.members/'usr/share/applications/real.desktop').write_text(entry('main'))

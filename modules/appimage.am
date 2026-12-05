@@ -137,15 +137,30 @@ am_package() (
 	else
 		fetch_asset "$download" "$stage/asset" || exit 1
 	fi
+	binary=$APP
+	if [ "$PACKAGE_KIND" = appimage ] && [ -f "$dir/$APP.real" ] &&
+		head -c 10 "$dir/$APP" | grep -Fxq '#!/bin/sh'; then
+		# AM 11's launcher owns $APP. Keep the launcher and its configuration
+		# while updating the AppImage it executes.
+		binary=$APP.real
+	fi
 	if [ "$layout" != raw ]; then
 		am_archive_stage "$layout" "$stage" "$APP" || exit 1
+		if [ "$binary" != "$APP" ]; then
+			mv -f "$stage/payload/$APP" "$stage/payload/$binary" || exit 1
+			[ ! -f "$dir/$APP.sandbox" ] || chmod a-x "$stage/payload/$binary" || exit 1
+		fi
 		# Interrupted replacement is repaired by reinstalling. Keep app data and
 		# supporting paths; never call an old remove script during migration.
 		cp -a --remove-destination "$stage/payload/." "$dir/" || exit 1
 	else
 		[ -s "$stage/asset" ] || exit 1
-		chmod a+x "$stage/asset"
-		mv -f "$stage/asset" "$dir/$APP" || exit 1
+		if [ "$binary" != "$APP" ] && [ -f "$dir/$APP.sandbox" ]; then
+			chmod a-x "$stage/asset" || exit 1
+		else
+			chmod a+x "$stage/asset" || exit 1
+		fi
+		mv -f "$stage/asset" "$dir/$binary" || exit 1
 	fi
 	printf '%s\n' "$version" > "$dir/version"
 	printf '%s\n' "$download" > "$dir/download-url"
@@ -201,9 +216,9 @@ am_package() (
 	cd "$dir"
 	# AppImage extraction with the same installed-tool fallback as AM installers.
 	extract() {
-		if ! ./"$APP" --appimage-extract "$@"; then
-			if command -v 7z >/dev/null 2>&1; then 7z x ./"$APP" -o./squashfs-root "$@"
-			elif command -v 7zz >/dev/null 2>&1; then 7zz x ./"$APP" -o./squashfs-root "$@"
+		if ! ./"$binary" --appimage-extract "$@"; then
+			if command -v 7z >/dev/null 2>&1; then 7z x ./"$binary" -o./squashfs-root "$@"
+			elif command -v 7zz >/dev/null 2>&1; then 7zz x ./"$binary" -o./squashfs-root "$@"
 			else return 1
 			fi
 		fi
