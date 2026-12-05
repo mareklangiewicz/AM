@@ -21,6 +21,7 @@ only its run summary, with stop_reason internal.
 """
 import argparse
 import hashlib
+import json
 import os
 import shutil
 import subprocess
@@ -37,6 +38,10 @@ ROOT = Path(__file__).resolve().parents[2]
 BRANCH = 'main-marek'
 PUSH_ATTEMPTS = 5
 BATCH_SIZE = 500
+LARGE_BATCH_SIZE = 3000
+LARGE_BATCH_PROFILE = dict(source_cap=host_catalog.SOURCE_CAP, request_cap=LARGE_BATCH_SIZE + 8,
+                           total_cap=5 * 1024**3 // 2, seconds_cap=35 * 60,
+                           reserve=host_catalog.RATE_RESERVE, response_cap=host_catalog.RESPONSE_CAP)
 DOCUMENT_BYTE_LIMIT = 2 * 1024 * 1024
 LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
 # host_catalog's stop reasons, when they stopped a run before every selected repository was read.
@@ -46,6 +51,17 @@ STOPS = {'request_limit': 'request_budget', 'byte_limit': 'byte_budget', 'time_l
 
 def utc():
     return datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+
+
+def require_large_batch_quota():
+    result = subprocess.run(['gh', 'api', '--hostname', 'github.com', 'rate_limit', '--jq', '.resources.core'],
+                            capture_output=True, text=True, check=True)
+    quota = json.loads(result.stdout)
+    required = LARGE_BATCH_PROFILE['request_cap'] + LARGE_BATCH_PROFILE['reserve']
+    reset = datetime.fromtimestamp(quota['reset'], timezone.utc).isoformat()
+    print(f"core quota before collection: {quota['remaining']}/{quota['limit']}, resets {reset}", flush=True)
+    if quota['remaining'] < required:
+        raise SystemExit(f'Large catalog batch requires {required} available core requests.')
 
 
 def attempted_at(top):
@@ -91,7 +107,8 @@ def collect(args, candidate):
                 for rid, top in tops.items()}
     metrics, acquisitions = {}, {}
     report = host_catalog.collect(retained, args.evidence, batch_size=min(args.batch_size, len(sources)),
-                                  metrics=metrics, acquisitions=acquisitions, root=checkout)
+                                  metrics=metrics, acquisitions=acquisitions, root=checkout,
+                                  profile=LARGE_BATCH_PROFILE if args.large_batch else None)
     changed = {}
     use_shared_clock = args.shared_clock or old_default is not None
     default = started_at if use_shared_clock and acquisitions else old_default
@@ -149,8 +166,14 @@ def collect(args, candidate):
                    http_attempts=metrics['requests'], charged_bytes=metrics['response_bytes'],
                    acquisition_milliseconds=int(metrics['acquisition_seconds']*1000),
                    command_milliseconds=int((time.monotonic()-started)*1000))
-    if len(report) < selected and metrics['stop_reason'] in STOPS:
-        summary['stop_reason'] = STOPS[metrics['stop_reason']]
+    stop = metrics['stop_reason']
+    if stop in STOPS and (len(report) < selected or args.large_batch and stop != 'request_limit'):
+        summary['stop_reason'] = STOPS[stop]
+    if args.large_batch:
+        for key in ('rate_first', 'rate_last'):
+            if key in metrics:
+                print(f'{key}: {metrics[key]}', flush=True)
+        print(f'candidate summary: {summary}', flush=True)
     return summary, removed, base_hash
 
 
@@ -269,11 +292,17 @@ def main(argv=None):
     parser.add_argument('--run-id', type=int, required=True)
     parser.add_argument('--attempt', type=int, required=True)
     parser.add_argument('--evidence', help='saved GitHub answers instead of the network (tests)')
-    parser.add_argument('--batch-size', type=int, default=BATCH_SIZE)
+    batch = parser.add_mutually_exclusive_group()
+    batch.add_argument('--batch-size', type=int, default=BATCH_SIZE)
+    batch.add_argument('--large-batch', action='store_true', help='read up to 3,000 repositories with a separate run budget')
     parser.add_argument('--now', help='the run time (tests)')
     parser.add_argument('--started-at', help='the run start time (tests)')
     parser.add_argument('--shared-clock', action='store_true', help='start storing observation times in apps.yaml')
     args = parser.parse_args(argv)
+    if args.large_batch:
+        args.batch_size = LARGE_BATCH_SIZE
+        if not args.evidence:
+            require_large_batch_quota()
     args.scratch.mkdir(parents=True)
     candidate = args.scratch/'candidate'
     summary, removed, base_hash = collect(args, candidate)

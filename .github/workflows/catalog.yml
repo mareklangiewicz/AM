@@ -5,6 +5,11 @@ name: YAML release catalog
 # Pause it with `gh workflow disable catalog.yml`.
 on:
   workflow_dispatch:
+    inputs:
+      large_batch:
+        description: Refresh up to 3,000 repositories
+        type: boolean
+        default: false
   schedule:
     - cron: '17 * * * *'
 permissions: {}
@@ -34,19 +39,25 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           # Unset: catalog_run.BATCH_SIZE.
           BATCH: ${{ vars.CATALOG_BATCH_SIZE }}
+          LARGE_BATCH: ${{ inputs.large_batch }}
           SHARED_CLOCK: ${{ vars.CATALOG_SHARED_CLOCK }}
         shell: bash
         run: |
           set -euo pipefail
           args=()
           if [[ "$SHARED_CLOCK" = true ]]; then args+=(--shared-clock); fi
+          if [[ "$LARGE_BATCH" = true ]]; then
+            args+=(--large-batch)
+          elif [[ -n "$BATCH" ]]; then
+            args+=(--batch-size "$BATCH")
+          fi
           # The job's token as an HTTP header, as actions/checkout passes it:
           # never in the remote URL, the scratch repository's config or a log.
           auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
           echo "::add-mask::$auth"
           GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader \
           GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth" \
-            python3 -B tools/catalog-collector/catalog_run.py \
+            /usr/bin/time -f 'peak_rss_kib=%M' python3 -B tools/catalog-collector/catalog_run.py \
               --checkout "$GITHUB_WORKSPACE" --scratch "$RUNNER_TEMP/catalog-run" \
               --remote https://github.com/mareklangiewicz/AM.git \
-              --run-id "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" ${BATCH:+--batch-size "$BATCH"} "${args[@]}"
+              --run-id "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" "${args[@]}"

@@ -96,6 +96,25 @@ def fixture_clock(fixture, stamp):
         path.write_text(stamp+'\n')
 
 
+class LargeBatch(unittest.TestCase):
+    def test_manual_mode_publishes_to_main_with_the_large_budget(self):
+        with tempfile.TemporaryDirectory() as directory:
+            fixture = Fixture(directory)
+            with patch.object(host_catalog, 'collect', wraps=host_catalog.collect) as collect:
+                fixture.run(301, extra=('--large-batch',))
+            self.assertEqual(collect.call_args.kwargs['profile']['request_cap'], 3008)
+            self.assertIn('"301-1":', fixture.show('catalog/status/runs.yaml'))
+            self.assertIn('    succeeded: 2', fixture.show('catalog/status/runs.yaml'))
+
+    def test_low_quota_stops_before_starting_a_live_large_batch(self):
+        quota = subprocess.CompletedProcess([], 0, stdout='{"limit":5000,"remaining":3107,"reset":1796501860}')
+        with patch.object(subprocess, 'run', return_value=quota), patch.object(catalog_run, 'collect') as collect:
+            with self.assertRaisesRegex(SystemExit, 'requires 3108 available'):
+                catalog_run.main(['--checkout', '.', '--remote', '.', '--scratch', 'unused',
+                                  '--run-id', '301', '--attempt', '1', '--large-batch'])
+        collect.assert_not_called()
+
+
 class SharedObservationClock(unittest.TestCase):
     def test_migration_then_success_skip_failure_and_enrollment_race(self):
         with tempfile.TemporaryDirectory() as directory:
