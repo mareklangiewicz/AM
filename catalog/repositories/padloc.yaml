@@ -1,27 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 14284411
 repository: "padloc/padloc"
-observed_at: "2026-11-29T10:30:55Z"
+observation: "apps"
 history_complete: true
 releases:
-  "29125138":
-    tag: "tauri-v3.1.2"
-    title: "Padloc (Tauri Edition) v3.1.2"
-    published_at: "2020-07-30T15:52:41Z"
-    prerelease: true
-    assets:
-      "23417600":
-        name: "Padloc_3.1.2_amd64.deb"
-        size: 11302879
-      "23417821":
-        name: "Padloc_3.1.2_x64.msi"
-        size: 8254775
-      "23417842":
-        name: "Padloc_3.1.2_x64.dmg"
-        size: 9212884
-      "23417844":
-        name: "Padloc_3.1.2_x64.app.tgz"
-        size: 8231258
   "33029497":
     tag: "v3.1.3"
     title: "3.1.3"
@@ -820,4 +802,121 @@ releases:
     title: "Padloc staging deployment channel"
     published_at: "2026-10-14T09:47:55Z"
     prerelease: true
-    assets: {}
+    assets:
+      "836683216":
+        name: "padloc-staging-47521751042-1_pwa.tar.gz"
+        size: 3586698
+        sha256pre: "29f2db6005a1e73a"
+  "466399253":
+    tag: "v4.4.0"
+    published_at: "2026-12-02T14:07:20Z"
+    prerelease: true
+    assets:
+      "822530510":
+        name: "padloc_4.4.0_pwa.tar.gz"
+        size: 3543556
+        sha256pre: "328e3a1f4a4e3838"
+      "822530631":
+        name: "sha256sums-web.txt"
+        size: 5641
+        sha256pre: "b33d29ac1e190613"
+      "822530701":
+        name: "parse-csp.ts"
+        size: 2684
+        sha256pre: "067438c8cd4d8597"
+      "822531207":
+        name: "padloc_4.4.0_web-extension_firefox_unsigned.zip"
+        size: 4603881
+        sha256pre: "548b01ad3da8d9ad"
+      "822531362":
+        name: "padloc_4.4.0_web-extension_unsigned.zip"
+        size: 4603568
+        sha256pre: "fd2503e0634d3f16"
+      "822531528":
+        name: "padloc_4.4.0_web-extension_chrome.crx"
+        size: 4604673
+        sha256pre: "a7c40be11534dc4e"
+      "822531720":
+        name: "sha256sum-crx.txt"
+        size: 84
+        sha256pre: "8e762ba884878153"
+      "822718117":
+        name: "padloc_4.4.0_macos_tauri_x86_64.app.tar.gz.sig"
+        size: 424
+        sha256pre: "83f1b03b54954c6d"
+      "822718119":
+        name: "padloc_4.4.0_macos_tauri_x86_64.app.tar.gz"
+        size: 4546238
+        sha256pre: "b60832fef7840dac"
+      "822718120":
+        name: "padloc_4.4.0_macos_tauri_aarch64.app.tar.gz.sig"
+        size: 424
+        sha256pre: "970d2af410ecd12a"
+      "822718122":
+        name: "padloc_4.4.0_macos_tauri_aarch64.app.tar.gz"
+        size: 4297460
+        sha256pre: "7358ec573c7e9e43"
+      "822718134":
+        name: "padloc_4.4.0_macos_tauri_aarch64.dmg"
+        size: 4588067
+        sha256pre: "37e2625877b1b5c1"
+      "822718325":
+        name: "padloc_4.4.0_macos_tauri_x86_64.dmg"
+        size: 4854546
+        sha256pre: "fbf7b4a3b59285ac"
+      "822718374":
+        name: "padloc_4.4.0_linux_tauri_amd64.AppImage"
+        size: 83360248
+        sha256pre: "393d69d1209cc179"
+      "822719915":
+        name: "padloc_4.4.0_linux_tauri_amd64.AppImage.tar.gz"
+        size: 82685385
+        sha256pre: "449dfda79eb7ff31"
+      "822723225":
+        name: "padloc_4.4.0_linux_tauri_amd64.AppImage.tar.gz.sig"
+        size: 444
+        sha256pre: "46193f31a93b556f"
+      "822723315":
+        name: "padloc_4.4.0_linux_tauri_amd64.deb"
+        size: 4871122
+        sha256pre: "f694b0e2722c0902"
+      "822723530":
+        name: "padloc_4.4.0_windows_tauri_x64.msi"
+        size: 4268032
+        sha256pre: "42cef0353a616c44"
+      "822723793":
+        name: "padloc_4.4.0_windows_tauri_x64.msi.zip"
+        size: 4268182
+        sha256pre: "05feaa099ab55ffa"
+      "822726709":
+        name: "padloc_4.4.0_windows_tauri_x64.msi.zip.sig"
+        size: 440
+        sha256pre: "98a187b7aefcaa2e"
+      "822726731":
+        name: "sha256sum-tauri-darwin-aarch64.txt"
+        size: 327
+        sha256pre: "10644bc580d1a284"
+      "822726806":
+        name: "sha256sum-tauri-darwin-x86_64.txt"
+        size: 324
+        sha256pre: "7e840ff84de49f03"
+      "822726823":
+        name: "sha256sum-tauri-linux-x86_64.txt"
+        size: 437
+        sha256pre: "07f2d3d0de3b6838"
+      "822726840":
+        name: "sha256sum-tauri-windows-x86_64.txt"
+        size: 315
+        sha256pre: "b9ca3145f027eb6d"
+      "822817032":
+        name: "tauri-update.json"
+        size: 4601
+        sha256pre: "b85c40037a843263"
+      "827854022":
+        name: "padloc_4.4.0_android.apk"
+        size: 25999669
+        sha256pre: "a827f1ac5caac930"
+      "827854023":
+        name: "sha256sum-apk.txt"
+        size: 91
+        sha256pre: "7f908274b57b0be2"

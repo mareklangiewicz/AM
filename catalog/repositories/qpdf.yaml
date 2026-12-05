@@ -1,60 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 4539167
 repository: "qpdf/qpdf"
-observed_at: "2026-11-29T10:30:26Z"
+observation: "apps"
 history_complete: true
 releases:
-  "216374285":
-    tag: "v12.2.0"
-    title: "qpdf 12.2.0"
-    published_at: "2025-05-04T21:45:46Z"
-    prerelease: false
-    assets:
-      "251817627":
-        name: "qpdf-12.2.0-bin-linux-x86_64.zip"
-        size: 3343521
-      "251817628":
-        name: "qpdf-12.2.0-doc.zip"
-        size: 16626906
-      "251817632":
-        name: "qpdf-12.2.0-mingw32.exe"
-        size: 11369882
-      "251817635":
-        name: "qpdf-12.2.0-mingw32.zip"
-        size: 23227117
-      "251817637":
-        name: "qpdf-12.2.0-mingw64.exe"
-        size: 11282921
-      "251817640":
-        name: "qpdf-12.2.0-mingw64.zip"
-        size: 23255287
-      "251817642":
-        name: "qpdf-12.2.0-msvc32.exe"
-        size: 10490169
-      "251817644":
-        name: "qpdf-12.2.0-msvc32.zip"
-        size: 22683863
-      "251817648":
-        name: "qpdf-12.2.0-msvc64.exe"
-        size: 11503966
-      "251817650":
-        name: "qpdf-12.2.0-msvc64.zip"
-        size: 24454719
-      "251817656":
-        name: "qpdf-12.2.0.sha256"
-        size: 2151
-      "251817658":
-        name: "qpdf-12.2.0.tar.gz"
-        size: 19537905
-      "251817660":
-        name: "qpdf-12.2.0.tar.gz.asc"
-        size: 833
-      "251817662":
-        name: "qpdf-12.2.0-x86_64.AppImage"
-        size: 9061568
-      "251817666":
-        name: "qpdf-12.2.0-x86_64.AppImage.zsync"
-        size: 31199
   "275743009":
     tag: "v12.3.0"
     title: "qpdf 12.3.0"
@@ -271,11 +220,6 @@ releases:
     published_at: "2026-04-30T20:43:18Z"
     prerelease: false
     assets:
-      "738076031":
-        name: "vcpkg-2026-11-12T04.35.27+00.00.zip"
-        url: "https://github.com/qpdf/qpdf/releases/download/vcpkg-cache-v1/vcpkg-2026-11-12T04.35.27%2B00.00.zip"
-        size: 195411798
-        sha256pre: "af9e3f3742b52e34"
       "766222715":
         name: "vcpkg-2026-11-19T04.32.04+00.00.zip"
         url: "https://github.com/qpdf/qpdf/releases/download/vcpkg-cache-v1/vcpkg-2026-11-19T04.32.04%2B00.00.zip"
@@ -286,6 +230,11 @@ releases:
         url: "https://github.com/qpdf/qpdf/releases/download/vcpkg-cache-v1/vcpkg-2026-11-26T04.31.45%2B00.00.zip"
         size: 179198717
         sha256pre: "a53f9033e0c3ea83"
+      "825535066":
+        name: "vcpkg-2026-12-03T04.36.59+00.00.zip"
+        url: "https://github.com/qpdf/qpdf/releases/download/vcpkg-cache-v1/vcpkg-2026-12-03T04.36.59%2B00.00.zip"
+        size: 175345472
+        sha256pre: "e0ec02d3f1137bbb"
   "367573891":
     tag: "v12.4.0"
     title: "qpdf version 12.4.0"
@@ -536,3 +485,105 @@ releases:
         name: "vcpkg.zip"
         size: 195951195
         sha256pre: "82005252fee03213"
+  "470367492":
+    tag: "v12.4.3"
+    title: "qpdf version 12.4.3"
+    published_at: "2026-12-05T13:59:23Z"
+    prerelease: false
+    assets:
+      "836896510":
+        name: "qpdf-12.4.3-bin-linux-aarch64.zip"
+        size: 3875582
+        sha256pre: "6141a6ab3e94f48d"
+      "836896511":
+        name: "qpdf-12.4.3-bin-macos-arm64.zip"
+        size: 3230004
+        sha256pre: "037bd95c5ebce1fe"
+      "836896513":
+        name: "qpdf-12.4.3-aarch64.AppImage.zsync"
+        size: 33322
+        sha256pre: "fab857a42721a3d1"
+      "836896514":
+        name: "qpdf-12.4.3-bin-linux-x86_64.zip"
+        size: 4045728
+        sha256pre: "03de273657212297"
+      "836896517":
+        name: "qpdf-12.4.3-aarch64.AppImage"
+        size: 9681416
+        sha256pre: "56cad1013cd4ab3c"
+      "836896535":
+        name: "qpdf-12.4.3-bin-macos-x86_64.zip"
+        size: 2978864
+        sha256pre: "0cb25c87144b084f"
+      "836896541":
+        name: "qpdf-12.4.3-doc.zip"
+        size: 16677568
+        sha256pre: "ee0d0a8bd52dddfd"
+      "836896552":
+        name: "qpdf-12.4.3-mingw32.zip"
+        size: 24121206
+        sha256pre: "8b3c799fc7777c3d"
+      "836896554":
+        name: "qpdf-12.4.3-mingw32.exe"
+        size: 12024042
+        sha256pre: "86a3deae4eb7e69e"
+      "836896560":
+        name: "qpdf-12.4.3-mingw64.exe"
+        size: 11812981
+        sha256pre: "6aa84e0cd088652b"
+      "836896570":
+        name: "qpdf-12.4.3-mingw64.zip"
+        size: 23967727
+        sha256pre: "a57bcfb65b555864"
+      "836896635":
+        name: "qpdf-12.4.3-msvc32.exe"
+        size: 12079163
+        sha256pre: "93eeed3ba1b0561d"
+      "836896648":
+        name: "qpdf-12.4.3-msvc32.zip"
+        size: 25637688
+        sha256pre: "3635a9157febbdd1"
+      "836896650":
+        name: "qpdf-12.4.3-msvc64.exe"
+        size: 13531528
+        sha256pre: "df2709f64e54aed2"
+      "836896657":
+        name: "qpdf-12.4.3-msvc64.zip"
+        size: 28114690
+        sha256pre: "ca71e0cf021ba876"
+      "836896666":
+        name: "qpdf-12.4.3-msvc-arm64.exe"
+        size: 14198526
+        sha256pre: "d844cfa9a071e1e1"
+      "836896703":
+        name: "qpdf-12.4.3-msvc-arm64.zip"
+        size: 29308453
+        sha256pre: "b3dbb3a1e478b3ce"
+      "836896717":
+        name: "qpdf-12.4.3.sha256"
+        size: 2906
+        sha256pre: "4a11eba6aaf6e7f6"
+      "836896718":
+        name: "qpdf-12.4.3.sha256.sigstore"
+        size: 6228
+        sha256pre: "f78f829160edbbd7"
+      "836896768":
+        name: "qpdf-12.4.3.tar.gz"
+        size: 19734871
+        sha256pre: "c65364f01a47bdbb"
+      "836896793":
+        name: "qpdf-12.4.3.tar.gz.asc"
+        size: 833
+        sha256pre: "4c4cce2da213c679"
+      "836896797":
+        name: "qpdf-12.4.3-x86_64.AppImage"
+        size: 9968120
+        sha256pre: "9eae0a43b0222cbb"
+      "836896803":
+        name: "qpdf-12.4.3-x86_64.AppImage.zsync"
+        size: 34300
+        sha256pre: "a43f6446a1924979"
+      "836896818":
+        name: "vcpkg.zip"
+        size: 175345472
+        sha256pre: "e0ec02d3f1137bbb"

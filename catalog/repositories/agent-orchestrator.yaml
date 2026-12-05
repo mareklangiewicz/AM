@@ -1,554 +1,538 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1156994049
 repository: "OrchestratorInc/agent-orchestrator"
-observed_at: "2026-11-29T10:29:12Z"
+observation: "apps"
 history_complete: false
 releases:
-  "457354175":
-    tag: "v0.15.6"
-    published_at: "2026-11-24T21:27:52Z"
+  "464695397":
+    tag: "v0.15.9-nightly.202612011119"
+    published_at: "2026-12-01T11:50:03Z"
+    prerelease: true
+    assets:
+      "817187303":
+        name: "Agent.Orchestrator-0.15.9-nightly.202612011119.AppImage"
+        size: 239523626
+        sha256pre: "294f075e9ff5dabb"
+      "817187307":
+        name: "Agent.Orchestrator-0.15.9-nightly.202612011119.AppImage.blockmap"
+        size: 249467
+        sha256pre: "30302ae3bd3d77b9"
+      "817187309":
+        name: "Agent.Orchestrator.Setup.0.15.9-nightly.202612011119.exe"
+        size: 210664491
+        sha256pre: "67ca8a9b75d806f5"
+      "817187310":
+        name: "Agent.Orchestrator-darwin-x64-0.15.9-nightly.202612011119.zip"
+        size: 287555357
+        sha256pre: "5ac5e1b5f49b3268"
+      "817187312":
+        name: "Agent.Orchestrator-darwin-arm64-0.15.9-nightly.202612011119.zip"
+        size: 271627984
+        sha256pre: "719c0b7d9551091e"
+      "817187356":
+        name: "Agent.Orchestrator.Setup.0.15.9-nightly.202612011119.exe.blockmap"
+        size: 220091
+        sha256pre: "234500a6534fd6f2"
+      "817187400":
+        name: "agent-orchestrator-darwin-arm64.zip"
+        size: 271627984
+        sha256pre: "719c0b7d9551091e"
+      "817188384":
+        name: "agent-orchestrator-darwin-x64.zip"
+        size: 287555357
+        sha256pre: "5ac5e1b5f49b3268"
+      "817188555":
+        name: "agent-orchestrator-linux-x64.AppImage"
+        size: 239523626
+        sha256pre: "294f075e9ff5dabb"
+      "817188811":
+        name: "agent-orchestrator-linux-x64.deb"
+        size: 196581336
+        sha256pre: "ed85134b597faffe"
+      "817188911":
+        name: "agent-orchestrator-linux-x64.rpm"
+        size: 187898181
+        sha256pre: "32926c01b79ba2f6"
+      "817189007":
+        name: "agent-orchestrator-win32-x64.exe"
+        size: 210664491
+        sha256pre: "67ca8a9b75d806f5"
+      "817189444":
+        name: "ao-host-linux-arm64.tar.gz"
+        size: 93358937
+        sha256pre: "34b081d2911fe9da"
+      "817189714":
+        name: "nightly-linux.yml"
+        size: 429
+        sha256pre: "408f80af2f574b6d"
+      "817189756":
+        name: "nightly-mac.yml"
+        size: 666
+        sha256pre: "75439292d1ffc4f3"
+      "817189814":
+        name: "nightly.yml"
+        size: 431
+        sha256pre: "151a7ec81f92533b"
+  "465182655":
+    tag: "v0.15.9-nightly.202612011715"
+    published_at: "2026-12-01T18:05:48Z"
+    prerelease: true
+    assets:
+      "818592201":
+        name: "Agent.Orchestrator-darwin-x64-0.15.9-nightly.202612011715.zip"
+        size: 287608421
+        sha256pre: "424782dc57fd2346"
+      "818592202":
+        name: "Agent.Orchestrator-0.15.9-nightly.202612011715.AppImage"
+        size: 239597307
+        sha256pre: "c36112bafb640976"
+      "818592209":
+        name: "Agent.Orchestrator-0.15.9-nightly.202612011715.AppImage.blockmap"
+        size: 249396
+        sha256pre: "2ab3856030261273"
+      "818592210":
+        name: "Agent.Orchestrator.Setup.0.15.9-nightly.202612011715.exe"
+        size: 210712551
+        sha256pre: "064ac38f7ad2b183"
+      "818592211":
+        name: "Agent.Orchestrator-darwin-arm64-0.15.9-nightly.202612011715.zip"
+        size: 271677885
+        sha256pre: "f6870ab0e800caf4"
+      "818592270":
+        name: "Agent.Orchestrator.Setup.0.15.9-nightly.202612011715.exe.blockmap"
+        size: 219702
+        sha256pre: "4202e5255e0d6445"
+      "818592343":
+        name: "agent-orchestrator-darwin-arm64.zip"
+        size: 271677885
+        sha256pre: "f6870ab0e800caf4"
+      "818593479":
+        name: "agent-orchestrator-darwin-x64.zip"
+        size: 287608421
+        sha256pre: "424782dc57fd2346"
+      "818595122":
+        name: "agent-orchestrator-linux-x64.AppImage"
+        size: 239597307
+        sha256pre: "c36112bafb640976"
+      "818595329":
+        name: "agent-orchestrator-linux-x64.deb"
+        size: 196629690
+        sha256pre: "bb77ac97643a3fe5"
+      "818595470":
+        name: "agent-orchestrator-linux-x64.rpm"
+        size: 187929517
+        sha256pre: "903eef934d8f87b9"
+      "818596065":
+        name: "agent-orchestrator-win32-x64.exe"
+        size: 210712551
+        sha256pre: "064ac38f7ad2b183"
+      "818596697":
+        name: "ao-host-linux-arm64.tar.gz"
+        size: 93398316
+        sha256pre: "ed4d096f339a3179"
+      "818597073":
+        name: "nightly-linux.yml"
+        size: 429
+        sha256pre: "b0bb42c6ff1cbb9a"
+      "818597111":
+        name: "nightly-mac.yml"
+        size: 666
+        sha256pre: "61d5f7234a5f5482"
+      "818597160":
+        name: "nightly.yml"
+        size: 431
+        sha256pre: "f4fdc42391fd3f25"
+  "465945414":
+    tag: "v0.15.9-rc.1"
+    published_at: "2026-12-02T07:23:58Z"
+    prerelease: true
+    assets:
+      "821109341":
+        name: "agent-orchestrator-linux-x64.AppImage"
+        size: 234307970
+        sha256pre: "6935063f7f6e01e4"
+      "821109342":
+        name: "agent-orchestrator-darwin-arm64.zip"
+        size: 266511381
+        sha256pre: "6a6e591cf126b953"
+      "821109343":
+        name: "Orchestrator-darwin-arm64.dmg"
+        size: 263412854
+        sha256pre: "fdaee706fa9bda7c"
+      "821109349":
+        name: "agent-orchestrator-darwin-x64.zip"
+        size: 281944259
+        sha256pre: "2704b02468586102"
+      "821109350":
+        name: "Orchestrator-darwin-x64.dmg"
+        size: 278537344
+        sha256pre: "b36d40df69df1d54"
+      "821111380":
+        name: "agent-orchestrator-win32-x64.exe"
+        size: 206619304
+        sha256pre: "02c53620ea74129c"
+      "821111535":
+        name: "agent-orchestrator_0.15.9-rc.1_amd64.deb"
+        size: 191918004
+        sha256pre: "3cde4f09c65b31df"
+  "466164123":
+    tag: "v0.15.9-nightly.202612020957"
+    published_at: "2026-12-02T10:52:48Z"
+    prerelease: true
+    assets:
+      "821813948":
+        name: "Agent.Orchestrator-darwin-arm64-0.15.9-nightly.202612020957.zip"
+        size: 271754948
+        sha256pre: "faee29d777e14cc8"
+      "821813955":
+        name: "Agent.Orchestrator-0.15.9-nightly.202612020957.AppImage"
+        size: 239647643
+        sha256pre: "10cafa30749b9be4"
+      "821813963":
+        name: "Agent.Orchestrator.Setup.0.15.9-nightly.202612020957.exe"
+        size: 210759990
+        sha256pre: "b274c8d143cf5fa2"
+      "821813964":
+        name: "Agent.Orchestrator-darwin-x64-0.15.9-nightly.202612020957.zip"
+        size: 287677358
+        sha256pre: "af600d5508eb034d"
+      "821813968":
+        name: "Agent.Orchestrator-0.15.9-nightly.202612020957.AppImage.blockmap"
+        size: 250572
+        sha256pre: "9422707d86ed2858"
+      "821814034":
+        name: "Agent.Orchestrator.Setup.0.15.9-nightly.202612020957.exe.blockmap"
+        size: 220280
+        sha256pre: "df6b5c83385a51dd"
+      "821814077":
+        name: "agent-orchestrator-darwin-arm64.zip"
+        size: 271754948
+        sha256pre: "faee29d777e14cc8"
+      "821814833":
+        name: "agent-orchestrator-darwin-x64.zip"
+        size: 287677358
+        sha256pre: "af600d5508eb034d"
+      "821814988":
+        name: "agent-orchestrator-linux-x64.AppImage"
+        size: 239647643
+        sha256pre: "10cafa30749b9be4"
+      "821815027":
+        name: "agent-orchestrator-linux-x64.deb"
+        size: 196711232
+        sha256pre: "a879f5744b1970a4"
+      "821815464":
+        name: "agent-orchestrator-linux-x64.rpm"
+        size: 187974421
+        sha256pre: "1d5525efdf2e0667"
+      "821815482":
+        name: "agent-orchestrator-win32-x64.exe"
+        size: 210759990
+        sha256pre: "b274c8d143cf5fa2"
+      "821815500":
+        name: "ao-host-linux-arm64.tar.gz"
+        size: 93455233
+        sha256pre: "34277c4d0501dff0"
+      "821815648":
+        name: "nightly-linux.yml"
+        size: 429
+        sha256pre: "7871b3adedea81e3"
+      "821815693":
+        name: "nightly-mac.yml"
+        size: 666
+        sha256pre: "eb8421beecf0fca9"
+      "821815716":
+        name: "nightly.yml"
+        size: 431
+        sha256pre: "1cf5b4f7d9cc2cdf"
+  "466698527":
+    tag: "v0.15.9"
+    published_at: "2026-12-02T18:17:06Z"
     prerelease: false
     assets:
-      "788915548":
-        name: "Agent.Orchestrator-0.15.6.AppImage.blockmap"
-        size: 244084
-        sha256pre: "d3a65862bfab3c1b"
-      "788915551":
-        name: "Agent.Orchestrator.Setup.0.15.6.exe"
-        size: 206513495
-        sha256pre: "ea561c3b3b562068"
-      "788915552":
-        name: "Agent.Orchestrator-0.15.6.AppImage"
-        size: 234152531
-        sha256pre: "b985989b85b750e6"
-      "788915553":
-        name: "Agent.Orchestrator-darwin-arm64-0.15.6.zip"
-        size: 266354545
-        sha256pre: "f5af99032611e349"
-      "788915554":
-        name: "Agent.Orchestrator-darwin-x64-0.15.6.zip"
-        size: 281762237
-        sha256pre: "818c50da9ddbcaa5"
-      "788915607":
-        name: "Agent.Orchestrator.Setup.0.15.6.exe.blockmap"
-        size: 214861
-        sha256pre: "689d8d72787798f2"
-      "788915640":
+      "823473672":
+        name: "Agent.Orchestrator.Setup.0.15.9.exe"
+        size: 206632338
+        sha256pre: "847cae796888681f"
+      "823473675":
+        name: "Agent.Orchestrator-darwin-x64-0.15.9.zip"
+        size: 281944569
+        sha256pre: "0de8e5c7569e81ad"
+      "823473676":
+        name: "Agent.Orchestrator-darwin-arm64-0.15.9.zip"
+        size: 266510036
+        sha256pre: "9f1fb64d6ca64362"
+      "823473683":
+        name: "Agent.Orchestrator-0.15.9.AppImage"
+        size: 234308271
+        sha256pre: "3a3e64b3956a37a5"
+      "823473685":
+        name: "Agent.Orchestrator-0.15.9.AppImage.blockmap"
+        size: 244104
+        sha256pre: "95937cb3bff39c2f"
+      "823473713":
+        name: "Agent.Orchestrator.Setup.0.15.9.exe.blockmap"
+        size: 213960
+        sha256pre: "0c5fbd82784158a5"
+      "823473751":
         name: "Orchestrator-darwin-arm64.dmg"
-        size: 263289308
-        sha256pre: "ef1b3421654f2cff"
-      "788916344":
+        size: 263417302
+        sha256pre: "9a25d450611eb4b7"
+      "823474333":
         name: "Orchestrator-darwin-x64.dmg"
-        size: 278348248
-        sha256pre: "f17b207ddea0bc2a"
-      "788916621":
+        size: 278534458
+        sha256pre: "0d195b2d3eb9639d"
+      "823475117":
         name: "agent-orchestrator-darwin-arm64.dmg"
-        size: 263289308
-        sha256pre: "ef1b3421654f2cff"
-      "788916860":
+        size: 263417302
+        sha256pre: "9a25d450611eb4b7"
+      "823475639":
         name: "agent-orchestrator-darwin-arm64.zip"
-        size: 266354545
-        sha256pre: "f5af99032611e349"
-      "788916997":
-        name: "agent-orchestrator-darwin-x64.zip"
-        size: 281762237
-        sha256pre: "818c50da9ddbcaa5"
-      "788916998":
+        size: 266510036
+        sha256pre: "9f1fb64d6ca64362"
+      "823475758":
         name: "agent-orchestrator-darwin-x64.dmg"
-        size: 278348248
-        sha256pre: "f17b207ddea0bc2a"
-      "788917228":
+        size: 278534458
+        sha256pre: "0d195b2d3eb9639d"
+      "823476131":
+        name: "agent-orchestrator-darwin-x64.zip"
+        size: 281944569
+        sha256pre: "0de8e5c7569e81ad"
+      "823476559":
         name: "agent-orchestrator-linux-x64.AppImage"
-        size: 234152531
-        sha256pre: "b985989b85b750e6"
-      "788917381":
+        size: 234308271
+        sha256pre: "3a3e64b3956a37a5"
+      "823476733":
         name: "agent-orchestrator-linux-x64.deb"
-        size: 191757426
-        sha256pre: "9252e06f71b120e7"
-      "788917939":
+        size: 191916496
+        sha256pre: "ef692a87255819fb"
+      "823476990":
         name: "agent-orchestrator-linux-x64.rpm"
-        size: 184285077
-        sha256pre: "bf03482b89cf2554"
-      "788918236":
+        size: 184357609
+        sha256pre: "f3876a64bc258cd4"
+      "823477241":
         name: "agent-orchestrator-win32-x64.exe"
-        size: 206513495
-        sha256pre: "ea561c3b3b562068"
-      "788918314":
+        size: 206632338
+        sha256pre: "847cae796888681f"
+      "823478280":
         name: "ao-host-linux-arm64.tar.gz"
-        size: 90567474
-        sha256pre: "89dff34af6437337"
-      "788918351":
-        name: "latest-linux.yml"
-        size: 366
-        sha256pre: "8151492058b3d0a7"
-      "788918378":
+        size: 90704804
+        sha256pre: "241e64b3560c6d3e"
+      "823478860":
         name: "latest-mac.yml"
         size: 582
-        sha256pre: "93f3e1e7699e9cda"
-      "788918382":
-        name: "latest.yml"
-        size: 368
-        sha256pre: "65055b3092a9429e"
-  "457368851":
-    tag: "v0.15.6-nightly.202611242102"
-    published_at: "2026-11-24T21:42:48Z"
-    prerelease: true
-    assets:
-      "788961387":
-        name: "Agent.Orchestrator-0.15.6-nightly.202611242102.AppImage.blockmap"
-        size: 244820
-        sha256pre: "19edba5d1f43c787"
-      "788961389":
-        name: "Agent.Orchestrator-darwin-x64-0.15.6-nightly.202611242102.zip"
-        size: 281934658
-        sha256pre: "41972266e8dd85cf"
-      "788961390":
-        name: "Agent.Orchestrator-0.15.6-nightly.202611242102.AppImage"
-        size: 234308944
-        sha256pre: "c86972451c9f9529"
-      "788961393":
-        name: "Agent.Orchestrator.Setup.0.15.6-nightly.202611242102.exe"
-        size: 206616857
-        sha256pre: "5478fe5a9490da85"
-      "788961394":
-        name: "Agent.Orchestrator-darwin-arm64-0.15.6-nightly.202611242102.zip"
-        size: 266506356
-        sha256pre: "f47f3396c7dbf9cf"
-      "788961438":
-        name: "Agent.Orchestrator.Setup.0.15.6-nightly.202611242102.exe.blockmap"
-        size: 214113
-        sha256pre: "d027c27259bacc7c"
-      "788961476":
-        name: "agent-orchestrator-darwin-arm64.zip"
-        size: 266506356
-        sha256pre: "f47f3396c7dbf9cf"
-      "788962224":
-        name: "agent-orchestrator-darwin-x64.zip"
-        size: 281934658
-        sha256pre: "41972266e8dd85cf"
-      "788962402":
-        name: "agent-orchestrator-linux-x64.AppImage"
-        size: 234308944
-        sha256pre: "c86972451c9f9529"
-      "788962577":
-        name: "agent-orchestrator-linux-x64.deb"
-        size: 191892254
-        sha256pre: "2758bef33cb7a563"
-      "788962590":
-        name: "agent-orchestrator-linux-x64.rpm"
-        size: 184377793
-        sha256pre: "ac7c4652d86e0c27"
-      "788962649":
-        name: "agent-orchestrator-win32-x64.exe"
-        size: 206616857
-        sha256pre: "5478fe5a9490da85"
-      "788962906":
-        name: "ao-host-linux-arm64.tar.gz"
-        size: 90698191
-        sha256pre: "a3d51ba623590585"
-      "788963555":
-        name: "nightly-linux.yml"
-        size: 429
-        sha256pre: "0bc2211db91a7e4f"
-      "788963573":
-        name: "nightly-mac.yml"
-        size: 666
-        sha256pre: "750cf89d88472822"
-      "788963621":
-        name: "nightly.yml"
-        size: 431
-        sha256pre: "971cb1ba515c412c"
-  "457464769":
-    tag: "v0.15.7-nightly.202611242308"
-    published_at: "2026-11-24T23:41:04Z"
-    prerelease: true
-    assets:
-      "789301803":
-        name: "Agent.Orchestrator-0.15.7-nightly.202611242308.AppImage.blockmap"
-        size: 244721
-        sha256pre: "a8df8e404a73d384"
-      "789301805":
-        name: "Agent.Orchestrator-darwin-x64-0.15.7-nightly.202611242308.zip"
-        size: 282236856
-        sha256pre: "86fcdd7bc5739bd0"
-      "789301808":
-        name: "Agent.Orchestrator-0.15.7-nightly.202611242308.AppImage"
-        size: 234575102
-        sha256pre: "f905327b5d68988f"
-      "789301809":
-        name: "Agent.Orchestrator-darwin-arm64-0.15.7-nightly.202611242308.zip"
-        size: 266794834
-        sha256pre: "680a7940d89edf98"
-      "789301812":
-        name: "Agent.Orchestrator.Setup.0.15.7-nightly.202611242308.exe"
-        size: 206877268
-        sha256pre: "7e074e764f790089"
-      "789301848":
-        name: "Agent.Orchestrator.Setup.0.15.7-nightly.202611242308.exe.blockmap"
-        size: 214329
-        sha256pre: "0bedd47ed7b42b63"
-      "789301884":
-        name: "agent-orchestrator-darwin-arm64.zip"
-        size: 266794834
-        sha256pre: "680a7940d89edf98"
-      "789302486":
-        name: "agent-orchestrator-darwin-x64.zip"
-        size: 282236856
-        sha256pre: "86fcdd7bc5739bd0"
-      "789302559":
-        name: "agent-orchestrator-linux-x64.AppImage"
-        size: 234575102
-        sha256pre: "f905327b5d68988f"
-      "789302641":
-        name: "agent-orchestrator-linux-x64.deb"
-        size: 192124054
-        sha256pre: "fb5a8d38ab587962"
-      "789302709":
-        name: "agent-orchestrator-linux-x64.rpm"
-        size: 184514281
-        sha256pre: "35203c9f4fc8e717"
-      "789302752":
-        name: "agent-orchestrator-win32-x64.exe"
-        size: 206877268
-        sha256pre: "7e074e764f790089"
-      "789303614":
-        name: "ao-host-linux-arm64.tar.gz"
-        size: 90946038
-        sha256pre: "b466498f4c7d1124"
-      "789304036":
-        name: "nightly-linux.yml"
-        size: 429
-        sha256pre: "f4dfae955d9483fc"
-      "789304065":
-        name: "nightly-mac.yml"
-        size: 666
-        sha256pre: "fe559098397e32ac"
-      "789304083":
-        name: "nightly.yml"
-        size: 431
-        sha256pre: "b60bc3b21137e52e"
-  "458748305":
-    tag: "v0.15.7-nightly.202611252238"
-    published_at: "2026-11-25T23:12:13Z"
-    prerelease: true
-    assets:
-      "793500333":
-        name: "Agent.Orchestrator-0.15.7-nightly.202611252238.AppImage.blockmap"
-        size: 244926
-        sha256pre: "05892d3e715fc81e"
-      "793500337":
-        name: "Agent.Orchestrator-darwin-x64-0.15.7-nightly.202611252238.zip"
-        size: 283198744
-        sha256pre: "5b072519cb6f74cf"
-      "793500341":
-        name: "Agent.Orchestrator-0.15.7-nightly.202611252238.AppImage"
-        size: 235505153
-        sha256pre: "359881e3005e4822"
-      "793500342":
-        name: "Agent.Orchestrator.Setup.0.15.7-nightly.202611252238.exe"
-        size: 207640679
-        sha256pre: "fdcdc342dc977b3c"
-      "793500343":
-        name: "Agent.Orchestrator-darwin-arm64-0.15.7-nightly.202611252238.zip"
-        size: 267671234
-        sha256pre: "6ee70cf210edecf7"
-      "793500367":
-        name: "Agent.Orchestrator.Setup.0.15.7-nightly.202611252238.exe.blockmap"
-        size: 216110
-        sha256pre: "393b58d7510217cd"
-      "793500388":
-        name: "agent-orchestrator-darwin-arm64.zip"
-        size: 267671234
-        sha256pre: "6ee70cf210edecf7"
-      "793501650":
-        name: "agent-orchestrator-darwin-x64.zip"
-        size: 283198744
-        sha256pre: "5b072519cb6f74cf"
-      "793502759":
-        name: "agent-orchestrator-linux-x64.deb"
-        size: 192972750
-        sha256pre: "d1c5701f7f458173"
-      "793502909":
-        name: "agent-orchestrator-linux-x64.AppImage"
-        size: 235505153
-        sha256pre: "359881e3005e4822"
-      "793503220":
-        name: "agent-orchestrator-linux-x64.rpm"
-        size: 184950209
-        sha256pre: "b9684d12da0e6c74"
-      "793503314":
-        name: "agent-orchestrator-win32-x64.exe"
-        size: 207640679
-        sha256pre: "fdcdc342dc977b3c"
-      "793504531":
-        name: "ao-host-linux-arm64.tar.gz"
-        size: 91804345
-        sha256pre: "0ffa012ef6974cf9"
-      "793504802":
-        name: "nightly-linux.yml"
-        size: 429
-        sha256pre: "4294ffbcde52a4b9"
-      "793504825":
-        name: "nightly-mac.yml"
-        size: 666
-        sha256pre: "a5f11f28aed286bf"
-      "793504871":
-        name: "nightly.yml"
-        size: 431
-        sha256pre: "7f4f5f690eadcd4c"
-  "459976532":
-    tag: "v0.15.7-nightly.202611262228"
-    published_at: "2026-11-26T22:55:39Z"
-    prerelease: true
-    assets:
-      "798027254":
-        name: "Agent.Orchestrator-0.15.7-nightly.202611262228.AppImage"
-        size: 235570647
-        sha256pre: "7230b28d0ea22a3f"
-      "798027255":
-        name: "Agent.Orchestrator-darwin-x64-0.15.7-nightly.202611262228.zip"
-        size: 283266802
-        sha256pre: "b717fc8275ce302b"
-      "798027260":
-        name: "Agent.Orchestrator-0.15.7-nightly.202611262228.AppImage.blockmap"
-        size: 244910
-        sha256pre: "1ee7272041e4d408"
-      "798027263":
-        name: "Agent.Orchestrator.Setup.0.15.7-nightly.202611262228.exe"
-        size: 207698688
-        sha256pre: "6750ab118a56b166"
-      "798027276":
-        name: "Agent.Orchestrator-darwin-arm64-0.15.7-nightly.202611262228.zip"
-        size: 267729909
-        sha256pre: "d567190f3e2e504a"
-      "798027369":
-        name: "Agent.Orchestrator.Setup.0.15.7-nightly.202611262228.exe.blockmap"
-        size: 216314
-        sha256pre: "79c18cf2aa86149a"
-      "798027464":
-        name: "agent-orchestrator-darwin-arm64.zip"
-        size: 267729909
-        sha256pre: "d567190f3e2e504a"
-      "798028069":
-        name: "agent-orchestrator-darwin-x64.zip"
-        size: 283266802
-        sha256pre: "b717fc8275ce302b"
-      "798028132":
-        name: "agent-orchestrator-linux-x64.AppImage"
-        size: 235570647
-        sha256pre: "7230b28d0ea22a3f"
-      "798028222":
-        name: "agent-orchestrator-linux-x64.deb"
-        size: 193062116
-        sha256pre: "2313f869d4915257"
-      "798028320":
-        name: "agent-orchestrator-linux-x64.rpm"
-        size: 184972569
-        sha256pre: "30ba3b140979e7af"
-      "798028361":
-        name: "agent-orchestrator-win32-x64.exe"
-        size: 207698688
-        sha256pre: "6750ab118a56b166"
-      "798028625":
-        name: "ao-host-linux-arm64.tar.gz"
-        size: 91838874
-        sha256pre: "e652078f0c37401d"
-      "798028702":
-        name: "nightly-linux.yml"
-        size: 429
-        sha256pre: "d2a0cb7c1463111f"
-      "798028716":
-        name: "nightly-mac.yml"
-        size: 666
-        sha256pre: "4c1de7df47006678"
-      "798028739":
-        name: "nightly.yml"
-        size: 431
-        sha256pre: "b7090c16f423b8af"
-  "461436960":
-    tag: "v0.15.7-nightly.202611280836"
-    published_at: "2026-11-28T09:20:17Z"
-    prerelease: true
-    assets:
-      "803970698":
-        name: "Agent.Orchestrator.Setup.0.15.7-nightly.202611280836.exe"
-        size: 208451796
-        sha256pre: "6a2d3167bc7f46b3"
-      "803970731":
-        name: "Agent.Orchestrator-darwin-arm64-0.15.7-nightly.202611280836.zip"
-        size: 268555544
-        sha256pre: "0104dc06aba023e2"
-      "803970734":
-        name: "Agent.Orchestrator-0.15.7-nightly.202611280836.AppImage"
-        size: 236406439
-        sha256pre: "c4b759992d6aafd9"
-      "803970746":
-        name: "Agent.Orchestrator-0.15.7-nightly.202611280836.AppImage.blockmap"
-        size: 245298
-        sha256pre: "f680add81a3ee601"
-      "803970754":
-        name: "Agent.Orchestrator-darwin-x64-0.15.7-nightly.202611280836.zip"
-        size: 284148414
-        sha256pre: "769df8754516429a"
-      "803970839":
-        name: "Agent.Orchestrator.Setup.0.15.7-nightly.202611280836.exe.blockmap"
-        size: 216982
-        sha256pre: "10bda3600e8a14db"
-      "803970856":
-        name: "agent-orchestrator-darwin-arm64.zip"
-        size: 268555544
-        sha256pre: "0104dc06aba023e2"
-      "803971425":
-        name: "agent-orchestrator-darwin-x64.zip"
-        size: 284148414
-        sha256pre: "769df8754516429a"
-      "803971835":
-        name: "agent-orchestrator-linux-x64.AppImage"
-        size: 236406439
-        sha256pre: "c4b759992d6aafd9"
-      "803971920":
-        name: "agent-orchestrator-linux-x64.deb"
-        size: 193768508
-        sha256pre: "9cb38f0da25399e9"
-      "803971939":
-        name: "agent-orchestrator-linux-x64.rpm"
-        size: 185424589
-        sha256pre: "645d605946422e85"
-      "803971989":
-        name: "agent-orchestrator-win32-x64.exe"
-        size: 208451796
-        sha256pre: "6a2d3167bc7f46b3"
-      "803972059":
-        name: "ao-host-linux-arm64.tar.gz"
-        size: 92509133
-        sha256pre: "64e62d459b0d7f25"
-      "803972461":
-        name: "nightly-linux.yml"
-        size: 429
-        sha256pre: "2ec9a2fc16fb31a0"
-      "803972485":
-        name: "nightly-mac.yml"
-        size: 666
-        sha256pre: "d4147fb31e00e8a8"
-      "803972518":
-        name: "nightly.yml"
-        size: 431
-        sha256pre: "db940428746b9d93"
-  "461567510":
-    tag: "v0.15.7"
-    published_at: "2026-11-28T13:11:39Z"
-    prerelease: false
-    assets:
-      "804610922":
-        name: "Agent.Orchestrator-darwin-x64-0.15.7.zip"
-        size: 281764055
-        sha256pre: "59b4dc913118d941"
-      "804610928":
-        name: "Agent.Orchestrator.Setup.0.15.7.exe"
-        size: 206514607
-        sha256pre: "a1648793e7f3aab7"
-      "804610929":
-        name: "Agent.Orchestrator-darwin-arm64-0.15.7.zip"
-        size: 266356660
-        sha256pre: "be90475ed0972159"
-      "804610930":
-        name: "Agent.Orchestrator-0.15.7.AppImage.blockmap"
-        size: 243835
-        sha256pre: "42ac58d7a4b535b6"
-      "804610936":
-        name: "Agent.Orchestrator-0.15.7.AppImage"
-        size: 234148225
-        sha256pre: "101af0765f220477"
-      "804610948":
-        name: "Agent.Orchestrator.Setup.0.15.7.exe.blockmap"
-        size: 214135
-        sha256pre: "61c451b6a17af767"
-      "804610976":
-        name: "Orchestrator-darwin-arm64.dmg"
-        size: 263287363
-        sha256pre: "5387a39ff8bc97ab"
-      "804611524":
-        name: "Orchestrator-darwin-x64.dmg"
-        size: 278351104
-        sha256pre: "45b7785d66dc731b"
-      "804612248":
-        name: "agent-orchestrator-darwin-arm64.dmg"
-        size: 263287363
-        sha256pre: "5387a39ff8bc97ab"
-      "804612509":
-        name: "agent-orchestrator-darwin-arm64.zip"
-        size: 266356660
-        sha256pre: "be90475ed0972159"
-      "804612543":
-        name: "agent-orchestrator-darwin-x64.dmg"
-        size: 278351104
-        sha256pre: "45b7785d66dc731b"
-      "804612582":
-        name: "agent-orchestrator-darwin-x64.zip"
-        size: 281764055
-        sha256pre: "59b4dc913118d941"
-      "804612619":
-        name: "agent-orchestrator-linux-x64.AppImage"
-        size: 234148225
-        sha256pre: "101af0765f220477"
-      "804613346":
-        name: "agent-orchestrator-linux-x64.deb"
-        size: 191759892
-        sha256pre: "a64de02d80c66cd0"
-      "804613778":
-        name: "agent-orchestrator-linux-x64.rpm"
-        size: 184285097
-        sha256pre: "23a7123dcf37cc91"
-      "804613812":
-        name: "agent-orchestrator-win32-x64.exe"
-        size: 206514607
-        sha256pre: "a1648793e7f3aab7"
-      "804613866":
-        name: "ao-host-linux-arm64.tar.gz"
-        size: 90549368
-        sha256pre: "b4be40446e7be36c"
-      "804613954":
+        sha256pre: "22aa175d85784638"
+      "823478867":
         name: "latest-linux.yml"
         size: 366
-        sha256pre: "eff842902e1118b9"
-      "804613989":
-        name: "latest-mac.yml"
-        size: 582
-        sha256pre: "5a1f0fea8125c74c"
-      "804614024":
+        sha256pre: "2947aaf1fe3c8d3b"
+      "823478900":
         name: "latest.yml"
         size: 368
-        sha256pre: "976bfbc7da4ab122"
-  "461760799":
-    tag: "v0.15.8-rc.1"
-    published_at: "2026-11-28T18:17:48Z"
+        sha256pre: "10e63545b8016fe1"
+  "466913101":
+    tag: "v0.15.10-nightly.202612022056"
+    published_at: "2026-12-02T21:27:53Z"
     prerelease: true
     assets:
-      "805529910":
-        name: "agent-orchestrator-darwin-x64.zip"
-        size: 281881877
-        sha256pre: "4d09b81eaedfc73a"
-      "805529911":
-        name: "Orchestrator-darwin-arm64.dmg"
-        size: 263346629
-        sha256pre: "5701f512e4d5e805"
-      "805529912":
-        name: "Orchestrator-darwin-x64.dmg"
-        size: 278491601
-        sha256pre: "c3db4798f44cfad8"
-      "805529914":
-        name: "agent-orchestrator-linux-x64.AppImage"
-        size: 234230276
-        sha256pre: "9c91027413471cac"
-      "805529915":
+      "824164342":
+        name: "Agent.Orchestrator-0.15.10-nightly.202612022056.AppImage"
+        size: 239765912
+        sha256pre: "2c9afc5d4c4efb19"
+      "824164348":
+        name: "Agent.Orchestrator-0.15.10-nightly.202612022056.AppImage.blockmap"
+        size: 250033
+        sha256pre: "c47f847dd518cef3"
+      "824164349":
+        name: "Agent.Orchestrator.Setup.0.15.10-nightly.202612022056.exe"
+        size: 210824630
+        sha256pre: "294a48f108e8e3e3"
+      "824164353":
+        name: "Agent.Orchestrator-darwin-arm64-0.15.10-nightly.202612022056.zip"
+        size: 271843485
+        sha256pre: "d57165ccb0f04fb2"
+      "824164354":
+        name: "Agent.Orchestrator-darwin-x64-0.15.10-nightly.202612022056.zip"
+        size: 287793061
+        sha256pre: "91bf02284caf1453"
+      "824164388":
+        name: "Agent.Orchestrator.Setup.0.15.10-nightly.202612022056.exe.blockmap"
+        size: 220188
+        sha256pre: "8d8c09935a6147dd"
+      "824164428":
         name: "agent-orchestrator-darwin-arm64.zip"
-        size: 266451654
-        sha256pre: "2b484a51c53d9ef1"
-      "805531124":
+        size: 271843485
+        sha256pre: "d57165ccb0f04fb2"
+      "824165118":
+        name: "agent-orchestrator-darwin-x64.zip"
+        size: 287793061
+        sha256pre: "91bf02284caf1453"
+      "824166217":
+        name: "agent-orchestrator-linux-x64.AppImage"
+        size: 239765912
+        sha256pre: "2c9afc5d4c4efb19"
+      "824166260":
+        name: "agent-orchestrator-linux-x64.deb"
+        size: 196789706
+        sha256pre: "2b4663ae4c7c9d0f"
+      "824166289":
+        name: "agent-orchestrator-linux-x64.rpm"
+        size: 188022581
+        sha256pre: "7269832b726eec02"
+      "824166365":
         name: "agent-orchestrator-win32-x64.exe"
-        size: 206585940
-        sha256pre: "957c07d7bda63650"
-      "805531178":
-        name: "agent-orchestrator_0.15.8-rc.1_amd64.deb"
-        size: 191853806
-        sha256pre: "65ace1edf182d1f2"
+        size: 210824630
+        sha256pre: "294a48f108e8e3e3"
+      "824166440":
+        name: "ao-host-linux-arm64.tar.gz"
+        size: 93533683
+        sha256pre: "038ea6761a02d1f6"
+      "824168282":
+        name: "nightly-linux.yml"
+        size: 432
+        sha256pre: "9823ab372759beff"
+      "824168310":
+        name: "nightly-mac.yml"
+        size: 670
+        sha256pre: "576f9a04fc0d66bd"
+      "824168375":
+        name: "nightly.yml"
+        size: 434
+        sha256pre: "d30b5faaea6afd34"
+  "469033954":
+    tag: "v0.15.10-nightly.202612041020"
+    published_at: "2026-12-04T10:57:14Z"
+    prerelease: true
+    assets:
+      "831737148":
+        name: "Agent.Orchestrator-0.15.10-nightly.202612041020.AppImage"
+        size: 244608695
+        sha256pre: "0ba607e6f41f19b5"
+      "831737157":
+        name: "Agent.Orchestrator-0.15.10-nightly.202612041020.AppImage.blockmap"
+        size: 255435
+        sha256pre: "21ded0531405e7f6"
+      "831737158":
+        name: "Agent.Orchestrator.Setup.0.15.10-nightly.202612041020.exe"
+        size: 214899990
+        sha256pre: "fcfec0dc5bf0c0ff"
+      "831737159":
+        name: "Agent.Orchestrator-darwin-arm64-0.15.10-nightly.202612041020.zip"
+        size: 276817746
+        sha256pre: "aa8d2d6b35e6c5d0"
+      "831737171":
+        name: "Agent.Orchestrator-darwin-x64-0.15.10-nightly.202612041020.zip"
+        size: 293221246
+        sha256pre: "59265f7f5973a2fb"
+      "831737205":
+        name: "Agent.Orchestrator.Setup.0.15.10-nightly.202612041020.exe.blockmap"
+        size: 223938
+        sha256pre: "8d47f9522d8bcbd1"
+      "831737250":
+        name: "agent-orchestrator-darwin-arm64.zip"
+        size: 276817746
+        sha256pre: "aa8d2d6b35e6c5d0"
+      "831738164":
+        name: "agent-orchestrator-darwin-x64.zip"
+        size: 293221246
+        sha256pre: "59265f7f5973a2fb"
+      "831739397":
+        name: "agent-orchestrator-linux-x64.AppImage"
+        size: 244608695
+        sha256pre: "0ba607e6f41f19b5"
+      "831739937":
+        name: "agent-orchestrator-linux-x64.deb"
+        size: 201265456
+        sha256pre: "a4fe63a9390e216e"
+      "831740176":
+        name: "agent-orchestrator-linux-x64.rpm"
+        size: 190275453
+        sha256pre: "eb7038a7860ecf0a"
+      "831741253":
+        name: "agent-orchestrator-win32-x64.exe"
+        size: 214899990
+        sha256pre: "fcfec0dc5bf0c0ff"
+      "831741430":
+        name: "ao-host-linux-arm64.tar.gz"
+        size: 98153766
+        sha256pre: "e913a7122d87aa5a"
+      "831741539":
+        name: "nightly-linux.yml"
+        size: 432
+        sha256pre: "777cbdd1ea416ffd"
+      "831741543":
+        name: "nightly-mac.yml"
+        size: 670
+        sha256pre: "b66cc2c3e7aae379"
+      "831741577":
+        name: "nightly.yml"
+        size: 434
+        sha256pre: "d321e117b06fecf2"
+  "469778333":
+    tag: "v0.15.10-nightly.202612042132"
+    published_at: "2026-12-04T22:18:12Z"
+    prerelease: true
+    assets:
+      "834195125":
+        name: "Agent.Orchestrator.Setup.0.15.10-nightly.202612042132.exe"
+        size: 215195355
+        sha256pre: "2d3f58433e6a02ca"
+      "834195126":
+        name: "Agent.Orchestrator-0.15.10-nightly.202612042132.AppImage.blockmap"
+        size: 255502
+        sha256pre: "6e4e9513102f879e"
+      "834195127":
+        name: "Agent.Orchestrator-darwin-arm64-0.15.10-nightly.202612042132.zip"
+        size: 277156111
+        sha256pre: "c1be8a22e13c2c92"
+      "834195132":
+        name: "Agent.Orchestrator-darwin-x64-0.15.10-nightly.202612042132.zip"
+        size: 293583125
+        sha256pre: "622c2df04a39adee"
+      "834195134":
+        name: "Agent.Orchestrator-0.15.10-nightly.202612042132.AppImage"
+        size: 244932309
+        sha256pre: "776d40120d104da4"
+      "834195194":
+        name: "Agent.Orchestrator.Setup.0.15.10-nightly.202612042132.exe.blockmap"
+        size: 225183
+        sha256pre: "39f235942f8b8720"
+      "834195250":
+        name: "agent-orchestrator-darwin-arm64.zip"
+        size: 277156111
+        sha256pre: "c1be8a22e13c2c92"
+      "834196561":
+        name: "agent-orchestrator-darwin-x64.zip"
+        size: 293583125
+        sha256pre: "622c2df04a39adee"
+      "834198127":
+        name: "agent-orchestrator-linux-x64.AppImage"
+        size: 244932309
+        sha256pre: "776d40120d104da4"
+      "834198272":
+        name: "agent-orchestrator-linux-x64.deb"
+        size: 201585784
+        sha256pre: "ed686b3c040ddb3d"
+      "834198281":
+        name: "agent-orchestrator-linux-x64.rpm"
+        size: 190468001
+        sha256pre: "1361a0fcc4579367"
+      "834199072":
+        name: "agent-orchestrator-win32-x64.exe"
+        size: 215195355
+        sha256pre: "2d3f58433e6a02ca"
+      "834199340":
+        name: "ao-host-linux-arm64.tar.gz"
+        size: 98434950
+        sha256pre: "edbdcf406066e240"
+      "834199767":
+        name: "nightly-linux.yml"
+        size: 432
+        sha256pre: "07c1ab3d0a31be2d"
+      "834199821":
+        name: "nightly-mac.yml"
+        size: 670
+        sha256pre: "33d478e0830a50b0"
+      "834199851":
+        name: "nightly.yml"
+        size: 434
+        sha256pre: "5b5c4560253a5a82"

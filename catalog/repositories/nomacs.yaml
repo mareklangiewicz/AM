@@ -1,39 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 12585625
 repository: "nomacs/nomacs"
-observed_at: "2026-11-29T10:30:51Z"
+observation: "apps"
 history_complete: true
 releases:
-  "342117798":
-    tag: "3.23.1"
-    title: "3.23.1 Beta"
-    published_at: "2026-06-21T14:48:51Z"
-    prerelease: true
-    assets:
-      "453751690":
-        name: "nomacs-portable-win.zip"
-        size: 47023440
-        sha256pre: "a8082d613681ecf9"
-      "453751709":
-        name: "nomacs-setup-x64.msi"
-        size: 47726592
-        sha256pre: "a30045ac0edbbef6"
-      "453751776":
-        name: "nomacs-3.23.1-f8b3ad2-neon-22.04-x86_64-quazip-gcc-2204.AppImage.zip"
-        size: 53503336
-        sha256pre: "2fa556fa55a8e8a3"
-      "453751795":
-        name: "nomacs-3.23.1-f8b3ad2-neon-24.04-x86_64-quazip-gcc-2404.AppImage.zip"
-        size: 64763453
-        sha256pre: "97508ef57fdba637"
-      "453751811":
-        name: "nomacs-3.23.1-f8b3ad24-macOS-15.7.7-arm64-quazip-qt6.zip"
-        size: 45933606
-        sha256pre: "7dfdf244e00c912d"
-      "453751839":
-        name: "nomacs-3.23.1-f8b3ad24-macOS-15.7.7-x86_64-quazip-qt6.zip"
-        size: 49630327
-        sha256pre: "a1c89fdef0e7fd53"
   "354528899":
     tag: "3.23.2"
     title: "3.23.2 Beta"
@@ -229,3 +199,33 @@ releases:
         name: "nomacs-linux-x86_64.AppImage"
         size: 64735736
         sha256pre: "427fab54df8a8372"
+  "468428410":
+    tag: "3.23.5"
+    title: "3.23.5 Saving and Frameless Fixes (Beta)"
+    published_at: "2026-12-03T22:55:02Z"
+    prerelease: true
+    assets:
+      "829324576":
+        name: "nomacs-linux-aarch64.AppImage"
+        size: 59484680
+        sha256pre: "f1cb5f07beff2608"
+      "829324719":
+        name: "nomacs-linux-x86_64.AppImage"
+        size: 64367096
+        sha256pre: "2bb133a6e844e8ae"
+      "829335486":
+        name: "nomacs-portable-win.zip"
+        size: 54709683
+        sha256pre: "2888f67a084eb477"
+      "829335616":
+        name: "nomacs-setup-x64.msi"
+        size: 53792768
+        sha256pre: "f1aa6187210a3a26"
+      "829336295":
+        name: "nomacs-macOS-x86_64.dmg"
+        size: 50178381
+        sha256pre: "f63912ccee6fe2d0"
+      "829336409":
+        name: "nomacs-macOS-arm64.dmg"
+        size: 45388491
+        sha256pre: "c74a1bb14a413454"

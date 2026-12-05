@@ -1,30 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 34701066
 repository: "collin80/SavvyCAN"
-observed_at: "2026-11-29T10:31:57Z"
+observation: "apps"
 history_complete: true
 releases:
-  "16753997":
-    tag: "V197"
-    title: "Version 197"
-    published_at: "2019-04-15T00:21:34Z"
-    prerelease: false
-    assets: {}
-  "19179917":
-    tag: "Win32Test"
-    title: ""
-    published_at: "2019-08-09T00:15:55Z"
-    prerelease: true
-    assets:
-      "14283735":
-        name: "SavvyCAN32.zip"
-        size: 36941485
-      "14283794":
-        name: "SavvyCAN-e5709a6-x86_64.AppImage"
-        size: 37576680
-      "14283795":
-        name: "SavvyCAN-e5709a6-x86_64.AppImage.zsync"
-        size: 128671
   "19189238":
     tag: "V199.1"
     title: "Release build (V199.1)"
@@ -110,25 +89,68 @@ releases:
         name: "SavvyCAN_arm64.dmg"
         size: 23609033
         sha256pre: "4a758278b26be1bf"
-  "447976833":
+  "464263333":
+    tag: "V243"
+    published_at: "2026-12-01T04:00:50Z"
+    prerelease: false
+    assets:
+      "815689151":
+        name: "SavvyCAN-028df0c-x86_64.AppImage"
+        size: 89274872
+        sha256pre: "81f9bbb18fb464d9"
+      "815689420":
+        name: "SavvyCAN-Windows_x64_CIBuild.zip"
+        size: 23674010
+        sha256pre: "f1aa74e6eb369e7f"
+      "815689511":
+        name: "SavvyCAN_x64.dmg"
+        size: 41009949
+        sha256pre: "9a06ad9fefb817d4"
+      "815689676":
+        name: "SavvyCAN_arm64.dmg"
+        size: 43210690
+        sha256pre: "2426f5502de5c93d"
+  "465730383":
+    tag: "V243_2"
+    title: "V243 Try 2"
+    published_at: "2026-12-02T02:26:30Z"
+    prerelease: false
+    assets:
+      "820253284":
+        name: "SavvyCAN-2251077-x86_64.AppImage"
+        size: 89274872
+        sha256pre: "c1b18e22f7f14aff"
+      "820253414":
+        name: "SavvyCAN-Windows_x64_CIBuild.zip"
+        size: 23673658
+        sha256pre: "e319652f576a86f6"
+      "820253493":
+        name: "SavvyCAN_x64.dmg"
+        size: 41009977
+        sha256pre: "f682032fda8ad284"
+      "820253582":
+        name: "SavvyCAN_arm64.dmg"
+        size: 43236460
+        sha256pre: "1802d8d720fd438d"
+  "468647977":
     tag: "continuous-QT6"
     title: "QT6 Development Build"
-    published_at: "2026-11-17T02:16:15Z"
+    published_at: "2026-12-04T03:24:59Z"
     prerelease: true
     assets:
-      "757269461":
-        name: "SavvyCAN-579e75b-x86_64.AppImage"
-        size: 88345080
-        sha256pre: "364f49ed111369e5"
-      "757269640":
+      "830263932":
+        name: "SavvyCAN-57d7054-x86_64.AppImage"
+        size: 90450424
+        sha256pre: "0413433daa174910"
+      "830264145":
         name: "SavvyCAN-Windows_x64_CIBuild.zip"
-        size: 23442740
-        sha256pre: "2b140a9662819008"
-      "757269722":
+        size: 24115324
+        sha256pre: "1e1dbd2de2e0e208"
+      "830264284":
         name: "SavvyCAN_x64.dmg"
-        size: 40990794
-        sha256pre: "1268b8adce9909ed"
-      "757269822":
+        size: 41028728
+        sha256pre: "3f251ff1a7ca2e27"
+      "830264424":
         name: "SavvyCAN_arm64.dmg"
-        size: 42880599
-        sha256pre: "a5cbfe8592dc310b"
+        size: 43528130
+        sha256pre: "ec138426a71f2e34"
