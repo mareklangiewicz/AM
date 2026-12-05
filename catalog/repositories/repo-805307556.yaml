@@ -1,7 +1,7 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 805307556
 repository: "pkgforge-dev/mpv-AppImage"
-observed_at: "2026-12-01T19:29:05Z"
+observation: "apps"
 history_complete: false
 releases:
   "375514252":
@@ -244,6 +244,7 @@ releases:
     title: "Nightly Build (2026-11-29_1795961772)"
     published_at: "2026-11-29T14:16:21Z"
     prerelease: true
+    observed_at: "2026-12-01T19:29:05Z"
     assets:
       "808627411":
         name: "mpv-v0.42.0-239-g6a9819831-anylinux-aarch64.AppImage.zsync"
@@ -261,3 +262,25 @@ releases:
         name: "mpv-v0.42.0-239-g6a9819831-anylinux-x86_64.AppImage"
         size: 31570781
         sha256pre: "1314ddf796ab1ba0"
+  "470373372":
+    tag: "nightly"
+    title: "Nightly Build (2026-12-05_1796479662)"
+    published_at: "2026-12-05T14:07:51Z"
+    prerelease: true
+    assets:
+      "836924101":
+        name: "mpv-v0.42.0-250-gfada47d15-anylinux-aarch64.AppImage"
+        size: 30807459
+        sha256pre: "11bfa3be336b4e87"
+      "836924103":
+        name: "mpv-v0.42.0-250-gfada47d15-anylinux-x86_64.AppImage"
+        size: 31608261
+        sha256pre: "bb313c1fa78fe772"
+      "836924104":
+        name: "mpv-v0.42.0-250-gfada47d15-anylinux-x86_64.AppImage.zsync"
+        size: 108272
+        sha256pre: "dafa3f8fae3812c4"
+      "836924105":
+        name: "mpv-v0.42.0-250-gfada47d15-anylinux-aarch64.AppImage.zsync"
+        size: 105537
+        sha256pre: "e1c421dc5b688633"

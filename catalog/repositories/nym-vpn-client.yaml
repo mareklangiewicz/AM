@@ -1,15 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 725184343
 repository: "nymtech/nym-vpn-client"
-observed_at: "2026-12-01T19:26:46Z"
+observation: "apps"
 history_complete: false
 releases:
-  "438216296":
-    tag: "nym-vpn-v2026.15.1"
-    title: "v2026.15.1"
-    published_at: "2026-11-08T11:59:22Z"
-    prerelease: false
-    assets: {}
   "440778527":
     tag: "nym-vpn-v2026.15.2"
     title: "v2026.15.2"
@@ -282,6 +276,7 @@ releases:
     title: "v2026.17.0-beta.1"
     published_at: "2026-11-27T21:01:02Z"
     prerelease: true
+    observed_at: "2026-12-01T19:26:46Z"
     assets:
       "802041433":
         name: "nym-vpn_2026.17.0-beta.1_linux_arm64"
@@ -380,6 +375,7 @@ releases:
     title: "v2026.17.0-beta.2"
     published_at: "2026-12-01T19:00:20Z"
     prerelease: true
+    observed_at: "2026-12-01T19:26:46Z"
     assets:
       "818790891":
         name: "nym-vpn_2026.17.0-beta.2_linux_arm64"
@@ -473,3 +469,109 @@ releases:
         name: "nym-vpn-fdroid-2026.17.0-beta.2-prerelease.apk"
         size: 206860556
         sha256pre: "438e226cd34244cb"
+  "467849789":
+    tag: "nym-vpn-v2026.17.0"
+    title: "v2026.17.0"
+    published_at: "2026-12-03T14:18:08Z"
+    prerelease: false
+    assets:
+      "827510294":
+        name: "nym-vpn_2026.17.0_linux_x64"
+        size: 23467736
+        sha256pre: "40307ce66df40fe9"
+      "827510295":
+        name: "nym-vpn-core-v2026.17.0_linux_aarch64.tar.gz"
+        size: 54114390
+        sha256pre: "674aac1e948bc436"
+      "827510299":
+        name: "nym-vpn-core-v2026.17.0_linux_x86_64.tar.gz"
+        size: 56517004
+        sha256pre: "2312c08bde366f34"
+      "827510304":
+        name: "install"
+        size: 23588
+        sha256pre: "3392c7c323e03b8b"
+      "827510313":
+        name: "nym-vpn_2026.17.0_linux_arm64"
+        size: 19354136
+        sha256pre: "e362e74631e237ee"
+      "827510425":
+        name: "nym-vpn-app_2026.17.0_amd64.deb"
+        size: 10026660
+        sha256pre: "d16dd6998cbed5b8"
+      "827510529":
+        name: "nym-vpn-app_2026.17.0_arm64.deb"
+        size: 9352620
+        sha256pre: "e00223c9a6649b7f"
+      "827510569":
+        name: "NymVPN_2026.17.0_amd64.AppImage"
+        size: 92281336
+        sha256pre: "161666e995f67f50"
+      "827510638":
+        name: "NymVPN_2026.17.0_aarch64.AppImage"
+        size: 89745928
+        sha256pre: "0ed45b7ca2bfeb96"
+      "827510676":
+        name: "nym-vpnc_2026.17.0_amd64.deb"
+        size: 1989396
+        sha256pre: "d11ae13fa6ada1be"
+      "827510729":
+        name: "nym-vpnd_2026.17.0_amd64.deb"
+        size: 25786260
+        sha256pre: "d4e468f918de7d4f"
+      "827510740":
+        name: "nym-vpnc_2026.17.0_arm64.deb"
+        size: 1793348
+        sha256pre: "6b2bb68966e1f00d"
+      "827510789":
+        name: "nym-vpnd_2026.17.0_arm64.deb"
+        size: 23359072
+        sha256pre: "a2a88e2cd54a7f17"
+      "827510819":
+        name: "nym-vpn-networkmanager_2026.17.0_amd64.deb"
+        size: 1977736
+        sha256pre: "208326497da5e526"
+      "827510890":
+        name: "nym-vpn-networkmanager_2026.17.0_arm64.deb"
+        size: 1779780
+        sha256pre: "6039015dd37c9e07"
+      "827510990":
+        name: "nym-vpn-core-v2026.17.0_windows_x86_64.zip"
+        size: 52335869
+        sha256pre: "3c57b724ec8f604e"
+      "827511047":
+        name: "nym-vpn-core-v2026.17.0_windows_aarch64.zip"
+        size: 48619287
+        sha256pre: "849f3d5413f134ad"
+      "827511055":
+        name: "NymVPN_2026.17.0_x64-setup.exe"
+        size: 35732680
+        sha256pre: "fa027b1093730683"
+      "827511175":
+        name: "NymVPN_2026.17.0_arm64-setup.exe"
+        size: 32237448
+        sha256pre: "2cf70937d9c45245"
+      "827511223":
+        name: "NymVPN_2026.17.0_x64-setup.exe.sig"
+        size: 444
+        sha256pre: "a853a4e0271f3bf9"
+      "827511250":
+        name: "NymVPN_2026.17.0_arm64-setup.exe.sig"
+        size: 448
+        sha256pre: "8c47dd0e1e569520"
+      "827511262":
+        name: "NymVPN-2026.17.0.pkg"
+        size: 86488495
+        sha256pre: "d9e5e17a5f0fb620"
+      "827511298":
+        name: "checksums.txt"
+        size: 2375
+        sha256pre: "d2e6c61f8a39efc6"
+      "827511299":
+        name: "nym-vpn-fdroid-2026.17.0-release.apk"
+        size: 206859780
+        sha256pre: "e955611f9e852166"
+      "827511301":
+        name: "nym-vpnc-2026.17.0.pkg"
+        size: 3536032
+        sha256pre: "a572e069e294fed6"

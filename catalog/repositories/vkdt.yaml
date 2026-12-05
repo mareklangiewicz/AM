@@ -1,20 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 196389968
 repository: "hanatos/vkdt"
-observed_at: "2026-11-30T01:31:13Z"
+observation: "apps"
 history_complete: true
 releases:
-  "91348971":
-    tag: "0.5.4"
-    published_at: "2023-02-04T11:27:15Z"
-    prerelease: false
-    assets:
-      "94284337":
-        name: "vkdt-0.5.4.tar.xz"
-        size: 2222608
-      "94284363":
-        name: "vkdt-0.5.4.tar.xz.sig"
-        size: 453
   "110326600":
     tag: "0.6.0"
     published_at: "2023-06-29T09:23:13Z"
@@ -126,27 +115,92 @@ releases:
         sha256pre: "f9b261a51f6d76c3"
   "436944498":
     tag: "nightly"
-    title: "vkdt nightly build 20261129"
-    published_at: "2026-11-29T13:41:41Z"
+    title: "vkdt nightly build 20261205"
+    published_at: "2026-12-05T18:10:35Z"
     prerelease: true
     assets:
-      "808524267":
-        name: "vkdt-x86-64-rawler-pentablet-1.0.99-921-g31f1c4c8-x86_64.AppImage"
-        size: 17050104
-        sha256pre: "1e9bf85b5e77819f"
-      "808524268":
-        name: "vkdt-armv8-a-rawler-pentablet-1.0.99-921-g31f1c4c8-aarch64.AppImage"
-        size: 16738824
-        sha256pre: "ca1f28988cd83526"
-      "808524271":
-        name: "vkdt-x86-64-rawler-glfw3.5.1-1.0.99-921-g31f1c4c8-x86_64.AppImage"
-        size: 17050104
-        sha256pre: "7ef4ed7f4e6c958b"
-      "808524273":
-        name: "vkdt-armv8-a-rawler-glfw3.5.1-1.0.99-921-g31f1c4c8-aarch64.AppImage"
-        size: 16738824
-        sha256pre: "4eeb7fc513768f9a"
-      "808524277":
-        name: "vkdt-rawler-1.0.99-921-g31f1c4c8-win64.zip"
-        size: 88889291
-        sha256pre: "69611629fdabdae1"
+      "837704191":
+        name: "vkdt-armv8-a-rawler-glfw3.5.1-2.0.99-4-g8397aaa4-aarch64.AppImage"
+        size: 17013256
+        sha256pre: "d0657a1ce8f6e676"
+      "837704196":
+        name: "vkdt-x86-64-rawler-glfw3.5.1-2.0.99-4-g8397aaa4-x86_64.AppImage"
+        size: 17328632
+        sha256pre: "42ff3d8cc28c73aa"
+      "837704198":
+        name: "vkdt-armv8-a-rawler-pentablet-2.0.99-4-g8397aaa4-aarch64.AppImage"
+        size: 17013256
+        sha256pre: "15d5f504ea84c920"
+      "837704199":
+        name: "vkdt-x86-64-rawler-pentablet-2.0.99-4-g8397aaa4-x86_64.AppImage"
+        size: 17328632
+        sha256pre: "65cea90bf748c3e1"
+      "837704207":
+        name: "vkdt-rawler-2.0.99-4-g8397aaa4-win64.zip"
+        size: 89353266
+        sha256pre: "6bcf4b177a8d068b"
+  "467968318":
+    tag: "2.0.0"
+    published_at: "2026-12-05T09:34:17Z"
+    prerelease: false
+    assets:
+      "827840705":
+        name: "athanor.lut.zip"
+        size: 3307634
+        sha256pre: "30d3f1fd5fb1c532"
+      "827840825":
+        name: "fonts-de.zip"
+        size: 211765
+        sha256pre: "e49e3cc832f3af69"
+      "836031834":
+        name: "mask-intel.tar.xz"
+        size: 46146512
+        sha256pre: "44aa7c0766b0569a"
+      "836032632":
+        name: "mask-nvidia.tar.xz"
+        size: 46114692
+        sha256pre: "7d41e7a75153edb3"
+      "836033390":
+        name: "denoise-nvidia.tar.xz"
+        size: 17838224
+        sha256pre: "7ec741a93c0595a7"
+      "836033702":
+        name: "denoise-intel.tar.xz"
+        size: 17841624
+        sha256pre: "027d7ac6b5f608ce"
+      "836033973":
+        name: "denoise-generic.tar.xz"
+        size: 17841232
+        sha256pre: "40150ce08070dda6"
+      "836034278":
+        name: "denoise-amd.tar.xz"
+        size: 17841832
+        sha256pre: "cd8ecef297a97052"
+      "836044100":
+        name: "vkdt-2.0.0.tar.xz"
+        size: 2165384
+        sha256pre: "57d6983de5fb3199"
+      "836063376":
+        name: "vkdt-x86-64-rawler-pentablet-2.0.0.AppImage"
+        size: 17324536
+        sha256pre: "f6a8cc2847117276"
+      "836063874":
+        name: "vkdt-rawler-2.0.0-win64.zip"
+        size: 89349855
+        sha256pre: "ab51776790f532f1"
+      "836065030":
+        name: "vkdt-x86-64-rawler-glfw3.5.1-2.0.0.AppImage"
+        size: 17324536
+        sha256pre: "ffb721ec1258e130"
+      "836065257":
+        name: "vkdt-armv8-a-rawler-pentablet-2.0.0.AppImage"
+        size: 17009160
+        sha256pre: "8fe9bd9e9c18f0dd"
+      "836065512":
+        name: "vkdt-armv8-a-rawler-glfw3.5.1-2.0.0.AppImage"
+        size: 17009160
+        sha256pre: "b84150594ff25b59"
+      "836065794":
+        name: "vkdt-2.0.0-macos-15.dmg"
+        size: 12873543
+        sha256pre: "1a22b016928757ae"
