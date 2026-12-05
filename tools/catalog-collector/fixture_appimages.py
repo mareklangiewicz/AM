@@ -11,13 +11,13 @@ from reference_policies import APPIMAGES
 
 RESEARCH = ROOT/'docs/track/release-catalog/research'
 
-def fixtures():
+def fixtures(appimages=APPIMAGES):
     sources = json.loads((ROOT/'docs/track/release-catalog/design/staged-manifest.json').read_text())['sources']
     from fixture_sunshine import RID, saved
     source, raw, report = saved()
     sources.append(source)
     by_request = {s['request_id']:s for s in sources}
-    needed = {row['repository_id'] for row in APPIMAGES.values()}
+    needed = {row['repository_id'] for row in appimages.values()}
     # sunshine's saved list, while it had an AppImage policy (its declaration
     # superseded it in catalog-simplification ticket 26).
     found = ({RID: (source,raw,report,'docs/track/release-catalog/research/appimage-next-large-batch-20261102/evidence.tar.gz:release-0531')}

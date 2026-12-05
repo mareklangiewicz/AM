@@ -77,3 +77,24 @@ def shared_configuration():
     temporary = tempfile.TemporaryDirectory(prefix='pinned-configuration-')
     atexit.register(temporary.cleanup)
     return configuration(temporary.name)
+
+
+@cache
+def policy_module():
+    """Use the current selector with the policy data generated for the pinned recipes."""
+    import appimage_policy_source
+    import recipe_policy_source
+
+    relative = 'modules/catalog-yaml-policy.am'
+    current = (ROOT/relative).read_text()
+    pinned = _git('show', f'{COMMIT}:{relative}').decode('utf-8')
+    for compiler in (appimage_policy_source, recipe_policy_source):
+        before, rest = current.split(compiler.START, 1)
+        _, after = rest.split(compiler.END, 1)
+        data = pinned.split(compiler.START, 1)[1].split(compiler.END, 1)[0]
+        current = before + compiler.START + data + compiler.END + after
+    temporary = tempfile.TemporaryDirectory(prefix='pinned-policy-')
+    atexit.register(temporary.cleanup)
+    module = Path(temporary.name)/'catalog-yaml-policy.am'
+    module.write_text(current)
+    return module

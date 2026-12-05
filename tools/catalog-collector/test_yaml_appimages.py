@@ -7,7 +7,6 @@ import tempfile
 import unittest
 
 import test_yaml_manager_integration as integration
-from fixture_manager import ROOT
 from fixture_appimages import fixtures
 import fixture_catalog
 from reference_policies import APPIMAGES, matches
@@ -16,11 +15,13 @@ import pinned_recipes
 
 class AppImagesCase(unittest.TestCase):
     """The published fixture snapshot and manager helpers; `tree_appimages.py` shares them."""
+    appimages = APPIMAGES
+
     @classmethod
     def setUpClass(cls):
-        cls.saved = fixtures()
+        cls.saved = fixtures(cls.appimages)
         cls.repositories = dict(cls.saved)
-        cls.apps = {recipe.split('/')[1]:row['repository_id'] for recipe,row in APPIMAGES.items()}
+        cls.apps = {recipe.split('/')[1]:row['repository_id'] for recipe,row in cls.appimages.items()}
         cls.tmp = tempfile.TemporaryDirectory(prefix='yaml-appimages-')
         cls.addClassCleanup(cls.tmp.cleanup)
         cls.repo = fixture_catalog.bare(Path(cls.tmp.name)/'git')
@@ -43,7 +44,7 @@ class AppImagesCase(unittest.TestCase):
 
     def policy(self, recipe, facts, tool='mawk', **env):
         return subprocess.run([*(['busybox','awk'] if tool=='busybox' else [tool]),
-            '-f',str(ROOT/'modules/catalog-yaml-policy.am')],input=facts,capture_output=True,
+            '-f',str(pinned_recipes.policy_module())],input=facts,capture_output=True,
             env={**self.env(),'LC_ALL':'C','AM_YAML_NOW':'2026-11-04T12:00:00Z',
                  'AM_YAML_RECIPE':recipe,
                  'AM_YAML_REPOSITORY':str(APPIMAGES[recipe]['repository_id']),**env})
