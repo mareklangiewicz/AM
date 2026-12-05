@@ -1,51 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1250891489
 repository: "materializr-cad/materializr"
-observed_at: "2026-11-27T22:02:05Z"
+observation: "apps"
 history_complete: true
 releases:
-  "430265173":
-    tag: "v1.7.7"
-    title: "Materializr 1.7.7"
-    published_at: "2026-11-01T00:11:48Z"
-    prerelease: false
-    assets:
-      "696848833":
-        name: "materializr-1.7.7-vc53-x86_64.apk"
-        size: 31813359
-        sha256pre: "e55314b099d68040"
-      "696848837":
-        name: "materializr-1.7.7-vc53-arm64-v8a.apk"
-        size: 31037554
-        sha256pre: "fa4f78154138cbf8"
-      "696864932":
-        name: "Materializr-1.7.7-arm64.dmg"
-        size: 26496961
-        sha256pre: "0b2c88f508958ac8"
-      "696880693":
-        name: "Materializr-x86_64.AppImage"
-        size: 39184888
-        sha256pre: "534f0e2aafdacb58"
-      "696880695":
-        name: "Materializr-x86_64.AppImage.zsync"
-        size: 134163
-        sha256pre: "18be32e586cef093"
-      "696887770":
-        name: "Materializr-windows-x64.zip"
-        size: 27172346
-        sha256pre: "ee720e805084d031"
-      "696887771":
-        name: "Materializr-Setup.exe"
-        size: 18997126
-        sha256pre: "e727220a5828d3fd"
-      "696889174":
-        name: "Materializr-aarch64.AppImage"
-        size: 37071368
-        sha256pre: "02411b3147a730c4"
-      "696889175":
-        name: "Materializr-aarch64.AppImage.zsync"
-        size: 126941
-        sha256pre: "1278506a6963a187"
   "431067232":
     tag: "v1.8.0-beta.1"
     title: "1.8.0 Beta 1"
@@ -312,3 +270,13 @@ releases:
         name: "Materializr-1.8.0-x86_64.AppImage.zsync"
         size: 139593
         sha256pre: "4ff9064763d0743e"
+  "470057409":
+    tag: "v1.8.0-armv7-test.1"
+    title: "1.8.0 armv7 test build (for #229, not a regular release)"
+    published_at: "2026-12-05T05:41:29Z"
+    prerelease: true
+    assets:
+      "835425559":
+        name: "materializr-1.8.0-armv7-test-98a3b93c.apk"
+        size: 29136949
+        sha256pre: "d38cd0e71a7b8194"

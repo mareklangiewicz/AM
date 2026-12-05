@@ -1,38 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1264405172
 repository: "HilbertraumAI/HilbertRaum"
-observed_at: "2026-11-27T22:04:11Z"
+observation: "apps"
 history_complete: true
 releases:
-  "374472042":
-    tag: "v0.1.59"
-    published_at: "2026-08-21T14:58:37Z"
-    prerelease: false
-    assets:
-      "523859862":
-        name: "SHA256SUMS.txt"
-        size: 481
-        sha256pre: "bf5f5e957d475ad2"
-      "523859863":
-        name: "HilbertRaum-0.1.59-portable.exe"
-        size: 110664901
-        sha256pre: "e9033b9187bc2561"
-      "523859864":
-        name: "llama-runtime-mac-arm64.zip"
-        size: 20895935
-        sha256pre: "9aac14ce39beb85a"
-      "523859865":
-        name: "HilbertRaum-0.1.59-mac-arm64.app.zip"
-        size: 155685860
-        sha256pre: "a7d9f391c958d4f2"
-      "523859866":
-        name: "HilbertRaum-0.1.59.AppImage"
-        size: 164328104
-        sha256pre: "563fab1470a81f0e"
-      "523859867":
-        name: "llama-runtime-win-x64.zip"
-        size: 33458304
-        sha256pre: "47f429f25cf7dd17"
   "391686520":
     tag: "v0.1.60"
     published_at: "2026-09-18T18:17:55Z"
@@ -236,3 +207,57 @@ releases:
         name: "HilbertRaum-0.1.66-portable.exe"
         size: 115529805
         sha256pre: "2fabd3a19b9dc10d"
+  "462628282":
+    tag: "engines-1"
+    title: "Engine files 1 (no app)"
+    published_at: "2026-11-29T20:05:40Z"
+    prerelease: true
+    assets:
+      "809694048":
+        name: "kiwix-tools-3.8.1.tar.xz"
+        size: 531416
+        sha256pre: "dd769c9bd3d75b59"
+      "809694049":
+        name: "kiwix-tools_linux-x86_64-3.8.1.tar.gz"
+        size: 21503420
+        sha256pre: "46557f9a3c3eaada"
+      "809694050":
+        name: "kiwix-tools_macos-x86_64-3.8.1.tar.gz"
+        size: 10768392
+        sha256pre: "70219e56f7c274e1"
+      "809694051":
+        name: "kiwix-tools_macos-arm64-3.8.1.tar.gz"
+        size: 10254751
+        sha256pre: "222e8398ca50ac00"
+      "809694052":
+        name: "libkiwix-14.1.1.tar.xz"
+        size: 1123600
+        sha256pre: "e232f42bba335614"
+      "809694129":
+        name: "libmicrohttpd-0.9.76.tar.gz"
+        size: 2199858
+        sha256pre: "f0b1547b5a42a6c0"
+      "809694175":
+        name: "libzim-9.4.0.tar.xz"
+        size: 217752
+        sha256pre: "7fa374f4714b23c4"
+      "809696347":
+        name: "voice-engines-pins.json"
+        size: 6442
+        sha256pre: "189a3243764ef087"
+      "809696431":
+        name: "whisper-cli-v1.8.6-hr1-linux-x64.tar.gz"
+        size: 1505895
+        sha256pre: "e7fb9255b1699a99"
+      "809696436":
+        name: "whisper-cli-v1.8.6-hr1-macos-arm64.tar.gz"
+        size: 1013231
+        sha256pre: "477ef4fd07649b00"
+      "809696506":
+        name: "whisper.cpp-v1.8.6-source.tar.gz"
+        size: 8722754
+        sha256pre: "438b8c68de96bb14"
+      "809696584":
+        name: "xapian-core-1.4.23.tar.xz"
+        size: 3024644
+        sha256pre: "30d3518172084f31"

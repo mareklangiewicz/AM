@@ -1,482 +1,494 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1279879943
 repository: "tribgames/mixdog"
-observed_at: "2026-11-28T03:57:14Z"
+observation: "apps"
 history_complete: false
 releases:
-  "428133358":
-    tag: "graph-v0.1.35"
-    title: "mixdog-graph 0.1.35"
-    published_at: "2026-10-29T16:42:18Z"
+  "461863362":
+    tag: "v1.5.0"
+    published_at: "2026-11-28T21:59:25Z"
     prerelease: false
     assets:
-      "689204925":
+      "806079948":
+        name: "mixdog-server-darwin-arm64.tgz"
+        size: 162972218
+        sha256pre: "1f9d738804c72db2"
+      "806079960":
+        name: "mixdog-server-darwin-x64.tgz"
+        size: 150235346
+        sha256pre: "7b6a164051a2bde5"
+      "806079976":
+        name: "mixdog-server-linux-arm64.tgz"
+        size: 160637175
+        sha256pre: "0d781a7cb437937c"
+      "806080004":
+        name: "mixdog-server-linux-x64.tgz"
+        size: 175915408
+        sha256pre: "033dfa5fb21d7948"
+      "806092157":
+        name: "mixdog-desktop-linux-arm64.AppImage"
+        size: 262755872
+        sha256pre: "f0a742125998d54d"
+      "806092174":
+        name: "mixdog-desktop-linux-arm64.deb"
+        size: 211237872
+        sha256pre: "9a5bd1647ccc58fe"
+      "806092198":
+        name: "latest-linux-arm64.yml"
+        size: 553
+        sha256pre: "28d81b84f0ff1bb9"
+      "806093446":
+        name: "mixdog-desktop-linux-x86_64.AppImage"
+        size: 276484769
+        sha256pre: "776e6a2ca22a73bf"
+      "806093475":
+        name: "mixdog-desktop-linux-amd64.deb"
+        size: 233952356
+        sha256pre: "71ccda9349b2161c"
+      "806093498":
+        name: "latest-linux.yml"
+        size: 555
+        sha256pre: "063b4595e20bee35"
+      "806103803":
+        name: "mixdog-desktop-mac-arm64.dmg"
+        size: 283200607
+        sha256pre: "b4796382088c509d"
+      "806103825":
+        name: "mixdog-desktop-mac-arm64.zip"
+        size: 273448358
+        sha256pre: "4c4a05b18b401367"
+      "806103846":
+        name: "mixdog-desktop-mac-arm64.zip.blockmap"
+        size: 273166
+        sha256pre: "637327037912b97a"
+      "806112359":
+        name: "mixdog-desktop-mac-x64.dmg"
+        size: 275354184
+        sha256pre: "19eff98dd42b509d"
+      "806112388":
+        name: "mixdog-desktop-mac-x64.zip"
+        size: 265770733
+        sha256pre: "74c336b375bf4ea9"
+      "806112399":
+        name: "mixdog-desktop-mac-x64.zip.blockmap"
+        size: 278003
+        sha256pre: "f8f2673f98c71ca4"
+      "806115551":
+        name: "mixdog-desktop-win-x64.exe"
+        size: 235894112
+        sha256pre: "ff5d9694b3d43e3f"
+      "806115570":
+        name: "mixdog-desktop-win-x64.exe.blockmap"
+        size: 244167
+        sha256pre: "b48ed52db957f303"
+      "806115616":
+        name: "latest.yml"
+        size: 349
+        sha256pre: "1b48c25b136322e3"
+      "806135984":
+        name: "latest-mac.yml"
+        size: 508
+        sha256pre: "92d14c863d69630d"
+      "806136332":
+        name: "mixdog-runtime-win32-x64.tar.gz"
+        size: 90909711
+        sha256pre: "40c226601aa716f7"
+      "806136359":
+        name: "mixdog-runtime-darwin-arm64.tar.gz"
+        size: 86560265
+        sha256pre: "0a1586b2f856cec0"
+      "806136393":
+        name: "mixdog-runtime-darwin-x64.tar.gz"
+        size: 92592079
+        sha256pre: "682aa592cdd39148"
+      "806136423":
+        name: "mixdog-runtime-linux-x64.tar.gz"
+        size: 98104208
+        sha256pre: "9b6c032336c7c883"
+      "806136458":
+        name: "mixdog-runtime-linux-arm64.tar.gz"
+        size: 93399990
+        sha256pre: "676087903fc87cc5"
+  "463148677":
+    tag: "graph-v0.1.37"
+    title: "mixdog-graph 0.1.37"
+    published_at: "2026-11-30T09:32:34Z"
+    prerelease: false
+    assets:
+      "812019997":
         name: "mixdog-graph-darwin-arm64"
-        size: 53575360
-        sha256pre: "f7a6a0bf10e4a541"
-      "689205091":
+        size: 53542528
+        sha256pre: "00dfb8c860bd737a"
+      "812020107":
         name: "mixdog-graph-darwin-x64"
-        size: 54107612
-        sha256pre: "a0d2bc124e264f7c"
-      "689205221":
+        size: 54079040
+        sha256pre: "de65ad678350c181"
+      "812020175":
         name: "mixdog-graph-linux-arm64"
-        size: 53593416
-        sha256pre: "ed5d75b8cd3a4de5"
-      "689205369":
+        size: 53552664
+        sha256pre: "7403f656e7cd9f01"
+      "812020309":
         name: "mixdog-graph-linux-x64"
-        size: 54069328
-        sha256pre: "b9b54529264d9364"
-      "689205502":
+        size: 54040272
+        sha256pre: "a04bbcfc2a266fe4"
+      "812020540":
         name: "mixdog-graph-win32-arm64.exe"
-        size: 54088192
-        sha256pre: "dd9fb667ddeb366d"
-      "689205652":
+        size: 54032384
+        sha256pre: "29fd70ca4aff983a"
+      "812020642":
         name: "mixdog-graph-win32-x64.exe"
-        size: 54899712
-        sha256pre: "be2abdb0b1c28647"
-      "689205756":
+        size: 54854144
+        sha256pre: "3e97020e514e4485"
+      "812020768":
         name: "SHA256SUMS"
         size: 645
-        sha256pre: "791d7604c131eb81"
-      "689205786":
+        sha256pre: "bd06c6578098fb12"
+      "812020798":
         name: "mixdog-graph-provenance.json"
         size: 2382
-        sha256pre: "e3e819f0441858ca"
-  "428135961":
-    tag: "v1.4.2"
-    published_at: "2026-10-29T18:43:14Z"
+        sha256pre: "583dab896517d2e3"
+  "463462384":
+    tag: "v1.5.1"
+    published_at: "2026-11-30T15:04:30Z"
     prerelease: false
     assets:
-      "689515879":
+      "812953360":
+        name: "mixdog-server-darwin-arm64.tgz"
+        size: 163821361
+        sha256pre: "389c1b432321d0ab"
+      "812953387":
+        name: "mixdog-server-darwin-x64.tgz"
+        size: 151156104
+        sha256pre: "bf0b2c01c6b9e89a"
+      "812953422":
+        name: "mixdog-server-linux-arm64.tgz"
+        size: 161427112
+        sha256pre: "4c589cb7c354074e"
+      "812953456":
+        name: "mixdog-server-linux-x64.tgz"
+        size: 176896011
+        sha256pre: "23704cf7deb6ca67"
+      "812960625":
+        name: "mixdog-desktop-linux-arm64.AppImage"
+        size: 263670256
+        sha256pre: "5cd0e739c31f4817"
+      "812960638":
+        name: "mixdog-desktop-linux-arm64.deb"
+        size: 211753200
+        sha256pre: "79537541a2f20d4d"
+      "812960662":
         name: "latest-linux-arm64.yml"
         size: 553
-        sha256pre: "77851f80166dbbc8"
-      "689515883":
-        name: "mixdog-desktop-linux-arm64.AppImage"
-        size: 220965776
-        sha256pre: "8b7a911870b3ed37"
-      "689515884":
-        name: "mixdog-desktop-linux-arm64.deb"
-        size: 177139084
-        sha256pre: "519edab5f1dca951"
-      "689521537":
-        name: "latest.yml"
-        size: 349
-        sha256pre: "99b025562d5f824b"
-      "689521538":
-        name: "mixdog-desktop-win-x64.exe.blockmap"
-        size: 196577
-        sha256pre: "7068244676086f8d"
-      "689521550":
-        name: "mixdog-desktop-win-x64.exe"
-        size: 187149896
-        sha256pre: "492537fb95428de2"
-      "689524739":
-        name: "mixdog-desktop-mac-arm64.zip.blockmap"
-        size: 229480
-        sha256pre: "c91f709c00ec7c95"
-      "689524774":
-        name: "mixdog-desktop-mac-arm64.zip"
-        size: 230468110
-        sha256pre: "a853e8f12d62430a"
-      "689524776":
-        name: "mixdog-desktop-mac-arm64.dmg"
-        size: 231793821
-        sha256pre: "71fc179827eece5b"
-      "689526687":
+        sha256pre: "5bc83fd5307b6a81"
+      "812963424":
+        name: "mixdog-desktop-linux-x86_64.AppImage"
+        size: 277468088
+        sha256pre: "5177765d52f94de0"
+      "812963465":
+        name: "mixdog-desktop-linux-amd64.deb"
+        size: 234842012
+        sha256pre: "6548de97a802944f"
+      "812963489":
         name: "latest-linux.yml"
         size: 555
-        sha256pre: "f049084361712633"
-      "689526698":
-        name: "mixdog-desktop-linux-amd64.deb"
-        size: 370688196
-        sha256pre: "7e08b832a59b9fc9"
-      "689526705":
-        name: "mixdog-desktop-linux-x86_64.AppImage"
-        size: 450230381
-        sha256pre: "03a58e3d437c765d"
-      "689529175":
+        sha256pre: "34091b00186652c5"
+      "812994010":
+        name: "mixdog-desktop-win-x64.exe"
+        size: 236685832
+        sha256pre: "2940e4bf0382d74c"
+      "812994045":
+        name: "mixdog-desktop-win-x64.exe.blockmap"
+        size: 245258
+        sha256pre: "d37cb33985e5a165"
+      "812994079":
+        name: "latest.yml"
+        size: 349
+        sha256pre: "898110fc1b814ff3"
+      "813035135":
+        name: "mixdog-desktop-mac-arm64.dmg"
+        size: 284192320
+        sha256pre: "2f1eba10818b6f6f"
+      "813035268":
+        name: "mixdog-desktop-mac-arm64.zip"
+        size: 274369689
+        sha256pre: "09afffcb9953654c"
+      "813035321":
+        name: "mixdog-desktop-mac-arm64.zip.blockmap"
+        size: 273475
+        sha256pre: "0aa8d0c826ad1a6b"
+      "813162732":
         name: "mixdog-desktop-mac-x64.zip.blockmap"
-        size: 224189
-        sha256pre: "23cc2768760f3766"
-      "689529274":
-        name: "mixdog-desktop-mac-x64.zip"
-        size: 213908482
-        sha256pre: "f9f8298b9cd39925"
-      "689529277":
+        size: 280626
+        sha256pre: "4e7b0dbb5b972397"
+      "813163344":
         name: "mixdog-desktop-mac-x64.dmg"
-        size: 215169681
-        sha256pre: "509531940fc4cb0f"
-      "689538304":
+        size: 276400161
+        sha256pre: "e1dc7e976832ce16"
+      "813163622":
+        name: "mixdog-desktop-mac-x64.zip"
+        size: 266770738
+        sha256pre: "244c9a7bef3c49ec"
+      "813166734":
         name: "latest-mac.yml"
-        size: 824
-        sha256pre: "0067f58f8f5307be"
-  "430142838":
-    tag: "v1.4.3"
-    published_at: "2026-10-31T21:00:16Z"
+        size: 508
+        sha256pre: "a6fad6616c8d414a"
+      "813167381":
+        name: "mixdog-runtime-win32-x64.tar.gz"
+        size: 91850257
+        sha256pre: "8babbaa3a63780c4"
+      "813167425":
+        name: "mixdog-runtime-darwin-arm64.tar.gz"
+        size: 87437123
+        sha256pre: "499f400178f71070"
+      "813167476":
+        name: "mixdog-runtime-darwin-x64.tar.gz"
+        size: 93542732
+        sha256pre: "286364b4e0394da9"
+      "813167524":
+        name: "mixdog-runtime-linux-x64.tar.gz"
+        size: 99105582
+        sha256pre: "728e628aebb2c002"
+      "813167566":
+        name: "mixdog-runtime-linux-arm64.tar.gz"
+        size: 94256211
+        sha256pre: "86c2c1b532ae89f7"
+  "463539398":
+    tag: "mobile-v0.1.24"
+    title: "Mixdog mobile 0.1.24"
+    published_at: "2026-11-30T15:09:29Z"
     prerelease: false
     assets:
-      "696449946":
+      "813189011":
+        name: "Mixdog-0.1.24.apk"
+        size: 26153395
+        sha256pre: "7dd803edb423410b"
+  "464469828":
+    tag: "v1.5.2"
+    published_at: "2026-12-01T13:35:50Z"
+    prerelease: false
+    assets:
+      "816539462":
+        name: "mixdog-server-darwin-arm64.tgz"
+        size: 163796537
+        sha256pre: "0ad7fe146d537e5c"
+      "816539478":
+        name: "mixdog-server-darwin-x64.tgz"
+        size: 151164946
+        sha256pre: "47df9518ec323be9"
+      "816539504":
+        name: "mixdog-server-linux-arm64.tgz"
+        size: 161497958
+        sha256pre: "e2cf57cb39d9a5fe"
+      "816539537":
+        name: "mixdog-server-linux-x64.tgz"
+        size: 176970536
+        sha256pre: "30d0b6a70c2fd711"
+      "816545506":
+        name: "mixdog-desktop-linux-x86_64.AppImage"
+        size: 277579220
+        sha256pre: "ce3ffc8d29ce9f89"
+      "816545520":
+        name: "mixdog-desktop-linux-amd64.deb"
+        size: 234985468
+        sha256pre: "c1c9b10ddddb9cd7"
+      "816545542":
+        name: "latest-linux.yml"
+        size: 555
+        sha256pre: "b556b223a4bc5531"
+      "816546180":
+        name: "mixdog-desktop-linux-arm64.AppImage"
+        size: 263657946
+        sha256pre: "d22d9fa7ede47f3c"
+      "816546211":
+        name: "mixdog-desktop-linux-arm64.deb"
+        size: 211819768
+        sha256pre: "0238a8673ba9222d"
+      "816546251":
         name: "latest-linux-arm64.yml"
         size: 553
-        sha256pre: "f9953b63b68416b2"
-      "696449947":
-        name: "mixdog-desktop-linux-arm64.deb"
-        size: 178894020
-        sha256pre: "c0eb7713fd743514"
-      "696449956":
-        name: "mixdog-desktop-linux-arm64.AppImage"
-        size: 221325894
-        sha256pre: "39bfbbfb4dfb298d"
-      "696452742":
-        name: "latest-linux.yml"
-        size: 555
-        sha256pre: "809e56329200f4dd"
-      "696452750":
-        name: "mixdog-desktop-linux-amd64.deb"
-        size: 372372096
-        sha256pre: "cfb3318de830d91d"
-      "696452752":
-        name: "mixdog-desktop-linux-x86_64.AppImage"
-        size: 450562619
-        sha256pre: "e0935cb38be1ff87"
-      "696458205":
+        sha256pre: "267fc4faf9f2a2e4"
+      "816557970":
+        name: "mixdog-desktop-win-x64.exe"
+        size: 236830920
+        sha256pre: "16277dd799d236e5"
+      "816557998":
         name: "mixdog-desktop-win-x64.exe.blockmap"
-        size: 204389
-        sha256pre: "09c3e324116638ad"
-      "696458207":
+        size: 245384
+        sha256pre: "f23d162144e7c04d"
+      "816558032":
         name: "latest.yml"
         size: 349
-        sha256pre: "410111b4e1aee99d"
-      "696458209":
-        name: "mixdog-desktop-win-x64.exe"
-        size: 196392648
-        sha256pre: "e50e86976caa7be7"
-      "696464881":
-        name: "mixdog-desktop-mac-arm64.zip.blockmap"
-        size: 223366
-        sha256pre: "04c9336d2dc2b87b"
-      "696464908":
-        name: "mixdog-desktop-mac-arm64.dmg"
-        size: 234198372
-        sha256pre: "4806454d3a45fee8"
-      "696464915":
-        name: "mixdog-desktop-mac-arm64.zip"
-        size: 224755478
-        sha256pre: "86045a1cc41fd8b3"
-      "696468868":
-        name: "mixdog-desktop-mac-x64.zip.blockmap"
-        size: 220059
-        sha256pre: "c5f199031a879168"
-      "696468913":
-        name: "mixdog-desktop-mac-x64.zip"
-        size: 208793104
-        sha256pre: "1272274db6a1b60a"
-      "696468914":
+        sha256pre: "911eef69197362a2"
+      "816607032":
         name: "mixdog-desktop-mac-x64.dmg"
-        size: 217584792
-        sha256pre: "43371d193e8b7001"
-      "696469895":
+        size: 276406567
+        sha256pre: "ed24a2b32e64ad36"
+      "816607092":
+        name: "mixdog-desktop-mac-x64.zip"
+        size: 266791293
+        sha256pre: "c30f6141047622fc"
+      "816607152":
+        name: "mixdog-desktop-mac-x64.zip.blockmap"
+        size: 278434
+        sha256pre: "5dda58a0e940e7d4"
+      "816661284":
+        name: "mixdog-desktop-mac-arm64.dmg"
+        size: 284207962
+        sha256pre: "411fa10cf33da9c2"
+      "816661318":
+        name: "mixdog-desktop-mac-arm64.zip"
+        size: 274352567
+        sha256pre: "e61a1eab46d6fafc"
+      "816661374":
+        name: "mixdog-desktop-mac-arm64.zip.blockmap"
+        size: 273346
+        sha256pre: "b398ee06497991bc"
+      "817572386":
         name: "latest-mac.yml"
-        size: 824
-        sha256pre: "c8b8a1135746fb2c"
-  "431080820":
-    tag: "v1.4.4"
-    published_at: "2026-11-02T04:59:48Z"
+        size: 508
+        sha256pre: "3ca0c746f0968181"
+      "817572836":
+        name: "mixdog-runtime-win32-x64.tar.gz"
+        size: 91966503
+        sha256pre: "d134f68a5e6bb29b"
+      "817572887":
+        name: "mixdog-runtime-darwin-arm64.tar.gz"
+        size: 87429642
+        sha256pre: "720e8e579009461d"
+      "817572932":
+        name: "mixdog-runtime-darwin-x64.tar.gz"
+        size: 93546174
+        sha256pre: "a8b7c2897eb6d5c0"
+      "817572999":
+        name: "mixdog-runtime-linux-x64.tar.gz"
+        size: 99214873
+        sha256pre: "12429162a61d41b0"
+      "817573050":
+        name: "mixdog-runtime-linux-arm64.tar.gz"
+        size: 94335785
+        sha256pre: "381dbc4071b9306f"
+  "464831503":
+    tag: "mobile-v0.1.25"
+    title: "Mixdog mobile 0.1.25"
+    published_at: "2026-12-01T13:40:46Z"
     prerelease: false
     assets:
-      "700553580":
+      "817592493":
+        name: "Mixdog-0.1.25.apk"
+        size: 26153400
+        sha256pre: "7b12ed941bb07f4d"
+  "467765439":
+    tag: "v1.5.3"
+    published_at: "2026-12-03T14:05:56Z"
+    prerelease: false
+    assets:
+      "827367039":
+        name: "mixdog-server-darwin-arm64.tgz"
+        size: 166008326
+        sha256pre: "af132a697f27c2bd"
+      "827367081":
+        name: "mixdog-server-darwin-x64.tgz"
+        size: 153477475
+        sha256pre: "c0462135fc05d137"
+      "827367102":
+        name: "mixdog-server-linux-arm64.tgz"
+        size: 163786302
+        sha256pre: "f4e0de45cd3a65d1"
+      "827367120":
+        name: "mixdog-server-linux-x64.tgz"
+        size: 179255984
+        sha256pre: "cffcf58bf63e4d8c"
+      "827374267":
+        name: "mixdog-desktop-linux-arm64.AppImage"
+        size: 266104766
+        sha256pre: "db202e6e5d91a5fc"
+      "827374311":
         name: "mixdog-desktop-linux-arm64.deb"
-        size: 178980348
-        sha256pre: "d42cf9f5ed00834d"
-      "700553581":
+        size: 213694832
+        sha256pre: "54c2ee09f88b4077"
+      "827374361":
         name: "latest-linux-arm64.yml"
         size: 553
-        sha256pre: "8125b9e76e5ad4a3"
-      "700553583":
-        name: "mixdog-desktop-linux-arm64.AppImage"
-        size: 221276313
-        sha256pre: "8d1667089c4931c2"
-      "700555321":
+        sha256pre: "d6416c9644bccee6"
+      "827375201":
+        name: "mixdog-desktop-linux-x86_64.AppImage"
+        size: 279960082
+        sha256pre: "a79d1522f12217b0"
+      "827375231":
+        name: "mixdog-desktop-linux-amd64.deb"
+        size: 236833172
+        sha256pre: "da44f9c47fa94124"
+      "827375259":
         name: "latest-linux.yml"
         size: 555
-        sha256pre: "a302725f09539e09"
-      "700555334":
-        name: "mixdog-desktop-linux-x86_64.AppImage"
-        size: 450538293
-        sha256pre: "ae68d2fda30625e3"
-      "700555335":
-        name: "mixdog-desktop-linux-amd64.deb"
-        size: 372631692
-        sha256pre: "839b5fc42e5ff5f3"
-      "700561033":
+        sha256pre: "67b135b27c222666"
+      "827382004":
+        name: "mixdog-desktop-win-x64.exe"
+        size: 238716240
+        sha256pre: "832aa12fc5c7c23f"
+      "827382039":
+        name: "mixdog-desktop-win-x64.exe.blockmap"
+        size: 248344
+        sha256pre: "84024a7fcef4c6a6"
+      "827382076":
         name: "latest.yml"
         size: 349
-        sha256pre: "99b69f2b5a1f03d4"
-      "700561034":
-        name: "mixdog-desktop-win-x64.exe.blockmap"
-        size: 205195
-        sha256pre: "d66bc20fa544e2ae"
-      "700561044":
-        name: "mixdog-desktop-win-x64.exe"
-        size: 196459280
-        sha256pre: "2ec8ec37c6cc6c86"
-      "700566815":
-        name: "mixdog-desktop-mac-arm64.zip.blockmap"
-        size: 223288
-        sha256pre: "98497dfa8166389b"
-      "700566836":
-        name: "mixdog-desktop-mac-arm64.dmg"
-        size: 234275413
-        sha256pre: "49d1059caeaddc82"
-      "700566841":
-        name: "mixdog-desktop-mac-arm64.zip"
-        size: 224836260
-        sha256pre: "2e8220534b7af086"
-      "700571731":
-        name: "mixdog-desktop-mac-x64.zip.blockmap"
-        size: 220602
-        sha256pre: "d9b28d4e725ffca0"
-      "700571925":
-        name: "mixdog-desktop-mac-x64.zip"
-        size: 208873322
-        sha256pre: "fde85152b944520c"
-      "700571945":
+        sha256pre: "7e126e19ff19a2a1"
+      "827420694":
         name: "mixdog-desktop-mac-x64.dmg"
-        size: 217663804
-        sha256pre: "0dd74923e84b54b0"
-      "700573012":
-        name: "latest-mac.yml"
-        size: 824
-        sha256pre: "f697d82f96b9a291"
-  "432517941":
-    tag: "v1.4.5"
-    published_at: "2026-11-03T10:13:19Z"
-    prerelease: false
-    assets:
-      "705116248":
-        name: "mixdog-desktop-linux-arm64.deb"
-        size: 188121508
-        sha256pre: "f3bb33c31d09010b"
-      "705116250":
-        name: "latest-linux-arm64.yml"
-        size: 553
-        sha256pre: "97b20b392f3c6a0e"
-      "705116251":
-        name: "mixdog-desktop-linux-arm64.AppImage"
-        size: 232262950
-        sha256pre: "affe908ae120da28"
-      "705120520":
-        name: "latest-linux.yml"
-        size: 555
-        sha256pre: "050de63eff3932dc"
-      "705120531":
-        name: "mixdog-desktop-linux-amd64.deb"
-        size: 383333428
-        sha256pre: "bd5ddfd142120232"
-      "705120537":
-        name: "mixdog-desktop-linux-x86_64.AppImage"
-        size: 462641710
-        sha256pre: "0b2abad97a42891d"
-      "705127349":
-        name: "latest.yml"
-        size: 349
-        sha256pre: "64c26239b0294599"
-      "705127350":
-        name: "mixdog-desktop-win-x64.exe.blockmap"
-        size: 205033
-        sha256pre: "ddf7350a115f6a10"
-      "705127352":
-        name: "mixdog-desktop-win-x64.exe"
-        size: 196596400
-        sha256pre: "c6c1eb810614a19c"
-      "705135292":
-        name: "mixdog-desktop-mac-arm64.zip.blockmap"
-        size: 223415
-        sha256pre: "d331e0663001b7c4"
-      "705135325":
-        name: "mixdog-desktop-mac-arm64.dmg"
-        size: 234364606
-        sha256pre: "1eaea1183d865de3"
-      "705135335":
-        name: "mixdog-desktop-mac-arm64.zip"
-        size: 224927445
-        sha256pre: "5bd12d56b84ad7a6"
-      "705153733":
-        name: "mixdog-desktop-mac-x64.zip.blockmap"
-        size: 220132
-        sha256pre: "e7c94a9cc4bc213d"
-      "705153767":
+        size: 278988705
+        sha256pre: "1bc5b8b953f5fcb3"
+      "827420754":
         name: "mixdog-desktop-mac-x64.zip"
-        size: 208964677
-        sha256pre: "f42850fd68fcb6f9"
-      "705153768":
-        name: "mixdog-desktop-mac-x64.dmg"
-        size: 217769912
-        sha256pre: "d5bebb6f8c98bcab"
-      "705155516":
+        size: 269276704
+        sha256pre: "7c341c2e816a095f"
+      "827420784":
+        name: "mixdog-desktop-mac-x64.zip.blockmap"
+        size: 281754
+        sha256pre: "c0705e5391307eaf"
+      "827456736":
+        name: "mixdog-desktop-mac-arm64.dmg"
+        size: 286664723
+        sha256pre: "1b8f0a0fe75558ef"
+      "827456796":
+        name: "mixdog-desktop-mac-arm64.zip"
+        size: 276761587
+        sha256pre: "47c34c02f5dc75e8"
+      "827456815":
+        name: "mixdog-desktop-mac-arm64.zip.blockmap"
+        size: 277073
+        sha256pre: "9f169a4ccf86ad4c"
+      "827461384":
         name: "latest-mac.yml"
-        size: 824
-        sha256pre: "836b86d13de9990d"
-  "433540831":
-    tag: "supervisor-v0.1.1"
-    title: "mixdog-supervisor 0.1.1"
-    published_at: "2026-11-04T05:18:12Z"
+        size: 508
+        sha256pre: "40b5810e3530e992"
+      "827461831":
+        name: "mixdog-runtime-win32-x64.tar.gz"
+        size: 94063828
+        sha256pre: "d433b1ad1743fe49"
+      "827461867":
+        name: "mixdog-runtime-darwin-arm64.tar.gz"
+        size: 89718193
+        sha256pre: "26ca9185803262f5"
+      "827461914":
+        name: "mixdog-runtime-darwin-x64.tar.gz"
+        size: 95855275
+        sha256pre: "48dd9f22291857e2"
+      "827461955":
+        name: "mixdog-runtime-linux-x64.tar.gz"
+        size: 101522798
+        sha256pre: "65885a6d7e9a208e"
+      "827461994":
+        name: "mixdog-runtime-linux-arm64.tar.gz"
+        size: 96678604
+        sha256pre: "ec123446a7fba139"
+  "467843542":
+    tag: "mobile-v0.1.26"
+    title: "Mixdog mobile 0.1.26"
+    published_at: "2026-12-03T14:13:00Z"
     prerelease: false
     assets:
-      "708332194":
-        name: "mixdog-supervisor-darwin-arm64"
-        size: 371264
-        sha256pre: "f958006709d2dfc8"
-      "708332195":
-        name: "mixdog-supervisor-win32-arm64.exe"
-        size: 261120
-        sha256pre: "65717601dbca1629"
-      "708332196":
-        name: "mixdog-supervisor-linux-x64"
-        size: 530752
-        sha256pre: "841396245ca61b05"
-      "708332198":
-        name: "mixdog-supervisor-darwin-x64"
-        size: 376528
-        sha256pre: "20bec841cfce5e87"
-      "708332199":
-        name: "mixdog-supervisor-linux-arm64"
-        size: 456496
-        sha256pre: "582afbe982d858b4"
-      "708332223":
-        name: "mixdog-supervisor-win32-x64.exe"
-        size: 281600
-        sha256pre: "960ae9b3fe644b85"
-      "708332224":
-        name: "SHA256SUMS"
-        size: 580
-        sha256pre: "1c9e88ba08e8ec67"
-  "461239930":
-    tag: "voice-runtime-v1.10.2"
-    title: "Voice Runtime 1.10.2"
-    published_at: "2026-11-28T03:18:48Z"
-    prerelease: false
-    assets:
-      "803010337":
-        name: "whisper-server-darwin-arm64-metal.zip.sha256"
-        size: 104
-        sha256pre: "2e782874ee232acd"
-      "803010338":
-        name: "ffmpeg-darwin-arm64.gz"
-        size: 1176589
-        sha256pre: "502c13f794dc4a8c"
-      "803010339":
-        name: "whisper-server-darwin-arm64-metal.zip"
-        size: 1330767
-        sha256pre: "aa9c794250a4a6d5"
-      "803010340":
-        name: "ffmpeg-darwin-arm64.gz.sha256"
-        size: 89
-        sha256pre: "122c03ad78135b8d"
-      "803016114":
-        name: "whisper-server-linux-x64-vulkan.zip"
-        size: 14333249
-        sha256pre: "260e338d81bd5fbc"
-      "803016116":
-        name: "ffmpeg-linux-x64.gz.sha256"
-        size: 86
-        sha256pre: "f1ba8268abca7a37"
-      "803016117":
-        name: "whisper-server-linux-x64-vulkan.zip.sha256"
-        size: 102
-        sha256pre: "d7cc59ae62bf2f29"
-      "803016119":
-        name: "ffmpeg-linux-x64.gz"
-        size: 1242154
-        sha256pre: "3277193e77007cd6"
-      "803016218":
-        name: "whisper-server-linux-arm64-vulkan.zip.sha256"
-        size: 104
-        sha256pre: "63f2171ae8e4579a"
-      "803016219":
-        name: "ffmpeg-linux-arm64.gz.sha256"
-        size: 88
-        sha256pre: "7cf779704878a620"
-      "803016221":
-        name: "whisper-server-linux-arm64-vulkan.zip"
-        size: 14229402
-        sha256pre: "d5988b3b8f64d5e1"
-      "803016223":
-        name: "ffmpeg-linux-arm64.gz"
-        size: 1192238
-        sha256pre: "5d4b9a3a7806c871"
-      "803018190":
-        name: "whisper-server-darwin-x64-cpu.zip.sha256"
-        size: 100
-        sha256pre: "12f283dd859e6654"
-      "803018193":
-        name: "whisper-server-darwin-x64-cpu.zip"
-        size: 1333240
-        sha256pre: "179ea9a100a57f18"
-      "803018195":
-        name: "ffmpeg-darwin-x64.gz.sha256"
-        size: 87
-        sha256pre: "6119f69ed4915cab"
-      "803018198":
-        name: "ffmpeg-darwin-x64.gz"
-        size: 1307544
-        sha256pre: "757dab51df93ffe3"
-      "803026877":
-        name: "whisper-server-win32-x64-vulkan.zip"
-        size: 16732452
-        sha256pre: "4ea14bded3d6250f"
-      "803026878":
-        name: "ffmpeg-win32-x64.gz"
-        size: 1241694
-        sha256pre: "618301e7d837c57e"
-      "803026883":
-        name: "ffmpeg-win32-x64.gz.sha256"
-        size: 86
-        sha256pre: "086e88ff665ff5f2"
-      "803026887":
-        name: "whisper-server-win32-x64-vulkan.zip.sha256"
-        size: 103
-        sha256pre: "7d5331ef14031588"
-      "803028710":
-        name: "voice-runtime-manifest.json"
-        size: 4822
-        sha256pre: "618679515f1e43a0"
-  "461242888":
-    tag: "graph-v0.1.36"
-    title: "mixdog-graph 0.1.36"
-    published_at: "2026-11-28T02:28:27Z"
-    prerelease: false
-    assets:
-      "802893244":
-        name: "mixdog-graph-darwin-arm64"
-        size: 53525984
-        sha256pre: "7df7635f0cec7b6c"
-      "802893387":
-        name: "mixdog-graph-darwin-x64"
-        size: 54054440
-        sha256pre: "7b32cab3bd57875b"
-      "802893499":
-        name: "mixdog-graph-linux-arm64"
-        size: 53528088
-        sha256pre: "b5533ad49e766752"
-      "802893649":
-        name: "mixdog-graph-linux-x64"
-        size: 54014736
-        sha256pre: "04d656e6bac7485c"
-      "802893794":
-        name: "mixdog-graph-win32-arm64.exe"
-        size: 54013952
-        sha256pre: "c2d8ab0b19e5b09e"
-      "802893909":
-        name: "mixdog-graph-win32-x64.exe"
-        size: 54837248
-        sha256pre: "2621866ffb87457b"
-      "802894011":
-        name: "SHA256SUMS"
-        size: 645
-        sha256pre: "b5ffb40eda741752"
-      "802894031":
-        name: "mixdog-graph-provenance.json"
-        size: 2382
-        sha256pre: "a6004dd4766f915d"
+      "827490479":
+        name: "Mixdog-0.1.26.apk"
+        size: 26153393
+        sha256pre: "532d66b37bb1f450"

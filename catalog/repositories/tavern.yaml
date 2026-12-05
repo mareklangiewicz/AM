@@ -1,23 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1255130641
 repository: "tuna-os/Tavern"
-observed_at: "2026-11-27T22:02:42Z"
+observation: "apps"
 history_complete: true
 releases:
-  "338248942":
-    tag: "v0.1.4"
-    title: "v0.1.4 — Homebrew 6.0.0 Compatibility"
-    published_at: "2026-06-11T21:03:57Z"
-    prerelease: false
-    assets:
-      "445047079":
-        name: "Tavern-Linux.flatpak"
-        size: 142192
-        sha256pre: "872823d3b21747ec"
-      "445047128":
-        name: "Tavern-macOS.zip"
-        size: 852260
-        sha256pre: "b7b78d802fb27d9c"
   "338369754":
     tag: "v0.1.5"
     title: "v0.1.5 — Restore install count badges"
@@ -151,3 +137,28 @@ releases:
         name: "Tavern.spdx.json"
         size: 50432
         sha256pre: "377182be7d4ab28d"
+  "465230651":
+    tag: "v0.1.66"
+    published_at: "2026-12-01T18:37:04Z"
+    prerelease: false
+    assets:
+      "818711767":
+        name: "Tavern-Linux.flatpak"
+        size: 367904
+        sha256pre: "91a9ab483fc7961d"
+      "818711771":
+        name: "Tavern-Linux.AppImage"
+        size: 23308792
+        sha256pre: "14c4357e5a338cc6"
+      "818711773":
+        name: "Tavern-macOS.zip"
+        size: 921347
+        sha256pre: "49f7287c28c9e3e4"
+      "818711775":
+        name: "SHA256SUMS"
+        size: 341
+        sha256pre: "dbbf83fc9ceb62ea"
+      "818711777":
+        name: "Tavern.spdx.json"
+        size: 71249
+        sha256pre: "dcfa0babb79b65a3"
