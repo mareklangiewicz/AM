@@ -1,36 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 96015964
 repository: "ra3xdh/qucs_s"
-observed_at: "2026-11-29T19:18:31Z"
+observation: "apps"
 history_complete: true
 releases:
-  "185487754":
-    tag: "24.4.1"
-    title: "Qucs-S 24.4.1"
-    published_at: "2024-11-14T18:00:06Z"
-    prerelease: false
-    assets:
-      "206526710":
-        name: "Qucs-S-24.4.1-macOS.dmg"
-        size: 148146032
-      "206526711":
-        name: "Qucs-S-24.4.1-setup.exe"
-        size: 32751850
-      "206526713":
-        name: "Qucs-S-24.4.1-win64.zip"
-        size: 48657994
-      "206526714":
-        name: "Qucs-S-24.4.1-macOSX-x86_64.dmg"
-        size: 133320587
-      "206526715":
-        name: "Qucs-S-24.4.1-linux-x86_64.AppImage"
-        size: 42923200
-      "206526738":
-        name: "hashes.sha256"
-        size: 470
-      "206528456":
-        name: "qucs-s-24.4.1.tar.gz"
-        size: 4659723
   "201391267":
     tag: "25.1.0"
     title: "Qucs-S 25.1.0"
@@ -238,41 +211,83 @@ releases:
         name: "qucs-s-26.1.1.tar.gz"
         size: 6406156
         sha256pre: "8f898fca5a738383"
-  "460777596":
+  "464497353":
+    tag: "26.2.0"
+    title: "Qucs-S 26.2.0"
+    published_at: "2026-12-01T08:54:13Z"
+    prerelease: false
+    assets:
+      "816565951":
+        name: "Qucs-S-26.2.0-win-arm64.zip"
+        size: 53055421
+        sha256pre: "4c12676ec19f19fa"
+      "816565954":
+        name: "Qucs-S-26.2.0-win-arm64-setup.exe"
+        size: 34770071
+        sha256pre: "8c8a9812888066d1"
+      "816565955":
+        name: "Qucs-S-26.2.0-win64.zip"
+        size: 57386247
+        sha256pre: "f86044be4a99b0f3"
+      "816565958":
+        name: "Qucs-S-26.2.0-macOS.dmg"
+        size: 175196143
+        sha256pre: "466d30674a669466"
+      "816565960":
+        name: "Qucs-S-26.2.0-win64-setup.exe"
+        size: 38670602
+        sha256pre: "9077284f302efa15"
+      "816566095":
+        name: "Qucs-S-26.2.0-macOSX-x86_64.dmg"
+        size: 153317817
+        sha256pre: "399a2c20a1f9fe9a"
+      "816566110":
+        name: "Qucs-S-26.2.0-linux-x86_64.AppImage"
+        size: 43817464
+        sha256pre: "0e0b5b14a9086970"
+      "816566153":
+        name: "hashes.sha256"
+        size: 670
+        sha256pre: "86735838ccbf4072"
+      "816608653":
+        name: "qucs-s-26.2.0.tar.gz"
+        size: 6525366
+        sha256pre: "2e9b6ab18c47b3e6"
+  "467422222":
     tag: "continuous_build"
     title: "Continuous Build"
-    published_at: "2026-11-27T15:29:59Z"
+    published_at: "2026-12-03T08:06:52Z"
     prerelease: true
     assets:
-      "801013465":
-        name: "Qucs-S-26.1.99-f296489-win64.zip"
-        size: 53876043
-        sha256pre: "dffbec056b9a09fc"
-      "801013471":
-        name: "Qucs-S-26.1.99-f296489-win-arm64.zip"
-        size: 49567431
-        sha256pre: "75fa3c3e5af5e6da"
-      "801013472":
-        name: "Qucs-S-26.1.99-macOS.dmg"
-        size: 175227373
-        sha256pre: "ec65b23f7d2f61ee"
-      "801013473":
-        name: "Qucs-S-26.1.99-f296489-win64-setup.exe"
-        size: 36197217
-        sha256pre: "e452566c259c7505"
-      "801013474":
-        name: "Qucs-S-26.1.99-f296489-win-arm64-setup.exe"
-        size: 32313521
-        sha256pre: "9b3df3325587b887"
-      "801013637":
-        name: "Qucs-S-26.1.99-macOSX-x86_64.dmg"
-        size: 153321658
-        sha256pre: "c817a896ffa1de94"
-      "801013711":
-        name: "Qucs-S-26.1.99-f296489-linux-x86_64.AppImage"
-        size: 43817464
-        sha256pre: "e9a1b1cc8ea48c72"
-      "801013733":
+      "826199584":
+        name: "Qucs-S-26.2.99-8547af3-win-arm64.zip"
+        size: 53694307
+        sha256pre: "d739c892b68aa32c"
+      "826199588":
+        name: "Qucs-S-26.2.99-8547af3-win-arm64-setup.exe"
+        size: 35207530
+        sha256pre: "647d6755e228f372"
+      "826199590":
+        name: "Qucs-S-26.2.99-macOS.dmg"
+        size: 175182996
+        sha256pre: "934d3a961ee81448"
+      "826199591":
+        name: "Qucs-S-26.2.99-8547af3-win64.zip"
+        size: 58122187
+        sha256pre: "893322e7e64a6052"
+      "826199593":
+        name: "Qucs-S-26.2.99-8547af3-win64-setup.exe"
+        size: 39168759
+        sha256pre: "d4bf9ec8ef60cd1d"
+      "826199835":
+        name: "Qucs-S-26.2.99-macOSX-x86_64.dmg"
+        size: 153317218
+        sha256pre: "7304ecfd9a34f85c"
+      "826199953":
+        name: "Qucs-S-26.2.99-8547af3-linux-x86_64.AppImage"
+        size: 46705144
+        sha256pre: "55a95d314fa9b5c3"
+      "826199958":
         name: "hashes.sha256"
         size: 717
-        sha256pre: "50f78ca8fa2dc81f"
+        sha256pre: "dc7a9d9210c31b85"
