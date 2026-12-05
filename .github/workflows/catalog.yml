@@ -1,39 +1,30 @@
-name: YAML release catalog
-# One collector run (tools/catalog-collector/catalog_run.py) writes a candidate
-# to runner temp, checks it with the host's reader and commits catalog/ to
-# main-marek. Runs never overlap, so each reads the previous run's catalog.
-# Pause it with `gh workflow disable catalog.yml`.
+name: Catalog trial (2,000 repositories)
+run-name: Catalog trial (2,000 repositories)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 * * * *'
 permissions: {}
 concurrency:
   group: yaml-release-catalog
   cancel-in-progress: false
 jobs:
   catalog:
-    if: github.repository == 'mareklangiewicz/AM'
+    if: github.repository == 'mareklangiewicz/AM' && github.ref == 'refs/heads/ci/catalog-2000-trial'
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     permissions:
       contents: write
     steps:
-      # main-marek's tip, not the triggering commit: a queued run must read
-      # the catalog/ its predecessor committed.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: main-marek
+          ref: ci/catalog-2000-trial
           persist-credentials: false
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
         with:
           python-version: '3.12'
       - run: python3 -m pip install 'PyYAML==6.0.3'
-      - name: Read GitHub and commit catalog/ to main-marek
+      - name: Read GitHub and commit catalog/ to the trial branch
         env:
           GH_TOKEN: ${{ github.token }}
-          # Unset: catalog_run.BATCH_SIZE.
-          BATCH: ${{ vars.CATALOG_BATCH_SIZE }}
           SHARED_CLOCK: ${{ vars.CATALOG_SHARED_CLOCK }}
         shell: bash
         run: |
@@ -46,7 +37,8 @@ jobs:
           echo "::add-mask::$auth"
           GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader \
           GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth" \
-            python3 -B tools/catalog-collector/catalog_run.py \
+            /usr/bin/time -f 'peak_rss_kib=%M' python3 -B tools/catalog-collector/catalog_run.py \
               --checkout "$GITHUB_WORKSPACE" --scratch "$RUNNER_TEMP/catalog-run" \
               --remote https://github.com/mareklangiewicz/AM.git \
-              --run-id "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" ${BATCH:+--batch-size "$BATCH"} "${args[@]}"
+              --branch ci/catalog-2000-trial --batch-size 2000 \
+              --run-id "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" "${args[@]}"

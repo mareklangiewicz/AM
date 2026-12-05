@@ -149,8 +149,14 @@ def collect(args, candidate):
                    http_attempts=metrics['requests'], charged_bytes=metrics['response_bytes'],
                    acquisition_milliseconds=int(metrics['acquisition_seconds']*1000),
                    command_milliseconds=int((time.monotonic()-started)*1000))
-    if len(report) < selected and metrics['stop_reason'] in STOPS:
-        summary['stop_reason'] = STOPS[metrics['stop_reason']]
+    stop = metrics['stop_reason']
+    if stop in STOPS and (stop != 'request_limit' or len(report) < selected):
+        summary['stop_reason'] = STOPS[stop]
+    if args.branch != BRANCH:
+        for key in ('rate_first', 'rate_last'):
+            if key in metrics:
+                print(f'{key}: {metrics[key]}', flush=True)
+        print(f'candidate summary: {summary}', flush=True)
     return summary, removed, base_hash
 
 
@@ -212,8 +218,8 @@ def publish(args, candidate, summary, removed, base_hash):
     git(scratch.parent, 'init', '-q', scratch.name)
     git(scratch, 'remote', 'add', 'origin', args.remote)
     for attempt in range(1, PUSH_ATTEMPTS+1):
-        git(scratch, 'fetch', '-q', '--depth=1', 'origin', BRANCH)
-        git(scratch, 'checkout', '-q', '--force', '-B', BRANCH, 'FETCH_HEAD')
+        git(scratch, 'fetch', '-q', '--depth=1', 'origin', args.branch)
+        git(scratch, 'checkout', '-q', '--force', '-B', args.branch, 'FETCH_HEAD')
         catalog = scratch/'catalog'
         # Marek's enrollment edit landed after collect read apps.yaml: the tip's
         # enrollment stands, unpointed files stay, and the next run catches up.
@@ -253,7 +259,7 @@ def publish(args, candidate, summary, removed, base_hash):
         git(scratch, 'add', '-A', '--', 'catalog')
         git(scratch, '-c', 'user.name=AM catalog', '-c', 'user.email=41898282+github-actions[bot]@users.noreply.github.com',
             'commit', '-q', '-m', f'catalog: run {args.run_id}-{args.attempt}')
-        pushed = subprocess.run(['git', '-C', str(scratch), 'push', '-q', 'origin', f'HEAD:{BRANCH}'], capture_output=True, text=True)
+        pushed = subprocess.run(['git', '-C', str(scratch), 'push', '-q', 'origin', f'HEAD:{args.branch}'], capture_output=True, text=True)
         if pushed.returncode == 0:
             print(f'pushed catalog: run {args.run_id}-{args.attempt} (push attempt {attempt})', flush=True)
             return
@@ -266,6 +272,7 @@ def main(argv=None):
     parser.add_argument('--checkout', required=True)
     parser.add_argument('--scratch', type=Path, required=True, help='new directory for candidate and Git worktree')
     parser.add_argument('--remote', required=True)
+    parser.add_argument('--branch', choices=(BRANCH, 'ci/catalog-2000-trial'), default=BRANCH)
     parser.add_argument('--run-id', type=int, required=True)
     parser.add_argument('--attempt', type=int, required=True)
     parser.add_argument('--evidence', help='saved GitHub answers instead of the network (tests)')
