@@ -25,9 +25,9 @@ from recipe_declarations import recipe_rows
 ROOT = Path(__file__).resolve().parents[2]
 FILE_CAP = 2097152
 RESPONSE_CAP = 16 * 1024 * 1024
-TOTAL_CAP = 512 * 1024 * 1024
+TOTAL_CAP = None  # The one-off trial measures transfer without an aggregate cap.
 SOURCE_CAP = 9000
-REQUEST_CAP = 750  # a 500-repository batch plus its Git reads, with room (the v3 workflow's allowance)
+REQUEST_CAP = 1008  # 1,000 release reads and up to eight extra Git reads.
 ACQUISITION_SECONDS = 900
 RATE_RESERVE = 100
 
@@ -287,8 +287,9 @@ def collect(retained, evidence=None, *, batch_size=None, metrics=None, acquisiti
             if batch_size is None:
                 raise ValueError('primary rate reserve')
             break
-        if time.monotonic()-started > seconds_cap or used >= total_cap:
-            metrics['stop_reason'] = 'byte_limit' if used >= total_cap else 'time_limit'
+        byte_budget_exhausted = total_cap is not None and used >= total_cap
+        if time.monotonic()-started > seconds_cap or byte_budget_exhausted:
+            metrics['stop_reason'] = 'byte_limit' if byte_budget_exhausted else 'time_limit'
             if batch_size is not None:
                 break
             raise ValueError('collection elapsed budget')
@@ -298,18 +299,19 @@ def collect(retained, evidence=None, *, batch_size=None, metrics=None, acquisiti
         def fetch(kind='releases',endpoint=None):
             nonlocal used,logical_requests,latest_rate
             if logical_requests>=request_cap:raise CollectionStop('request_limit')
-            if used>=total_cap:raise CollectionStop('byte_limit')
+            if total_cap is not None and used >= total_cap:raise CollectionStop('byte_limit')
             if kind!='releases' and time.monotonic()-started>seconds_cap:raise CollectionStop('time_limit')
             if (not evidence and latest_rate.get('remaining',reserve+1)<=reserve and
                     latest_rate.get('reset',float('inf'))>time.time()):raise CollectionStop('primary_rate_reserve')
-            allowance=min(response_cap,total_cap-used);logical_requests+=1
+            allowance = response_cap if total_cap is None else min(response_cap, total_cap-used)
+            logical_requests += 1
             if not evidence:metrics['requests']+=1
             if kind=='releases':body,at=_response(rid,evidence,allowance,rate=rate)
             else:body,at=_response(rid,evidence,allowance,rate=rate,endpoint=endpoint,kind=kind)
             used+=len(body)
             if rate:latest_rate=dict(rate)
             if len(body)>allowance:
-                if allowance==response_cap and used<total_cap:
+                if allowance==response_cap and (total_cap is None or used<total_cap):
                     raise ResponseLimit()
                 raise CollectionStop('byte_limit')
             return body,at
@@ -360,7 +362,7 @@ def collect(retained, evidence=None, *, batch_size=None, metrics=None, acquisiti
                 if isinstance(error,urllib.error.HTTPError):metrics['stop_reason'] = 'http_'+str(error.code)
                 break
             continue
-    if used > total_cap:
+    if total_cap is not None and used > total_cap:
         metrics['stop_reason'] = 'byte_limit'
     metrics.update(response_bytes=used, acquisition_seconds=time.monotonic()-started,
                    attempted_sources=len(report),
