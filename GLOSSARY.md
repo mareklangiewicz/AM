@@ -33,7 +33,7 @@ The repositories a collector run reads, oldest data first, and the one page of r
 The last time a successful collection received an upstream response including that release. It measures that release's freshness independently of collection or publication time.
 
 **Repository observation time**:
-When a repository's release page was last received in a successful collection (`observed_at`). Releases, Git references and files without their own observation time share it. Changing it does not reobserve releases left untouched by a collection.
+The start time of the run that last successfully read the repository, supplied by `apps.yaml`. Older documents carry the exact page receipt time until the next successful read. Releases, Git references and files without their own observation time share the repository observation time. Releases left untouched keep their previous effective time.
 _Avoid_: shared observation time (superseded November 24, 2026), collection time
 
 **Release selection rule**:

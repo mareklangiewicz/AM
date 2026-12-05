@@ -46,11 +46,23 @@ ATTEMPTS = 3
 SHOWN = 10  # problems a refusal lists before it only counts the rest
 # The page's reader, over every file named on stdin (one per line).
 NODE_VALIDATE = (
-    "import {parseDocument} from './tools/catalog-contract/parse.mjs';"
+    "import {parseDocument,withRepositoryObservation} from './tools/catalog-contract/parse.mjs';"
     "import {readFileSync} from 'node:fs';"
+    "import {createHash} from 'node:crypto';"
     "let s='';for await(const b of process.stdin)s+=b;"
+    "let apps;"
     "for(const path of s.split('\\n').filter(Boolean)){"
-    "try{parseDocument(readFileSync(path,'utf8'))}catch(e){console.log(path+': '+e.message)}}")
+    "try{"
+    "const raw=readFileSync(path),text=raw.toString('utf8');"
+    "const {kind,document}=parseDocument(text);"
+    "if(kind==='apps')apps=document;"
+    "if(kind==='repository'&&document.observation==='apps'){"
+    "const entry=apps?.observations?.[path.split('/').at(-1).slice(0,-5)];"
+    "if(!entry||entry.sha256!==createHash('sha256').update(raw).digest('hex'))"
+    "throw Error('repository bytes do not match apps.yaml');"
+    "withRepositoryObservation(document,entry.observed_at??apps.observed_at);"
+    "}"
+    "}catch(e){console.log(path+': '+e.message)}}")
 
 
 class Refused(Exception):

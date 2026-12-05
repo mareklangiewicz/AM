@@ -1,4 +1,5 @@
 """Actual candidate install/batch/sync functions with local Git-backed fake HTTP."""
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -11,6 +12,8 @@ import unittest
 
 import fixture_manager as harness
 from fixture_manager import ROOT, NOW
+import documents
+import fixture_catalog
 
 SOURCE='https://raw.githubusercontent.com/selected-owner/selected.repo/feature/catalog'
 OLD='2026-11-11T15:18:01Z'  # 15 days after NOW, when the fixture's releases were seen
@@ -173,6 +176,33 @@ pathlib.Path(sys.argv[sys.argv.index('-O')+1]).write_text("#!/bin/sh\\napp=${0##
         self.assertIn(b'obsidian: unchanged',r.stdout);self.assertIn(b'nvim: unchanged',r.stdout)
         self.assertEqual(r.stderr.count(b'warning: obsidian catalog data last seen 15 days ago'),1,r.stderr)
         self.assertEqual(r.stderr.count(b'warning: nvim catalog data last seen 15 days ago'),1,r.stderr)
+
+    def test_shared_clock_controls_staleness_only_for_matching_repository_bytes(self):
+        repository_id = self.apps['obsidian']
+        name = f'source-{repository_id}'
+        path = f'catalog/repositories/{name}.yaml'
+        repository = dict(self.repositories[repository_id], observation='apps')
+        seen = repository.pop('observed_at')
+        files = fixture_catalog.tree({'obsidian': repository_id}, {repository_id: repository})
+        sha = hashlib.sha256(files[path]).hexdigest()
+        files['catalog/apps.yaml'] = documents.encode('apps', {
+            'observed_at': OLD,
+            'observations': {name: dict(sha256=sha, observed_at=seen)},
+            'apps': {'obsidian': dict(repository=f'repositories/{name}.yaml', x86_64='declaration')},
+        })
+        self.repo = fixture_catalog.bare(self.path/'shared-clock.git')
+        fixture_catalog.publish(self.repo, files)
+        self.clock = OLD
+        command = ['sh', str(self.module_dir/'catalog-yaml.am'), 'x86_64/obsidian']
+        result = subprocess.run(command, env=self.env(), capture_output=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn(b'warning: obsidian catalog data last seen 15 days ago', result.stderr)
+        files[path] = files[path].replace(b'history_complete: false', b'history_complete: true')
+        fixture_catalog.publish(self.repo, files)
+        result = subprocess.run(command, env=self.env(), capture_output=True)
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn(b'out of sync', result.stderr)
+        self.assertEqual(result.stdout, b'')
 
     def test_bad_transport_latches_batch_and_preserves_incomplete_install(self):
         obsidian=self.install();self.install('x86_64/nvim');self.legacy()

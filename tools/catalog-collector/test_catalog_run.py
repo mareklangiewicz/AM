@@ -8,6 +8,7 @@ runs: collect (read-only) writes a candidate; publish validates it with the
 host's reader and commits it to main-marek, retrying after a rejected push.
 """
 import os
+import hashlib
 import subprocess
 import tempfile
 import unittest
@@ -62,13 +63,13 @@ class Fixture:
         git(clone, '-c', 'user.name=Marek', '-c', 'user.email=marek@example.org', 'commit', '-q', '-m', message)
         git(clone, 'push', '-q', 'origin', 'HEAD:main-marek')
 
-    def run(self, run_id, *, env=None, tamper=None):
+    def run(self, run_id, *, env=None, tamper=None, extra=()):
         """collect in a fresh checkout of main-marek's tip, then publish."""
         work = self.base/f'run-{run_id}'
         git(self.base, 'clone', '-q', '-b', 'main-marek', str(self.origin), str(work))
         candidate = self.base/f'candidate-{run_id}'
         catalog_run.main(['collect', '--checkout', str(work), '--output', str(candidate), '--run-id', str(run_id),
-                          '--attempt', '1', '--evidence', str(self.evidence), '--now', '2026-11-25T10:00:05Z'])
+                          '--attempt', '1', '--evidence', str(self.evidence), '--now', '2026-11-25T10:00:05Z', *extra])
         if tamper:
             tamper(candidate)
         old = dict(os.environ)
@@ -85,6 +86,45 @@ class Fixture:
 
     def show(self, path):
         return git(self.base, '--git-dir', str(self.origin), 'show', 'main-marek:'+path)
+
+
+def fixture_clock(fixture, stamp):
+    for path in fixture.evidence.glob('*-receipt.txt'):
+        path.write_text(stamp+'\n')
+
+
+class SharedObservationClock(unittest.TestCase):
+    def test_migration_then_success_skip_failure_and_enrollment_race(self):
+        with tempfile.TemporaryDirectory() as directory:
+            fixture = Fixture(directory)
+            fixture.run(71)
+            fixture_clock(fixture, '2026-11-25T10:00:02Z')
+            fixture.run(72, extra=('--shared-clock', '--started-at', '2026-11-25T10:00:01Z'))
+            paths = [f'catalog/repositories/{name}.yaml' for name in ('nvim', 'obsidian')]
+            facts = {path: fixture.show(path) for path in paths}
+            for content in facts.values():
+                self.assertIn('observation: "apps"', content)
+                self.assertNotIn('\nobserved_at:', content)
+            fixture_clock(fixture, '2026-11-25T10:00:04Z')
+            fixture.run(73, extra=('--batch-size', '1', '--started-at', '2026-11-25T10:00:03Z'))
+            self.assertEqual({path: fixture.show(path) for path in paths}, facts)
+            apps = fixture.show('catalog/apps.yaml')
+            self.assertIn('\nobserved_at: "2026-11-25T10:00:03Z"', apps)
+            self.assertEqual(apps.count('    observed_at: "2026-11-25T10:00:01Z"'), 1)
+            bodies = saved_bodies()
+            started_at = '2026-11-25T10:00:04Z'
+            with answering({NVIM: bodies[NVIM], OBSIDIAN: http(404)}, received_at=started_at), \
+                    patch.object(host_catalog, 'utc', return_value='2026-11-25T10:00:05Z'):
+                fixture.run(74, extra=('--started-at', started_at))
+            apps = fixture.show('catalog/apps.yaml')
+            self.assertIn(f'\nobserved_at: "{started_at}"', apps)
+            obsidian = fixture.show(paths[1])
+            self.assertIn('failed_with: "not_found"', obsidian)
+            obsidian_hash = hashlib.sha256((obsidian+'\n').encode()).hexdigest()
+            self.assertRegex(apps, f'"obsidian":\n    sha256: "{obsidian_hash}"\n    observed_at: "2026-11-25T10:00:0[13]Z"')
+            fixture.run(75, extra=('--started-at', started_at), tamper=lambda candidate: enroll_example(fixture))
+            self.assertEqual(fixture.show(paths[1]), obsidian)
+            self.assertIn(EXAMPLE_ENTRY, fixture.show('catalog/apps.yaml')+'\n')
 
 
 def accepted_by_host_reader(text):
@@ -174,14 +214,14 @@ cd "{racer}" && echo code > code.txt && git add code.txt &&
             self.assertNotIn('catalog/status/runs.yaml', fixture.tip_files())
 
 
-def answering(answers):
+def answering(answers, *, received_at='2026-11-25T10:00:00Z'):
     """host_catalog._response replaced: answers maps a repository id to a saved
     body, or to an exception raised for it (a failed read)."""
     def response(rid, evidence, allowance, **kwargs):
         answer = answers[int(rid)]
         if isinstance(answer, Exception):
             raise answer
-        return answer, '2026-11-25T10:00:00Z'
+        return answer, received_at
     return patch.object(host_catalog, '_response', side_effect=response)
 
 

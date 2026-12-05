@@ -15,12 +15,33 @@ $defs:
       $schema:
         description: Names this schema and kind.
         const: ../schemas/catalog.schema.yaml#/$defs/apps
+      observed_at:
+        description: Start time of the latest collector run that successfully read repositories using this shared clock.
+        $ref: '#/$defs/time'
+      observations:
+        description: Observation records keyed by repository filename without its extension.
+        type: object
+        additionalProperties: false
+        patternProperties:
+          ^[a-z0-9][a-z0-9_.+-]{0,63}$: {$ref: '#/$defs/observation'}
       apps:
         description: Apps by AM name, in byte order.
         type: object
         additionalProperties: false
         patternProperties:
           ^[a-z0-9][a-z0-9_.+-]{0,63}$: {$ref: '#/$defs/app'}
+  observation:
+    type: object
+    additionalProperties: false
+    required: [sha256]
+    properties:
+      sha256:
+        description: SHA-256 of the repository document these observations describe.
+        type: string
+        pattern: ^[a-f0-9]{64}$
+      observed_at:
+        description: Last successful observation for a repository the latest run did not successfully read.
+        $ref: '#/$defs/time'
   app:
     description: One app; an architecture is listed only when AM has a recipe for it.
     type: object
@@ -60,10 +81,14 @@ $defs:
         type: string
         pattern: ^[A-Za-z0-9-]+/[A-Za-z0-9_.-]+$
       observed_at:
-        description: When the releases were last read from GitHub. Absent only if they never were.
+        description: When the releases were last read from GitHub, for documents with their own clock.
         $ref: '#/$defs/time'
+      observation:
+        description: The observation time for this document comes from apps.yaml.
+        type: string
+        const: apps
       history_complete:
-        description: Whether that read reached the end of the release list, which proves a missing release deleted. Present with observed_at.
+        description: Whether that read reached the end of the release list, which proves a missing release deleted. Present after a successful read.
         type: boolean
       failed_at:
         description: When the latest attempt failed; present only while the latest attempt failed, and later than observed_at.

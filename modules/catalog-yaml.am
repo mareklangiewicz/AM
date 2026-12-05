@@ -130,17 +130,26 @@ acquire() {
     fi
 }
 acquire apps.yaml
-[ "$(sh "$reader" kind "$cache/apps.yaml")" = apps ] || fail 'apps.yaml is not an apps document'
 # Revalidate cached bytes before each selection; never cache acceptance.
-source_path=$(sh "$reader" get "$cache/apps.yaml" apps "$app" repository) || fail 'unknown app or invalid app map'
+source_info=$(sh "$reader" app_source "$cache/apps.yaml" "$app") || fail 'unknown app or invalid app map'
+source_path=$(printf '%s\n' "$source_info" | sed -n '1p')
 printf '%s\n' "$source_path" | grep -Eq '^repositories/[a-z0-9][a-z0-9_.+-]{0,63}[.]yaml$' || fail 'invalid source path'
 acquire "$source_path"
 file=$cache/$source_path
 [ "$(sh "$reader" kind "$file")" = repository ] || fail "$source_path is not a repository document"
+expected_hash=$(printf '%s\n' "$source_info" | sed -n '2p')
+AM_YAML_REPOSITORY_OBSERVED_AT=''
+if [ -n "$expected_hash" ]; then
+    actual_hash=$(sha256sum < "$file") || fail 'repository hash unavailable'
+    if [ "${actual_hash%% *}" = "$expected_hash" ]; then
+        AM_YAML_REPOSITORY_OBSERVED_AT=$(printf '%s\n' "$source_info" | sed -n '3p')
+    fi
+fi
 AM_YAML_REPOSITORY=$(sh "$reader" get "$file" repository_id) || fail 'invalid repository document'
 case $AM_YAML_REPOSITORY in ''|*[!0-9]*) fail 'invalid repository ID';; esac
 case $selection in asset) operation=asset_facts;; release) operation=release_facts;; git-*) operation=git_facts;; esac
-sh "$reader" "$operation" "$file" > "$scratch/facts" || fail 'invalid repository facts'
+AM_YAML_REPOSITORY_OBSERVED_AT=$AM_YAML_REPOSITORY_OBSERVED_AT \
+    sh "$reader" "$operation" "$file" > "$scratch/facts" || fail 'invalid repository facts or catalog files out of sync'
 check_clock
 export AM_YAML_RECIPE AM_YAML_REPOSITORY AM_YAML_NOW AM_YAML_TOOL AM_YAML_INCLUDE_PUBLICATION AM_YAML_SOURCE_REPOSITORY
 export AM_YAML_OUTPUT AM_YAML_LIST_URLS AM_YAML_URL_FILTER AM_YAML_URL_PATTERN AM_YAML_URL_CONTAINS AM_YAML_SELECTED_URL

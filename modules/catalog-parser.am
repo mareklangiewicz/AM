@@ -103,14 +103,39 @@ function valid_ref(s) {
 function valid_path(s) {
     return length(s)<=1024 && s !~ /(^|\/)([.]|[.][.])(\/|$)/
 }
+function apps_rules( p) {
+    if(has("","observed_at")!=has("","observations")) fail("observed_at and observations come together")
+    for(p in node_type)
+        if(node_type[p]=="observation" && has(p,"observed_at") && "x" value(p,"observed_at")>="x" value("","observed_at"))
+            fail("repository last seen not older than the run")
+}
+function app_source( p,path,name,entry,seen) {
+    if(root_kind!="apps") fail("app source needs an apps document")
+    p=SUBSEP "apps" query
+    if(!has(p,"repository")) exit 3
+    path=value(p,"repository")
+    name=substr(path,14,length(path)-18)
+    entry=SUBSEP "observations" SUBSEP name
+    emit(path "\n")
+    if(has(entry,"sha256")) {
+        seen=has(entry,"observed_at") ? value(entry,"observed_at") : value("","observed_at")
+        emit(value(entry,"sha256") "\n" seen "\n")
+    }
+}
 function repository_rules( collected,failed,p,r,f,name,tags,branches,position,positions,files) {
-    collected=has("","observed_at"); failed=has("","failed_at")
+    collected=has("","observed_at") || has("","observation"); failed=has("","failed_at")
     if(collected!=has("","history_complete")) fail("observed_at and history_complete come together")
+    if(has("","observed_at") && has("","observation")) fail("two repository clocks")
+    if(has("","observed_at")) repository_seen=value("","observed_at")
+    if(has("","observation")) {
+        repository_seen=ENVIRON["AM_YAML_REPOSITORY_OBSERVED_AT"]
+        if(repository_seen!="" && !timestamp(repository_seen)) fail("repository observation timestamp")
+    }
     if(failed!=has("","failed_with")) fail("failed_at and failed_with come together")
     # Never collected: failed every time, or enrolled and not yet read (ticket 27).
     if(!collected && (children[SUBSEP "releases"] || has("","git_scope"))) fail("a never-collected repository has no releases or Git refs")
-    if(collected && failed && "x" value("","failed_at")<="x" value("","observed_at")) fail("failure not after observation")
-    for(p in node_type) if(node_type[p]=="release" && has(p,"observed_at") && "x" value(p,"observed_at")>="x" value("","observed_at")) fail("release last seen not older than the repository")
+    if(repository_seen!="" && failed && "x" value("","failed_at")<="x" repository_seen) fail("failure not after observation")
+    for(p in node_type) if(node_type[p]=="release" && has(p,"observed_at") && repository_seen!="" && "x" value(p,"observed_at")>="x" repository_seen) fail("release last seen not older than the repository")
     if(has("","git_scope")!=has("","git_refs")) fail("git_scope and git_refs come together")
     if(!has("","git_refs")) return
     if(value(SUBSEP "git_scope","tags_history_complete")=="true" && value(SUBSEP "git_scope","tags")!="true") fail("tag history without tags")
@@ -225,11 +250,14 @@ END {
     if(NR<1) fail("empty document")
     for(p in node_type) check_node(p)
     if(root_kind=="repository") repository_rules()
+    if(root_kind=="apps") apps_rules()
     if(root_kind=="runs") runs_rules()
     if(operation ~ /_facts$/) {
         if(root_kind!="repository") fail("facts need a repository document")
+        if(has("","observation") && repository_seen=="") fail("missing repository observation from apps.yaml")
         facts(operation)
     }
+    if(operation=="app_source") app_source()
     if(operation=="kind") emit(root_kind)
     if(operation=="get") {
         if(!(query in kind_of)) exit 3
@@ -247,7 +275,7 @@ function facts(operation, i,n,r,a,f,repo,tag,observed,base,file_rows) {
         n=in_order[i]
         if(node_type[n]=="release") {
             r=n; tag=value(r,"tag")
-            observed=(has(r,"observed_at") ? encoded[r SUBSEP "observed_at"] : encoded[SUBSEP "observed_at"])
+            observed=(has(r,"observed_at") ? encoded[r SUBSEP "observed_at"] : encode(repository_seen))
             if(operation=="release_facts")
                 emit(key_of[r] "\t\t" observed "\t" encoded[r SUBSEP "published_at"] "\t" encoded[r SUBSEP "tag"] "\t\"\"\t" \
                     stored(r,"url","https://github.com/" repo "/releases/tag/" tag) "\t" encoded[r SUBSEP "prerelease"] "\t" \
@@ -261,7 +289,7 @@ function facts(operation, i,n,r,a,f,repo,tag,observed,base,file_rows) {
                 encoded[r SUBSEP "prerelease"] "\n")
         }
         if(node_type[n]=="git_ref" && operation=="git_facts") {
-            r=n; base=encode(key_of[r]) "\t" encoded[r SUBSEP "commit"] "\t" encoded[SUBSEP "observed_at"] "\t" values[r SUBSEP "position"] "\t"
+            r=n; base=encode(key_of[r]) "\t" encoded[r SUBSEP "commit"] "\t" encode(repository_seen) "\t" values[r SUBSEP "position"] "\t"
             if(!children[r SUBSEP "files"]) emit(base "\"\"\t\"\"\t\"\"\n")
         }
         if(node_type[n]=="git_file" && operation=="git_facts")

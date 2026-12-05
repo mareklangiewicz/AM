@@ -76,15 +76,13 @@ def encode(kind, document):
     return ('\n'.join(out)+'\n').encode('utf-8')
 
 
-TOP_FIELDS = ('repository_id', 'repository', 'observed_at', 'failed_at')
+TOP_FIELDS = ('repository_id', 'repository', 'observed_at', 'observation', 'failed_at')
 
 
 def top(raw):
     """A repository document's top-level scalars, read without parsing its releases."""
     found = {}
-    for line in raw.decode('utf-8').split('\n'):
-        if line.startswith('releases:'):
-            break
+    for line in raw.split(b'\nreleases:', 1)[0].decode('utf-8').split('\n'):
         key, _, value = line.partition(': ')
         if key in TOP_FIELDS:
             found[key] = int(value) if key == 'repository_id' else json.loads(value)
@@ -127,20 +125,25 @@ def _release(record, repository):
     return fact
 
 
-def repository(previous, acquired, *, repository_id, repository):
+def repository(previous, acquired, *, repository_id, repository, observed_at=None):
     """The repository document after one successful read.
 
     A release of the previous document that this read did not return is kept
     with its last-seen time, unless the read reached the end of the release
     list: then GitHub deleted it, and only Git history keeps it.
     """
+    seen = observed_at or acquired['received_at']
     releases = {rid: _release(record, repository) for rid, record in acquired['releases'].items()}
     if previous and not acquired['history_complete']:
         for rid, kept in previous['releases'].items():
             if rid not in releases:
-                releases[rid] = dict(kept, observed_at=kept.get('observed_at', previous['observed_at']))
+                release = dict(kept, observed_at=kept.get('observed_at', previous['observed_at']))
+                if release['observed_at'] == seen:
+                    del release['observed_at']
+                releases[rid] = release
+    clock = dict(observation='apps') if observed_at else dict(observed_at=seen)
     document = dict(repository_id=repository_id, repository=repository,
-                    observed_at=acquired['received_at'], history_complete=acquired['history_complete'],
+                    **clock, history_complete=acquired['history_complete'],
                     releases=retained(releases))
     if 'git_refs' in acquired:
         document.update(git_scope=acquired['git_scope'], git_refs=acquired['git_refs'])

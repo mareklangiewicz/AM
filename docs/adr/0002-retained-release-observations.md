@@ -49,6 +49,12 @@ and releases keep `observed_at` overrides only when older
 ([times decision](../track/catalog-simplification/issues/06-simplify-catalog-times.md)).
 Response-inclusion freshness per release stands.
 
+**Note, December 5, 2026**: the [catalog format](../catalog-format.md) moves the
+repository clock to `apps.yaml` after a successful read. Repositories read
+in the same run share its start time. A repository that the run skipped or
+failed to read keeps its prior successful time. Retained releases keep their
+own observation time when they were last seen earlier.
+
 **Note, November 24, 2026**: same-tag invalidation and exact-tag replacement are
 revoked: each release ID is its own fact, twins included. "Partial absence never
 removes releases" narrows to: only proven absence removes, when the fetch reached

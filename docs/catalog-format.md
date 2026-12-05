@@ -2,7 +2,8 @@
 
 The catalog lives in `catalog/` on `main-marek`:
 
-- `apps.yaml`: every app, its repository file and its recipe labels;
+- `apps.yaml`: every app, its repository file and its recipe labels, plus
+  the collector's shared observation time and repository observation records;
 - `repositories/<name>.yaml`: what GitHub lists for one repository;
 - `status/runs.yaml`: the last 64 collector runs;
 - `status/statistics.yaml`: how old the data is.
@@ -45,8 +46,10 @@ every byte:
 
 A repository document:
 
-- has `observed_at` and `history_complete` together, or neither (never
-  collected);
+- has `history_complete` after the first successful read. It has either
+  `observation: "apps"` or its own `observed_at`, together with
+  `history_complete`. Older documents retain their own clock until their
+  next successful read;
 - has `failed_at` and `failed_with` together. A never-collected repository
   has no releases and no Git refs: only its failure, or, when it was
   enrolled and has not been read yet, nothing beyond its identity and
@@ -61,6 +64,15 @@ A repository document:
   paths have no `.` or `..` segment and at most 1 KiB, content at most 1 MiB.
 
 A run has `succeeded + failed ≤ selected ≤ enrolled`.
+
+The `apps.yaml` fields `observed_at` and `observations` come together.
+Repositories using its clock have one entry keyed by filename without the
+`.yaml` suffix, shared by every app using that repository. The default is
+the start time of the latest run that successfully read repositories.
+Skipped repositories and failed reads keep their previous successful time
+as an override when the default advances. The repository document's SHA-256
+binds its facts to that time. Readers check the digest before applying the
+clock because raw files can be cached separately.
 
 Writers also keep what readers don't check: retention (each repository's 8
 newest tags, its newest stable tag, its newest tag with a Linux download and

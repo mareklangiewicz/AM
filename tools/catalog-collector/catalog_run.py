@@ -17,11 +17,15 @@ and pushes. A push rejected by a newer commit is redone on the new tip, at
 most PUSH_ATTEMPTS times. Marek's commits touch catalog/ only to enroll or
 drop apps (an apps.yaml entry, a never-read repository file): when the tip's
 apps differ from those collect read, the tip's apps.yaml stays and nothing is
-removed. A candidate that fails validation commits only
-its run summary, with stop_reason internal, and leaves the facts as they were.
+removed. A shared-clock candidate also records the base index hash. If it
+finds a different index at publish time, the run keeps both the index and
+repository facts from the tip. A candidate that fails validation commits
+only its run summary, with stop_reason internal.
 """
 import argparse
+import hashlib
 import json
+import os
 import shutil
 import subprocess
 import time
@@ -37,6 +41,7 @@ ROOT = Path(__file__).resolve().parents[2]
 BRANCH = 'main-marek'
 PUSH_ATTEMPTS = 5
 BATCH_SIZE = 500
+DOCUMENT_BYTE_LIMIT = 2 * 1024 * 1024
 LOADER = getattr(yaml, 'CSafeLoader', yaml.SafeLoader)
 # host_catalog's stop reasons, when they stopped a run before every selected repository was read.
 STOPS = {'request_limit': 'request_budget', 'byte_limit': 'byte_budget', 'time_limit': 'time_budget',
@@ -58,13 +63,31 @@ def load(path):
     return document
 
 
+def linked_observation(apps, path, raw):
+    """Resolve the time only for the exact repository bytes the record describes."""
+    entry = apps.get('observations', {}).get(path.stem)
+    if not entry or entry['sha256'] != hashlib.sha256(raw).hexdigest():
+        raise ValueError(f'{path}: repository bytes do not match apps.yaml')
+    return entry.get('observed_at', apps['observed_at'])
+
+
 def collect(args):
     started = time.monotonic()
+    started_at = args.started_at or utc()
     checkout = Path(args.checkout)
     catalog = checkout/'catalog'
     rows, sources, names = host_catalog.enrollment(root=checkout)
     paths = {rid: catalog/'repositories'/f'{names[rid]}.yaml' for rid in sources}
-    tops = {rid: documents.top(path.read_bytes()) for rid, path in paths.items() if path.exists()}
+    apps_path = catalog/'apps.yaml'
+    old_apps = load(apps_path)
+    old_default = old_apps.get('observed_at')
+    tops, observations = {}, {}
+    for rid, path in paths.items():
+        raw = path.read_bytes()
+        top = tops[rid] = documents.top(raw)
+        if 'observation' in top:
+            top['observed_at'] = linked_observation(old_apps, path, raw)
+            observations[path.stem] = dict(old_apps['observations'][path.stem], observed_at=top['observed_at'])
     retained = {rid: dict(repository_id=top['repository_id'], repository=top['repository'],
                           attempted_at=attempted_at(top))
                 for rid, top in tops.items()}
@@ -73,21 +96,44 @@ def collect(args):
                                   metrics=metrics, acquisitions=acquisitions, root=checkout)
     output = Path(args.output)
     changed = {}
+    use_shared_clock = args.shared_clock or old_default is not None
+    default = started_at if use_shared_clock and acquisitions else old_default
+    if old_default and default < old_default:
+        raise ValueError('collector clock went backwards')
     for row in report:
         rid = str(row['repository_id'])
-        previous = load(paths[rid]) if rid in tops else None
+        previous = load(paths[rid])
         if row['status'] == 'ok':
-            document = documents.repository(previous, acquisitions[rid], repository_id=int(rid), repository=sources[rid])
+            previous_seen = tops[rid].get('observed_at')
+            if default and (default > acquisitions[rid]['received_at'] or previous_seen and default < previous_seen):
+                raise ValueError(f'{paths[rid]}: collector clock went backwards')
+            if previous_seen:
+                previous['observed_at'] = previous_seen
+            document = documents.repository(previous, acquisitions[rid], repository_id=int(rid),
+                                            repository=sources[rid], observed_at=default)
         elif 'failed_with' in row:
             document = documents.failed(previous, failed_at=row['failed_at'], failed_with=row['failed_with'],
                                         repository_id=int(rid), repository=sources[rid])
         else:
             continue  # a run-wide stop: this repository was not read
-        changed[f'repositories/{names[rid]}.yaml'] = documents.encode('repository', document)
-    changed['apps.yaml'] = documents.encode('apps', documents.apps(rows, names, root=checkout))
-    for rid in sources:
-        if f'repositories/{names[rid]}.yaml' in changed:
-            tops[rid] = documents.top(changed[f'repositories/{names[rid]}.yaml'])
+        name = names[rid]
+        raw = documents.encode('repository', document)
+        if not use_shared_clock or raw != paths[rid].read_bytes():
+            changed[f'repositories/{name}.yaml'] = raw
+        top = tops[rid] = documents.top(raw)
+        if 'observation' in top:
+            seen = default if row['status'] == 'ok' else observations[name]['observed_at']
+            observations[name] = dict(sha256=hashlib.sha256(raw).hexdigest(), observed_at=seen)
+            top['observed_at'] = seen
+    apps = documents.apps(rows, names, root=checkout)
+    if default:
+        for entry in observations.values():
+            if entry['observed_at'] == default:
+                del entry['observed_at']
+        apps.update(observed_at=default, observations=observations)
+    changed['apps.yaml'] = documents.encode('apps', apps)
+    if len(changed['apps.yaml']) > DOCUMENT_BYTE_LIMIT:
+        raise ValueError('apps.yaml exceeds the reader byte limit')
     now = args.now or utc()
     observed = [tops.get(rid, {}) for rid in sources]
     changed['status/statistics.yaml'] = documents.encode('statistics', documents.statistics(observed, measured_at=now))
@@ -98,6 +144,8 @@ def collect(args):
         target = output/'catalog'/relative
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(raw)
+    if default:
+        (output/'base-apps.sha256').write_text(hashlib.sha256(apps_path.read_bytes()).hexdigest()+'\n')
     (output/'removed.json').write_text(json.dumps(removed)+'\n')
     selected = metrics['selected_sources']
     summary = dict(reported_at=now, enrolled=len(sources), selected=selected,
@@ -111,11 +159,12 @@ def collect(args):
     (output/'run.json').write_text(json.dumps(summary)+'\n')
 
 
-def valid(path):
+def valid(path, *, observed_at=''):
     """The host's own reader accepts this document."""
     with path.open('rb') as stream:
         run = subprocess.run(['awk', '-f', str(ROOT/'modules/catalog-tables.am'), '-f', str(ROOT/'modules/catalog-parser.am')],
-                             stdin=stream, capture_output=True)
+                             stdin=stream, capture_output=True,
+                             env=dict(os.environ, AM_YAML_REPOSITORY_OBSERVED_AT=observed_at))
     if run.returncode:
         print(f'{path}: {run.stderr.decode(errors="replace").strip()}', flush=True)
     return run.returncode == 0
@@ -130,12 +179,43 @@ def enrolled(path):
     return {app: entry['repository'] for app, entry in load(path)['apps'].items()} if path.exists() else None
 
 
+def validate_links(apps, candidate, catalog):
+    """Unchanged files also need to match the new index before it is committed."""
+    for name in apps['observations']:
+        relative = f'repositories/{name}.yaml'
+        path = candidate/'catalog'/relative
+        if not path.exists():
+            path = catalog/relative
+        raw = path.read_bytes()
+        if 'observation' not in documents.top(raw):
+            raise ValueError(f'{path}: expected a repository using the apps.yaml clock')
+        linked_observation(apps, path, raw)
+
+
 def publish(args):
     candidate = Path(args.candidate)
     summary = json.loads((candidate/'run.json').read_text())
     removed = json.loads((candidate/'removed.json').read_text())
     files = sorted(p for p in (candidate/'catalog').rglob('*') if p.is_file())
-    ok = all([valid(path) for path in files])
+    apps_path = candidate/'catalog/apps.yaml'
+    ok = valid(apps_path)
+    shared = False
+    if ok:
+        apps = load(apps_path)
+        shared = 'observations' in apps
+        if shared:
+            base_hash = (candidate/'base-apps.sha256').read_text().strip()
+        for path in files:
+            if path == apps_path:
+                continue
+            try:
+                raw = path.read_bytes()
+                seen = linked_observation(apps, path, raw) if path.parent.name == 'repositories' and 'observation' in documents.top(raw) else ''
+            except (ValueError, KeyError) as error:
+                print(error, flush=True)
+                ok = False
+                continue
+            ok = valid(path, observed_at=seen) and ok
     if not ok:
         summary['stop_reason'] = 'internal'
     scratch = Path(args.scratch)
@@ -147,12 +227,28 @@ def publish(args):
         catalog = scratch/'catalog'
         # Marek's enrollment edit landed after collect read apps.yaml: the tip's
         # enrollment stands, unpointed files stay, and the next run catches up.
-        raced = ok and enrolled(catalog/'apps.yaml') != enrolled(candidate/'catalog/apps.yaml')
-        if raced:
-            print('apps.yaml changed since collect; keeping the tip\'s and removing nothing', flush=True)
+        tip_apps = catalog/'apps.yaml'
+        raced = False
         if ok:
+            if shared:
+                raced = not tip_apps.exists() or hashlib.sha256(tip_apps.read_bytes()).hexdigest() != base_hash
+            else:
+                raced = enrolled(tip_apps) != enrolled(apps_path)
+        if raced:
+            print('apps.yaml changed since collect; keeping the tip\'s enrollment', flush=True)
+            if shared:
+                summary['stop_reason'] = 'internal'
+        apply_facts = ok and not (raced and shared)
+        if apply_facts and shared:
+            try:
+                validate_links(apps, candidate, catalog)
+            except (OSError, ValueError, KeyError) as error:
+                print(error, flush=True)
+                summary['stop_reason'] = 'internal'
+                apply_facts = False
+        if apply_facts:
             for path in files:
-                if raced and path == candidate/'catalog/apps.yaml':
+                if raced and path == apps_path:
                     continue
                 target = catalog/path.relative_to(candidate/'catalog')
                 target.parent.mkdir(parents=True, exist_ok=True)
@@ -184,6 +280,8 @@ def main(argv=None):
     c.add_argument('--evidence', help='saved GitHub answers instead of the network (tests)')
     c.add_argument('--batch-size', type=int, default=BATCH_SIZE)
     c.add_argument('--now', help='the run time (tests)')
+    c.add_argument('--started-at', help='the run start time (tests)')
+    c.add_argument('--shared-clock', action='store_true', help='start storing observation times in apps.yaml')
     p = sub.add_parser('publish')
     p.add_argument('--candidate', required=True)
     p.add_argument('--remote', required=True)

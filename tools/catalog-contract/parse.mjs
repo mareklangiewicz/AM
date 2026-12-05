@@ -89,14 +89,29 @@ function check(value,rule,path,quoted) {
 }
 const validRef=s=>!/[\x00-\x1f\x7f~^:?*\\[]/.test(s)&&!s.includes('..')&&!s.includes('@{')&&!s.includes('//')&&!/[/.]$/.test(s)&&!s.endsWith('.lock')&&bytes(s)<=1024;
 const validPath=s=>bytes(s)<=1024&&!s.split('/').some(part=>part==='.'||part==='..');
+function appsRules(doc) {
+ if(own(doc,'observed_at')!==own(doc,'observations')) bad('observed_at and observations come together');
+ for(const entry of Object.values(doc.observations??{}))
+  if(own(entry,'observed_at')&&entry.observed_at>=doc.observed_at) bad('repository last seen not older than the run');
+}
+function repositoryClockRules(doc,seen) {
+ if(seen!==undefined&&!validTime(seen)) bad('repository observation timestamp');
+ if(seen&&own(doc,'failed_at')&&doc.failed_at<=seen) bad('failure not after observation');
+ for(const release of Object.values(doc.releases)) if(own(release,'observed_at')&&seen&&release.observed_at>=seen) bad('release last seen not older than the repository');
+}
+export function withRepositoryObservation(doc,observedAt) {
+ if(doc.observation!=='apps'||observedAt===undefined) bad('repository observation missing');
+ repositoryClockRules(doc,observedAt);
+ return {...doc,observed_at:observedAt};
+}
 function repositoryRules(doc) {
- const collected=own(doc,'observed_at'),failed=own(doc,'failed_at');
+ const shared=own(doc,'observation'),collected=own(doc,'observed_at')||shared,failed=own(doc,'failed_at');
  if(collected!==own(doc,'history_complete')) bad('observed_at and history_complete come together');
+ if(shared&&own(doc,'observed_at')) bad('two repository clocks');
  if(failed!==own(doc,'failed_with')) bad('failed_at and failed_with come together');
  // Never collected: failed every time, or enrolled and not yet read (ticket 27).
  if(!collected&&(Object.keys(doc.releases).length||own(doc,'git_scope'))) bad('a never-collected repository has no releases or Git refs');
- if(collected&&failed&&doc.failed_at<=doc.observed_at) bad('failure not after observation');
- for(const release of Object.values(doc.releases)) if(own(release,'observed_at')&&release.observed_at>=doc.observed_at) bad('release last seen not older than the repository');
+ repositoryClockRules(doc,doc.observed_at);
  if(own(doc,'git_scope')!==own(doc,'git_refs')) bad('git_scope and git_refs come together');
  if(!own(doc,'git_refs')) return;
  const scope=doc.git_scope,positions=new Set(); let tags=0,branches=0;
@@ -179,6 +194,7 @@ export function parseDocument(text,{maxBytes=2097152}={}) {
  if(!kind) bad('empty document');
  check(root,defs[kind],'',quoted);
  if(kind==='repository') repositoryRules(root);
+ if(kind==='apps') appsRules(root);
  if(kind==='runs') runsRules(root);
  return {kind,document:root};
 }

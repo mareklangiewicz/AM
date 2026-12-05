@@ -39,10 +39,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           # Unset: catalog_run.BATCH_SIZE.
           BATCH: ${{ vars.CATALOG_BATCH_SIZE }}
+          SHARED_CLOCK: ${{ vars.CATALOG_SHARED_CLOCK }}
         run: |
+          args=()
+          if [[ "$SHARED_CLOCK" = true ]]; then args+=(--shared-clock); fi
           python3 -B tools/catalog-collector/catalog_run.py collect \
             --checkout "$GITHUB_WORKSPACE" --output "$RUNNER_TEMP/candidate" \
-            --run-id "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" ${BATCH:+--batch-size "$BATCH"}
+            --run-id "$GITHUB_RUN_ID" --attempt "$GITHUB_RUN_ATTEMPT" ${BATCH:+--batch-size "$BATCH"} "${args[@]}"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: catalog-${{ github.run_id }}-${{ github.run_attempt }}

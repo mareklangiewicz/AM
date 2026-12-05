@@ -7,7 +7,7 @@ The catalog is the `catalog/` directory on `main-marek`
 and the catalog page read those files raw from GitHub, with no pins, refs or
 snapshots between them and `main-marek`
 ([ticket 24](../../docs/track/catalog-simplification/issues/24-cut-over-to-the-simplified-catalog.md)).
-The collector is the only writer of `catalog/`; Marek's commits never touch it.
+The collector maintains the facts. Hand edits enroll or retire apps.
 
 ## A collector run
 
@@ -40,6 +40,13 @@ Without `--evidence`, `collect` reads GitHub (`GH_TOKEN` if set).
 
 Pause collection with `gh workflow disable catalog.yml`.
 
+To roll out the shared observation clock, ship the readers, deploy the catalog
+page and update AM on the hosts before setting the Actions repository variable
+`CATALOG_SHARED_CLOCK=true`. The next run migrates each repository it successfully
+reads. Subsequent runs detect the clock in `apps.yaml` and continue using it.
+If enrollment changes while collecting with the shared clock, the publisher
+records the run and keeps the tip's facts and index together for the next run.
+
 ## What a run reads and writes
 
 `documents.py` turns what was read into documents and their exact bytes, and
@@ -56,7 +63,7 @@ last-seen `observed_at`, unless the read reached the end of the release list.
   repository file its entry points to, and that file's name is its
   repository's. Two names for one repository, a missing file, or a pointer to
   a name in `retired-names.yaml` refuses the run. A run rewrites `apps.yaml`
-  for its labels only, never adding or dropping an app.
+  for its labels and clock while keeping the enrollment.
 - `collection-recipes.txt` lists the recipe declarations ready to install from
   the catalog. Each one's app must be in `apps.yaml`, with the identity its
   repository file holds.
@@ -90,7 +97,7 @@ it any more (`retire_sources.py` did, and went with the v3 tools).
 `https://raw.githubusercontent.com/<repo>/main-marek/catalog/…` once per file
 per command, validates it, and hands the policy the facts it selects from.
 Data older than 14 days warns and still selects (ticket 23). The installed
-runtime needs shell, awk and curl only.
+runtime uses shell, awk, curl and `sha256sum` for the shared clock.
 
 ## Tests and shipping
 

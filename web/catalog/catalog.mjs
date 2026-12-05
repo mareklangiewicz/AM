@@ -1,6 +1,6 @@
 // The page reads raw main-marek/catalog/ files (docs/catalog-format.md), like AM does:
 // no pins, a bounded retry while GitHub's CDN catches up, a 2 MiB bound per file.
-import {parseDocument} from '../../tools/catalog-contract/parse.mjs';
+import {parseDocument,withRepositoryObservation} from '../../tools/catalog-contract/parse.mjs';
 import platforms from '../../tools/catalog-contract/platforms.json' with {type:'json'};
 
 export const RAW='https://raw.githubusercontent.com/mareklangiewicz/AM/main-marek/catalog/';
@@ -52,7 +52,7 @@ export class Catalog {
   this.fetcher=fetcher.bind(globalThis);this.cache=new Map();this.review=review;this.retryDelay=retryDelay;
  }
  url(path){return this.review?new URL(`../../review-data/catalog/${path}`,import.meta.url).href:RAW+path;}
- async doc(path,kind){
+ async doc(path,kind,observation){
   if(this.cache.has(path))return this.cache.get(path);
   let response;
   for(let attempt=1;;attempt++){
@@ -68,13 +68,25 @@ export class Catalog {
   const bytes=new Uint8Array(length);let offset=0;for(const chunk of chunks){bytes.set(chunk,offset);offset+=chunk.length;}
   const parsed=parseDocument(new TextDecoder('utf-8',{fatal:true}).decode(bytes));
   if(parsed.kind!==kind)throw Error(`${path}: expected a ${kind} document, got ${parsed.kind} kind`);
+  let document=parsed.document;
+  if(document.observation==='apps'){
+   const digest=observation&&new Uint8Array(await crypto.subtle.digest('SHA-256',bytes));
+   const hash=digest&&Array.from(digest,byte=>byte.toString(16).padStart(2,'0')).join('');
+   if(!observation||hash!==observation.sha256){
+    this.cache.clear();
+    throw Error(`${path}: catalog files out of sync. Try again.`);
+   }
+   document=withRepositoryObservation(document,observation.observed_at);
+  }
   if(this.cache.size>=64)this.cache.delete(this.cache.keys().next().value);
-  this.cache.set(path,parsed.document);return parsed.document;
+  this.cache.set(path,document);return document;
  }
  async apps(){return (await this.doc('apps.yaml','apps')).apps;}
  async source(path){
   if(!repositoryPath.test(path))throw Error('Invalid repository path');
-  return this.doc(path,'repository');
+  const apps=await this.doc('apps.yaml','apps');
+  const clock=apps.observations?.[path.slice(13,-5)];
+  return this.doc(path,'repository',clock&&{...clock,observed_at:clock.observed_at??apps.observed_at});
  }
  async runs(){return (await this.doc('status/runs.yaml','runs')).runs;}
  async statistics(){return this.doc('status/statistics.yaml','statistics');}

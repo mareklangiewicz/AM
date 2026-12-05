@@ -19,14 +19,15 @@ external_tool() {
         [ "$more" = yes ] || return 1
     done
 }
-usage() { echo 'usage: catalog-reader.am validate|kind|asset_facts|release_facts|git_facts FILE | get FILE KEY...' >&2; exit 2; }
+usage() { echo 'usage: catalog-reader.am validate|kind|asset_facts|release_facts|git_facts FILE | get FILE KEY... | app_source FILE APP' >&2; exit 2; }
 [ "$#" -ge 2 ] || usage
 operation=$1 file=$2; shift 2
-case $operation in validate|kind|asset_facts|release_facts|git_facts|get) ;; *) usage ;; esac
+case $operation in validate|kind|asset_facts|release_facts|git_facts|get|app_source) ;; *) usage ;; esac
 query=''
 case $operation in
     validate|kind|asset_facts|release_facts|git_facts) [ "$#" -eq 0 ] || usage ;;
     get) [ "$#" -ge 1 ] || usage ;;
+    app_source) [ "$#" -eq 1 ] || usage ;;
     *) usage ;;
 esac
 for key do

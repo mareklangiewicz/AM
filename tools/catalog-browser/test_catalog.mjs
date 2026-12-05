@@ -1,6 +1,7 @@
 // The page's catalog client: raw main-marek/catalog/ files through a fake fetch.
 // Documents are the contract's worked examples (tools/catalog-contract/examples/).
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {Catalog,RAW,releaseFacts,guess,gitFacts,failure} from '../../web/catalog/catalog.mjs';
@@ -45,6 +46,25 @@ test('release facts fill derived URLs and inherited last-seen times',async()=>{
  assert.equal(twin.assets['110'].url,'https://cdn.example.org/app?x=a:b#part');
  assert.equal(twin.source_zip_url,'https://example.org/src.zip');
  assert.equal(twin.source_tar_url,'https://api.github.com/repos/example/app/tarball/nightly');
+});
+
+test('a shared observation clock only applies to the matching repository bytes',async()=>{
+ const repo=FILES['repositories/example.yaml'].replace('observed_at: "2026-11-24T10:00:00Z"','observation: "apps"');
+ const sha=createHash('sha256').update(repo).digest('hex');
+ const apps=FILES['apps.yaml'].replace('\napps:',`
+observed_at: "2026-11-26T10:00:00Z"
+observations:
+  "example":
+    sha256: "${sha}"
+    observed_at: "2026-11-24T11:00:00Z"
+apps:`);
+ const files={...FILES,'apps.yaml':apps,'repositories/example.yaml':repo};
+ const client=new Catalog(transport(files).fetcher,quick);
+ const source=await client.source('repositories/example.yaml');
+ assert.equal(releaseFacts(source,'9').observed_at,'2026-11-20T10:00:00Z');
+ assert.equal(releaseFacts(source,'11').observed_at,'2026-11-24T11:00:00Z');
+ const mismatched={...files,'repositories/example.yaml':repo.replace('example/app','example/renamed')};
+ await assert.rejects(new Catalog(transport(mismatched).fetcher,quick).source('repositories/example.yaml'),/out of sync/);
 });
 
 test('a file the CDN has not served yet is retried; a lasting 404 refuses and a later read retries',async()=>{
