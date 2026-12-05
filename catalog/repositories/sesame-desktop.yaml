@@ -1,115 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1337335482
 repository: "usesesame/sesame-desktop"
-observed_at: "2026-11-28T13:07:28Z"
+observation: "apps"
 history_complete: true
 releases:
-  "403230486":
-    tag: "v0.3.0"
-    title: "Sesame v0.3.0"
-    published_at: "2026-10-04T22:12:41Z"
-    prerelease: false
-    assets:
-      "610790892":
-        name: "Sesame_0.3.0_x64-setup.exe"
-        size: 7070192
-        sha256pre: "90d76f3acbfe6541"
-      "610790893":
-        name: "Sesame_0.3.0_x64-setup.exe.sigstore.json"
-        size: 10879
-        sha256pre: "abffc104421e4f62"
-      "610790894":
-        name: "SHA256SUMS"
-        size: 467
-        sha256pre: "e20c1036c523a66c"
-      "610790896":
-        name: "latest.json"
-        size: 2123
-        sha256pre: "3f90a3ca366bef1f"
-      "610790899":
-        name: "Sesame_0.3.0_x64-setup.exe.sig"
-        size: 416
-        sha256pre: "82184abad9eea551"
-      "610790920":
-        name: "sesame-0.3.0-windows-x86_64.release.json"
-        size: 2504
-        sha256pre: "17dcb14e34e2740b"
-      "610790925":
-        name: "sesame-0.3.0-windows-x86_64.release.json.sigstore.json"
-        size: 11023
-        sha256pre: "6a3261c0f6336abf"
-      "610790927":
-        name: "sesame-0.3.0.cdx.json"
-        size: 304786
-        sha256pre: "0271892f428c2baa"
-      "610790928":
-        name: "sigstore-evidence.json"
-        size: 874
-        sha256pre: "932d38afb42ed903"
-      "610790955":
-        name: "verify-sesame-release.ps1"
-        size: 4138
-        sha256pre: "756c735237827a27"
-      "612389384":
-        name: "Sesame_0.3.0_amd64.AppImage.sigstore.json"
-        size: 10783
-        sha256pre: "27fdfbea3598b444"
-      "612389386":
-        name: "Sesame-0.3.0-1.x86_64.rpm"
-        size: 8281628
-        sha256pre: "01dc734775c3b2a7"
-      "612389387":
-        name: "Sesame_0.3.0_amd64.AppImage"
-        size: 83589624
-        sha256pre: "2d982bb84159c4f7"
-      "612389388":
-        name: "Sesame_0.3.0_amd64.deb.sigstore.json"
-        size: 10835
-        sha256pre: "f28bab87046bee94"
-      "612389389":
-        name: "Sesame_0.3.0_amd64.deb"
-        size: 8279104
-        sha256pre: "6b23dfe08719fd92"
-      "612389410":
-        name: "Sesame-0.3.0-1.x86_64.rpm.sigstore.json"
-        size: 10831
-        sha256pre: "2598e6130ed5aa27"
-      "612389415":
-        name: "sesame-0.3.0-linux-x86_64.release.json"
-        size: 2253
-        sha256pre: "bdca423cf1c66bdb"
-      "612389435":
-        name: "sesame-0.3.0-linux-x86_64.release.json.sigstore.json"
-        size: 10931
-        sha256pre: "6869570aa3ef9ba0"
-      "612389436":
-        name: "linux-sigstore-evidence.json"
-        size: 1423
-        sha256pre: "a8221c040fa9163e"
-      "612389442":
-        name: "SHA256SUMS-linux"
-        size: 750
-        sha256pre: "656da1e6c440dd79"
-      "612389448":
-        name: "sesame-linux.cdx.json"
-        size: 304786
-        sha256pre: "0271892f428c2baa"
-      "612389454":
-        name: "linux-shipped-package.json"
-        size: 1256
-        sha256pre: "9f03c87bf16db4d3"
-      "612389463":
-        name: "linux-rpm-shipped-package.json"
-        size: 1283
-        sha256pre: "ab3ed8700d538a10"
-      "612389471":
-        name: "linux-appimage-shipped-package.json"
-        size: 1134
-        sha256pre: "86da09a4cbf81f7f"
-      "612389476":
-        name: "linux-installed-package.json"
-        size: 2716
-        sha256pre: "ad513e8a080f7b6e"
   "416487040":
     tag: "v0.4.1"
     title: "Sesame v0.4.1"
@@ -328,10 +222,10 @@ releases:
     published_at: "2026-10-25T18:55:01Z"
     prerelease: true
     assets:
-      "804580896":
+      "836774366":
         name: "freshness.json"
         size: 209
-        sha256pre: "3ab0312997e069a7"
+        sha256pre: "c75e4bc85a656c62"
   "424499634":
     tag: "v0.5.1"
     title: "Sesame v0.5.1"
@@ -756,3 +650,17 @@ releases:
         name: "verify-sesame-release.ps1"
         size: 4138
         sha256pre: "756c735237827a27"
+  "464438882":
+    tag: "webkit-runtime-1fe881a9c214c7a2da19028514cb510b64a3b5e24dce1f70d33e8db619750272"
+    title: "WebKitGTK 2.54.3 runtime for the AppImage"
+    published_at: "2026-12-01T07:55:52Z"
+    prerelease: true
+    assets:
+      "816367458":
+        name: "webkit-runtime-1fe881a9c214c7a2da19028514cb510b64a3b5e24dce1f70d33e8db619750272.tar.gz.sigstore.json"
+        size: 10467
+        sha256pre: "6661fe7278b0e3b3"
+      "816367460":
+        name: "webkit-runtime-1fe881a9c214c7a2da19028514cb510b64a3b5e24dce1f70d33e8db619750272.tar.gz"
+        size: 66844518
+        sha256pre: "1bc2981ef890f48d"

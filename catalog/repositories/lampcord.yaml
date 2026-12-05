@@ -1,9 +1,407 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1323197166
 repository: "l6t9/Lampcord"
-observed_at: "2026-11-28T13:05:30Z"
-history_complete: false
+observation: "apps"
+history_complete: true
 releases:
+  "401307419":
+    tag: "nightly"
+    title: "Lampcord Nightly"
+    published_at: "2026-12-05T17:50:33Z"
+    prerelease: true
+    assets:
+      "837637961":
+        name: "lampcord-android-1.0.8+7f2bedb.apk"
+        url: "https://github.com/l6t9/Lampcord/releases/download/nightly/lampcord-android-1.0.8%2B7f2bedb.apk"
+        size: 30750642
+        sha256pre: "03b03ec1a5ae3129"
+      "837637962":
+        name: "lampcord-desktop-windows-x64-1.0.8+7f2bedb.zip"
+        url: "https://github.com/l6t9/Lampcord/releases/download/nightly/lampcord-desktop-windows-x64-1.0.8%2B7f2bedb.zip"
+        size: 157949028
+        sha256pre: "ec803df716c7f420"
+      "837637963":
+        name: "lampcord-desktop-macos-arm64-1.0.8+7f2bedb.dmg"
+        url: "https://github.com/l6t9/Lampcord/releases/download/nightly/lampcord-desktop-macos-arm64-1.0.8%2B7f2bedb.dmg"
+        size: 141909282
+        sha256pre: "0f33b16dcef9cccf"
+      "837637969":
+        name: "lampcord-desktop-linux-x64-1.0.8+7f2bedb.AppImage"
+        url: "https://github.com/l6t9/Lampcord/releases/download/nightly/lampcord-desktop-linux-x64-1.0.8%2B7f2bedb.AppImage"
+        size: 160217592
+        sha256pre: "aad803c8b17146c5"
+  "410063329":
+    tag: "v1.0.3"
+    title: "Lampcord 1.0.3"
+    published_at: "2026-10-12T01:57:09Z"
+    prerelease: false
+    assets:
+      "632359108":
+        name: "lampcord-1.0.3-build-info.json"
+        size: 297
+        sha256pre: "48253bb5ee346f5e"
+      "632359109":
+        name: "lampcord-android.apk"
+        size: 21258984
+        sha256pre: "4c683c167f518bc5"
+      "632359112":
+        name: "SHA256SUMS"
+        size: 1203
+        sha256pre: "27e19894cfd223e4"
+      "632359115":
+        name: "lampcord-android-1.0.3.apk"
+        size: 21258984
+        sha256pre: "4c683c167f518bc5"
+      "632359116":
+        name: "CHANGELOG.md"
+        size: 647
+        sha256pre: "773487d764f5cdb7"
+      "632359135":
+        name: "lampcord-desktop-linux-x64-1.0.3.AppImage"
+        size: 157858296
+        sha256pre: "ef2fb94bb6d9b141"
+      "632359138":
+        name: "lampcord-desktop-linux-x64-1.0.3.deb"
+        size: 133069464
+        sha256pre: "55dd746cacac20ed"
+      "632359143":
+        name: "lampcord-desktop-linux-x64-1.0.3.jar"
+        size: 140378493
+        sha256pre: "5c6eec1bb4ab2316"
+      "632359197":
+        name: "lampcord-desktop-linux-x64-1.0.3.rpm"
+        size: 134416818
+        sha256pre: "68a3e62c402d85a0"
+      "632359222":
+        name: "lampcord-desktop-linux-x64.AppImage"
+        size: 157858296
+        sha256pre: "ef2fb94bb6d9b141"
+      "632359481":
+        name: "lampcord-desktop-linux-x86_64-1.0.3.pkg.tar.xz"
+        size: 133338504
+        sha256pre: "e8e0940adb950a7a"
+      "632359499":
+        name: "lampcord-desktop-macos-1.0.3.dmg"
+        size: 148390787
+        sha256pre: "9fcc18990c08cbaf"
+      "632359531":
+        name: "lampcord-desktop-macos.dmg"
+        size: 148390787
+        sha256pre: "9fcc18990c08cbaf"
+      "632359538":
+        name: "lampcord-desktop-windows-x64-1.0.3-setup.exe"
+        size: 145384038
+        sha256pre: "5d830505f02230b6"
+      "632359554":
+        name: "lampcord-desktop-windows-x64-1.0.3.zip"
+        size: 157243912
+        sha256pre: "29952c20bb8adbd8"
+      "632359684":
+        name: "lampcord-desktop-windows-x64.zip"
+        size: 157243912
+        sha256pre: "29952c20bb8adbd8"
+      "632359740":
+        name: "lampcord-ios-1.0.3.ipa"
+        size: 28402260
+        sha256pre: "fa02d72cbaf48727"
+      "632359811":
+        name: "lampcord-ios.ipa"
+        size: 28402260
+        sha256pre: "fa02d72cbaf48727"
+      "635179652":
+        name: "lampcord-desktop-linux-x64-1.0.3.tar.gz"
+        size: 134320972
+        sha256pre: "8588c732d246cab3"
+  "411067314":
+    tag: "v1.0.4"
+    title: "Lampcord 1.0.4"
+    published_at: "2026-10-12T23:14:25Z"
+    prerelease: false
+    assets:
+      "635255980":
+        name: "lampcord-bin-1.0.4-aur.tar.gz"
+        size: 1136
+        sha256pre: "3ff107e482134da9"
+      "635255982":
+        name: "lampcord-1.0.4-build-info.json"
+        size: 297
+        sha256pre: "e6ea3e087104d073"
+      "635255983":
+        name: "CHANGELOG.md"
+        size: 1126
+        sha256pre: "144298535d7f1d08"
+      "635255985":
+        name: "lampcord-android-1.0.4.apk"
+        size: 21258988
+        sha256pre: "0dd2f39b32fa8764"
+      "635255987":
+        name: "SHA256SUMS"
+        size: 1405
+        sha256pre: "4184ef37e952d21c"
+      "635256000":
+        name: "lampcord-desktop-linux-x64-1.0.4.AppImage"
+        size: 157870584
+        sha256pre: "dab4a244ed7c79b7"
+      "635256009":
+        name: "lampcord-desktop-linux-x64-1.0.4.jar"
+        size: 140384849
+        sha256pre: "6e1becd3283b55c0"
+      "635256010":
+        name: "lampcord-desktop-linux-x64-1.0.4.deb"
+        size: 133078046
+        sha256pre: "d492103339419728"
+      "635256018":
+        name: "lampcord-desktop-linux-x64-1.0.4.rpm"
+        size: 134422036
+        sha256pre: "caa8ab514388480d"
+      "635256027":
+        name: "lampcord-desktop-linux-x64-1.0.4.tar.gz"
+        size: 134326010
+        sha256pre: "1c2f1774f109d70d"
+      "635256119":
+        name: "lampcord-desktop-linux-x86_64-1.0.4.pkg.tar.xz"
+        size: 133348700
+        sha256pre: "1c7f34414b27ad47"
+      "635256136":
+        name: "lampcord-desktop-macos-1.0.4.dmg"
+        size: 148393168
+        sha256pre: "45caedd697b0ab74"
+      "635256157":
+        name: "lampcord-desktop-windows-x64-1.0.4-setup.exe"
+        size: 145388867
+        sha256pre: "1178b22c72d83cd5"
+      "635256166":
+        name: "lampcord-desktop-windows-x64-1.0.4.zip"
+        size: 157249767
+        sha256pre: "6858c72e62e45040"
+      "635256168":
+        name: "lampcord-ios-1.0.4.ipa"
+        size: 28379306
+        sha256pre: "e2dca3de2de2df2d"
+  "411067399":
+    tag: "stable"
+    title: "Lampcord (Stable)"
+    published_at: "2026-10-12T23:14:28Z"
+    prerelease: false
+    assets:
+      "749674317":
+        name: "lampcord-android.apk"
+        size: 25181540
+        sha256pre: "a8286eeb57f688a1"
+      "749674318":
+        name: "lampcord-desktop-linux-x64.AppImage"
+        size: 164321784
+        sha256pre: "9dc357ca4d667373"
+      "749674322":
+        name: "lampcord-desktop-macos.dmg"
+        size: 154375749
+        sha256pre: "0e39257428e751ad"
+      "749674323":
+        name: "lampcord-ios.ipa"
+        size: 37110387
+        sha256pre: "519677ec310489a0"
+      "749674324":
+        name: "lampcord-desktop-windows-x64.zip"
+        size: 163878168
+        sha256pre: "ac7916fbf9248c69"
+  "428324840":
+    tag: "v1.0.5"
+    title: "Lampcord 1.0.5"
+    published_at: "2026-10-29T19:49:00Z"
+    prerelease: false
+    assets:
+      "689714706":
+        name: "lampcord-android-1.0.5.apk"
+        size: 24832200
+        sha256pre: "b0f897bb452fbf87"
+      "689714711":
+        name: "SHA256SUMS"
+        size: 1405
+        sha256pre: "b56e414cc5a3aa7c"
+      "689714712":
+        name: "CHANGELOG.md"
+        size: 1023
+        sha256pre: "d90b9d9bb3b42d4e"
+      "689714713":
+        name: "lampcord-bin-1.0.5-aur.tar.gz"
+        size: 1194
+        sha256pre: "686ecd0bf1b32435"
+      "689714715":
+        name: "lampcord-1.0.5-build-info.json"
+        size: 297
+        sha256pre: "2775cd369bcd5d0b"
+      "689714735":
+        name: "lampcord-desktop-linux-x64-1.0.5.AppImage"
+        size: 163478008
+        sha256pre: "c1086b8e84403bfe"
+      "689714736":
+        name: "lampcord-desktop-linux-x64-1.0.5.deb"
+        size: 173908330
+        sha256pre: "f345fd217985eb8e"
+      "689714739":
+        name: "lampcord-desktop-linux-x64-1.0.5.jar"
+        size: 147408581
+        sha256pre: "2e42b7ca90a32f85"
+      "689714742":
+        name: "lampcord-desktop-linux-x64-1.0.5.rpm"
+        size: 178189837
+        sha256pre: "3039560de5e775ce"
+      "689714786":
+        name: "lampcord-desktop-linux-x64-1.0.5.tar.gz"
+        size: 178028968
+        sha256pre: "95fd2680c7e092de"
+      "689715370":
+        name: "lampcord-desktop-linux-x86_64-1.0.5.pkg.tar.xz"
+        size: 173445256
+        sha256pre: "cceba7263650cc06"
+      "689715423":
+        name: "lampcord-desktop-macos-1.0.5.dmg"
+        size: 153964680
+        sha256pre: "7658f4c4c6e6188d"
+      "689715495":
+        name: "lampcord-desktop-windows-x64-1.0.5-setup.exe"
+        size: 151022997
+        sha256pre: "a0b8a2918f6f254c"
+      "689715505":
+        name: "lampcord-desktop-windows-x64-1.0.5.zip"
+        size: 163168577
+        sha256pre: "0e35d6fc52bf6e46"
+      "689715523":
+        name: "lampcord-ios-1.0.5.ipa"
+        size: 36645240
+        sha256pre: "eb049302eaefdde7"
+  "432923661":
+    tag: "v1.0.6"
+    title: "Lampcord 1.0.6"
+    published_at: "2026-11-03T16:08:36Z"
+    prerelease: false
+    assets:
+      "706215753":
+        name: "lampcord-android-1.0.6.apk"
+        size: 24881400
+        sha256pre: "9ade75c8f3ee0598"
+      "706215755":
+        name: "lampcord-1.0.6-build-info.json"
+        size: 297
+        sha256pre: "569d96953f6a2df7"
+      "706215764":
+        name: "CHANGELOG.md"
+        size: 1223
+        sha256pre: "7bf658bf3dc792f1"
+      "706215767":
+        name: "SHA256SUMS"
+        size: 1405
+        sha256pre: "39076ee0b5eccc7f"
+      "706215769":
+        name: "lampcord-bin-1.0.6-aur.tar.gz"
+        size: 1197
+        sha256pre: "9784248bf7a755d8"
+      "706215816":
+        name: "lampcord-desktop-linux-x64-1.0.6.AppImage"
+        size: 163912184
+        sha256pre: "1f9196d2edc3eb75"
+      "706215820":
+        name: "lampcord-desktop-linux-x64-1.0.6.deb"
+        size: 174374186
+        sha256pre: "ab4f47660019de22"
+      "706215832":
+        name: "lampcord-desktop-linux-x64-1.0.6.jar"
+        size: 147872720
+        sha256pre: "8c1a7c8bad44b9ee"
+      "706215835":
+        name: "lampcord-desktop-linux-x64-1.0.6.rpm"
+        size: 174407043
+        sha256pre: "b2d9e1bac2ea696a"
+      "706215905":
+        name: "lampcord-desktop-linux-x64-1.0.6.tar.gz"
+        size: 178473364
+        sha256pre: "ff4b9eafddec0242"
+      "706216222":
+        name: "lampcord-desktop-linux-x86_64-1.0.6.pkg.tar.xz"
+        size: 173910328
+        sha256pre: "67d0cd55058db542"
+      "706216720":
+        name: "lampcord-desktop-windows-x64-1.0.6-setup.exe"
+        size: 151275131
+        sha256pre: "110fbd5a884af5de"
+      "706216721":
+        name: "lampcord-desktop-windows-x64-1.0.6.zip"
+        size: 163464852
+        sha256pre: "4207b9ce10577b8c"
+      "706216722":
+        name: "lampcord-ios-1.0.6.ipa"
+        size: 36696666
+        sha256pre: "950fc8c78d948f6d"
+      "706216726":
+        name: "lampcord-desktop-macos-1.0.6.dmg"
+        size: 153909706
+        sha256pre: "929539414ffde486"
+  "438352821":
+    tag: "v1.0.7"
+    title: "Lampcord 1.0.7"
+    published_at: "2026-11-08T16:01:55Z"
+    prerelease: false
+    assets:
+      "724432959":
+        name: "lampcord-bin-1.0.7-aur.tar.gz"
+        size: 1192
+        sha256pre: "96892500c81f18ec"
+      "724432960":
+        name: "lampcord-1.0.7-build-info.json"
+        size: 297
+        sha256pre: "63a00c1adc3be280"
+      "724432961":
+        name: "SHA256SUMS"
+        size: 1405
+        sha256pre: "ce95ecea95569e12"
+      "724432962":
+        name: "CHANGELOG.md"
+        size: 938
+        sha256pre: "ed4adfe56d90d451"
+      "724432968":
+        name: "lampcord-android-1.0.7.apk"
+        size: 24988512
+        sha256pre: "957f072820641bd9"
+      "724432989":
+        name: "lampcord-desktop-linux-x64-1.0.7.AppImage"
+        size: 164121080
+        sha256pre: "919057548e5501ca"
+      "724432997":
+        name: "lampcord-desktop-linux-x64-1.0.7.deb"
+        size: 174567996
+        sha256pre: "814a935982270cc1"
+      "724433002":
+        name: "lampcord-desktop-linux-x64-1.0.7.jar"
+        size: 148086709
+        sha256pre: "2ed2f68f64d03dc6"
+      "724433007":
+        name: "lampcord-desktop-linux-x64-1.0.7.rpm"
+        size: 174608826
+        sha256pre: "703df4f085d407f9"
+      "724433048":
+        name: "lampcord-desktop-linux-x64-1.0.7.tar.gz"
+        size: 178679307
+        sha256pre: "30c8f528f9e371f0"
+      "724433243":
+        name: "lampcord-desktop-linux-x86_64-1.0.7.pkg.tar.xz"
+        size: 174100168
+        sha256pre: "aa4e6b5d57bbe746"
+      "724433291":
+        name: "lampcord-desktop-macos-1.0.7.dmg"
+        size: 154151999
+        sha256pre: "f5f72efed37d4173"
+      "724433308":
+        name: "lampcord-desktop-windows-x64-1.0.7-setup.exe"
+        size: 151481394
+        sha256pre: "9136f8bd3d2082d2"
+      "724433330":
+        name: "lampcord-desktop-windows-x64-1.0.7.zip"
+        size: 163668738
+        sha256pre: "00c55315d99caf03"
+      "724433336":
+        name: "lampcord-ios-1.0.7.ipa"
+        size: 36837949
+        sha256pre: "f9b81626381d9c8b"
   "445781821":
     tag: "v1.0.8"
     title: "Lampcord 1.0.8"
@@ -70,367 +468,3 @@ releases:
         name: "lampcord-ios-1.0.8.ipa"
         size: 37110387
         sha256pre: "519677ec310489a0"
-  "455822581":
-    tag: "v1.0.8-nightly.237"
-    title: "Lampcord Nightly (1.0.8-nightly.237)"
-    published_at: "2026-11-23T18:26:34Z"
-    prerelease: true
-    assets:
-      "784095690":
-        name: "lampcord-desktop-macos-arm64-1.0.8.dmg"
-        size: 151100931
-        sha256pre: "9f603cd3f364e19b"
-      "784096356":
-        name: "lampcord-desktop-linux-x64-1.0.8.deb"
-        size: 174751956
-        sha256pre: "d48371bdf5bcbe52"
-      "784096357":
-        name: "lampcord-desktop-linux-x64-1.0.8.rpm"
-        size: 174775562
-        sha256pre: "06d17709e98d5537"
-      "784096358":
-        name: "lampcord-desktop-linux-x64-1.0.8.jar"
-        size: 148202788
-        sha256pre: "121565e16eef37a1"
-      "784096361":
-        name: "lampcord-desktop-linux-x86_64-1.0.8.pkg.tar.xz"
-        size: 174249832
-        sha256pre: "0b00f05aa3aca939"
-      "784096823":
-        name: "lampcord-desktop-linux-x64-1.0.8.tar.gz"
-        size: 178849707
-        sha256pre: "efbdf4a595d68e6b"
-      "784096827":
-        name: "lampcord-bin-1.0.8-aur.tar.gz"
-        size: 1198
-        sha256pre: "2a7680fa4bc3c57d"
-      "784097168":
-        name: "lampcord-desktop-linux-x64-1.0.8.AppImage"
-        size: 161192440
-        sha256pre: "0e3555c4ddd45b78"
-      "784098475":
-        name: "lampcord-desktop-windows-x64-1.0.8.zip"
-        size: 160723717
-        sha256pre: "0aec3ce0315a75d7"
-      "784100951":
-        name: "lampcord-android-1.0.8-nightly.237.apk"
-        size: 25477908
-        sha256pre: "a7d79591247e52ec"
-  "455842761":
-    tag: "v1.0.8-nightly.238"
-    title: "Lampcord Nightly (1.0.8-nightly.238)"
-    published_at: "2026-11-23T18:46:29Z"
-    prerelease: true
-    assets:
-      "784149421":
-        name: "lampcord-android-1.0.8-nightly.238.apk"
-        size: 25477908
-        sha256pre: "a03a6361de303371"
-      "784155675":
-        name: "lampcord-desktop-linux-x64-1.0.8.jar"
-        size: 148202485
-        sha256pre: "c3750010c2da7857"
-      "784155676":
-        name: "lampcord-desktop-linux-x64-1.0.8.deb"
-        size: 174747010
-        sha256pre: "d7e6669632810b1d"
-      "784155677":
-        name: "lampcord-desktop-linux-x86_64-1.0.8.pkg.tar.xz"
-        size: 174244508
-        sha256pre: "6cbd44d6672dfb69"
-      "784155679":
-        name: "lampcord-desktop-linux-x64-1.0.8.rpm"
-        size: 174777010
-        sha256pre: "d2c33e5ef6cdcfb1"
-      "784155980":
-        name: "lampcord-desktop-linux-x64-1.0.8.tar.gz"
-        size: 178848897
-        sha256pre: "ea046e9b26e384a2"
-      "784155982":
-        name: "lampcord-bin-1.0.8-aur.tar.gz"
-        size: 1200
-        sha256pre: "5b8068e72ad750b3"
-      "784156178":
-        name: "lampcord-desktop-linux-x64-1.0.8.AppImage"
-        size: 161192440
-        sha256pre: "589172203bab84a9"
-      "784162139":
-        name: "lampcord-desktop-windows-x64-1.0.8.zip"
-        size: 160723565
-        sha256pre: "8d6435288b48e2cd"
-      "784184951":
-        name: "lampcord-desktop-macos-arm64-1.0.8.dmg"
-        size: 151127367
-        sha256pre: "7b64af9f8fc68fa0"
-  "455897019":
-    tag: "v1.0.8-nightly.239"
-    title: "Lampcord Nightly (1.0.8-nightly.239)"
-    published_at: "2026-11-23T19:31:52Z"
-    prerelease: true
-    assets:
-      "784291831":
-        name: "lampcord-desktop-windows-x64-1.0.8.zip"
-        size: 160720037
-        sha256pre: "be51f48a87fb3181"
-      "784295047":
-        name: "lampcord-desktop-linux-x64-1.0.8.rpm"
-        size: 174766558
-        sha256pre: "02437bdbd46c98fd"
-      "784295059":
-        name: "lampcord-desktop-linux-x64-1.0.8.jar"
-        size: 148199124
-        sha256pre: "77070a146194772d"
-      "784295060":
-        name: "lampcord-desktop-linux-x64-1.0.8.deb"
-        size: 174748724
-        sha256pre: "bf4d7e539ae906fa"
-      "784295061":
-        name: "lampcord-desktop-linux-x86_64-1.0.8.pkg.tar.xz"
-        size: 174249184
-        sha256pre: "f4ebb78d8d0dd840"
-      "784296315":
-        name: "lampcord-bin-1.0.8-aur.tar.gz"
-        size: 1202
-        sha256pre: "199d819d87162265"
-      "784296316":
-        name: "lampcord-desktop-linux-x64-1.0.8.tar.gz"
-        size: 178847932
-        sha256pre: "0b1f3413148844e0"
-      "784296563":
-        name: "lampcord-android-1.0.8-nightly.239.apk"
-        size: 25461524
-        sha256pre: "8a1a9fb1353b76c0"
-      "784296779":
-        name: "lampcord-desktop-linux-x64-1.0.8.AppImage"
-        size: 161184248
-        sha256pre: "8c5b202ba78febda"
-      "784322163":
-        name: "lampcord-desktop-macos-arm64-1.0.8.dmg"
-        size: 151121713
-        sha256pre: "6e2c8caa75d7a3b1"
-  "455918275":
-    tag: "v1.0.8-nightly.240"
-    title: "Lampcord Nightly (1.0.8-nightly.240)"
-    published_at: "2026-11-23T19:53:46Z"
-    prerelease: true
-    assets:
-      "784351070":
-        name: "lampcord-desktop-windows-x64-1.0.8.zip"
-        size: 160723630
-        sha256pre: "64d6be817b18dc3f"
-      "784352528":
-        name: "lampcord-android-1.0.8-nightly.240.apk"
-        size: 25477908
-        sha256pre: "35054b2e12c10e38"
-      "784355172":
-        name: "lampcord-desktop-linux-x64-1.0.8.jar"
-        size: 148202510
-        sha256pre: "f03d5ceb1445b01d"
-      "784355183":
-        name: "lampcord-desktop-linux-x64-1.0.8.rpm"
-        size: 174774230
-        sha256pre: "04ae93473c0a9f60"
-      "784355185":
-        name: "lampcord-desktop-linux-x86_64-1.0.8.pkg.tar.xz"
-        size: 174281776
-        sha256pre: "3a62ff7ba3b54625"
-      "784355191":
-        name: "lampcord-desktop-linux-x64-1.0.8.deb"
-        size: 174751178
-        sha256pre: "5c9643f3605b760b"
-      "784356410":
-        name: "lampcord-bin-1.0.8-aur.tar.gz"
-        size: 1200
-        sha256pre: "3bb706aa329edc7d"
-      "784356413":
-        name: "lampcord-desktop-linux-x64-1.0.8.tar.gz"
-        size: 178848898
-        sha256pre: "6dfe1e25808c5ad6"
-      "784356769":
-        name: "lampcord-desktop-linux-x64-1.0.8.AppImage"
-        size: 161192440
-        sha256pre: "65c17c719dcc6964"
-  "455941066":
-    tag: "v1.0.8-nightly.241"
-    title: "Lampcord Nightly (1.0.8-nightly.241)"
-    published_at: "2026-11-23T20:13:18Z"
-    prerelease: true
-    assets:
-      "784411307":
-        name: "lampcord-android-1.0.8-nightly.241.apk"
-        size: 25461524
-        sha256pre: "fe1d205b694797b4"
-      "784412069":
-        name: "lampcord-desktop-linux-x86_64-1.0.8.pkg.tar.xz"
-        size: 174290972
-        sha256pre: "9240913c9bd921b4"
-      "784412071":
-        name: "lampcord-desktop-linux-x64-1.0.8.jar"
-        size: 148202400
-        sha256pre: "5a434785cff506fc"
-      "784412072":
-        name: "lampcord-desktop-linux-x64-1.0.8.deb"
-        size: 174747360
-        sha256pre: "d3ccfc3b0010e042"
-      "784412073":
-        name: "lampcord-desktop-linux-x64-1.0.8.rpm"
-        size: 174777979
-        sha256pre: "736a86c0fcec9d40"
-      "784412520":
-        name: "lampcord-bin-1.0.8-aur.tar.gz"
-        size: 1201
-        sha256pre: "cfa922def341e968"
-      "784412521":
-        name: "lampcord-desktop-linux-x64-1.0.8.tar.gz"
-        size: 178848627
-        sha256pre: "e6073db5f365c1d4"
-      "784412909":
-        name: "lampcord-desktop-linux-x64-1.0.8.AppImage"
-        size: 161192440
-        sha256pre: "334951e528a407ae"
-      "784414064":
-        name: "lampcord-desktop-windows-x64-1.0.8.zip"
-        size: 160723442
-        sha256pre: "dde44d0317b71707"
-  "455968369":
-    tag: "v1.0.8-nightly.242"
-    title: "Lampcord Nightly (1.0.8-nightly.242)"
-    published_at: "2026-11-23T20:37:11Z"
-    prerelease: true
-    assets:
-      "784479216":
-        name: "lampcord-desktop-linux-x64-1.0.8.rpm"
-        size: 174767354
-        sha256pre: "fa2e6187162415e2"
-      "784479217":
-        name: "lampcord-desktop-linux-x86_64-1.0.8.pkg.tar.xz"
-        size: 174246608
-        sha256pre: "2d7ca1e5847d45d5"
-      "784479218":
-        name: "lampcord-desktop-linux-x64-1.0.8.jar"
-        size: 148200481
-        sha256pre: "4327ec8fda0577e2"
-      "784479219":
-        name: "lampcord-desktop-linux-x64-1.0.8.deb"
-        size: 174743074
-        sha256pre: "0acb37bcde40a899"
-      "784479580":
-        name: "lampcord-bin-1.0.8-aur.tar.gz"
-        size: 1202
-        sha256pre: "ecd198a91b089de6"
-      "784479597":
-        name: "lampcord-desktop-linux-x64-1.0.8.tar.gz"
-        size: 178845542
-        sha256pre: "0e94ef7ce7b59bd4"
-      "784480185":
-        name: "lampcord-desktop-linux-x64-1.0.8.AppImage"
-        size: 161188344
-        sha256pre: "29a1fb22a5d87391"
-      "784484355":
-        name: "lampcord-android-1.0.8-nightly.242.apk"
-        size: 25461524
-        sha256pre: "02da8db626ca8453"
-      "784485734":
-        name: "lampcord-desktop-macos-arm64-1.0.8.dmg"
-        size: 151107863
-        sha256pre: "d77f0ca5d1364da2"
-      "784485843":
-        name: "lampcord-desktop-windows-x64-1.0.8.zip"
-        size: 160721467
-        sha256pre: "2feb8e6ea38643ae"
-  "457015914":
-    tag: "v1.0.8-nightly.243"
-    title: "Lampcord Nightly (1.0.8-nightly.243)"
-    published_at: "2026-11-24T16:13:49Z"
-    prerelease: true
-    assets:
-      "787926007":
-        name: "lampcord-desktop-macos-arm64-1.0.8.dmg"
-        size: 151114831
-        sha256pre: "e5ae9f9f67abacfa"
-      "787926542":
-        name: "lampcord-desktop-linux-x64-1.0.8.jar"
-        size: 148200472
-        sha256pre: "03d982f83a0df275"
-      "787926551":
-        name: "lampcord-desktop-linux-x86_64-1.0.8.pkg.tar.xz"
-        size: 174250584
-        sha256pre: "0c5a0ce1ac574a13"
-      "787926552":
-        name: "lampcord-desktop-linux-x64-1.0.8.deb"
-        size: 174742980
-        sha256pre: "6a5057824bbf7f13"
-      "787926554":
-        name: "lampcord-desktop-linux-x64-1.0.8.rpm"
-        size: 174772677
-        sha256pre: "34a6df832ce458fa"
-      "787927629":
-        name: "lampcord-bin-1.0.8-aur.tar.gz"
-        size: 1204
-        sha256pre: "273bf439be26b81e"
-      "787927632":
-        name: "lampcord-desktop-linux-x64-1.0.8.tar.gz"
-        size: 178845573
-        sha256pre: "d87db389c4f45e4d"
-      "787928157":
-        name: "lampcord-desktop-linux-x64-1.0.8.AppImage"
-        size: 161188344
-        sha256pre: "8b304e4976066c72"
-      "787932151":
-        name: "lampcord-android-1.0.8-nightly.243.apk"
-        size: 25461524
-        sha256pre: "f91de7a6d29d85ae"
-      "787933404":
-        name: "lampcord-desktop-windows-x64-1.0.8.zip"
-        size: 160721410
-        sha256pre: "3aced8e33684d6f9"
-  "457585130":
-    tag: "v1.0.8-nightly.244"
-    title: "Lampcord Nightly (1.0.8-nightly.244)"
-    published_at: "2026-11-25T02:41:17Z"
-    prerelease: true
-    assets:
-      "789790501":
-        name: "lampcord-desktop-macos-arm64-1.0.8.dmg"
-        size: 151127982
-        sha256pre: "448fa2d491394485"
-      "789793172":
-        name: "lampcord-desktop-windows-x64-1.0.8.zip"
-        size: 160721441
-        sha256pre: "12d46f99790ef9ca"
-      "789797270":
-        name: "lampcord-android-1.0.8-nightly.244.apk"
-        size: 25461524
-        sha256pre: "319a4240b59184a7"
-      "789798451":
-        name: "lampcord-desktop-linux-x86_64-1.0.8.pkg.tar.xz"
-        size: 174250064
-        sha256pre: "320756997401ae5a"
-      "789798452":
-        name: "lampcord-desktop-linux-x64-1.0.8.rpm"
-        size: 174772679
-        sha256pre: "5b436ddb75445af2"
-      "789798453":
-        name: "lampcord-desktop-linux-x64-1.0.8.jar"
-        size: 148200472
-        sha256pre: "74d1c65ab623c28f"
-      "789798454":
-        name: "lampcord-desktop-linux-x64-1.0.8.deb"
-        size: 174743000
-        sha256pre: "d41740e0fa412439"
-      "789798892":
-        name: "PKGBUILD"
-        size: 2160
-        sha256pre: "6bab913d557122bf"
-      "789798893":
-        name: "lampcord-desktop-linux-x64-1.0.8.tar.gz"
-        size: 178845574
-        sha256pre: "c707a8a77ac4e11c"
-      "789798896":
-        name: "lampcord-bin-1.0.8-aur.tar.gz"
-        size: 1414
-        sha256pre: "067aac0fae6bf768"
-      "789811208":
-        name: "Lampcord.ipa"
-        size: 37785506
-        sha256pre: "cb5dfac420f195cb"
