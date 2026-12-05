@@ -1,7 +1,7 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 16408992
 repository: "neovim/neovim"
-observed_at: "2026-11-29T02:12:15Z"
+observation: "apps"
 history_complete: true
 releases:
   "191978696":
@@ -52,60 +52,6 @@ releases:
       "214958977":
         name: "nvim-win64.zip.sha256sum"
         size: 81
-  "305683094":
-    tag: "v0.12.1"
-    title: "Nvim 0.12.1"
-    published_at: "2026-04-06T14:30:16Z"
-    prerelease: false
-    assets:
-      "390065380":
-        name: "nvim-linux-x86_64.tar.gz"
-        size: 11359184
-        sha256pre: "ab757a1fd9ad307d"
-      "390065381":
-        name: "nvim-macos-x86_64.tar.gz"
-        size: 9857818
-        sha256pre: "e59a5eafcdf824e2"
-      "390065382":
-        name: "nvim-linux-arm64.tar.gz"
-        size: 11315081
-        sha256pre: "a3f8aa5590fd2ac9"
-      "390065383":
-        name: "nvim-linux-x86_64.appimage"
-        size: 11393528
-        sha256pre: "022e6e7eb7993981"
-      "390065384":
-        name: "nvim-macos-arm64.tar.gz"
-        size: 9585853
-        sha256pre: "b77e01c5421ac1ba"
-      "390065392":
-        name: "nvim-linux-x86_64.appimage.zsync"
-        size: 39171
-        sha256pre: "9e1fa27c85e8c011"
-      "390065394":
-        name: "nvim-linux-arm64.appimage"
-        size: 11311624
-        sha256pre: "8950bd9ef3e57c87"
-      "390065396":
-        name: "nvim-linux-arm64.appimage.zsync"
-        size: 38889
-        sha256pre: "7d44e22d21939455"
-      "390065399":
-        name: "nvim-win64.msi"
-        size: 12427304
-        sha256pre: "8b71160072e33136"
-      "390065400":
-        name: "nvim-win64.zip"
-        size: 12592331
-        sha256pre: "75fedc530b3772ca"
-      "390065401":
-        name: "nvim-win-arm64.msi"
-        size: 12812328
-        sha256pre: "9e6626300229f0ee"
-      "390065402":
-        name: "nvim-win-arm64.zip"
-        size: 12979462
-        sha256pre: "f26057218cf054ae"
   "312289530":
     tag: "v0.12.2"
     title: "Nvim 0.12.2"
@@ -322,60 +268,6 @@ releases:
         name: "nvim-win-arm64.zip"
         size: 13004160
         sha256pre: "f5a2f7ee4603e018"
-  "408064412":
-    tag: "stable"
-    title: "Nvim release build"
-    published_at: "2026-10-09T15:43:20Z"
-    prerelease: false
-    assets:
-      "625398897":
-        name: "nvim-linux-x86_64.tar.gz"
-        size: 11404582
-        sha256pre: "474430d53e6264f6"
-      "625398898":
-        name: "nvim-macos-arm64.tar.gz"
-        size: 9595887
-        sha256pre: "1dbd148222b051ba"
-      "625398899":
-        name: "nvim-linux-arm64.tar.gz"
-        size: 11367117
-        sha256pre: "8f1f64a0bdb97247"
-      "625398900":
-        name: "nvim-macos-x86_64.tar.gz"
-        size: 9844257
-        sha256pre: "481424f1dbc85f63"
-      "625398901":
-        name: "nvim-linux-x86_64.appimage"
-        size: 11454968
-        sha256pre: "b644d034746aed32"
-      "625398932":
-        name: "nvim-linux-arm64.appimage"
-        size: 11356680
-        sha256pre: "8efcec73cea1cebc"
-      "625398934":
-        name: "nvim-linux-x86_64.appimage.zsync"
-        size: 39381
-        sha256pre: "b03fc8311635cb5a"
-      "625398941":
-        name: "nvim-linux-arm64.appimage.zsync"
-        size: 39043
-        sha256pre: "f52953d280865da9"
-      "625398943":
-        name: "nvim-win64.msi"
-        size: 12460092
-        sha256pre: "72ec7df856555289"
-      "625398954":
-        name: "nvim-win64.zip"
-        size: 12624741
-        sha256pre: "4e12b7103b601ffc"
-      "625398964":
-        name: "nvim-win-arm64.zip"
-        size: 13188877
-        sha256pre: "2e58d259ffcc6145"
-      "625398966":
-        name: "nvim-win-arm64.msi"
-        size: 13017148
-        sha256pre: "02cd0d617da680f7"
   "408064517":
     tag: "v0.12.6"
     title: "Nvim 0.12.6"
@@ -430,61 +322,169 @@ releases:
         name: "nvim-win-arm64.zip"
         size: 13188877
         sha256pre: "2e58d259ffcc6145"
-  "461320494":
+  "464815229":
+    tag: "stable"
+    title: "Nvim release build"
+    published_at: "2026-12-01T13:29:25Z"
+    prerelease: false
+    assets:
+      "817551540":
+        name: "nvim-macos-x86_64.tar.gz"
+        size: 9845134
+        sha256pre: "1a50e1483158dd5a"
+      "817551541":
+        name: "nvim-linux-x86_64.appimage"
+        size: 11450872
+        sha256pre: "597eb0fe95d4d82a"
+      "817551542":
+        name: "nvim-linux-x86_64.tar.gz"
+        size: 11409691
+        sha256pre: "bb488a65a18b75c4"
+      "817551545":
+        name: "nvim-linux-arm64.tar.gz"
+        size: 11366622
+        sha256pre: "30a7b798b35426f6"
+      "817551548":
+        name: "nvim-macos-arm64.tar.gz"
+        size: 9596369
+        sha256pre: "465d836c7a5bf950"
+      "817551626":
+        name: "nvim-linux-x86_64.appimage.zsync"
+        size: 39367
+        sha256pre: "581fc9a4558e6ee0"
+      "817551629":
+        name: "nvim-linux-arm64.appimage"
+        size: 11360776
+        sha256pre: "279b6902e6b83c36"
+      "817551630":
+        name: "nvim-linux-arm64.appimage.zsync"
+        size: 39057
+        sha256pre: "91865f6c6a5110b1"
+      "817551636":
+        name: "nvim-win64.msi"
+        size: 12460092
+        sha256pre: "b5fed1b8c478602e"
+      "817551648":
+        name: "nvim-win64.zip"
+        size: 12625111
+        sha256pre: "c487a2c4fbbe633b"
+      "817551651":
+        name: "nvim-win-arm64.msi"
+        size: 13021244
+        sha256pre: "791903e890e8c7f7"
+      "817551681":
+        name: "nvim-win-arm64.zip"
+        size: 13191206
+        sha256pre: "c39f908464ef7b6d"
+  "464815329":
+    tag: "v0.12.7"
+    title: "Nvim release build"
+    published_at: "2026-12-01T13:29:30Z"
+    prerelease: false
+    assets:
+      "817551864":
+        name: "nvim-macos-arm64.tar.gz"
+        size: 9596369
+        sha256pre: "465d836c7a5bf950"
+      "817551868":
+        name: "nvim-linux-x86_64.appimage"
+        size: 11450872
+        sha256pre: "597eb0fe95d4d82a"
+      "817551869":
+        name: "nvim-macos-x86_64.tar.gz"
+        size: 9845134
+        sha256pre: "1a50e1483158dd5a"
+      "817551870":
+        name: "nvim-linux-x86_64.tar.gz"
+        size: 11409691
+        sha256pre: "bb488a65a18b75c4"
+      "817551871":
+        name: "nvim-linux-arm64.tar.gz"
+        size: 11366622
+        sha256pre: "30a7b798b35426f6"
+      "817551956":
+        name: "nvim-linux-x86_64.appimage.zsync"
+        size: 39367
+        sha256pre: "581fc9a4558e6ee0"
+      "817551959":
+        name: "nvim-linux-arm64.appimage"
+        size: 11360776
+        sha256pre: "279b6902e6b83c36"
+      "817551966":
+        name: "nvim-linux-arm64.appimage.zsync"
+        size: 39057
+        sha256pre: "91865f6c6a5110b1"
+      "817551973":
+        name: "nvim-win64.msi"
+        size: 12460092
+        sha256pre: "b5fed1b8c478602e"
+      "817551980":
+        name: "nvim-win64.zip"
+        size: 12625111
+        sha256pre: "c487a2c4fbbe633b"
+      "817551990":
+        name: "nvim-win-arm64.msi"
+        size: 13021244
+        sha256pre: "791903e890e8c7f7"
+      "817552000":
+        name: "nvim-win-arm64.zip"
+        size: 13191206
+        sha256pre: "c39f908464ef7b6d"
+  "470045291":
     tag: "nightly"
     title: "Nvim development (prerelease) build"
-    published_at: "2026-11-28T05:17:12Z"
+    published_at: "2026-12-05T05:18:35Z"
     prerelease: true
     assets:
-      "803339013":
-        name: "nvim-linux-arm64.tar.gz"
-        size: 22003848
-        sha256pre: "871c8453ce10e7e1"
-      "803339014":
-        name: "nvim-linux-x86_64.tar.gz"
-        size: 21855248
-        sha256pre: "25992abb9fa77191"
-      "803339016":
-        name: "nvim-macos-x86_64.tar.gz"
-        size: 10423833
-        sha256pre: "e425bd2cefc18e55"
-      "803339017":
-        name: "nvim-macos-arm64.tar.gz"
-        size: 10173413
-        sha256pre: "bca1dafea910dd64"
-      "803339019":
+      "835366161":
         name: "nvim-linux-x86_64.appimage"
-        size: 20765176
-        sha256pre: "337f6ded8aff0d27"
-      "803339050":
+        size: 20785656
+        sha256pre: "a0d69956245c2b7d"
+      "835366164":
+        name: "nvim-linux-x86_64.tar.gz"
+        size: 21860597
+        sha256pre: "dee486e671a1b3d0"
+      "835366170":
+        name: "nvim-macos-arm64.tar.gz"
+        size: 10176645
+        sha256pre: "a6340c33c898d1c0"
+      "835366173":
+        name: "nvim-linux-arm64.tar.gz"
+        size: 22007862
+        sha256pre: "01f94d36a299d4ee"
+      "835366175":
+        name: "nvim-macos-x86_64.tar.gz"
+        size: 10424381
+        sha256pre: "049322728f3fb765"
+      "835366235":
         name: "nvim-linux-x86_64.appimage.zsync"
-        size: 71203
-        sha256pre: "6573b75aa11c57bb"
-      "803339051":
+        size: 71273
+        sha256pre: "c861b49631c478e9"
+      "835366238":
         name: "nvim-linux-arm64.appimage"
-        size: 20757000
-        sha256pre: "7e556c2438e19907"
-      "803339056":
-        name: "nvim-win64.msi"
-        size: 19303347
-        sha256pre: "dd1bfdbaac3f1208"
-      "803339057":
+        size: 20748808
+        sha256pre: "98355b4c41d0c3a1"
+      "835366253":
         name: "nvim-linux-arm64.appimage.zsync"
-        size: 71173
-        sha256pre: "674ff7711d9984ef"
-      "803339061":
+        size: 71145
+        sha256pre: "08e59d6904e56abe"
+      "835366254":
+        name: "nvim-win64.msi"
+        size: 19352619
+        sha256pre: "e546da8e3fdc43d4"
+      "835366255":
         name: "nvim-win64.zip"
-        size: 19560509
-        sha256pre: "795fbe29fc90f6a3"
-      "803339064":
+        size: 19608788
+        sha256pre: "3303fcca212a893a"
+      "835366274":
         name: "nvim-win-arm64.msi"
-        size: 19581874
-        sha256pre: "417c4e5cd78c7935"
-      "803339070":
+        size: 19606570
+        sha256pre: "ed371cd31933484e"
+      "835366292":
         name: "nvim-win-arm64.zip"
-        size: 19865072
-        sha256pre: "127eec05281c557e"
-      "803339101":
+        size: 19887112
+        sha256pre: "627a1d569f7aba0c"
+      "835366306":
         name: "nvim-wasm-emscripten.zip"
-        size: 8301805
-        sha256pre: "14efc22e98535d78"
+        size: 8299382
+        sha256pre: "a72be8c1a27ac3bf"

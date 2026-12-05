@@ -1,50 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 874718872
 repository: "modstart-lib/aigcpanel"
-observed_at: "2026-11-29T10:28:51Z"
+observation: "apps"
 history_complete: true
 releases:
-  "327789349":
-    tag: "v2.0.0"
-    published_at: "2026-06-06T14:41:00Z"
-    prerelease: false
-    assets:
-      "440135795":
-        name: "AigcPanel-2.0.0-mac-x64.dmg"
-        size: 193052359
-        sha256pre: "d25346bea12380e5"
-      "440135798":
-        name: "AigcPanel-2.0.0-mac-arm64.dmg"
-        size: 186347654
-        sha256pre: "5ed88f3ab6ab9fbf"
-      "440136085":
-        name: "AigcPanel-2.0.0-win-setup.exe"
-        size: 325361693
-        sha256pre: "8668f94e302ba88a"
-      "440136086":
-        name: "AigcPanel-2.0.0-win-setup-x64.exe"
-        size: 161225695
-        sha256pre: "6f373d482d7503b0"
-      "440136087":
-        name: "AigcPanel-2.0.0-win-setup-arm64.exe"
-        size: 164717122
-        sha256pre: "5c72d9f13151cba7"
-      "440136658":
-        name: "AigcPanel-2.0.0-linux-x86_64.AppImage"
-        size: 217538200
-        sha256pre: "2afea5d4f14ec234"
-      "440136659":
-        name: "AigcPanel-2.0.0-linux-arm64.AppImage"
-        size: 217858413
-        sha256pre: "b7d4f7ba2b4ac17b"
-      "440136661":
-        name: "AigcPanel-2.0.0-linux-amd64.deb"
-        size: 138872060
-        sha256pre: "d665b0ab71faee52"
-      "440136662":
-        name: "AigcPanel-2.0.0-linux-arm64.deb"
-        size: 134058110
-        sha256pre: "715ec4ef2faa597c"
   "374135713":
     tag: "v2.2.0"
     published_at: "2026-08-21T02:27:51Z"
@@ -279,49 +238,98 @@ releases:
         name: "checksums.txt"
         size: 985
         sha256pre: "a88856cb7355f6c1"
-  "461294627":
-    tag: "vsnapshot"
-    title: "snapshot-2.7.0"
-    published_at: "2026-11-28T04:19:18Z"
+  "463037693":
+    tag: "v2.8.0"
+    published_at: "2026-11-30T07:32:08Z"
     prerelease: false
     assets:
-      "803193994":
+      "811631489":
+        name: "AigcPanel-2.8.0-linux-arm64.AppImage"
+        size: 237605781
+        sha256pre: "a5d7e0224cf71ebd"
+      "811631793":
+        name: "AigcPanel-2.8.0-linux-arm64.deb"
+        size: 177301420
+        sha256pre: "264b7912b0ccc98b"
+      "811632185":
+        name: "AigcPanel-2.8.0-win-setup-x64.exe"
+        size: 206778651
+        sha256pre: "eb7c3e2e5d6db81a"
+      "811632691":
+        name: "AigcPanel-2.8.0-linux-amd64.deb"
+        size: 191661064
+        sha256pre: "98914a8187c41003"
+      "811633037":
+        name: "AigcPanel-2.8.0-linux-x86_64.AppImage"
+        size: 244288763
+        sha256pre: "1e2ff65adef57ccd"
+      "811633674":
+        name: "AigcPanel-2.8.0-win-setup-arm64.exe"
+        size: 157076988
+        sha256pre: "84709766cc3f025b"
+      "811634192":
+        name: "AigcPanel-2.8.0-mac-arm64.zip"
+        size: 209096041
+        sha256pre: "2cdeeb6832a3b799"
+      "811634510":
+        name: "AigcPanel-2.8.0-mac-arm64.dmg"
+        size: 216975100
+        sha256pre: "409f5313a6547da6"
+      "811634829":
+        name: "AigcPanel-2.8.0-mac-x64.zip"
+        size: 229945955
+        sha256pre: "7eed434b1af83e6e"
+      "811635272":
+        name: "AigcPanel-2.8.0-mac-x64.dmg"
+        size: 238308426
+        sha256pre: "c8f6490313df75c0"
+      "811635658":
+        name: "checksums.txt"
+        size: 985
+        sha256pre: "19812e6f67503880"
+  "467887800":
+    tag: "vsnapshot"
+    title: "snapshot-2.9.0-beta.1"
+    published_at: "2026-12-03T14:45:30Z"
+    prerelease: false
+    assets:
+      "827620368":
         name: "AigcPanel-snapshot-linux-amd64.deb"
-        size: 191660808
-        sha256pre: "ecede2ed6f88d3c1"
-      "803194447":
+        size: 191663900
+        sha256pre: "8d03a06838543e04"
+      "827621038":
         name: "AigcPanel-snapshot-linux-arm64.AppImage"
-        size: 237605871
-        sha256pre: "5a4e22969c1927da"
-      "803194805":
+        size: 237597830
+        sha256pre: "07313621dfa331b1"
+      "827621481":
         name: "AigcPanel-snapshot-linux-arm64.deb"
-        size: 177301564
-        sha256pre: "b44afe3fbdaacae9"
-      "803195068":
+        size: 177305236
+        sha256pre: "d0d97b95f07da28c"
+      "827621868":
         name: "AigcPanel-snapshot-linux-x86_64.AppImage"
-        size: 244288803
-        sha256pre: "32c5f3c2c840ec69"
-      "803195480":
+        size: 244280779
+        sha256pre: "ad4ae5dd828ca2ef"
+      "827622248":
         name: "AigcPanel-snapshot-mac-arm64.dmg"
-        size: 216981063
-        sha256pre: "a8c6cc87e91d7d87"
-      "803195840":
+        size: 216992465
+        sha256pre: "7d17fa09dd5b3b8c"
+      "827622764":
         name: "AigcPanel-snapshot-mac-arm64.zip"
-        size: 209095961
-        sha256pre: "5d9202dc95b5956f"
-      "803196140":
+        size: 209095600
+        sha256pre: "a0478b82d7496659"
+      "827623232":
         name: "AigcPanel-snapshot-mac-x64.dmg"
-        size: 238309175
-        sha256pre: "f0b6785c7aa56e80"
-      "803196463":
+        size: 238320797
+        sha256pre: "f0d44181387ade0c"
+      "827624027":
         name: "AigcPanel-snapshot-mac-x64.zip"
-        size: 229945912
-        sha256pre: "b836d366d4e5dbf2"
-      "803196918":
+        size: 229945851
+        sha256pre: "9c19f5dae91f1215"
+      "827624725":
         name: "AigcPanel-snapshot-win-setup-arm64.exe"
-        size: 157084423
-        sha256pre: "8545bb29702f0e54"
-      "803197184":
+        size: 157079897
+        sha256pre: "ccc212e9f98c52b6"
+      "827625092":
         name: "AigcPanel-snapshot-win-setup-x64.exe"
-        size: 206786533
-        sha256pre: "c3a5a5ce8c29c82c"
+        size: 206782166
+        sha256pre: "e8d5bd0d3a428577"

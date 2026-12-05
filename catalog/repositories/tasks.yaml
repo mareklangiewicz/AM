@@ -1,146 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 11512043
 repository: "tasks/tasks"
-observed_at: "2026-11-29T10:30:47Z"
+observation: "apps"
 history_complete: false
 releases:
-  "412218767":
-    tag: "15.13"
-    published_at: "2026-10-14T00:21:52Z"
-    prerelease: false
-    assets:
-      "638666892":
-        name: "tasks-pebble-15.13.pbw"
-        size: 147188
-        sha256pre: "5052d5745cf4fd71"
-      "638666895":
-        name: "tasks-fdroid-15.13.apk"
-        size: 24729585
-        sha256pre: "7df9620d84a824a8"
-      "638666898":
-        name: "mapping-googleplay-15.13-0191a098f17c.txt.gz"
-        size: 11134212
-        sha256pre: "d022ff701d116a14"
-      "638666899":
-        name: "mapping-wear-15.13-25d45afc3a17.txt.gz"
-        size: 3983864
-        sha256pre: "d21e6f154deec8b4"
-      "638666900":
-        name: "tasks-googleplay-15.13.apk"
-        size: 26742390
-        sha256pre: "f358bb88de77e606"
-      "638666917":
-        name: "InRelease"
-        size: 1223
-        sha256pre: "4f3d61964b9a63ac"
-      "638666927":
-        name: "Packages"
-        size: 1369
-        sha256pre: "b36886eb573fbcfd"
-      "638666937":
-        name: "Packages.xz"
-        size: 572
-        sha256pre: "a8c8fc96a8bc3df1"
-      "638666947":
-        name: "Release"
-        size: 956
-        sha256pre: "c866942dbe32efc6"
-      "638666949":
-        name: "appcast-aarch64.rss"
-        size: 1678
-        sha256pre: "5c348fd3f0cd72e9"
-      "638666974":
-        name: "appcast-amd64.rss"
-        size: 1672
-        sha256pre: "6ee8f414b059e0fb"
-      "638666987":
-        name: "download.html"
-        size: 47940
-        sha256pre: "9ade67b6b7219ef5"
-      "638666988":
-        name: "icon.png"
-        size: 2101
-        sha256pre: "111574325915552e"
-      "638666992":
-        name: "metadata.properties"
-        size: 1345
-        sha256pre: "621c4313d378f1b9"
-      "638666997":
-        name: "tasks-org-15.12-15.13.0-mac-aarch64.delta"
-        size: 30342638
-        sha256pre: "ac558c88355b0581"
-      "638667005":
-        name: "tasks-org-15.12-15.13.0-mac-amd64.delta"
-        size: 33954686
-        sha256pre: "e57e5872d1dc2309"
-      "638667013":
-        name: "tasks-org-15.13.0-linux-aarch64.tar.gz"
-        size: 131148188
-        sha256pre: "19d13379f9d8abf6"
-      "638667016":
-        name: "tasks-org-15.13.0-linux-amd64.tar.gz"
-        size: 132366470
-        sha256pre: "dfb4bcf8e8371419"
-      "638667024":
-        name: "tasks-org-15.13.0-mac-aarch64.zip"
-        size: 125033524
-        sha256pre: "01c8a9bfd6dbdb9d"
-      "638667077":
-        name: "tasks-org-15.13.0-mac-amd64.zip"
-        size: 126905543
-        sha256pre: "bac258f315490279"
-      "638667219":
-        name: "tasks-org-15.13.0-windows-aarch64.zip"
-        size: 122668273
-        sha256pre: "b2e92e9286f0f9de"
-      "638667290":
-        name: "tasks-org-15.13.0-windows-amd64.zip"
-        size: 126872540
-        sha256pre: "c97b8d60863ef6f4"
-      "638667322":
-        name: "tasks-org-15.13.0.arm64.msix"
-        size: 124408274
-        sha256pre: "d79470c484a6ce7c"
-      "638667324":
-        name: "tasks-org-15.13.0.x64.msix"
-        size: 128633888
-        sha256pre: "65c4b4ce5bc863e4"
-      "638667344":
-        name: "tasks-org-ha4v529wr7h46-arm64.appinstaller"
-        size: 4098
-        sha256pre: "d513c93753927f8b"
-      "638667352":
-        name: "tasks-org-ha4v529wr7h46.appinstaller"
-        size: 4098
-        sha256pre: "7b7286fbf2303060"
-      "638667364":
-        name: "tasks-org-linux-aarch64.AppImage"
-        size: 124426760
-        sha256pre: "329cecb6bfeecf47"
-      "638667387":
-        name: "tasks-org-linux-aarch64.AppImage.zsync"
-        size: 212882
-        sha256pre: "6fddd4c1a69e6523"
-      "638667399":
-        name: "tasks-org-linux-x86_64.AppImage"
-        size: 125733368
-        sha256pre: "1ada0c3a13715447"
-      "638667525":
-        name: "tasks-org-linux-x86_64.AppImage.zsync"
-        size: 215113
-        sha256pre: "1166c89ffba01761"
-      "638667552":
-        name: "tasks-org.exe"
-        size: 696232
-        sha256pre: "624ac808bbec4917"
-      "638667581":
-        name: "tasksorg-llc-tasks-org_15.13.0_amd64.deb"
-        size: 108565224
-        sha256pre: "85127dda07c88566"
-      "638667700":
-        name: "tasksorg-llc-tasks-org_15.13.0_arm64.deb"
-        size: 106616280
-        sha256pre: "4ec4469c7c6fe63d"
   "436833114":
     tag: "15.14-beta01"
     published_at: "2026-11-06T18:12:42Z"
@@ -1100,3 +963,140 @@ releases:
         name: "tasksorg-llc-tasks-org_15.14.2-1_arm64.deb"
         size: 108569412
         sha256pre: "0049e18287a7382f"
+  "463715366":
+    tag: "15.14.2"
+    published_at: "2026-11-30T17:34:09Z"
+    prerelease: false
+    assets:
+      "813720723":
+        name: "tasks-pebble-15.14.2.pbw"
+        size: 147443
+        sha256pre: "170682d314f71eb4"
+      "813720724":
+        name: "mapping-googleplay-15.14.2-98fa6565ad54.txt.gz"
+        size: 11634237
+        sha256pre: "7be6735b320ed919"
+      "813720725":
+        name: "tasks-fdroid-15.14.2.apk"
+        size: 25620886
+        sha256pre: "639218b9a1f787be"
+      "813720726":
+        name: "mapping-wear-15.14.2-c6899901555e.txt.gz"
+        size: 4011519
+        sha256pre: "3ba086619898940b"
+      "813720727":
+        name: "tasks-googleplay-15.14.2.apk"
+        size: 27659092
+        sha256pre: "d58b3e4addd58744"
+      "813720747":
+        name: "InRelease"
+        size: 1223
+        sha256pre: "b69461d61022dd7c"
+      "813720756":
+        name: "Packages"
+        size: 1369
+        sha256pre: "3b11ff610635b91e"
+      "813720759":
+        name: "Packages.xz"
+        size: 572
+        sha256pre: "8ca69a695d4835d3"
+      "813720762":
+        name: "Release"
+        size: 956
+        sha256pre: "f56742028c443608"
+      "813720783":
+        name: "appcast-aarch64.rss"
+        size: 1681
+        sha256pre: "bad330c8580abf32"
+      "813720787":
+        name: "appcast-amd64.rss"
+        size: 1675
+        sha256pre: "2db6523cd7e59029"
+      "813720788":
+        name: "download.html"
+        size: 47940
+        sha256pre: "019d38bb827d9fd4"
+      "813720789":
+        name: "icon.png"
+        size: 2101
+        sha256pre: "111574325915552e"
+      "813720809":
+        name: "metadata.properties"
+        size: 1365
+        sha256pre: "0eb278742193fbcb"
+      "813720811":
+        name: "tasks-org-15.14.1-15.14.2-mac-amd64.delta"
+        size: 5830382
+        sha256pre: "010bda227df40c73"
+      "813720814":
+        name: "tasks-org-15.14.1-15.14.2-mac-aarch64.delta"
+        size: 5827566
+        sha256pre: "cd169aafbc38b2d2"
+      "813720827":
+        name: "tasks-org-15.14.2-linux-aarch64.tar.gz"
+        size: 133130090
+        sha256pre: "920863fcd376677b"
+      "813720828":
+        name: "tasks-org-15.14.2-linux-amd64.tar.gz"
+        size: 134349804
+        sha256pre: "2de6d7ef9fdb9e54"
+      "813720853":
+        name: "tasks-org-15.14.2-mac-aarch64.zip"
+        size: 126992863
+        sha256pre: "63645ae5faa1dac6"
+      "813720865":
+        name: "tasks-org-15.14.2-mac-amd64.zip"
+        size: 128872739
+        sha256pre: "36aff2c8f1796c5a"
+      "813720868":
+        name: "tasks-org-15.14.2-windows-aarch64.zip"
+        size: 125269799
+        sha256pre: "90d31f5c630ff26a"
+      "813721052":
+        name: "tasks-org-15.14.2-windows-amd64.zip"
+        size: 128794644
+        sha256pre: "026d181719780031"
+      "813721059":
+        name: "tasks-org-15.14.2.arm64.msix"
+        size: 127031044
+        sha256pre: "1b8b5c15353d07e4"
+      "813721061":
+        name: "tasks-org-15.14.2.x64.msix"
+        size: 130557745
+        sha256pre: "8b1b0205f93afab4"
+      "813721075":
+        name: "tasks-org-ha4v529wr7h46-arm64.appinstaller"
+        size: 4098
+        sha256pre: "3cdf7efd15be7a28"
+      "813721120":
+        name: "tasks-org-ha4v529wr7h46.appinstaller"
+        size: 4098
+        sha256pre: "776a34657a90479a"
+      "813721122":
+        name: "tasks-org-linux-aarch64.AppImage"
+        size: 126384648
+        sha256pre: "2b87a597c4a55deb"
+      "813721165":
+        name: "tasks-org-linux-aarch64.AppImage.zsync"
+        size: 216228
+        sha256pre: "80fafe87a51e9845"
+      "813721198":
+        name: "tasks-org-linux-x86_64.AppImage"
+        size: 127670776
+        sha256pre: "43bed21c6d55eff4"
+      "813721281":
+        name: "tasks-org-linux-x86_64.AppImage.zsync"
+        size: 218424
+        sha256pre: "e5a35ec5fedcf910"
+      "813721336":
+        name: "tasks-org.exe"
+        size: 696232
+        sha256pre: "628d5f5735922892"
+      "813721337":
+        name: "tasksorg-llc-tasks-org_15.14.2_amd64.deb"
+        size: 110500552
+        sha256pre: "c3d15ed735de8aa6"
+      "813721364":
+        name: "tasksorg-llc-tasks-org_15.14.2_arm64.deb"
+        size: 108554648
+        sha256pre: "cb2b0e74891bf3bd"

@@ -1,23 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1180091786
 repository: "aethersdr/AetherSDR"
-observed_at: "2026-11-29T02:11:57Z"
+observation: "apps"
 history_complete: true
 releases:
-  "435425749":
-    tag: "flex-tailnet-shim-v0.5.2"
-    title: "flex-tailnet-shim 0.5.2 (published ports)"
-    published_at: "2026-11-05T16:12:31Z"
-    prerelease: false
-    assets:
-      "713981202":
-        name: "AetherTailnet-0.5.2-native.ssdr_waveform"
-        size: 9190664
-        sha256pre: "099f01a81d22d3cb"
-      "713981243":
-        name: "flex-tailnet-shim-0.5.2.tar.gz"
-        size: 8082988
-        sha256pre: "a12646ec3fa9665a"
   "438632123":
     tag: "v26.11.2"
     title: "AetherSDR v26.11.2 — Bug fixes and polish"
@@ -520,3 +506,65 @@ releases:
         name: "flex-tailnet-shim-0.5.5.tar.gz"
         size: 8117490
         sha256pre: "bf2dc3f57e56e518"
+  "462873149":
+    tag: "v26.12.1"
+    title: "AetherSDR v26.12.1 — AetherFT8 adds receive-only FT8 spotting · full IC-705 support · experimental IC-7110 development"
+    published_at: "2026-11-30T03:14:49Z"
+    prerelease: false
+    assets:
+      "810905598":
+        name: "AetherSDR-Manual-v26.12.1.pdf"
+        size: 30253172
+        sha256pre: "2ea0989101172395"
+      "811010669":
+        name: "AetherSDR-v26.12.1-aarch64.tar.zst"
+        size: 191880742
+        sha256pre: "5aa426da832c3668"
+      "811010671":
+        name: "AetherSDR-v26.12.1-aarch64.AppImage"
+        size: 206223880
+        sha256pre: "5dba14aa35789a99"
+      "811022799":
+        name: "AetherSDR-v26.12.1-x86_64.AppImage"
+        size: 156436984
+        sha256pre: "19b50cae2c112019"
+      "811022801":
+        name: "AetherSDR-v26.12.1-x86_64.tar.zst"
+        size: 143407753
+        sha256pre: "da44032012989941"
+      "811066649":
+        name: "AetherSDR-v26.12.1-Windows-x64-setup.exe"
+        size: 129694408
+        sha256pre: "31dd9e4e93ef2719"
+      "811066654":
+        name: "AetherSDR-v26.12.1-Windows-x64-portable.zip"
+        size: 169416591
+        sha256pre: "c783f243e589a550"
+      "811148379":
+        name: "AetherSDR-v26.12.1-macOS-apple-silicon.dmg"
+        size: 136456954
+        sha256pre: "bbfca464794be71a"
+      "811149704":
+        name: "AetherSDR-v26.12.1-macOS-intel.dmg"
+        size: 125626690
+        sha256pre: "c6f19a5011eb7de5"
+      "811155420":
+        name: "AetherSDR-v26.12.1-macOS-apple-silicon.app.tar.zst"
+        size: 113810506
+        sha256pre: "b71deba9005cbfd7"
+      "811156427":
+        name: "AetherSDR-v26.12.1-macOS-intel.app.tar.zst"
+        size: 106352477
+        sha256pre: "060eb7a35b247910"
+      "811165757":
+        name: "SHA256SUMS.txt.asc"
+        size: 228
+        sha256pre: "383319efe94fb069"
+      "811165775":
+        name: "SHA256SUMS.txt"
+        size: 1042
+        sha256pre: "72b1382511efa113"
+      "811165779":
+        name: "AetherSDR-v26.12.1-source.tar.gz"
+        size: 246540108
+        sha256pre: "a9668238b0be64e4"

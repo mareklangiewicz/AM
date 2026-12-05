@@ -1,7 +1,7 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 7885934
 repository: "xLightsSequencer/xLights"
-observed_at: "2026-11-29T10:30:39Z"
+observation: "apps"
 history_complete: false
 releases:
   "365066031":
@@ -227,6 +227,7 @@ releases:
     tag: "nightly"
     published_at: "2026-11-29T05:52:36Z"
     prerelease: true
+    observed_at: "2026-11-29T10:30:39Z"
     assets:
       "807277496":
         name: "xLights64_2026_21_nightly-0bebdeb.exe"
@@ -248,3 +249,28 @@ releases:
         name: "xLights-macOS-nightly.zip"
         size: 87598358
         sha256pre: "c198719071257e7e"
+  "468746996":
+    tag: "nightly"
+    published_at: "2026-12-04T05:52:43Z"
+    prerelease: true
+    assets:
+      "830708159":
+        name: "xLights64_2026_21_nightly-9954f39.exe"
+        size: 108752576
+        sha256pre: "bec3129e63ad97b5"
+      "830708588":
+        name: "xLights-x64.msix"
+        size: 121375537
+        sha256pre: "02b3f7c3ffe48ff3"
+      "830708590":
+        name: "xLights.appinstaller"
+        size: 738
+        sha256pre: "fae5ffdce0d190f7"
+      "830710573":
+        name: "xLights-nightly-9954f39e6-x86_64.AppImage"
+        size: 142014968
+        sha256pre: "cfaad1729dc19775"
+      "837519812":
+        name: "xLights-macOS-nightly.zip"
+        size: 87982042
+        sha256pre: "4df96b9e5d369e00"

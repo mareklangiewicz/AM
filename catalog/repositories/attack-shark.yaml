@@ -1,34 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1326425643
 repository: "blak0p/attack-shark-linux"
-observed_at: "2026-11-29T02:10:15Z"
+observation: "apps"
 history_complete: true
 releases:
-  "413206144":
-    tag: "v1.5.0-rc.1"
-    published_at: "2026-10-14T21:36:40Z"
-    prerelease: true
-    assets:
-      "641743470":
-        name: "attack-shark-linux-x86_64.AppImage"
-        size: 85879288
-        sha256pre: "9b72680eac224098"
-      "641743471":
-        name: "60-attack-shark-x6-hidraw.rules"
-        size: 867
-        sha256pre: "d7e14b66e339ab39"
-      "641743472":
-        name: "install.sh"
-        size: 12990
-        sha256pre: "3636c501b40d3f77"
-      "641743473":
-        name: "attack-shark-linux-x86_64.AppImage.sha256"
-        size: 101
-        sha256pre: "73ac6c5ff2ad49d8"
-      "641743475":
-        name: "update-manifest.json"
-        size: 322
-        sha256pre: "29081e910e4c82be"
   "413216522":
     tag: "v1.5.0"
     published_at: "2026-10-14T21:51:53Z"
@@ -276,3 +251,40 @@ releases:
         name: "udev-policy.txt"
         size: 1685
         sha256pre: "260fd76679bb7bbc"
+  "470329839":
+    tag: "v1.10.0"
+    published_at: "2026-12-05T13:07:27Z"
+    prerelease: false
+    assets:
+      "836726751":
+        name: "install.sh"
+        size: 24953
+        sha256pre: "232d73a031762769"
+      "836726752":
+        name: "60-attack-shark-x6-hidraw.rules"
+        size: 991
+        sha256pre: "c2862bc932a3454f"
+      "836726753":
+        name: "attack-shark-linux-x86_64.AppImage.sha256"
+        size: 101
+        sha256pre: "a0b932ec14af0dd1"
+      "836726754":
+        name: "update-manifest.json"
+        size: 314
+        sha256pre: "5c12e2f2488c4974"
+      "836726755":
+        name: "attack-shark-linux-x86_64.AppImage"
+        size: 86284792
+        sha256pre: "935773dbd24016fa"
+      "836726773":
+        name: "attack-shark-linux-udev-helper"
+        size: 9261
+        sha256pre: "8ef0fae78afcc3ad"
+      "836726776":
+        name: "udev-policy.txt"
+        size: 1686
+        sha256pre: "1f7dfeb0ed1a738d"
+      "836726778":
+        name: "udev-helper-manifest.txt"
+        size: 214
+        sha256pre: "18ac32a0683611c3"

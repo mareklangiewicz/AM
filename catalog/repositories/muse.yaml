@@ -1,33 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 12732271
 repository: "muse-sequencer/muse"
-observed_at: "2026-11-29T10:30:51Z"
+observation: "apps"
 history_complete: true
 releases:
-  "36877521":
-    tag: "4.0pre2"
-    title: "MusE 4.0pre2"
-    published_at: "2021-01-25T19:37:23Z"
-    prerelease: true
-    assets:
-      "31172025":
-        name: "muse-4.0pre2.tar.gz"
-        size: 11711451
-      "31174689":
-        name: "MusE-4.0.0-pre2-x86_64.AppImage"
-        size: 44860608
-  "38079031":
-    tag: "4.0.0-pre3"
-    title: "MusE 4.0pre3 release February 16, 2021"
-    published_at: "2021-02-16T16:33:01Z"
-    prerelease: true
-    assets:
-      "32115129":
-        name: "muse-4.0pre3.tar.gz"
-        size: 11711842
-      "32157653":
-        name: "MusE-4.0.0-pre3-x86_64.AppImage"
-        size: 44868800
   "41947678":
     tag: "4.0.0"
     title: "MusE 4.0"
@@ -90,13 +66,37 @@ releases:
         name: "MusE-4.3.0-x86_64.AppImage"
         size: 62253560
         sha256pre: "a1a3fb42c28b571e"
-  "454285329":
-    tag: "latest"
-    title: "Current master (AppImage)"
-    published_at: "2026-11-22T07:46:24Z"
+  "469088346":
+    tag: "4.3.1"
+    title: "MusE 4.3.1"
+    published_at: "2026-12-04T11:48:53Z"
+    prerelease: false
+    assets:
+      "831929520":
+        name: "muse-4.3.1.tar.gz"
+        size: 12163413
+        sha256pre: "784a51a889db10d6"
+      "832016899":
+        name: "MusE-4.3.1-x86_64.AppImage"
+        size: 62298616
+        sha256pre: "73a562bdc26f75b2"
+  "470032862":
+    tag: "compatibility"
+    title: "Current master, compatible with older HW/distros (AppImage)"
+    published_at: "2026-12-05T04:56:07Z"
     prerelease: true
     assets:
-      "778301450":
+      "835312751":
+        name: "MusE-compatibility-x86_64.AppImage"
+        size: 71277048
+        sha256pre: "7d91f64ed0408d85"
+  "470033022":
+    tag: "latest"
+    title: "Current master (AppImage)"
+    published_at: "2026-12-05T04:56:29Z"
+    prerelease: true
+    assets:
+      "835313635":
         name: "MusE-master-x86_64.AppImage"
-        size: 69315064
-        sha256pre: "a56f657cfb7d3869"
+        size: 62298616
+        sha256pre: "e0534ddcabffeb1a"

@@ -1,42 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 226408450
 repository: "neovide/neovide"
-observed_at: "2026-11-29T02:12:16Z"
+observation: "apps"
 history_complete: true
 releases:
-  "309015744":
-    tag: "0.16.2"
-    published_at: "2026-04-14T19:42:12Z"
-    prerelease: false
-    assets:
-      "396440254":
-        name: "Neovide-aarch64-apple-darwin.dmg"
-        size: 12141993
-        sha256pre: "5eb745ea7f20cf00"
-      "396440728":
-        name: "Neovide-x86_64-apple-darwin.dmg"
-        size: 12537129
-        sha256pre: "e84f7e585a688ac2"
-      "396440921":
-        name: "neovide-linux-x86_64.tar"
-        size: 36167680
-        sha256pre: "d3f4a50921b7144d"
-      "396442866":
-        name: "neovide.AppImage"
-        size: 13003256
-        sha256pre: "ef617c743d742526"
-      "396442958":
-        name: "neovide.AppImage.zsync"
-        size: 44653
-        sha256pre: "b5e64d5e86b5302b"
-      "396443208":
-        name: "neovide.msi"
-        size: 12914688
-        sha256pre: "e44830297bb8eae6"
-      "396444633":
-        name: "neovide.exe.zip"
-        size: 12147842
-        sha256pre: "d1e071d8bf676a50"
   "429693058":
     tag: "0.17.0"
     published_at: "2026-10-31T04:52:44Z"
@@ -202,48 +169,6 @@ releases:
         name: "neovide.msi"
         size: 13053952
         sha256pre: "ed0f84226a911e3b"
-  "460192293":
-    tag: "nightly"
-    title: "Nightly"
-    published_at: "2026-11-27T05:16:10Z"
-    prerelease: true
-    assets:
-      "799081570":
-        name: "neovide-linux-x86_64.tar.gz"
-        size: 13489804
-        sha256pre: "8316fdd43a08627a"
-      "799081607":
-        name: "neovide.AppImage"
-        size: 13519352
-        sha256pre: "de358f3ce335a430"
-      "799081631":
-        name: "neovide.AppImage.zsync"
-        size: 46417
-        sha256pre: "807de6c9d5ad8c98"
-      "799084982":
-        name: "neovide.msi"
-        size: 13062144
-        sha256pre: "fa94fbe389684330"
-      "799085038":
-        name: "neovide-windows-x86_64.zip"
-        size: 12735059
-        sha256pre: "27a665e52cc5c072"
-      "799088033":
-        name: "Neovide-x86_64-apple-darwin.dmg"
-        size: 12802612
-        sha256pre: "9bd2e65d5807f23a"
-      "799088096":
-        name: "Neovide-aarch64-apple-darwin.dmg"
-        size: 12329468
-        sha256pre: "54c8001bee5d1c12"
-      "799088140":
-        name: "neovide-macos-x86_64.tar.gz"
-        size: 11639694
-        sha256pre: "dd82887b4f0011b0"
-      "799088213":
-        name: "neovide-macos-aarch64.tar.gz"
-        size: 11178115
-        sha256pre: "c8a3508f1a91fde0"
   "461542339":
     tag: "0.17.5"
     published_at: "2026-11-28T12:36:07Z"
@@ -277,3 +202,78 @@ releases:
         name: "neovide.msi"
         size: 13066240
         sha256pre: "5a96379380603a3a"
+  "464584922":
+    tag: "0.17.6"
+    published_at: "2026-12-01T10:17:16Z"
+    prerelease: false
+    assets:
+      "816842072":
+        name: "neovide.AppImage"
+        size: 11246072
+        sha256pre: "8e6efbe243a356cb"
+      "816842077":
+        name: "Neovide-x86_64-apple-darwin.dmg"
+        size: 10229155
+        sha256pre: "5fb4a3eb239eba69"
+      "816842080":
+        name: "neovide-linux-x86_64.tar.gz"
+        size: 10991314
+        sha256pre: "b1469613a64260e9"
+      "816842081":
+        name: "Neovide-aarch64-apple-darwin.dmg"
+        size: 9775459
+        sha256pre: "b751fc05c4a6953e"
+      "816842082":
+        name: "neovide-windows-x86_64.zip"
+        size: 10064885
+        sha256pre: "56cd801a19490dc1"
+      "816842135":
+        name: "neovide.AppImage.zsync"
+        size: 38647
+        sha256pre: "816333002017c416"
+      "816842136":
+        name: "neovide.msi"
+        size: 10567680
+        sha256pre: "a487a6afa322a61a"
+  "465846924":
+    tag: "nightly"
+    title: "Nightly"
+    published_at: "2026-12-02T05:21:53Z"
+    prerelease: true
+    assets:
+      "820737867":
+        name: "neovide.msi"
+        size: 10571776
+        sha256pre: "a1d8694f5b2e13e6"
+      "820737947":
+        name: "neovide-windows-x86_64.zip"
+        size: 10070104
+        sha256pre: "5f4ab1dd6863bf19"
+      "820739667":
+        name: "neovide-linux-x86_64.tar.gz"
+        size: 10980898
+        sha256pre: "997a3b4d2f636718"
+      "820739722":
+        name: "neovide.AppImage"
+        size: 11213304
+        sha256pre: "b51a1504a863eee0"
+      "820739781":
+        name: "neovide.AppImage.zsync"
+        size: 38535
+        sha256pre: "a1c61150254d3f78"
+      "820744824":
+        name: "Neovide-x86_64-apple-darwin.dmg"
+        size: 10212475
+        sha256pre: "3ef1f4c6badd761d"
+      "820744920":
+        name: "Neovide-aarch64-apple-darwin.dmg"
+        size: 9743456
+        sha256pre: "758f1f8e6b768c9e"
+      "820744994":
+        name: "neovide-macos-x86_64.tar.gz"
+        size: 9065631
+        sha256pre: "58bfcaef786fc77f"
+      "820745062":
+        name: "neovide-macos-aarch64.tar.gz"
+        size: 8587080
+        sha256pre: "cf01f530189622e1"

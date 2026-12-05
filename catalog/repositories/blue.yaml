@@ -1,30 +1,9 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 14385111
 repository: "kunstmusik/blue"
-observed_at: "2026-11-29T10:30:55Z"
+observation: "apps"
 history_complete: true
 releases:
-  "319054776":
-    tag: "2.10.2"
-    published_at: "2026-05-07T16:41:11Z"
-    prerelease: false
-    assets:
-      "414549793":
-        name: "blue-linux-2.10.2.zip"
-        size: 167959964
-        sha256pre: "03f3283abe337972"
-      "414549989":
-        name: "blue-windows-2.10.2.zip"
-        size: 305900592
-        sha256pre: "09d22c6cff46dd20"
-      "414550222":
-        name: "blue-macOS-arm64-2.10.2.zip"
-        size: 309164756
-        sha256pre: "e743c76d1385150d"
-      "414550396":
-        name: "blue-macOS-x86_64-2.10.2.zip"
-        size: 292825526
-        sha256pre: "4318a5899bf64b2f"
   "349040777":
     tag: "2.10.3"
     published_at: "2026-07-04T21:29:05Z"
@@ -226,3 +205,33 @@ releases:
         name: "blue-macos-arm64-3.0.0-beta.6.dmg"
         size: 353017129
         sha256pre: "904945b8d9384dab"
+  "465869417":
+    tag: "v3.0.0-beta.7"
+    title: "Blue v3.0.0-beta.7"
+    published_at: "2026-12-02T05:47:13Z"
+    prerelease: true
+    assets:
+      "820819358":
+        name: "blue-macos-arm64-3.0.0-beta.7.dmg"
+        size: 355194857
+        sha256pre: "3cf173d64c08bf59"
+      "820819360":
+        name: "blue-linux-x64-3.0.0-beta.7.AppImage"
+        size: 341061699
+        sha256pre: "00c2c93ec9144bc8"
+      "820819361":
+        name: "blue-linux-x64-3.0.0-beta.7.deb"
+        size: 304212440
+        sha256pre: "ea2df09ed9efd364"
+      "820819364":
+        name: "blue-windows-x64-3.0.0-beta.7.exe"
+        size: 378925688
+        sha256pre: "98b16f8c89ac812d"
+      "820819367":
+        name: "release-manifest.json"
+        size: 1598
+        sha256pre: "0582bc0c6ceb12c3"
+      "820819369":
+        name: "checksums-sha256.txt"
+        size: 401
+        sha256pre: "5b9e427c64d9a9a6"
