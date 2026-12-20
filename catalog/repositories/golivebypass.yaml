@@ -2,477 +2,384 @@ $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1337519453
 repository: "bezumiya/GoLiveBypass"
 observation: "apps"
-history_complete: true
+history_complete: false
 releases:
-  "461987530":
-    tag: "v2.0.20"
-    title: "GoLiveBypass 2.0.20"
-    published_at: "2026-11-29T01:26:25Z"
+  "471264225":
+    tag: "v2.0.22-beta-5"
+    title: "GoLiveBypass v2.0.22-beta-5"
+    published_at: "2026-12-06T14:48:14Z"
+    prerelease: true
+    assets:
+      "841296440":
+        name: "goLiveBypass-vencord.zip.sha256"
+        size: 91
+        sha256pre: "a8cd807011dd4c22"
+      "841296450":
+        name: "GoLiveBypass-2.0.22-beta-5-bypass.js.sha256"
+        size: 103
+        sha256pre: "07505695e2a5e713"
+      "841296451":
+        name: "goLiveBypass-vencord.zip"
+        size: 11798203
+        sha256pre: "fe86ecf7e9c497be"
+      "841296455":
+        name: "GoLiveBypass-2.0.22-beta-5-bypass.js"
+        size: 318791
+        sha256pre: "86ddd38507651863"
+      "841299055":
+        name: "GoLiveBypass-2.0.22-beta-5.AppImage"
+        size: 143613539
+        sha256pre: "6398a0891bd5a653"
+      "841299525":
+        name: "beta-linux.yml"
+        size: 400
+        sha256pre: "e5c5ac40a931258f"
+      "841311075":
+        name: "GoLiveBypass-2.0.22-beta-5.exe"
+        size: 102970763
+        sha256pre: "2718d20ead88390c"
+      "841315129":
+        name: "proton-confgen-2.0.22-beta-5-win-x64.exe.sha256"
+        size: 115
+        sha256pre: "50ac5e8d1b696155"
+      "841315130":
+        name: "proton-confgen-2.0.22-beta-5-linux-x64.sha256"
+        size: 113
+        sha256pre: "21d226885087341c"
+      "841315132":
+        name: "proton-confgen-manifest.json"
+        size: 385
+        sha256pre: "4a6c028cfe1a90b9"
+      "841315133":
+        name: "proton-confgen-2.0.22-beta-5-win-x64.exe"
+        size: 14807552
+        sha256pre: "d25016f174266d74"
+      "841315134":
+        name: "proton-confgen-2.0.22-beta-5-linux-x64"
+        size: 14377086
+        sha256pre: "89ef26dac312f578"
+  "478354415":
+    tag: "v2.0.22"
+    published_at: "2026-12-11T15:05:42Z"
     prerelease: false
     assets:
-      "806633843":
-        name: "GoLiveBypass-2.0.20-bypass.js.sha256"
-        size: 96
-        sha256pre: "e727a6906e7ae05d"
-      "806633844":
-        name: "GoLiveBypass-2.0.20-bypass.js"
-        size: 318791
-        sha256pre: "86ddd38507651863"
-      "806633846":
+      "865865293":
         name: "goLiveBypass-vencord.zip.sha256"
         size: 91
-        sha256pre: "07319bb4ce1581e9"
-      "806633848":
+        sha256pre: "1bdc5d5e7c7a1f57"
+      "865865295":
+        name: "GoLiveBypass-2.0.22-bypass.js"
+        size: 318791
+        sha256pre: "86ddd38507651863"
+      "865865297":
+        name: "GoLiveBypass-2.0.22-bypass.js.sha256"
+        size: 96
+        sha256pre: "8dcb3141d1315b62"
+      "865865299":
         name: "goLiveBypass-vencord.zip"
-        size: 11752939
-        sha256pre: "613a0b83ee069926"
-      "806636692":
-        name: "GoLiveBypass.zip.blockmap"
-        size: 143221
-        sha256pre: "4937422f70e8039e"
-      "806636696":
-        name: "GoLiveBypass.zip"
-        size: 136571457
-        sha256pre: "6b78a7d5966ee946"
-      "806636716":
-        name: "GoLiveBypass-2.0.20.AppImage"
-        size: 143593172
-        sha256pre: "81456d0871da01f3"
-      "806637018":
+        size: 11800625
+        sha256pre: "a52bb1b781774805"
+      "865868234":
+        name: "GoLiveBypass-2.0.22.AppImage"
+        size: 143613491
+        sha256pre: "99483916471edc8c"
+      "865868776":
         name: "latest-linux.yml"
         size: 379
-        sha256pre: "1246e46f5ce63a97"
-      "806637404":
-        name: "GoLiveBypass.dmg.blockmap"
-        size: 145401
-        sha256pre: "6ea1d1abb29932c3"
-      "806637407":
-        name: "GoLiveBypass.dmg"
-        size: 138365022
-        sha256pre: "cfa2230cca52dbe9"
-      "806637595":
-        name: "latest-mac.yml"
-        size: 477
-        sha256pre: "7ba80caad4c6adb1"
-      "806642085":
-        name: "GoLiveBypass-2.0.20.exe"
-        size: 102954236
-        sha256pre: "9e778cc9156237cb"
-      "806644261":
-        name: "proton-confgen-2.0.20-linux-x64.sha256"
-        size: 106
-        sha256pre: "08d6927592fa09ca"
-      "806644262":
-        name: "proton-confgen-manifest.json"
-        size: 364
-        sha256pre: "275191e6f7e5127e"
-      "806644264":
-        name: "proton-confgen-2.0.20-win-x64.exe.sha256"
-        size: 108
-        sha256pre: "27be58c437843faf"
-      "806644265":
-        name: "proton-confgen-2.0.20-win-x64.exe"
-        size: 14787584
-        sha256pre: "9e7012afa84509dc"
-      "806644268":
-        name: "proton-confgen-2.0.20-linux-x64"
-        size: 14356606
-        sha256pre: "b9f527b839f2aaf3"
-  "462842142":
-    tag: "v2.0.21-beta-1"
-    title: "GoLiveBypass v2.0.21-beta-1"
-    published_at: "2026-11-30T02:28:18Z"
-    prerelease: true
-    assets:
-      "810754026":
-        name: "GoLiveBypass-2.0.21-beta-1-bypass.js.sha256"
-        size: 103
-        sha256pre: "6d568bccf08dc46c"
-      "810754028":
-        name: "goLiveBypass-vencord.zip.sha256"
-        size: 91
-        sha256pre: "4eab4f7ff977c570"
-      "810754033":
-        name: "GoLiveBypass-2.0.21-beta-1-bypass.js"
-        size: 318791
-        sha256pre: "86ddd38507651863"
-      "810754034":
-        name: "goLiveBypass-vencord.zip"
-        size: 11752995
-        sha256pre: "7d0a43994ddbdbb4"
-      "810757394":
-        name: "GoLiveBypass-2.0.21-beta-1.AppImage"
-        size: 143593111
-        sha256pre: "39d7de02ed900ad7"
-      "810757672":
-        name: "beta-linux.yml"
-        size: 400
-        sha256pre: "6597079a22680e43"
-      "810767453":
-        name: "GoLiveBypass-2.0.21-beta-1.exe"
-        size: 102953941
-        sha256pre: "60d587908fe04aae"
-      "810770024":
-        name: "proton-confgen-2.0.21-beta-1-linux-x64.sha256"
-        size: 113
-        sha256pre: "1e9d0ec12a1a9641"
-      "810770025":
-        name: "proton-confgen-2.0.21-beta-1-win-x64.exe.sha256"
-        size: 115
-        sha256pre: "db03c6bf1dcd8fa3"
-      "810770026":
-        name: "proton-confgen-2.0.21-beta-1-linux-x64"
-        size: 14356606
-        sha256pre: "40edae266d23ef49"
-      "810770027":
-        name: "proton-confgen-2.0.21-beta-1-win-x64.exe"
-        size: 14787584
-        sha256pre: "8fdf5a07a6c07291"
-      "810770028":
-        name: "proton-confgen-manifest.json"
-        size: 385
-        sha256pre: "f3a7223c99ca6033"
-  "464159724":
-    tag: "v2.0.21-beta-2"
-    title: "GoLiveBypass v2.0.21-beta-2"
-    published_at: "2026-12-01T01:35:48Z"
-    prerelease: true
-    assets:
-      "815255704":
-        name: "GoLiveBypass-2.0.21-beta-2-bypass.js.sha256"
-        size: 103
-        sha256pre: "e888113c38e39230"
-      "815255706":
-        name: "goLiveBypass-vencord.zip.sha256"
-        size: 91
-        sha256pre: "f8ff5e62e115ecb3"
-      "815255709":
-        name: "GoLiveBypass-2.0.21-beta-2-bypass.js"
-        size: 318791
-        sha256pre: "86ddd38507651863"
-      "815255710":
-        name: "goLiveBypass-vencord.zip"
-        size: 11762208
-        sha256pre: "1faf34b0f0c16004"
-      "815258826":
-        name: "GoLiveBypass-2.0.21-beta-2.AppImage"
-        size: 143613499
-        sha256pre: "c72a5c31bc66c8bc"
-      "815259045":
-        name: "beta-linux.yml"
-        size: 400
-        sha256pre: "e47094aa93b253a4"
-      "815262926":
-        name: "GoLiveBypass-2.0.21-beta-2.exe"
-        size: 102967199
-        sha256pre: "926047be1db6911f"
-      "815265246":
-        name: "proton-confgen-2.0.21-beta-2-linux-x64.sha256"
-        size: 113
-        sha256pre: "6fd9b8443dae01c3"
-      "815265247":
-        name: "proton-confgen-manifest.json"
-        size: 385
-        sha256pre: "70f616234fbf885c"
-      "815265248":
-        name: "proton-confgen-2.0.21-beta-2-linux-x64"
-        size: 14377086
-        sha256pre: "89ef26dac312f578"
-      "815265249":
-        name: "proton-confgen-2.0.21-beta-2-win-x64.exe.sha256"
-        size: 115
-        sha256pre: "08f21412f5730f80"
-      "815265250":
-        name: "proton-confgen-2.0.21-beta-2-win-x64.exe"
-        size: 14807552
-        sha256pre: "d25016f174266d74"
-  "464174892":
-    tag: "v2.0.21"
-    title: "GoLiveBypass 2.0.21"
-    published_at: "2026-12-01T01:54:36Z"
-    prerelease: false
-    assets:
-      "815321887":
-        name: "goLiveBypass-vencord.zip"
-        size: 11762187
-        sha256pre: "48a249b14726abab"
-      "815321888":
-        name: "GoLiveBypass-2.0.21-bypass.js.sha256"
-        size: 96
-        sha256pre: "6c654533ecbc9bbb"
-      "815321889":
-        name: "goLiveBypass-vencord.zip.sha256"
-        size: 91
-        sha256pre: "661fefe0ae4cb192"
-      "815321897":
-        name: "GoLiveBypass-2.0.21-bypass.js"
-        size: 318791
-        sha256pre: "86ddd38507651863"
-      "815325236":
-        name: "GoLiveBypass-2.0.21.AppImage"
-        size: 143613485
-        sha256pre: "0ee43b50764d40a2"
-      "815325564":
-        name: "latest-linux.yml"
-        size: 379
-        sha256pre: "14290375d3fff5fc"
-      "815328328":
-        name: "GoLiveBypass.zip.blockmap"
-        size: 143651
-        sha256pre: "816d9cd15a050134"
-      "815328335":
+        sha256pre: "7c2d9343bc211203"
+      "865872483":
         name: "GoLiveBypass.zip"
-        size: 136588667
-        sha256pre: "39928e677db450d2"
-      "815329095":
+        size: 136588748
+        sha256pre: "b5f3500ae73ef500"
+      "865872485":
+        name: "GoLiveBypass.zip.blockmap"
+        size: 143608
+        sha256pre: "d85b63c30bf90d2d"
+      "865873373":
         name: "GoLiveBypass.dmg.blockmap"
-        size: 144981
-        sha256pre: "f2f7e24e551b412a"
-      "815329096":
+        size: 145073
+        sha256pre: "e7c35f5f8be79114"
+      "865873375":
         name: "GoLiveBypass.dmg"
-        size: 138378388
-        sha256pre: "fbe701c9a0fe404d"
-      "815329390":
+        size: 138378092
+        sha256pre: "a45b36b6327fbc9e"
+      "865873837":
         name: "latest-mac.yml"
         size: 477
-        sha256pre: "bfd86b3bb53aba3a"
-      "815333587":
-        name: "GoLiveBypass-2.0.21.exe"
-        size: 102967005
-        sha256pre: "03d11fa8e43da7e5"
-      "815335960":
-        name: "proton-confgen-2.0.21-linux-x64"
+        sha256pre: "a80dae12d32b746b"
+      "865879463":
+        name: "GoLiveBypass-2.0.22.exe"
+        size: 102969609
+        sha256pre: "c97712629853c0fc"
+      "865883200":
+        name: "proton-confgen-2.0.22-linux-x64.sha256"
+        size: 106
+        sha256pre: "1793dda3f9c4f488"
+      "865883201":
+        name: "proton-confgen-2.0.22-win-x64.exe.sha256"
+        size: 108
+        sha256pre: "eae7c8a02cbfdc0f"
+      "865883203":
+        name: "proton-confgen-2.0.22-win-x64.exe"
+        size: 14807552
+        sha256pre: "d25016f174266d74"
+      "865883204":
+        name: "proton-confgen-2.0.22-linux-x64"
         size: 14377086
         sha256pre: "89ef26dac312f578"
-      "815335961":
-        name: "proton-confgen-2.0.21-win-x64.exe.sha256"
-        size: 108
-        sha256pre: "bb14ff6a43391e6c"
-      "815335967":
+      "865883209":
         name: "proton-confgen-manifest.json"
         size: 364
-        sha256pre: "23cf7a20de014ce6"
-      "815335969":
-        name: "proton-confgen-2.0.21-win-x64.exe"
-        size: 14807552
-        sha256pre: "d25016f174266d74"
-      "815335970":
-        name: "proton-confgen-2.0.21-linux-x64.sha256"
-        size: 106
-        sha256pre: "09818268e57c7708"
-  "466918550":
-    tag: "v2.0.22-beta-1"
-    title: "GoLiveBypass v2.0.22-beta-1"
-    published_at: "2026-12-02T21:35:18Z"
+        sha256pre: "bdc84b2da0b1108a"
+  "484218152":
+    tag: "v2.0.23-beta-1"
+    title: "GoLiveBypass v2.0.23-beta-1"
+    published_at: "2026-12-16T03:32:43Z"
     prerelease: true
     assets:
-      "824181734":
-        name: "GoLiveBypass-2.0.22-beta-1-bypass.js"
-        size: 318791
-        sha256pre: "86ddd38507651863"
-      "824181737":
+      "888446383":
         name: "goLiveBypass-vencord.zip.sha256"
         size: 91
-        sha256pre: "9257b275be8f2f0d"
-      "824181741":
-        name: "goLiveBypass-vencord.zip"
-        size: 11771075
-        sha256pre: "d05d7c8555bc304c"
-      "824181753":
-        name: "GoLiveBypass-2.0.22-beta-1-bypass.js.sha256"
+        sha256pre: "3044cece646a3238"
+      "888446388":
+        name: "GoLiveBypass-2.0.23-beta-1-bypass.js.sha256"
         size: 103
-        sha256pre: "97670bd18a2a7747"
-      "824185178":
-        name: "GoLiveBypass-2.0.22-beta-1.AppImage"
-        size: 143613482
-        sha256pre: "949ed0d1d2de9675"
-      "824185568":
+        sha256pre: "a680b2c3be76b48b"
+      "888446389":
+        name: "GoLiveBypass-2.0.23-beta-1-bypass.js"
+        size: 318791
+        sha256pre: "86ddd38507651863"
+      "888446404":
+        name: "goLiveBypass-vencord.zip"
+        size: 11800630
+        sha256pre: "aae462e7c4c21692"
+      "888449744":
+        name: "GoLiveBypass-2.0.23-beta-1.AppImage"
+        size: 143613545
+        sha256pre: "8157ad4c718ec0e4"
+      "888450100":
         name: "beta-linux.yml"
         size: 400
-        sha256pre: "f953163365c1be38"
-      "824195067":
-        name: "GoLiveBypass-2.0.22-beta-1.exe"
-        size: 102969720
-        sha256pre: "f8b43676d3c85e9a"
-      "824199989":
-        name: "proton-confgen-2.0.22-beta-1-linux-x64.sha256"
-        size: 113
-        sha256pre: "3f3cc46ef9db8b19"
-      "824199990":
-        name: "proton-confgen-2.0.22-beta-1-win-x64.exe.sha256"
-        size: 115
-        sha256pre: "7096d187f981285d"
-      "824199992":
-        name: "proton-confgen-manifest.json"
-        size: 385
-        sha256pre: "4ecd350c60c272d0"
-      "824199994":
-        name: "proton-confgen-2.0.22-beta-1-win-x64.exe"
+        sha256pre: "b352dd987d61b27d"
+      "888459695":
+        name: "GoLiveBypass-2.0.23-beta-1.exe"
+        size: 102967335
+        sha256pre: "9f54feeee17eb8b6"
+      "888463468":
+        name: "proton-confgen-2.0.23-beta-1-win-x64.exe"
         size: 14807552
         sha256pre: "d25016f174266d74"
-      "824200000":
-        name: "proton-confgen-2.0.22-beta-1-linux-x64"
+      "888463470":
+        name: "proton-confgen-2.0.23-beta-1-linux-x64.sha256"
+        size: 113
+        sha256pre: "1a17e1a56970d7f3"
+      "888463471":
+        name: "proton-confgen-2.0.23-beta-1-linux-x64"
         size: 14377086
         sha256pre: "89ef26dac312f578"
-  "467017569":
-    tag: "v2.0.22-beta-2"
-    title: "GoLiveBypass v2.0.22-beta-2"
-    published_at: "2026-12-02T23:15:09Z"
+      "888463473":
+        name: "proton-confgen-2.0.23-beta-1-win-x64.exe.sha256"
+        size: 115
+        sha256pre: "f8bba1773ef8f36e"
+      "888463474":
+        name: "proton-confgen-manifest.json"
+        size: 385
+        sha256pre: "b372997469f77ea2"
+  "485124112":
+    tag: "v2.0.23-beta-2"
+    title: "GoLiveBypass v2.0.23-beta-2"
+    published_at: "2026-12-16T16:43:40Z"
     prerelease: true
     assets:
-      "824530301":
+      "891405617":
         name: "goLiveBypass-vencord.zip.sha256"
         size: 91
-        sha256pre: "1dc3316820d28071"
-      "824530303":
-        name: "goLiveBypass-vencord.zip"
-        size: 11773308
-        sha256pre: "bc8e94879a089f69"
-      "824530305":
-        name: "GoLiveBypass-2.0.22-beta-2-bypass.js.sha256"
+        sha256pre: "5fae104e2ec699bf"
+      "891405618":
+        name: "GoLiveBypass-2.0.23-beta-2-bypass.js.sha256"
         size: 103
-        sha256pre: "a746069fa2de6d1e"
-      "824530306":
-        name: "GoLiveBypass-2.0.22-beta-2-bypass.js"
+        sha256pre: "839119e25714323d"
+      "891405622":
+        name: "GoLiveBypass-2.0.23-beta-2-bypass.js"
         size: 318791
         sha256pre: "86ddd38507651863"
-      "824533481":
-        name: "GoLiveBypass-2.0.22-beta-2.AppImage"
-        size: 143613533
-        sha256pre: "0b6ca56807887bca"
-      "824533878":
+      "891405625":
+        name: "goLiveBypass-vencord.zip"
+        size: 11800630
+        sha256pre: "e9576efb1b02089e"
+      "891409396":
+        name: "GoLiveBypass-2.0.23-beta-2.AppImage"
+        size: 143617596
+        sha256pre: "e3a9c2796a5515a2"
+      "891409909":
         name: "beta-linux.yml"
         size: 400
-        sha256pre: "13fc35c998bcc8b4"
-      "824539875":
-        name: "GoLiveBypass-2.0.22-beta-2.exe"
-        size: 102968952
-        sha256pre: "cedb8ff9706c85e1"
-      "824542910":
-        name: "proton-confgen-2.0.22-beta-2-linux-x64.sha256"
+        sha256pre: "b0c555adb22b9b43"
+      "891424710":
+        name: "GoLiveBypass-2.0.23-beta-2.exe"
+        size: 102970431
+        sha256pre: "3afac7455af17b88"
+      "891428398":
+        name: "proton-confgen-2.0.23-beta-2-linux-x64.sha256"
         size: 113
-        sha256pre: "787d8a463a773136"
-      "824542911":
+        sha256pre: "9a3e2607354022c3"
+      "891428399":
         name: "proton-confgen-manifest.json"
         size: 385
-        sha256pre: "66463c32323698ec"
-      "824542912":
-        name: "proton-confgen-2.0.22-beta-2-win-x64.exe.sha256"
-        size: 115
-        sha256pre: "af246db7dfa51bcf"
-      "824542915":
-        name: "proton-confgen-2.0.22-beta-2-linux-x64"
-        size: 14377086
-        sha256pre: "89ef26dac312f578"
-      "824542922":
-        name: "proton-confgen-2.0.22-beta-2-win-x64.exe"
+        sha256pre: "4a60818751030cdf"
+      "891428402":
+        name: "proton-confgen-2.0.23-beta-2-win-x64.exe"
         size: 14807552
         sha256pre: "d25016f174266d74"
-  "468544672":
-    tag: "v2.0.22-beta-3"
-    title: "GoLiveBypass v2.0.22-beta-3"
-    published_at: "2026-12-04T01:03:34Z"
+      "891428406":
+        name: "proton-confgen-2.0.23-beta-2-win-x64.exe.sha256"
+        size: 115
+        sha256pre: "16ccd1f1e0602f99"
+      "891428407":
+        name: "proton-confgen-2.0.23-beta-2-linux-x64"
+        size: 14377086
+        sha256pre: "89ef26dac312f578"
+  "485233851":
+    tag: "sunbird-v0.1.0-beta-1"
+    title: "GoLiveBypass Sunbird v0.1.0-beta-1 (Pré-beta)"
+    published_at: "2026-12-16T18:01:03Z"
     prerelease: true
     assets:
-      "829811659":
-        name: "GoLiveBypass-2.0.22-beta-3-bypass.js"
-        size: 318791
-        sha256pre: "86ddd38507651863"
-      "829811660":
-        name: "GoLiveBypass-2.0.22-beta-3-bypass.js.sha256"
-        size: 103
-        sha256pre: "e1fe2df348c6890c"
-      "829811663":
-        name: "goLiveBypass-vencord.zip.sha256"
-        size: 91
-        sha256pre: "049582a6b8c84bf5"
-      "829811664":
-        name: "goLiveBypass-vencord.zip"
-        size: 11776620
-        sha256pre: "5766cf090a6d3d61"
-      "829813499":
-        name: "GoLiveBypass-2.0.22-beta-3.AppImage"
-        size: 143613536
-        sha256pre: "050b993764841e37"
-      "829813750":
-        name: "beta-linux.yml"
-        size: 400
-        sha256pre: "314ebb48a15b6deb"
-      "829818110":
-        name: "GoLiveBypass-2.0.22-beta-3.exe"
-        size: 102966576
-        sha256pre: "7b6685d46c6b854e"
-      "829825664":
-        name: "proton-confgen-2.0.22-beta-3-linux-x64.sha256"
-        size: 113
-        sha256pre: "0cc68c9e25d3df20"
-      "829825669":
-        name: "proton-confgen-manifest.json"
-        size: 385
-        sha256pre: "075bc399431f39d7"
-      "829825670":
-        name: "proton-confgen-2.0.22-beta-3-linux-x64"
-        size: 14377086
-        sha256pre: "89ef26dac312f578"
-      "829825673":
-        name: "proton-confgen-2.0.22-beta-3-win-x64.exe"
-        size: 14807552
-        sha256pre: "d25016f174266d74"
-      "829825676":
-        name: "proton-confgen-2.0.22-beta-3-win-x64.exe.sha256"
-        size: 115
-        sha256pre: "5020e171ffc70239"
-  "470415686":
-    tag: "v2.0.22-beta-4"
-    title: "GoLiveBypass v2.0.22-beta-4"
-    published_at: "2026-12-05T15:14:36Z"
+      "891734276":
+        name: "libgolive-sunbird-native-linux-x64.so"
+        size: 368896
+        sha256pre: "cc65f5e9b5ccb4da"
+      "891734387":
+        name: "goLiveBypass-sunbird.js"
+        size: 15931
+        sha256pre: "38ae7647a32ae65d"
+      "891734397":
+        name: "golive-sunbird-native-win-x64.dll"
+        size: 289280
+        sha256pre: "084dc37a8f1c1576"
+      "891734405":
+        name: "goLiveBypass-sunbird.js.sha256"
+        size: 90
+        sha256pre: "a5dab10ad267584f"
+      "891734410":
+        name: "golive-sunbird-native-win-x64.dll.sha256"
+        size: 100
+        sha256pre: "4d148d852215962c"
+      "891735375":
+        name: "libgolive-sunbird-native-linux-x64.so.sha256"
+        size: 104
+        sha256pre: "7d403eb9c75d1eba"
+  "487268570":
+    tag: "sunbird-v0.1.0-beta-2"
+    title: "GoLiveBypass Sunbird v0.1.0-beta-2"
+    published_at: "2026-12-18T01:37:31Z"
     prerelease: true
     assets:
-      "837117363":
-        name: "goLiveBypass-vencord.zip.sha256"
-        size: 91
-        sha256pre: "8eff6dffc14f8369"
-      "837117368":
-        name: "GoLiveBypass-2.0.22-beta-4-bypass.js"
+      "898795536":
+        name: "goLiveBypass-sunbird.js.sha256"
+        size: 90
+        sha256pre: "b51b1b3f529d10dc"
+      "898795537":
+        name: "libgolive-sunbird-native-linux-x64.so"
+        size: 641408
+        sha256pre: "c0bc8d4c732ebae2"
+      "898795539":
+        name: "golive-sunbird-native-win-x64.dll"
+        size: 451072
+        sha256pre: "b2a64ec97f7aebbd"
+      "898795551":
+        name: "libgolive-sunbird-native-linux-x64.so.sha256"
+        size: 104
+        sha256pre: "7ccca0dae3d15588"
+      "898795563":
+        name: "goLiveBypass-sunbird.js"
+        size: 89579
+        sha256pre: "32070c5193db3ffc"
+      "898795588":
+        name: "golive-sunbird-native-win-x64.dll.sha256"
+        size: 100
+        sha256pre: "4a65581f9fc6856a"
+  "487295042":
+    tag: "v2.0.23-beta-3"
+    title: "GoLiveBypass v2.0.23-beta-3"
+    published_at: "2026-12-18T02:19:05Z"
+    prerelease: true
+    assets:
+      "898912401":
+        name: "GoLiveBypass-2.0.23-beta-3-bypass.js"
         size: 318791
         sha256pre: "86ddd38507651863"
-      "837117372":
-        name: "GoLiveBypass-2.0.22-beta-4-bypass.js.sha256"
+      "898912402":
+        name: "GoLiveBypass-2.0.23-beta-3-bypass.js.sha256"
         size: 103
-        sha256pre: "62292d161d596250"
-      "837117373":
+        sha256pre: "a30215c1e7fc4c4a"
+      "898912403":
+        name: "goLiveBypass-vencord.zip.sha256"
+        size: 91
+        sha256pre: "4d6739812c5d8de6"
+      "898912404":
         name: "goLiveBypass-vencord.zip"
-        size: 11795270
-        sha256pre: "8082410046d8e6b8"
-      "837119863":
-        name: "GoLiveBypass-2.0.22-beta-4.AppImage"
-        size: 143613541
-        sha256pre: "46bccc6c7b167b20"
-      "837120237":
+        size: 11802461
+        sha256pre: "e08eb5e2ae297fb8"
+      "898915312":
+        name: "GoLiveBypass-2.0.23-beta-3.AppImage"
+        size: 143617501
+        sha256pre: "64014f080186b6de"
+      "898915543":
         name: "beta-linux.yml"
         size: 400
-        sha256pre: "9f118f7ae6c7a2b3"
-      "837129359":
-        name: "GoLiveBypass-2.0.22-beta-4.exe"
-        size: 102967007
-        sha256pre: "00f0bc4cc5fe2c1e"
-      "837132364":
-        name: "proton-confgen-2.0.22-beta-4-linux-x64"
-        size: 14377086
-        sha256pre: "89ef26dac312f578"
-      "837132366":
-        name: "proton-confgen-2.0.22-beta-4-win-x64.exe"
-        size: 14807552
-        sha256pre: "d25016f174266d74"
-      "837132367":
-        name: "proton-confgen-2.0.22-beta-4-linux-x64.sha256"
+        sha256pre: "4a3a082f5345fab3"
+      "898925564":
+        name: "GoLiveBypass-2.0.23-beta-3.exe"
+        size: 102969440
+        sha256pre: "41e5842551e6d7c1"
+      "898928417":
+        name: "proton-confgen-2.0.23-beta-3-win-x64.exe"
+        size: 14810112
+        sha256pre: "9c8f220c1d5d179c"
+      "898928419":
+        name: "proton-confgen-2.0.23-beta-3-linux-x64.sha256"
         size: 113
-        sha256pre: "e5e88c577a8f1e64"
-      "837132368":
-        name: "proton-confgen-2.0.22-beta-4-win-x64.exe.sha256"
+        sha256pre: "8763b82dc5293e04"
+      "898928420":
+        name: "proton-confgen-2.0.23-beta-3-win-x64.exe.sha256"
         size: 115
-        sha256pre: "102028bec6b31f28"
-      "837132369":
+        sha256pre: "dc54004ef060ba47"
+      "898928421":
         name: "proton-confgen-manifest.json"
         size: 385
-        sha256pre: "704801bc2dd3ad1d"
+        sha256pre: "edb0a7066dedca48"
+      "898928422":
+        name: "proton-confgen-2.0.23-beta-3-linux-x64"
+        size: 14381182
+        sha256pre: "026047e504402dc0"
+  "488604216":
+    tag: "sunbird-v0.1.0-beta-3"
+    title: "GoLiveBypass Sunbird v0.1.0-beta-3"
+    published_at: "2026-12-18T23:41:20Z"
+    prerelease: true
+    assets:
+      "903559342":
+        name: "goLiveBypass-sunbird.js.sha256"
+        size: 90
+        sha256pre: "319f6dacec623721"
+      "903559351":
+        name: "libgolive-sunbird-native-linux-x64.so"
+        size: 661032
+        sha256pre: "9e91f94007f43a1b"
+      "903559353":
+        name: "goLiveBypass-sunbird.js"
+        size: 92236
+        sha256pre: "3db37f90e0a49c0c"
+      "903559354":
+        name: "golive-sunbird-native-win-x64.dll"
+        size: 472064
+        sha256pre: "383302cc460d1b28"
+      "903559356":
+        name: "libgolive-sunbird-native-linux-x64.so.sha256"
+        size: 104
+        sha256pre: "3f794ffcd44cd41f"
+      "903559421":
+        name: "golive-sunbird-native-win-x64.dll.sha256"
+        size: 100
+        sha256pre: "0816039dd7422ac3"

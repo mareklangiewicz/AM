@@ -4,1191 +4,1019 @@ repository: "dbgate/dbgate"
 observation: "apps"
 history_complete: false
 releases:
-  "441693806":
-    tag: "v7.3.5-beta.2"
-    published_at: "2026-11-11T12:55:17Z"
+  "486276195":
+    tag: "v7.3.8-premium-beta.5"
+    published_at: "2026-12-17T11:38:52Z"
     prerelease: true
     assets:
-      "735530046":
-        name: "dbgate-windows-beta-arm64.zip"
-        size: 208764975
-        sha256pre: "e5462bc7e2eaae06"
-      "735530051":
-        name: "dbgate-7.3.5-beta.2-win_arm64.exe.blockmap"
-        size: 153898
-        sha256pre: "8636469525c2f10d"
-      "735530070":
-        name: "dbgate-7.3.5-beta.2-win.exe"
-        size: 297193744
-        sha256pre: "007f6ff18df884b9"
-      "735530076":
-        name: "dbgate-7.3.5-beta.2-win_x64.exe"
-        size: 151964848
-        sha256pre: "4ac297d98ea89054"
-      "735530086":
-        name: "dbgate-7.3.5-beta.2-win_arm64.zip"
-        size: 208764975
-        sha256pre: "e5462bc7e2eaae06"
-      "735530096":
-        name: "dbgate-7.3.5-beta.2-win_x64.zip"
-        size: 209979772
-        sha256pre: "ff0e4dd61689c99f"
-      "735530115":
-        name: "dbgate-beta.exe"
-        size: 297193744
-        sha256pre: "007f6ff18df884b9"
-      "735530120":
-        name: "beta.yml"
-        size: 682
-        sha256pre: "4fd76a77640d8aaa"
-      "735530128":
-        name: "dbgate-windows-beta-arm64.exe"
-        size: 146028728
-        sha256pre: "4fe88ca31885fbc7"
-      "735530130":
-        name: "dbgate-7.3.5-beta.2-win_arm64.exe"
-        size: 146028728
-        sha256pre: "4fe88ca31885fbc7"
-      "735530131":
-        name: "dbgate-7.3.5-beta.2-win.exe.blockmap"
-        size: 312276
-        sha256pre: "22447f21875aef4d"
-      "735530142":
-        name: "dbgate-7.3.5-beta.2-win_x64.exe.blockmap"
-        size: 160403
-        sha256pre: "b4c5e62969a081d1"
-      "735530146":
-        name: "dbgate-windows-beta.zip"
-        size: 209979772
-        sha256pre: "ff0e4dd61689c99f"
-  "441743919":
-    tag: "v7.3.5"
-    published_at: "2026-11-11T13:37:54Z"
-    prerelease: false
-    assets:
-      "735656523":
-        name: "cloud-build.zip"
-        size: 8426984
-        sha256pre: "fac6135d141f798f"
-      "735659775":
-        name: "dbgate-premium-latest.AppImage"
-        size: 239885906
-        sha256pre: "605456bf48705d36"
-      "735659782":
-        name: "premium-linux.yml"
-        size: 406
-        sha256pre: "14febb145b747903"
-      "735659795":
-        name: "dbgate-premium-7.3.5-linux_x86_64.AppImage"
-        size: 239885906
-        sha256pre: "605456bf48705d36"
-      "735709077":
-        name: "premium.yml"
-        size: 359
-        sha256pre: "ecff55fda37c1a61"
-      "735709081":
-        name: "dbgate-premium-7.3.5-win_x64.exe.blockmap"
-        size: 175842
-        sha256pre: "1876ba166e0bf35a"
-      "735709090":
-        name: "dbgate-premium-latest.exe"
-        size: 166373552
-        sha256pre: "43e3e124ca749763"
-      "735709091":
-        name: "dbgate-premium-7.3.5-win_x64.exe"
-        size: 166373552
-        sha256pre: "43e3e124ca749763"
-      "735721765":
-        name: "dbgate-7.3.5-win_x64.exe"
-        size: 151966752
-        sha256pre: "b186aa84d741bc67"
-      "735721786":
-        name: "dbgate-7.3.5-win_arm64.exe"
-        size: 146026368
-        sha256pre: "8e0de2d7f3ebe386"
-      "735721808":
-        name: "dbgate-windows-latest.zip"
-        size: 209979152
-        sha256pre: "28ed063bca15c3e4"
-      "735721824":
-        name: "dbgate-7.3.5-win_x64.zip"
-        size: 209979152
-        sha256pre: "28ed063bca15c3e4"
-      "735721843":
-        name: "dbgate-7.3.5-win.exe"
-        size: 297193296
-        sha256pre: "a1ece80a2eaa6536"
-      "735721862":
-        name: "dbgate-7.3.5-win_arm64.zip"
-        size: 208764709
-        sha256pre: "7a1c1dbad3275890"
-      "735721897":
-        name: "dbgate-latest.exe"
-        size: 297193296
-        sha256pre: "a1ece80a2eaa6536"
-      "735721904":
-        name: "dbgate-pad.xml"
-        size: 9090
-        sha256pre: "2061c7b3f7747fc2"
-      "735721907":
-        name: "dbgate-7.3.5-win_arm64.exe.blockmap"
-        size: 154661
-        sha256pre: "1b21b05775698ca7"
-      "735721908":
-        name: "dbgate-7.3.5-win_x64.exe.blockmap"
-        size: 160479
-        sha256pre: "9e8499596ece7ab1"
-      "735721910":
-        name: "latest.yml"
-        size: 647
-        sha256pre: "a581f2eb24c1109c"
-      "735721911":
-        name: "dbgate-7.3.5-win.exe.blockmap"
-        size: 312972
-        sha256pre: "3a59ccae26ba7a40"
-      "735721916":
-        name: "dbgate-windows-latest-arm64.exe"
-        size: 146026368
-        sha256pre: "8e0de2d7f3ebe386"
-      "735721919":
-        name: "dbgate-windows-latest-arm64.zip"
-        size: 208764709
-        sha256pre: "7a1c1dbad3275890"
-  "441794099":
-    tag: "v7.3.6-premium-beta.1"
-    published_at: "2026-11-11T14:20:21Z"
-    prerelease: true
-    assets:
-      "735781900":
-        name: "dbgate-premium-7.3.6-premium-beta.1-linux_x86_64.AppImage"
-        size: 239890632
-        sha256pre: "14e91b56e30a6251"
-      "735781906":
-        name: "dbgate-premium-beta.AppImage"
-        size: 239890632
-        sha256pre: "14e91b56e30a6251"
-      "735781909":
+      "895550023":
+        name: "dbgate-premium-7.3.8-premium-beta.5-linux_x86_64.AppImage"
+        size: 239263476
+        sha256pre: "aac53e9091f4951a"
+      "895550053":
         name: "premium-beta-linux.yml"
         size: 451
-        sha256pre: "12e8c0c44ec3b669"
-      "735818860":
-        name: "dbgate-premium-7.3.6-premium-beta.1-win_x64.exe.blockmap"
-        size: 175863
-        sha256pre: "cb42e05083b1063e"
-      "735818861":
+        sha256pre: "857d499f9df67ba8"
+      "895550055":
+        name: "dbgate-premium-beta.AppImage"
+        size: 239263476
+        sha256pre: "aac53e9091f4951a"
+      "895600146":
         name: "premium-beta.yml"
         size: 404
-        sha256pre: "b9f8aec92f35954d"
-      "735818862":
+        sha256pre: "54bb0fed2a266eb7"
+      "895600161":
+        name: "dbgate-premium-7.3.8-premium-beta.5-win_x64.exe"
+        size: 165998296
+        sha256pre: "018a95fcf480d864"
+      "895600167":
+        name: "dbgate-premium-7.3.8-premium-beta.5-win_x64.exe.blockmap"
+        size: 175216
+        sha256pre: "83348d718b8ac2a5"
+      "895600168":
         name: "dbgate-premium-beta.exe"
-        size: 166373488
-        sha256pre: "195b15617f554499"
-      "735818874":
-        name: "dbgate-premium-7.3.6-premium-beta.1-win_x64.exe"
-        size: 166373488
-        sha256pre: "195b15617f554499"
-      "735819884":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_arm64.zip.blockmap"
-        size: 240466
-        sha256pre: "1cdf6b13ccaa34f8"
-      "735819927":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_arm64.zip"
-        size: 229477275
-        sha256pre: "2d472ea33d53a825"
-      "735819935":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_universal.dmg"
-        size: 331229547
-        sha256pre: "edf9b308d5a994e2"
-      "735819938":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_arm64.dmg.blockmap"
-        size: 239346
-        sha256pre: "54b05adefde60618"
-      "735819941":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_arm64.dmg"
-        size: 229873455
-        sha256pre: "5699817a619d8eb7"
-      "735819943":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_x64.dmg"
-        size: 235197448
-        sha256pre: "3e65aa3d7b64b905"
-      "735819950":
+        size: 165998296
+        sha256pre: "018a95fcf480d864"
+      "895650794":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_arm64.zip"
+        size: 228937334
+        sha256pre: "3eb8afa177211a2c"
+      "895650798":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_arm64.zip.blockmap"
+        size: 237952
+        sha256pre: "99b4c9e4c2549a58"
+      "895650888":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_universal.zip.blockmap"
+        size: 344108
+        sha256pre: "86dd285221d0bfb1"
+      "895650889":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_universal.dmg"
+        size: 330712807
+        sha256pre: "b6eefddd4e5eafae"
+      "895650892":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_universal.dmg.blockmap"
+        size: 346307
+        sha256pre: "06f425f38ffe3810"
+      "895650921":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_x64.dmg"
+        size: 234677663
+        sha256pre: "3b5987e5ceb0dc50"
+      "895650959":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_universal.zip"
+        size: 330296525
+        sha256pre: "b1f04aadcce0465c"
+      "895650967":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_x64.dmg.blockmap"
+        size: 245629
+        sha256pre: "28c1137940af6010"
+      "895650986":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_x64.zip"
+        size: 234313323
+        sha256pre: "34f9a05deb109b88"
+      "895651013":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_arm64.dmg"
+        size: 229364180
+        sha256pre: "400dc5b236852c7f"
+      "895651037":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_x64.zip.blockmap"
+        size: 242967
+        sha256pre: "d98b2f99639ca283"
+      "895651039":
         name: "dbgate-premium-beta-arm64.dmg"
-        size: 229873455
-        sha256pre: "5699817a619d8eb7"
-      "735819957":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_x64.zip"
-        size: 234852459
-        sha256pre: "01ad2f5e77f17ce0"
-      "735819972":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_universal.zip"
-        size: 330808264
-        sha256pre: "a664ffb27f53cbb0"
-      "735819974":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_x64.zip.blockmap"
-        size: 243045
-        sha256pre: "5a3aa10f0cd6141b"
-      "735819975":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_x64.dmg.blockmap"
-        size: 244386
-        sha256pre: "d3f45691b44f8a4d"
-      "735819977":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_universal.zip.blockmap"
-        size: 345227
-        sha256pre: "b010ff1d2a2b4916"
-      "735819980":
+        size: 229364180
+        sha256pre: "400dc5b236852c7f"
+      "895651090":
+        name: "dbgate-premium-7.3.8-premium-beta.5-mac_arm64.dmg.blockmap"
+        size: 240276
+        sha256pre: "bec448e0856e631a"
+      "895651095":
+        name: "dbgate-premium-beta.dmg"
+        size: 330712807
+        sha256pre: "b6eefddd4e5eafae"
+      "895651117":
+        name: "dbgate-premium-beta-x64.dmg"
+        size: 234677663
+        sha256pre: "3b5987e5ceb0dc50"
+      "895651118":
         name: "premium-beta-mac.yml"
         size: 1312
-        sha256pre: "92d9ece990ff83d7"
-      "735819982":
-        name: "dbgate-premium-7.3.6-premium-beta.1-mac_universal.dmg.blockmap"
-        size: 344962
-        sha256pre: "8b5548404b01e29c"
-      "735819987":
-        name: "dbgate-premium-beta-x64.dmg"
-        size: 235197448
-        sha256pre: "3e65aa3d7b64b905"
-      "735820003":
-        name: "dbgate-premium-beta.dmg"
-        size: 331229547
-        sha256pre: "edf9b308d5a994e2"
-  "441811481":
-    tag: "v7.3.6-beta.2"
-    published_at: "2026-11-11T14:35:17Z"
+        sha256pre: "a24d6c37e8d21704"
+  "486311867":
+    tag: "v7.3.8-premium-beta.8"
+    published_at: "2026-12-17T12:08:23Z"
     prerelease: true
     assets:
-      "735826151":
-        name: "dbgate-7.3.6-beta.2-mac_arm64.zip"
-        size: 201873807
-        sha256pre: "0286cd8c8f54a1f7"
-      "735826281":
-        name: "beta-mac.yml"
-        size: 1192
-        sha256pre: "1b42e890105ddb9b"
-      "735826282":
-        name: "dbgate-7.3.6-beta.2-mac_universal.dmg"
-        size: 303679295
-        sha256pre: "99fdde690e77dfad"
-      "735826322":
-        name: "dbgate-7.3.6-beta.2-mac_universal.zip"
-        size: 303185446
-        sha256pre: "456c5fa7435f7ae5"
-      "735826326":
-        name: "dbgate-7.3.6-beta.2-mac_universal.dmg.blockmap"
-        size: 317882
-        sha256pre: "a8ded28225250f5b"
-      "735826365":
-        name: "dbgate-7.3.6-beta.2-mac_arm64.dmg"
-        size: 202312904
-        sha256pre: "e9f6c6ac815e2799"
-      "735826366":
-        name: "dbgate-7.3.6-beta.2-mac_x64.zip.blockmap"
-        size: 215759
-        sha256pre: "773e3ce1f946fe16"
-      "735826368":
-        name: "dbgate-7.3.6-beta.2-mac_arm64.dmg.blockmap"
-        size: 213081
-        sha256pre: "f1e402c99bda8a31"
-      "735826369":
-        name: "dbgate-7.3.6-beta.2-mac_arm64.zip.blockmap"
-        size: 211777
-        sha256pre: "6fada58f480753b2"
-      "735826373":
-        name: "dbgate-7.3.6-beta.2-mac_x64.dmg.blockmap"
-        size: 218350
-        sha256pre: "601b8105fb969879"
-      "735826396":
-        name: "dbgate-beta-x64.dmg"
-        size: 207681372
-        sha256pre: "4ff10398ccd2e6ec"
-      "735826474":
-        name: "dbgate-7.3.6-beta.2-mac_x64.zip"
-        size: 207245982
-        sha256pre: "1048d1ef6db351a0"
-      "735826598":
-        name: "dbgate-beta.dmg"
-        size: 303679295
-        sha256pre: "99fdde690e77dfad"
-      "735826628":
-        name: "dbgate-7.3.6-beta.2-mac_x64.dmg"
-        size: 207681372
-        sha256pre: "4ff10398ccd2e6ec"
-      "735826634":
-        name: "dbgate-7.3.6-beta.2-mac_universal.zip.blockmap"
-        size: 316772
-        sha256pre: "784d33b17c44e1dc"
-      "735826664":
-        name: "dbgate-beta-arm64.dmg"
-        size: 202312904
-        sha256pre: "e9f6c6ac815e2799"
-      "735840813":
-        name: "dbgate-7.3.6-beta.2-win_arm64.exe"
-        size: 146034416
-        sha256pre: "6e10de3ccbb1945a"
-      "735840815":
-        name: "dbgate-7.3.6-beta.2-win_arm64.exe.blockmap"
-        size: 154401
-        sha256pre: "7c3907cf96ac699a"
-      "735840817":
-        name: "dbgate-7.3.6-beta.2-win.exe.blockmap"
-        size: 312711
-        sha256pre: "ec7ba3a5eba28ee7"
-      "735840819":
-        name: "dbgate-7.3.6-beta.2-win_x64.exe.blockmap"
-        size: 160420
-        sha256pre: "3bacb7b92a6ff24d"
-      "735840823":
-        name: "dbgate-7.3.6-beta.2-win_x64.exe"
-        size: 151962936
-        sha256pre: "0ad5cc91bd1fd51b"
-      "735840827":
-        name: "dbgate-windows-beta-arm64.exe"
-        size: 146034416
-        sha256pre: "6e10de3ccbb1945a"
-      "735840835":
-        name: "dbgate-7.3.6-beta.2-win_arm64.zip"
-        size: 208764958
-        sha256pre: "60106e5246beea5a"
-      "735840840":
-        name: "dbgate-7.3.6-beta.2-win_x64.zip"
-        size: 209979577
-        sha256pre: "65d0b3417ab70323"
-      "735840855":
-        name: "beta.yml"
-        size: 682
-        sha256pre: "302676b65897658f"
-      "735840856":
-        name: "dbgate-windows-beta-arm64.zip"
-        size: 208764958
-        sha256pre: "60106e5246beea5a"
-      "735840868":
-        name: "dbgate-beta.exe"
-        size: 297197528
-        sha256pre: "ce7aa69043dcc15a"
-      "735840874":
-        name: "dbgate-7.3.6-beta.2-win.exe"
-        size: 297197528
-        sha256pre: "ce7aa69043dcc15a"
-      "735840884":
-        name: "dbgate-windows-beta.zip"
-        size: 209979577
-        sha256pre: "65d0b3417ab70323"
-      "738517591":
-        name: "dbgate-7.3.6-beta.2-linux_amd64.deb"
-        size: 164686992
-        sha256pre: "9493f67228e1899b"
-      "738517613":
-        name: "dbgate-beta-arm64.AppImage"
-        size: 217878862
-        sha256pre: "5838b6bc4775916f"
-      "738517615":
-        name: "dbgate-beta.AppImage"
-        size: 216531561
-        sha256pre: "e56a1bbbc13aceb1"
-      "738517619":
-        name: "dbgate-7.3.6-beta.2-linux_arm64.AppImage"
-        size: 217878862
-        sha256pre: "5838b6bc4775916f"
-      "738517621":
-        name: "dbgate-7.3.6-beta.2-linux_x86_64.AppImage"
-        size: 216531561
-        sha256pre: "e56a1bbbc13aceb1"
-      "738517622":
-        name: "beta-linux.yml"
-        size: 577
-        sha256pre: "996a2eaa2d1ba48e"
-      "738517629":
-        name: "dbgate-beta.snap"
-        size: 182677504
-        sha256pre: "9f33787857a296bf"
-      "738517631":
-        name: "beta-linux-arm64.yml"
-        size: 409
-        sha256pre: "6a18dd469098b61c"
-      "738517636":
-        name: "dbgate-beta.deb"
-        size: 164686992
-        sha256pre: "9493f67228e1899b"
-      "738517642":
-        name: "dbgate-7.3.6-beta.2-linux_x64.tar.gz"
-        size: 204972159
-        sha256pre: "2db9a90f1f40aa99"
-  "442759021":
-    tag: "v7.3.6"
-    published_at: "2026-11-12T09:57:52Z"
-    prerelease: false
-    assets:
-      "738952377":
-        name: "cloud-build.zip"
-        size: 8426988
-        sha256pre: "8abb8a6f2f0cd071"
-      "738958671":
-        name: "dbgate-premium-latest.AppImage"
-        size: 239907328
-        sha256pre: "ca5e883b9cee94fb"
-      "738958678":
-        name: "premium-linux.yml"
-        size: 406
-        sha256pre: "3619de19921b30e1"
-      "738958689":
-        name: "dbgate-premium-7.3.6-linux_x86_64.AppImage"
-        size: 239907328
-        sha256pre: "ca5e883b9cee94fb"
-      "738979808":
-        name: "dbgate-latest.AppImage"
-        size: 216531798
-        sha256pre: "cad074eb0c91d62c"
-      "738979837":
-        name: "dbgate-7.3.6-linux_amd64.deb"
-        size: 164686368
-        sha256pre: "7ac45964ed091196"
-      "738979842":
-        name: "dbgate-latest-arm64.AppImage"
-        size: 217879083
-        sha256pre: "9373537051712d3b"
-      "738979849":
-        name: "latest-linux-arm64.yml"
-        size: 388
-        sha256pre: "16d01363928674b0"
-      "738979853":
-        name: "dbgate-latest.deb"
-        size: 164686368
-        sha256pre: "7ac45964ed091196"
-      "738979859":
-        name: "dbgate-7.3.6-linux_x86_64.AppImage"
-        size: 216531798
-        sha256pre: "cad074eb0c91d62c"
-      "738979865":
-        name: "dbgate-7.3.6-linux_x64.tar.gz"
-        size: 204971070
-        sha256pre: "948a3cbd6956b177"
-      "738979878":
-        name: "dbgate-7.3.6-linux_arm64.AppImage"
-        size: 217879083
-        sha256pre: "9373537051712d3b"
-      "738979887":
-        name: "latest-linux.yml"
-        size: 549
-        sha256pre: "3ef6426cb768a57c"
-      "738979890":
-        name: "dbgate-latest.snap"
-        size: 182677504
-        sha256pre: "1be96877eb4333d1"
-      "739004753":
-        name: "dbgate-premium-7.3.6-win_x64.exe.blockmap"
-        size: 175568
-        sha256pre: "4fdb46195aee6b3b"
-      "739004760":
-        name: "dbgate-premium-latest.exe"
-        size: 166379000
-        sha256pre: "c48a113a54ac0726"
-      "739004765":
-        name: "dbgate-premium-7.3.6-win_x64.exe"
-        size: 166379000
-        sha256pre: "c48a113a54ac0726"
-      "739004767":
-        name: "premium.yml"
-        size: 359
-        sha256pre: "597e8debd30343e6"
-      "739017674":
-        name: "dbgate-7.3.6-win_arm64.exe.blockmap"
-        size: 154903
-        sha256pre: "6caf99bed4458d55"
-      "739017675":
-        name: "dbgate-7.3.6-win_x64.exe.blockmap"
-        size: 160638
-        sha256pre: "d5925f7edf31a409"
-      "739017679":
-        name: "dbgate-7.3.6-win_arm64.exe"
-        size: 146032952
-        sha256pre: "451ab5af1e82c4ce"
-      "739017680":
-        name: "dbgate-7.3.6-win.exe.blockmap"
-        size: 313277
-        sha256pre: "49d29bc494c67e64"
-      "739017707":
-        name: "dbgate-7.3.6-win.exe"
-        size: 297198032
-        sha256pre: "b633f811f5fa402a"
-      "739017709":
-        name: "dbgate-7.3.6-win_x64.exe"
-        size: 151964888
-        sha256pre: "f89d92e3c7cacf7d"
-      "739017712":
-        name: "dbgate-7.3.6-win_arm64.zip"
-        size: 208764260
-        sha256pre: "e52bb58a6c86e532"
-      "739017716":
-        name: "dbgate-latest.exe"
-        size: 297198032
-        sha256pre: "b633f811f5fa402a"
-      "739017718":
-        name: "dbgate-7.3.6-win_x64.zip"
-        size: 209979168
-        sha256pre: "03695b2951622b2b"
-      "739017725":
-        name: "dbgate-pad.xml"
-        size: 9090
-        sha256pre: "0f57ef9a7203fcbe"
-      "739017726":
-        name: "dbgate-windows-latest-arm64.exe"
-        size: 146032952
-        sha256pre: "451ab5af1e82c4ce"
-      "739017735":
-        name: "latest.yml"
-        size: 647
-        sha256pre: "4b9ab56571b5086d"
-      "739017745":
-        name: "dbgate-windows-latest-arm64.zip"
-        size: 208764260
-        sha256pre: "e52bb58a6c86e532"
-      "739017758":
-        name: "dbgate-windows-latest.zip"
-        size: 209979168
-        sha256pre: "03695b2951622b2b"
-      "739047775":
-        name: "dbgate-premium-7.3.6-mac_arm64.dmg"
-        size: 229888262
-        sha256pre: "0a0e32c3e9288fa1"
-      "739047778":
-        name: "dbgate-premium-7.3.6-mac_arm64.dmg.blockmap"
-        size: 241695
-        sha256pre: "004f28a3c80d034c"
-      "739047842":
-        name: "dbgate-premium-7.3.6-mac_arm64.zip"
-        size: 229487903
-        sha256pre: "8bce5d6bd52fda89"
-      "739047907":
-        name: "dbgate-premium-7.3.6-mac_x64.dmg.blockmap"
-        size: 244644
-        sha256pre: "6486041e0f4ddd9f"
-      "739047909":
-        name: "dbgate-premium-7.3.6-mac_arm64.zip.blockmap"
-        size: 239523
-        sha256pre: "d80d96dc1fefe038"
-      "739047911":
-        name: "dbgate-premium-7.3.6-mac_x64.dmg"
-        size: 235218898
-        sha256pre: "ea1e68f660acc161"
-      "739047912":
-        name: "dbgate-premium-7.3.6-mac_universal.zip.blockmap"
-        size: 346479
-        sha256pre: "fc010df6bbca5e1d"
-      "739047971":
-        name: "dbgate-premium-7.3.6-mac_universal.dmg"
-        size: 331244265
-        sha256pre: "a3e55e9055d0536d"
-      "739047974":
-        name: "dbgate-premium-7.3.6-mac_universal.dmg.blockmap"
-        size: 345993
-        sha256pre: "df805f7559562898"
-      "739048015":
-        name: "dbgate-premium-latest-x64.dmg"
-        size: 235218898
-        sha256pre: "ea1e68f660acc161"
-      "739048017":
-        name: "dbgate-premium-7.3.6-mac_x64.zip.blockmap"
-        size: 244097
-        sha256pre: "d3b6c0763377c5ed"
-      "739048036":
-        name: "dbgate-premium-latest-arm64.dmg"
-        size: 229888262
-        sha256pre: "0a0e32c3e9288fa1"
-      "739048084":
-        name: "premium-mac.yml"
-        size: 1192
-        sha256pre: "2e84096a2d1b503c"
-      "739048090":
-        name: "dbgate-premium-7.3.6-mac_universal.zip"
-        size: 330817541
-        sha256pre: "621c30bab9c2b956"
-      "739048110":
-        name: "dbgate-premium-latest.dmg"
-        size: 331244265
-        sha256pre: "a3e55e9055d0536d"
-      "739048130":
-        name: "dbgate-premium-7.3.6-mac_x64.zip"
-        size: 234861812
-        sha256pre: "24af2159f453703e"
-      "739298020":
-        name: "dbgate-7.3.6-mac_arm64.dmg.blockmap"
-        size: 212994
-        sha256pre: "3695ca945e736082"
-      "739298116":
-        name: "dbgate-7.3.6-mac_arm64.zip"
-        size: 201873134
-        sha256pre: "d145e6794af73ebe"
-      "739298159":
-        name: "dbgate-7.3.6-mac_arm64.dmg"
-        size: 202306992
-        sha256pre: "c2ace88ecba2b4e2"
-      "739298257":
-        name: "dbgate-7.3.6-mac_universal.dmg"
-        size: 303680729
-        sha256pre: "dc5d8aff44ff0218"
-      "739298258":
-        name: "dbgate-7.3.6-mac_universal.dmg.blockmap"
-        size: 318397
-        sha256pre: "76eb28496dfba159"
-      "739298259":
-        name: "dbgate-7.3.6-mac_universal.zip.blockmap"
-        size: 317059
-        sha256pre: "fc5ee4ae1d510858"
-      "739298291":
-        name: "dbgate-7.3.6-mac_universal.zip"
-        size: 303185687
-        sha256pre: "fef6907892da33e8"
-      "739298309":
-        name: "dbgate-7.3.6-mac_x64.zip"
-        size: 207245393
-        sha256pre: "2b56cb7efdc82270"
-      "739298324":
-        name: "dbgate-7.3.6-mac_x64.dmg.blockmap"
-        size: 218008
-        sha256pre: "b0165b8e5d017b50"
-      "739298326":
-        name: "dbgate-7.3.6-mac_x64.dmg"
-        size: 207681999
-        sha256pre: "8686c00e99029a06"
-      "739298327":
-        name: "dbgate-7.3.6-mac_x64.zip.blockmap"
-        size: 215519
-        sha256pre: "3aae70a07d4d5caf"
-      "739298360":
-        name: "dbgate-latest.dmg"
-        size: 303680729
-        sha256pre: "dc5d8aff44ff0218"
-      "739298361":
-        name: "latest-mac.yml"
-        size: 1136
-        sha256pre: "34f95f415fc51a21"
-      "739298388":
-        name: "dbgate-latest-arm64.dmg"
-        size: 202306992
-        sha256pre: "c2ace88ecba2b4e2"
-      "739298390":
-        name: "dbgate-7.3.6-mac_arm64.zip.blockmap"
-        size: 211348
-        sha256pre: "3fdb103039107332"
-      "739298420":
-        name: "dbgate-latest-x64.dmg"
-        size: 207681999
-        sha256pre: "8686c00e99029a06"
-  "463181149":
-    tag: "v7.3.7-beta.1"
-    published_at: "2026-11-30T10:01:10Z"
-    prerelease: true
-    assets:
-      "812116528":
-        name: "dbgate-7.3.7-beta.1-linux_x86_64.AppImage"
-        size: 215298288
-        sha256pre: "75be651400877131"
-      "812116570":
-        name: "beta-linux.yml"
-        size: 577
-        sha256pre: "d8dd676858efdb47"
-      "812116572":
-        name: "dbgate-beta-arm64.AppImage"
-        size: 216649736
-        sha256pre: "3f7a5bb7f821f101"
-      "812116576":
-        name: "dbgate-beta.deb"
-        size: 164553120
-        sha256pre: "6ce042049898f34e"
-      "812116585":
-        name: "dbgate-7.3.7-beta.1-linux_amd64.deb"
-        size: 164553120
-        sha256pre: "6ce042049898f34e"
-      "812116591":
-        name: "dbgate-7.3.7-beta.1-linux_arm64.AppImage"
-        size: 216649736
-        sha256pre: "3f7a5bb7f821f101"
-      "812116599":
-        name: "dbgate-beta.snap"
-        size: 181583872
-        sha256pre: "f51bbeb416a85234"
-      "812116603":
-        name: "beta-linux-arm64.yml"
-        size: 409
-        sha256pre: "5111056d980e0eee"
-      "812116605":
-        name: "dbgate-beta.AppImage"
-        size: 215298288
-        sha256pre: "75be651400877131"
-      "812116611":
-        name: "dbgate-7.3.7-beta.1-linux_x64.tar.gz"
-        size: 203811488
-        sha256pre: "e26a3937a2ea4224"
-      "812166284":
-        name: "beta-mac.yml"
-        size: 1192
-        sha256pre: "b7b823a7bfb0b0d0"
-      "812166467":
-        name: "dbgate-7.3.7-beta.1-mac_arm64.dmg"
-        size: 201127448
-        sha256pre: "9041ae9de781bf38"
-      "812166472":
-        name: "dbgate-7.3.7-beta.1-mac_arm64.dmg.blockmap"
-        size: 209221
-        sha256pre: "92923b907f1fc9d3"
-      "812166515":
-        name: "dbgate-7.3.7-beta.1-mac_arm64.zip"
-        size: 200670065
-        sha256pre: "46c92a12e6582f8c"
-      "812166519":
-        name: "dbgate-7.3.7-beta.1-mac_universal.dmg.blockmap"
-        size: 317179
-        sha256pre: "e22f6c3fa08dab1a"
-      "812166646":
-        name: "dbgate-7.3.7-beta.1-mac_universal.dmg"
-        size: 302489365
-        sha256pre: "9799374701986300"
-      "812166718":
-        name: "dbgate-7.3.7-beta.1-mac_universal.zip.blockmap"
-        size: 316837
-        sha256pre: "4fed983c5698ec4d"
-      "812166719":
-        name: "dbgate-7.3.7-beta.1-mac_universal.zip"
-        size: 301983028
-        sha256pre: "ec7635eabd3f9687"
-      "812166763":
-        name: "dbgate-7.3.7-beta.1-mac_x64.dmg.blockmap"
-        size: 217859
-        sha256pre: "0dceb5b690fbd42e"
-      "812166764":
-        name: "dbgate-7.3.7-beta.1-mac_x64.dmg"
-        size: 206481489
-        sha256pre: "e636d36f2f225f5d"
-      "812166785":
-        name: "dbgate-7.3.7-beta.1-mac_x64.zip"
-        size: 206042325
-        sha256pre: "003b5dbc5c3bec61"
-      "812166807":
-        name: "dbgate-beta-arm64.dmg"
-        size: 201127448
-        sha256pre: "9041ae9de781bf38"
-      "812166838":
-        name: "dbgate-beta-x64.dmg"
-        size: 206481489
-        sha256pre: "e636d36f2f225f5d"
-      "812166872":
-        name: "dbgate-beta.dmg"
-        size: 302489365
-        sha256pre: "9799374701986300"
-      "812166873":
-        name: "dbgate-7.3.7-beta.1-mac_x64.zip.blockmap"
-        size: 213929
-        sha256pre: "0cdb635235a080e7"
-      "812166878":
-        name: "dbgate-7.3.7-beta.1-mac_arm64.zip.blockmap"
-        size: 209940
-        sha256pre: "5398b4180cd55d7a"
-      "812167870":
-        name: "beta.yml"
-        size: 682
-        sha256pre: "aeb9f5e9a7f0b687"
-      "812167876":
-        name: "dbgate-7.3.7-beta.1-win_arm64.zip"
-        size: 207628688
-        sha256pre: "a41ca61529aa9d89"
-      "812167888":
-        name: "dbgate-7.3.7-beta.1-win.exe"
-        size: 295438840
-        sha256pre: "46830c2360ab869d"
-      "812167892":
-        name: "dbgate-beta.exe"
-        size: 295438840
-        sha256pre: "46830c2360ab869d"
-      "812167902":
-        name: "dbgate-7.3.7-beta.1-win.exe.blockmap"
-        size: 311207
-        sha256pre: "a02bc1171a17ddb2"
-      "812167905":
-        name: "dbgate-7.3.7-beta.1-win_x64.exe.blockmap"
-        size: 159920
-        sha256pre: "54a08a734e75888e"
-      "812167907":
-        name: "dbgate-windows-beta.zip"
-        size: 208847300
-        sha256pre: "ce0528d437d8f99e"
-      "812167910":
-        name: "dbgate-7.3.7-beta.1-win_arm64.exe.blockmap"
-        size: 153216
-        sha256pre: "32f748936775c69d"
-      "812167915":
-        name: "dbgate-windows-beta-arm64.zip"
-        size: 207628688
-        sha256pre: "a41ca61529aa9d89"
-      "812167916":
-        name: "dbgate-7.3.7-beta.1-win_x64.zip"
-        size: 208847300
-        sha256pre: "ce0528d437d8f99e"
-      "812167924":
-        name: "dbgate-windows-beta-arm64.exe"
-        size: 145152720
-        sha256pre: "c993872f6332a275"
-      "812167929":
-        name: "dbgate-7.3.7-beta.1-win_x64.exe"
-        size: 151085944
-        sha256pre: "cbef5b535a5a3d06"
-      "812167933":
-        name: "dbgate-7.3.7-beta.1-win_arm64.exe"
-        size: 145152720
-        sha256pre: "c993872f6332a275"
-  "463274885":
-    tag: "v7.3.7-premium-beta.2"
-    published_at: "2026-11-30T11:26:28Z"
-    prerelease: true
-    assets:
-      "812396888":
+      "895661573":
+        name: "dbgate-premium-7.3.8-premium-beta.8-linux_x86_64.AppImage"
+        size: 239263432
+        sha256pre: "78202ac6ce952d6b"
+      "895661576":
         name: "dbgate-premium-beta.AppImage"
-        size: 238902412
-        sha256pre: "0c5a06e4f7bfa289"
-      "812396898":
+        size: 239263432
+        sha256pre: "78202ac6ce952d6b"
+      "895661579":
         name: "premium-beta-linux.yml"
         size: 451
-        sha256pre: "7c410b12c38fecbb"
-      "812396914":
-        name: "dbgate-premium-7.3.7-premium-beta.2-linux_x86_64.AppImage"
-        size: 238902412
-        sha256pre: "0c5a06e4f7bfa289"
-      "812447657":
-        name: "dbgate-premium-7.3.7-premium-beta.2-win_x64.exe"
-        size: 165635160
-        sha256pre: "559c02ad3d0d2293"
-      "812447661":
-        name: "dbgate-premium-7.3.7-premium-beta.2-win_x64.exe.blockmap"
-        size: 174618
-        sha256pre: "9e5eac6fa05bdf6e"
-      "812447671":
+        sha256pre: "7d77d538d56b65bc"
+      "895719332":
+        name: "dbgate-premium-7.3.8-premium-beta.8-win_x64.exe.blockmap"
+        size: 175382
+        sha256pre: "d644442d80f6c667"
+      "895719334":
         name: "premium-beta.yml"
         size: 404
-        sha256pre: "99ea6e4cfb7e437f"
-      "812447672":
+        sha256pre: "c475bd66de8fbef2"
+      "895719336":
         name: "dbgate-premium-beta.exe"
-        size: 165635160
-        sha256pre: "559c02ad3d0d2293"
-      "812470877":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_arm64.dmg.blockmap"
-        size: 238819
-        sha256pre: "e23f2d5e4b1a7ece"
-      "812470879":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_arm64.zip.blockmap"
-        size: 238870
-        sha256pre: "d45697c9e03020ef"
-      "812471109":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_universal.zip"
-        size: 329870001
-        sha256pre: "95ccf8379ecc5c10"
-      "812471248":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_arm64.zip"
-        size: 228534885
-        sha256pre: "7b7d8a70bbbd6a2e"
-      "812471337":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_x64.dmg"
-        size: 234276651
-        sha256pre: "28726132a4f3b38a"
-      "812471338":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_universal.dmg.blockmap"
-        size: 345824
-        sha256pre: "867971b2ee1bd545"
-      "812471339":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_x64.dmg.blockmap"
-        size: 244495
-        sha256pre: "e64e1800c8621a9a"
-      "812471441":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_x64.zip"
-        size: 233909234
-        sha256pre: "ade7567cb20c1685"
-      "812471445":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_universal.zip.blockmap"
-        size: 343857
-        sha256pre: "a837538fb5592a67"
-      "812471503":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_arm64.dmg"
-        size: 228916698
-        sha256pre: "e0ed996a2afe7e92"
-      "812471566":
-        name: "dbgate-premium-beta.dmg"
-        size: 330271555
-        sha256pre: "d47bfa8046b42f82"
-      "812471672":
+        size: 165994944
+        sha256pre: "cad1afbeac77de49"
+      "895719349":
+        name: "dbgate-premium-7.3.8-premium-beta.8-win_x64.exe"
+        size: 165994944
+        sha256pre: "cad1afbeac77de49"
+      "895747525":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_arm64.zip.blockmap"
+        size: 238426
+        sha256pre: "c6e9b50018cf7696"
+      "895747529":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_universal.dmg.blockmap"
+        size: 346215
+        sha256pre: "7cd5cf58fc8e8cb1"
+      "895747530":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_arm64.dmg.blockmap"
+        size: 240721
+        sha256pre: "e6e0a82c9addd94a"
+      "895747677":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_arm64.dmg"
+        size: 229351508
+        sha256pre: "1b810424fcbc6544"
+      "895747737":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_arm64.zip"
+        size: 228937841
+        sha256pre: "0ea1c0583385f87e"
+      "895747823":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_universal.dmg"
+        size: 330707890
+        sha256pre: "aae1afa2048d69c8"
+      "895747827":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_universal.zip.blockmap"
+        size: 343850
+        sha256pre: "fdc0e6784ec14d81"
+      "895747864":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_x64.zip.blockmap"
+        size: 243683
+        sha256pre: "30da49f7b7f7225d"
+      "895747879":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_x64.zip"
+        size: 234313015
+        sha256pre: "0a8ed7f26e293dc5"
+      "895747898":
+        name: "dbgate-premium-beta-arm64.dmg"
+        size: 229351508
+        sha256pre: "1b810424fcbc6544"
+      "895747944":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_universal.zip"
+        size: 330295536
+        sha256pre: "065ccd3e738eac52"
+      "895747956":
         name: "premium-beta-mac.yml"
         size: 1312
-        sha256pre: "405ca166f509cbf4"
-      "812471676":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_x64.zip.blockmap"
-        size: 242569
-        sha256pre: "cc3c8c752e341876"
-      "812471693":
-        name: "dbgate-premium-7.3.7-premium-beta.2-mac_universal.dmg"
-        size: 330271555
-        sha256pre: "d47bfa8046b42f82"
-      "812471733":
-        name: "dbgate-premium-beta-arm64.dmg"
-        size: 228916698
-        sha256pre: "e0ed996a2afe7e92"
-      "812471774":
+        sha256pre: "396e1ca04b8f4de6"
+      "895747958":
         name: "dbgate-premium-beta-x64.dmg"
-        size: 234276651
-        sha256pre: "28726132a4f3b38a"
-  "463405720":
-    tag: "v7.3.7"
-    published_at: "2026-11-30T13:24:02Z"
+        size: 234687300
+        sha256pre: "9faf168b8d1ca33d"
+      "895747963":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_x64.dmg.blockmap"
+        size: 244770
+        sha256pre: "ea11082c47dea835"
+      "895747998":
+        name: "dbgate-premium-beta.dmg"
+        size: 330707890
+        sha256pre: "aae1afa2048d69c8"
+      "895748015":
+        name: "dbgate-premium-7.3.8-premium-beta.8-mac_x64.dmg"
+        size: 234687300
+        sha256pre: "9faf168b8d1ca33d"
+  "486338409":
+    tag: "v7.3.8-beta.9"
+    published_at: "2026-12-17T12:30:05Z"
+    prerelease: true
+    assets:
+      "895742596":
+        name: "dbgate-windows-beta-arm64.zip"
+        size: 207810146
+        sha256pre: "ae2032f8b6ebfeac"
+      "895742609":
+        name: "dbgate-7.3.8-beta.9-win_x64.zip"
+        size: 209027438
+        sha256pre: "2083684ad386ea9c"
+      "895742614":
+        name: "dbgate-7.3.8-beta.9-win_arm64.exe"
+        size: 145261608
+        sha256pre: "d41a775c4f51a45d"
+      "895742617":
+        name: "dbgate-7.3.8-beta.9-win_arm64.zip"
+        size: 207810146
+        sha256pre: "ae2032f8b6ebfeac"
+      "895742622":
+        name: "dbgate-7.3.8-beta.9-win.exe"
+        size: 295658552
+        sha256pre: "04b8f756a455d7d5"
+      "895742629":
+        name: "dbgate-beta.exe"
+        size: 295658552
+        sha256pre: "04b8f756a455d7d5"
+      "895742631":
+        name: "beta.yml"
+        size: 682
+        sha256pre: "122f5b96be4ab258"
+      "895742632":
+        name: "dbgate-7.3.8-beta.9-win.exe.blockmap"
+        size: 310309
+        sha256pre: "361045a1f86d1bb2"
+      "895742638":
+        name: "dbgate-windows-beta.zip"
+        size: 209027438
+        sha256pre: "2083684ad386ea9c"
+      "895742647":
+        name: "dbgate-windows-beta-arm64.exe"
+        size: 145261608
+        sha256pre: "d41a775c4f51a45d"
+      "895742649":
+        name: "dbgate-7.3.8-beta.9-win_arm64.exe.blockmap"
+        size: 152699
+        sha256pre: "3734590d823fd39f"
+      "895742650":
+        name: "dbgate-7.3.8-beta.9-win_x64.exe"
+        size: 151196792
+        sha256pre: "8bc9e91867fbb3b7"
+      "895742651":
+        name: "dbgate-7.3.8-beta.9-win_x64.exe.blockmap"
+        size: 159680
+        sha256pre: "b482a85c70570105"
+      "895742814":
+        name: "dbgate-7.3.8-beta.9-mac_universal.dmg.blockmap"
+        size: 318677
+        sha256pre: "7cb8f74e0d44f005"
+      "895742817":
+        name: "beta-mac.yml"
+        size: 1192
+        sha256pre: "36ba4a4318081593"
+      "895742823":
+        name: "dbgate-7.3.8-beta.9-mac_arm64.dmg.blockmap"
+        size: 211512
+        sha256pre: "3234c1ad10f854df"
+      "895742832":
+        name: "dbgate-7.3.8-beta.9-mac_arm64.dmg"
+        size: 201321788
+        sha256pre: "9e344db07301b8d1"
+      "895742871":
+        name: "dbgate-7.3.8-beta.9-mac_arm64.zip.blockmap"
+        size: 210640
+        sha256pre: "ea503583fe1d0fb9"
+      "895742876":
+        name: "dbgate-7.3.8-beta.9-mac_universal.zip.blockmap"
+        size: 314751
+        sha256pre: "1bc0d5e05ea698d2"
+      "895742880":
+        name: "dbgate-7.3.8-beta.9-mac_arm64.zip"
+        size: 200867476
+        sha256pre: "3ffdf222eea08c26"
+      "895742943":
+        name: "dbgate-7.3.8-beta.9-mac_x64.dmg"
+        size: 206663306
+        sha256pre: "b90786c2b6daf66a"
+      "895743079":
+        name: "dbgate-7.3.8-beta.9-mac_universal.dmg"
+        size: 302678188
+        sha256pre: "68e9667cfdd5aaf0"
+      "895743080":
+        name: "dbgate-7.3.8-beta.9-mac_x64.dmg.blockmap"
+        size: 219920
+        sha256pre: "1e583d034fa9e2bb"
+      "895743133":
+        name: "dbgate-7.3.8-beta.9-mac_x64.zip"
+        size: 206239888
+        sha256pre: "79a7c99213170d96"
+      "895743162":
+        name: "dbgate-7.3.8-beta.9-mac_x64.zip.blockmap"
+        size: 214253
+        sha256pre: "74711b38dc7460f5"
+      "895743206":
+        name: "dbgate-7.3.8-beta.9-mac_universal.zip"
+        size: 302173719
+        sha256pre: "003c17d2c027190c"
+      "895743223":
+        name: "dbgate-beta-arm64.dmg"
+        size: 201321788
+        sha256pre: "9e344db07301b8d1"
+      "895743241":
+        name: "dbgate-beta-x64.dmg"
+        size: 206663306
+        sha256pre: "b90786c2b6daf66a"
+      "895743366":
+        name: "dbgate-beta.dmg"
+        size: 302678188
+        sha256pre: "68e9667cfdd5aaf0"
+      "895753330":
+        name: "dbgate-beta.AppImage"
+        size: 215477675
+        sha256pre: "e946f1857fed66dc"
+      "895753340":
+        name: "dbgate-7.3.8-beta.9-linux_arm64.AppImage"
+        size: 216825082
+        sha256pre: "fca2daf49d4cc5db"
+      "895753357":
+        name: "beta-linux.yml"
+        size: 577
+        sha256pre: "34739c54c4090aff"
+      "895753365":
+        name: "dbgate-7.3.8-beta.9-linux_x64.tar.gz"
+        size: 204019080
+        sha256pre: "42099944d65db1d8"
+      "895753367":
+        name: "dbgate-beta-arm64.AppImage"
+        size: 216825082
+        sha256pre: "fca2daf49d4cc5db"
+      "895753369":
+        name: "dbgate-7.3.8-beta.9-linux_x86_64.AppImage"
+        size: 215477675
+        sha256pre: "e946f1857fed66dc"
+      "895753370":
+        name: "dbgate-7.3.8-beta.9-linux_amd64.deb"
+        size: 164712912
+        sha256pre: "821c0aeb02333907"
+      "895753371":
+        name: "beta-linux-arm64.yml"
+        size: 409
+        sha256pre: "9c43d1039a2a503f"
+      "895753376":
+        name: "dbgate-beta.deb"
+        size: 164712912
+        sha256pre: "821c0aeb02333907"
+      "895753382":
+        name: "dbgate-beta.snap"
+        size: 181772288
+        sha256pre: "4b71e6404f3c9229"
+  "486387666":
+    tag: "v7.3.8-premium-beta.11"
+    published_at: "2026-12-17T13:07:09Z"
+    prerelease: true
+    assets:
+      "895882335":
+        name: "premium-beta.yml"
+        size: 407
+        sha256pre: "127071d677bf2658"
+      "895882337":
+        name: "dbgate-premium-7.3.8-premium-beta.11-win_x64.exe"
+        size: 165994616
+        sha256pre: "6ef85a4c56df6810"
+      "895882339":
+        name: "dbgate-premium-7.3.8-premium-beta.11-win_x64.exe.blockmap"
+        size: 175280
+        sha256pre: "b9dbeb23b1b101fd"
+      "895882349":
+        name: "dbgate-premium-beta.exe"
+        size: 165994616
+        sha256pre: "6ef85a4c56df6810"
+  "486401584":
+    tag: "v7.3.8-beta.10"
+    published_at: "2026-12-17T13:17:35Z"
+    prerelease: true
+    assets:
+      "895922968":
+        name: "dbgate-7.3.8-beta.10-win_arm64.zip"
+        size: 207809594
+        sha256pre: "dff60ddcb21a6e1b"
+      "895922982":
+        name: "dbgate-7.3.8-beta.10-win_x64.exe"
+        size: 151197168
+        sha256pre: "f09eb626c937b44a"
+      "895922987":
+        name: "dbgate-7.3.8-beta.10-win.exe.blockmap"
+        size: 310515
+        sha256pre: "de5a67e1cbd72623"
+      "895922988":
+        name: "dbgate-7.3.8-beta.10-win_x64.exe.blockmap"
+        size: 159177
+        sha256pre: "a500603f48291d10"
+      "895922989":
+        name: "beta.yml"
+        size: 687
+        sha256pre: "602a244391210911"
+      "895922992":
+        name: "dbgate-7.3.8-beta.10-win_arm64.exe"
+        size: 145261296
+        sha256pre: "85c2e5b9d9da09b5"
+      "895923013":
+        name: "dbgate-beta.exe"
+        size: 295658648
+        sha256pre: "7529b7bc2577c755"
+      "895923035":
+        name: "dbgate-windows-beta.zip"
+        size: 209027695
+        sha256pre: "91e9d6ccadfe65d7"
+      "895923054":
+        name: "dbgate-7.3.8-beta.10-win.exe"
+        size: 295658648
+        sha256pre: "7529b7bc2577c755"
+      "895923069":
+        name: "dbgate-7.3.8-beta.10-win_x64.zip"
+        size: 209027695
+        sha256pre: "91e9d6ccadfe65d7"
+      "895923081":
+        name: "dbgate-windows-beta-arm64.exe"
+        size: 145261296
+        sha256pre: "85c2e5b9d9da09b5"
+      "895923091":
+        name: "dbgate-7.3.8-beta.10-win_arm64.exe.blockmap"
+        size: 153165
+        sha256pre: "e2f29b4e8ccd808f"
+      "895923094":
+        name: "dbgate-windows-beta-arm64.zip"
+        size: 207809594
+        sha256pre: "dff60ddcb21a6e1b"
+      "895929634":
+        name: "dbgate-7.3.8-beta.10-mac_arm64.zip.blockmap"
+        size: 210306
+        sha256pre: "8fc7523717ba8bab"
+      "895929635":
+        name: "dbgate-7.3.8-beta.10-mac_arm64.dmg.blockmap"
+        size: 210680
+        sha256pre: "f40a735afd6eea83"
+      "895929927":
+        name: "dbgate-7.3.8-beta.10-mac_universal.dmg"
+        size: 302691472
+        sha256pre: "dd52eaeb6c96d870"
+      "895929981":
+        name: "dbgate-7.3.8-beta.10-mac_arm64.dmg"
+        size: 201321106
+        sha256pre: "65461a14beeff4ad"
+      "895929982":
+        name: "dbgate-7.3.8-beta.10-mac_universal.dmg.blockmap"
+        size: 318207
+        sha256pre: "86459c14417198eb"
+      "895930149":
+        name: "dbgate-7.3.8-beta.10-mac_universal.zip"
+        size: 302174368
+        sha256pre: "955ed7af128d2d3d"
+      "895930151":
+        name: "dbgate-7.3.8-beta.10-mac_x64.zip.blockmap"
+        size: 214765
+        sha256pre: "a4cbe35f729596ec"
+      "895930154":
+        name: "dbgate-7.3.8-beta.10-mac_x64.dmg.blockmap"
+        size: 219204
+        sha256pre: "b40775e01a07fa24"
+      "895930185":
+        name: "dbgate-7.3.8-beta.10-mac_x64.dmg"
+        size: 206659316
+        sha256pre: "d844bbdea0a9b8c2"
+      "895930204":
+        name: "dbgate-beta-x64.dmg"
+        size: 206659316
+        sha256pre: "d844bbdea0a9b8c2"
+      "895930324":
+        name: "dbgate-beta.dmg"
+        size: 302691472
+        sha256pre: "dd52eaeb6c96d870"
+      "895930403":
+        name: "beta-mac.yml"
+        size: 1200
+        sha256pre: "300291171803ed1e"
+      "895930410":
+        name: "dbgate-7.3.8-beta.10-mac_universal.zip.blockmap"
+        size: 316213
+        sha256pre: "4201fdbfa0584767"
+      "895930411":
+        name: "dbgate-beta-arm64.dmg"
+        size: 201321106
+        sha256pre: "65461a14beeff4ad"
+      "895930463":
+        name: "dbgate-7.3.8-beta.10-mac_arm64.zip"
+        size: 200867722
+        sha256pre: "7ef00d810525f379"
+      "895930498":
+        name: "dbgate-7.3.8-beta.10-mac_x64.zip"
+        size: 206240016
+        sha256pre: "2c1127bad084fb17"
+  "486419206":
+    tag: "v7.3.8-premium-beta.13"
+    published_at: "2026-12-17T13:30:44Z"
+    prerelease: true
+    assets:
+      "895976727":
+        name: "dbgate-premium-7.3.8-premium-beta.13-linux_x86_64.AppImage"
+        size: 239259314
+        sha256pre: "813e638485d50aac"
+      "895976740":
+        name: "premium-beta-linux.yml"
+        size: 454
+        sha256pre: "a7efedc01c628cae"
+      "895976768":
+        name: "dbgate-premium-beta.AppImage"
+        size: 239259314
+        sha256pre: "813e638485d50aac"
+      "896032333":
+        name: "dbgate-premium-7.3.8-premium-beta.13-win_x64.exe.blockmap"
+        size: 175240
+        sha256pre: "f675697b073d83fc"
+      "896032338":
+        name: "dbgate-premium-7.3.8-premium-beta.13-win_x64.exe"
+        size: 165994416
+        sha256pre: "77c03e495430fbf1"
+      "896032346":
+        name: "premium-beta.yml"
+        size: 407
+        sha256pre: "93437302fb62bb69"
+      "896032348":
+        name: "dbgate-premium-beta.exe"
+        size: 165994416
+        sha256pre: "77c03e495430fbf1"
+      "896086597":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_arm64.dmg"
+        size: 229360568
+        sha256pre: "dd27d803ba697cb4"
+      "896086714":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_arm64.zip"
+        size: 228937495
+        sha256pre: "f3b826085894a8b9"
+      "896086715":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_arm64.zip.blockmap"
+        size: 238810
+        sha256pre: "ca84cdf6b24c84f7"
+      "896086718":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_universal.dmg.blockmap"
+        size: 346059
+        sha256pre: "417315e4fe25ca85"
+      "896087032":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_universal.zip"
+        size: 330295886
+        sha256pre: "e48e88441e816755"
+      "896087199":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_universal.dmg"
+        size: 330717261
+        sha256pre: "a0af8e595a6f8356"
+      "896087266":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_x64.dmg.blockmap"
+        size: 245123
+        sha256pre: "57509114eb710689"
+      "896087269":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_x64.dmg"
+        size: 234679158
+        sha256pre: "656a615acc4f9054"
+      "896087366":
+        name: "dbgate-premium-beta-arm64.dmg"
+        size: 229360568
+        sha256pre: "dd27d803ba697cb4"
+      "896087426":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_x64.zip.blockmap"
+        size: 243012
+        sha256pre: "a6f823ba4f566ccb"
+      "896087427":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_x64.zip"
+        size: 234313191
+        sha256pre: "d2459069fda89385"
+      "896087614":
+        name: "dbgate-premium-beta.dmg"
+        size: 330717261
+        sha256pre: "a0af8e595a6f8356"
+      "896087615":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_universal.zip.blockmap"
+        size: 344462
+        sha256pre: "8ee06458479227fd"
+      "896087673":
+        name: "premium-beta-mac.yml"
+        size: 1320
+        sha256pre: "97be40aa327960c4"
+      "896087682":
+        name: "dbgate-premium-beta-x64.dmg"
+        size: 234679158
+        sha256pre: "656a615acc4f9054"
+      "896087685":
+        name: "dbgate-premium-7.3.8-premium-beta.13-mac_arm64.dmg.blockmap"
+        size: 239999
+        sha256pre: "00728c048df50dea"
+  "486429621":
+    tag: "v7.3.8-beta.12"
+    published_at: "2026-12-17T13:38:10Z"
+    prerelease: true
+    assets:
+      "896006222":
+        name: "dbgate-7.3.8-beta.12-linux_arm64.AppImage"
+        size: 216829325
+        sha256pre: "c5461c1fedc388e5"
+      "896006238":
+        name: "beta-linux-arm64.yml"
+        size: 412
+        sha256pre: "c1a628fb5e01fa30"
+      "896006239":
+        name: "dbgate-7.3.8-beta.12-linux_x64.tar.gz"
+        size: 204018999
+        sha256pre: "3319cc339d5beb56"
+      "896006254":
+        name: "dbgate-beta.AppImage"
+        size: 215477825
+        sha256pre: "c9400ae2fabc7564"
+      "896006268":
+        name: "dbgate-7.3.8-beta.12-linux_amd64.deb"
+        size: 164678164
+        sha256pre: "0f23276b57abbf45"
+      "896006280":
+        name: "dbgate-7.3.8-beta.12-linux_x86_64.AppImage"
+        size: 215477825
+        sha256pre: "c9400ae2fabc7564"
+      "896006300":
+        name: "beta-linux.yml"
+        size: 581
+        sha256pre: "d699802151081ec9"
+      "896006319":
+        name: "dbgate-beta.deb"
+        size: 164678164
+        sha256pre: "0f23276b57abbf45"
+      "896006326":
+        name: "dbgate-beta-arm64.AppImage"
+        size: 216829325
+        sha256pre: "c5461c1fedc388e5"
+      "896006351":
+        name: "dbgate-beta.snap"
+        size: 181772288
+        sha256pre: "4eb77f4cb36f786e"
+      "896052474":
+        name: "dbgate-7.3.8-beta.12-win_x64.exe.blockmap"
+        size: 159735
+        sha256pre: "b74119cd5b08558b"
+      "896052502":
+        name: "dbgate-windows-beta-arm64.exe"
+        size: 145261720
+        sha256pre: "34e0b5b9de7415f3"
+      "896052532":
+        name: "dbgate-7.3.8-beta.12-win_arm64.zip"
+        size: 207810106
+        sha256pre: "b990db8536efccb9"
+      "896052550":
+        name: "dbgate-beta.exe"
+        size: 295658832
+        sha256pre: "1bdcc6c3b3a7f582"
+      "896052552":
+        name: "beta.yml"
+        size: 687
+        sha256pre: "a67abc3a564d8b52"
+      "896052573":
+        name: "dbgate-7.3.8-beta.12-win.exe"
+        size: 295658832
+        sha256pre: "1bdcc6c3b3a7f582"
+      "896052579":
+        name: "dbgate-7.3.8-beta.12-win_arm64.exe"
+        size: 145261720
+        sha256pre: "34e0b5b9de7415f3"
+      "896052598":
+        name: "dbgate-windows-beta.zip"
+        size: 209027138
+        sha256pre: "046f74334f0f8e50"
+      "896052601":
+        name: "dbgate-7.3.8-beta.12-win.exe.blockmap"
+        size: 310662
+        sha256pre: "fddc23e600f74362"
+      "896052609":
+        name: "dbgate-7.3.8-beta.12-win_x64.exe"
+        size: 151196920
+        sha256pre: "ea1b75ba2fee8695"
+      "896052619":
+        name: "dbgate-windows-beta-arm64.zip"
+        size: 207810106
+        sha256pre: "b990db8536efccb9"
+      "896052621":
+        name: "dbgate-7.3.8-beta.12-win_arm64.exe.blockmap"
+        size: 152909
+        sha256pre: "245cf0c2ae146d1a"
+      "896052635":
+        name: "dbgate-7.3.8-beta.12-win_x64.zip"
+        size: 209027138
+        sha256pre: "046f74334f0f8e50"
+      "896053033":
+        name: "beta-mac.yml"
+        size: 1200
+        sha256pre: "0e852f28bdd0b8ba"
+      "896053037":
+        name: "dbgate-7.3.8-beta.12-mac_arm64.dmg.blockmap"
+        size: 210929
+        sha256pre: "b7739cb4429e9be2"
+      "896053241":
+        name: "dbgate-7.3.8-beta.12-mac_arm64.dmg"
+        size: 201325639
+        sha256pre: "49d0d3ae7fe5dfd4"
+      "896053467":
+        name: "dbgate-7.3.8-beta.12-mac_universal.dmg"
+        size: 302690570
+        sha256pre: "ff213003b3d32828"
+      "896053471":
+        name: "dbgate-7.3.8-beta.12-mac_universal.dmg.blockmap"
+        size: 318734
+        sha256pre: "dd2f0cc9c6ee2d23"
+      "896053544":
+        name: "dbgate-7.3.8-beta.12-mac_x64.dmg"
+        size: 206667814
+        sha256pre: "f4cec640e6a1e1f7"
+      "896053547":
+        name: "dbgate-7.3.8-beta.12-mac_x64.zip.blockmap"
+        size: 214971
+        sha256pre: "82bd1b8e97ecd1ec"
+      "896053598":
+        name: "dbgate-7.3.8-beta.12-mac_x64.dmg.blockmap"
+        size: 219894
+        sha256pre: "72e409c08035cd35"
+      "896053599":
+        name: "dbgate-7.3.8-beta.12-mac_x64.zip"
+        size: 206240018
+        sha256pre: "1f56f39b655049f8"
+      "896053623":
+        name: "dbgate-7.3.8-beta.12-mac_arm64.zip"
+        size: 200867713
+        sha256pre: "44cd279b070f60a9"
+      "896053667":
+        name: "dbgate-beta-arm64.dmg"
+        size: 201325639
+        sha256pre: "49d0d3ae7fe5dfd4"
+      "896053699":
+        name: "dbgate-beta-x64.dmg"
+        size: 206667814
+        sha256pre: "f4cec640e6a1e1f7"
+      "896053890":
+        name: "dbgate-beta.dmg"
+        size: 302690570
+        sha256pre: "ff213003b3d32828"
+      "896053894":
+        name: "dbgate-7.3.8-beta.12-mac_arm64.zip.blockmap"
+        size: 210995
+        sha256pre: "60d99f4defcb1cac"
+      "896053895":
+        name: "dbgate-7.3.8-beta.12-mac_universal.zip.blockmap"
+        size: 316355
+        sha256pre: "289ff518c27e127b"
+      "896053947":
+        name: "dbgate-7.3.8-beta.12-mac_universal.zip"
+        size: 302173893
+        sha256pre: "1d52a26c8291e101"
+  "486471503":
+    tag: "v7.4.0"
+    published_at: "2026-12-17T14:06:58Z"
     prerelease: false
     assets:
-      "812785105":
+      "896120089":
         name: "cloud-build.zip"
-        size: 8430752
-        sha256pre: "7392828ad63229a4"
-      "812794728":
+        size: 8629947
+        sha256pre: "ed3d7e614cd5c664"
+      "896131050":
+        name: "dbgate-premium-7.4.0-linux_x86_64.AppImage"
+        size: 239258946
+        sha256pre: "9dece548c6512238"
+      "896131078":
         name: "dbgate-premium-latest.AppImage"
-        size: 238935301
-        sha256pre: "32a9e072fd2ac70b"
-      "812794737":
+        size: 239258946
+        sha256pre: "9dece548c6512238"
+      "896131081":
         name: "premium-linux.yml"
         size: 406
-        sha256pre: "58a7e9d4d3dfb77f"
-      "812794751":
-        name: "dbgate-premium-7.3.7-linux_x86_64.AppImage"
-        size: 238935301
-        sha256pre: "32a9e072fd2ac70b"
-      "812813044":
-        name: "dbgate-7.3.7-linux_x64.tar.gz"
-        size: 203837731
-        sha256pre: "10827908b5fe7758"
-      "812813097":
-        name: "dbgate-latest.AppImage"
-        size: 215326340
-        sha256pre: "ff806488ab6df4f9"
-      "812813101":
-        name: "dbgate-7.3.7-linux_x86_64.AppImage"
-        size: 215326340
-        sha256pre: "ff806488ab6df4f9"
-      "812813112":
-        name: "dbgate-7.3.7-linux_amd64.deb"
-        size: 164576304
-        sha256pre: "407af13ec4b343a3"
-      "812813118":
-        name: "dbgate-latest-arm64.AppImage"
-        size: 216677834
-        sha256pre: "edc376ac74a2b289"
-      "812813122":
-        name: "dbgate-latest.deb"
-        size: 164576304
-        sha256pre: "407af13ec4b343a3"
-      "812813124":
-        name: "dbgate-7.3.7-linux_arm64.AppImage"
-        size: 216677834
-        sha256pre: "edc376ac74a2b289"
-      "812813134":
+        sha256pre: "773c4ecdb51ead54"
+      "896136753":
+        name: "dbgate-7.4.0-linux_arm64.AppImage"
+        size: 216825429
+        sha256pre: "3c50899887c7ec56"
+      "896136754":
+        name: "dbgate-7.4.0-linux_amd64.deb"
+        size: 164712672
+        sha256pre: "3bc3939ab00c0d97"
+      "896136759":
+        name: "dbgate-7.4.0-linux_x64.tar.gz"
+        size: 204017592
+        sha256pre: "6a0dd0ebcdd53e0e"
+      "896136761":
+        name: "dbgate-7.4.0-linux_x86_64.AppImage"
+        size: 215478107
+        sha256pre: "880daac1feb12d42"
+      "896136763":
         name: "latest-linux-arm64.yml"
         size: 388
-        sha256pre: "8814d3628d333d00"
-      "812813146":
+        sha256pre: "f5ba67377b4d2dbe"
+      "896136772":
+        name: "dbgate-latest.AppImage"
+        size: 215478107
+        sha256pre: "880daac1feb12d42"
+      "896136773":
+        name: "dbgate-latest.snap"
+        size: 181772288
+        sha256pre: "eb777f6868aec367"
+      "896136776":
+        name: "dbgate-latest-arm64.AppImage"
+        size: 216825429
+        sha256pre: "3c50899887c7ec56"
+      "896136779":
         name: "latest-linux.yml"
         size: 549
-        sha256pre: "44050fb44f404fab"
-      "812813149":
-        name: "dbgate-latest.snap"
-        size: 181612544
-        sha256pre: "dfa898a7d727a1f8"
-      "812847328":
-        name: "dbgate-premium-7.3.7-win_x64.exe.blockmap"
-        size: 174942
-        sha256pre: "7e83af796f7eeb42"
-      "812847334":
-        name: "dbgate-premium-latest.exe"
-        size: 165661416
-        sha256pre: "b160f97b7309c761"
-      "812847343":
+        sha256pre: "f8c20ced94ca757b"
+      "896136790":
+        name: "dbgate-latest.deb"
+        size: 164712672
+        sha256pre: "3bc3939ab00c0d97"
+      "896189358":
+        name: "dbgate-premium-7.4.0-win_x64.exe"
+        size: 165994560
+        sha256pre: "334db3401ca049fa"
+      "896189365":
+        name: "dbgate-premium-7.4.0-win_x64.exe.blockmap"
+        size: 175239
+        sha256pre: "27115c97c9a9a6c4"
+      "896189367":
         name: "premium.yml"
         size: 359
-        sha256pre: "59182a00a0271a90"
-      "812847367":
-        name: "dbgate-premium-7.3.7-win_x64.exe"
-        size: 165661416
-        sha256pre: "b160f97b7309c761"
-      "812869340":
-        name: "dbgate-7.3.7-win_x64.exe.blockmap"
-        size: 160080
-        sha256pre: "069853cc464c3674"
-      "812869350":
-        name: "dbgate-7.3.7-win_arm64.zip"
-        size: 207650426
-        sha256pre: "2e0094809c7a7244"
-      "812869351":
-        name: "dbgate-7.3.7-win_arm64.exe.blockmap"
-        size: 152941
-        sha256pre: "f11c528521efa864"
-      "812869370":
-        name: "dbgate-7.3.7-win.exe"
-        size: 295488640
-        sha256pre: "a1929f16048fce6d"
-      "812869383":
-        name: "dbgate-7.3.7-win_x64.zip"
-        size: 208867714
-        sha256pre: "0ce71a84b2b8fcf9"
-      "812869387":
-        name: "dbgate-7.3.7-win_x64.exe"
-        size: 151113088
-        sha256pre: "68dcf0e4b10aad2b"
-      "812869393":
-        name: "dbgate-pad.xml"
-        size: 9090
-        sha256pre: "40b3eb00c0875727"
-      "812869396":
-        name: "dbgate-7.3.7-win.exe.blockmap"
-        size: 311034
-        sha256pre: "5134a961464cefda"
-      "812869398":
-        name: "dbgate-7.3.7-win_arm64.exe"
-        size: 145175384
-        sha256pre: "d21e65b4ab528b33"
-      "812869417":
-        name: "dbgate-latest.exe"
-        size: 295488640
-        sha256pre: "a1929f16048fce6d"
-      "812869435":
-        name: "dbgate-windows-latest-arm64.zip"
-        size: 207650426
-        sha256pre: "2e0094809c7a7244"
-      "812869444":
-        name: "dbgate-windows-latest-arm64.exe"
-        size: 145175384
-        sha256pre: "d21e65b4ab528b33"
-      "812869445":
+        sha256pre: "e3dd3da6de895dda"
+      "896189370":
+        name: "dbgate-premium-latest.exe"
+        size: 165994560
+        sha256pre: "334db3401ca049fa"
+      "896215735":
+        name: "dbgate-7.4.0-win.exe.blockmap"
+        size: 310477
+        sha256pre: "e0d81960aeeda68b"
+      "896215747":
+        name: "dbgate-7.4.0-win_x64.zip"
+        size: 209027216
+        sha256pre: "220e724221795eb6"
+      "896215757":
+        name: "dbgate-7.4.0-win_arm64.zip"
+        size: 207809649
+        sha256pre: "3e3676bbe4c366d9"
+      "896215777":
         name: "latest.yml"
         size: 647
-        sha256pre: "866682da934cc203"
-      "812869454":
+        sha256pre: "24ae5891c20f0b19"
+      "896215782":
+        name: "dbgate-latest.exe"
+        size: 295658696
+        sha256pre: "1a10b895900c346b"
+      "896215790":
+        name: "dbgate-7.4.0-win_arm64.exe"
+        size: 145259664
+        sha256pre: "ab4041e615be1e53"
+      "896215801":
+        name: "dbgate-7.4.0-win_x64.exe"
+        size: 151198840
+        sha256pre: "0348915a3646b6f7"
+      "896215807":
+        name: "dbgate-windows-latest-arm64.zip"
+        size: 207809649
+        sha256pre: "3e3676bbe4c366d9"
+      "896215817":
+        name: "dbgate-windows-latest-arm64.exe"
+        size: 145259664
+        sha256pre: "ab4041e615be1e53"
+      "896215818":
+        name: "dbgate-7.4.0-win_arm64.exe.blockmap"
+        size: 152850
+        sha256pre: "bb82a2534374f883"
+      "896215821":
+        name: "dbgate-pad.xml"
+        size: 9090
+        sha256pre: "04c725e73f1f5aac"
+      "896215838":
         name: "dbgate-windows-latest.zip"
-        size: 208867714
-        sha256pre: "0ce71a84b2b8fcf9"
-      "812870636":
-        name: "dbgate-premium-7.3.7-mac_arm64.dmg.blockmap"
-        size: 240255
-        sha256pre: "90963639155efe0d"
-      "812870941":
-        name: "dbgate-premium-7.3.7-mac_arm64.zip"
-        size: 228564339
-        sha256pre: "96c28b493ba77890"
-      "812871027":
-        name: "dbgate-premium-7.3.7-mac_arm64.dmg"
-        size: 228945949
-        sha256pre: "85e9059ee94aacb4"
-      "812871028":
-        name: "dbgate-premium-7.3.7-mac_arm64.zip.blockmap"
-        size: 238871
-        sha256pre: "dc6590e684a31e37"
-      "812871029":
-        name: "dbgate-premium-7.3.7-mac_universal.zip.blockmap"
-        size: 343942
-        sha256pre: "dd9f0ab8a3949e26"
-      "812871030":
-        name: "dbgate-premium-7.3.7-mac_x64.zip.blockmap"
-        size: 242481
-        sha256pre: "7171c3405544ad12"
-      "812871032":
-        name: "dbgate-premium-7.3.7-mac_universal.dmg.blockmap"
-        size: 345055
-        sha256pre: "3d7c86b974893fab"
-      "812871126":
-        name: "dbgate-premium-7.3.7-mac_universal.dmg"
-        size: 330348840
-        sha256pre: "eb6d4993a0e8ed99"
-      "812871182":
-        name: "dbgate-premium-7.3.7-mac_x64.dmg"
-        size: 234302780
-        sha256pre: "7a15c2a2648a4500"
-      "812871231":
-        name: "dbgate-premium-latest-arm64.dmg"
-        size: 228945949
-        sha256pre: "85e9059ee94aacb4"
-      "812871265":
-        name: "dbgate-premium-7.3.7-mac_x64.dmg.blockmap"
-        size: 244955
-        sha256pre: "24736974de452718"
-      "812871267":
-        name: "dbgate-premium-latest-x64.dmg"
-        size: 234302780
-        sha256pre: "7a15c2a2648a4500"
-      "812871336":
-        name: "dbgate-premium-latest.dmg"
-        size: 330348840
-        sha256pre: "eb6d4993a0e8ed99"
-      "812871353":
+        size: 209027216
+        sha256pre: "220e724221795eb6"
+      "896215841":
+        name: "dbgate-7.4.0-win_x64.exe.blockmap"
+        size: 159544
+        sha256pre: "2eed1a9d4e39b0ec"
+      "896215860":
+        name: "dbgate-7.4.0-win.exe"
+        size: 295658696
+        sha256pre: "1a10b895900c346b"
+      "896248163":
+        name: "dbgate-premium-7.4.0-mac_arm64.dmg"
+        size: 229357747
+        sha256pre: "3d6019ddc75bb90a"
+      "896248167":
+        name: "dbgate-premium-7.4.0-mac_arm64.dmg.blockmap"
+        size: 240370
+        sha256pre: "f35c6cb939932259"
+      "896248409":
+        name: "dbgate-premium-7.4.0-mac_universal.dmg"
+        size: 330717774
+        sha256pre: "fd9321277f55312c"
+      "896248476":
+        name: "dbgate-premium-7.4.0-mac_arm64.zip"
+        size: 228937400
+        sha256pre: "61caab271a2c892e"
+      "896248478":
+        name: "dbgate-premium-7.4.0-mac_arm64.zip.blockmap"
+        size: 238736
+        sha256pre: "4ec8fdadaf37977c"
+      "896248479":
+        name: "dbgate-premium-7.4.0-mac_universal.dmg.blockmap"
+        size: 343155
+        sha256pre: "1c7a3588d2ab8dbb"
+      "896248544":
+        name: "dbgate-premium-7.4.0-mac_universal.zip"
+        size: 330298376
+        sha256pre: "ab948bd6a6be0a6c"
+      "896248545":
+        name: "dbgate-premium-7.4.0-mac_universal.zip.blockmap"
+        size: 344510
+        sha256pre: "2ab8a9079e4300f3"
+      "896248619":
+        name: "dbgate-premium-7.4.0-mac_x64.dmg"
+        size: 234683360
+        sha256pre: "8c6bb0e487f46df7"
+      "896248620":
+        name: "dbgate-premium-7.4.0-mac_x64.dmg.blockmap"
+        size: 244572
+        sha256pre: "bebf8d21db6c84d6"
+      "896248789":
+        name: "dbgate-premium-7.4.0-mac_x64.zip"
+        size: 234313009
+        sha256pre: "d27a2e2bf8c1f876"
+      "896248879":
         name: "premium-mac.yml"
         size: 1192
-        sha256pre: "62ecd6e3ee20a070"
-      "812871354":
-        name: "dbgate-premium-7.3.7-mac_x64.zip"
-        size: 233940159
-        sha256pre: "b1261f5a77c86035"
-      "812871388":
-        name: "dbgate-premium-7.3.7-mac_universal.zip"
-        size: 329904257
-        sha256pre: "94716a343683fbac"
-      "812963304":
-        name: "dbgate-7.3.7-mac_arm64.dmg.blockmap"
-        size: 209955
-        sha256pre: "56aedc2a444043d9"
-      "812963342":
-        name: "dbgate-7.3.7-mac_arm64.dmg"
-        size: 201136019
-        sha256pre: "793d7f97d4b3e386"
-      "812963386":
-        name: "dbgate-7.3.7-mac_arm64.zip"
-        size: 200700861
-        sha256pre: "70dc7d422f622c2e"
-      "812964265":
+        sha256pre: "2eb71cb1ae03b86f"
+      "896248886":
+        name: "dbgate-premium-latest-arm64.dmg"
+        size: 229357747
+        sha256pre: "3d6019ddc75bb90a"
+      "896249312":
+        name: "dbgate-premium-latest.dmg"
+        size: 330717774
+        sha256pre: "fd9321277f55312c"
+      "896249425":
+        name: "dbgate-premium-latest-x64.dmg"
+        size: 234683360
+        sha256pre: "8c6bb0e487f46df7"
+      "896249428":
+        name: "dbgate-premium-7.4.0-mac_x64.zip.blockmap"
+        size: 242355
+        sha256pre: "73af3bdcfaef58bc"
+      "899960783":
         name: "dbgate-latest-x64.dmg"
-        size: 206486369
-        sha256pre: "1f2049377b11e495"
-      "812964297":
-        name: "dbgate-7.3.7-mac_x64.zip.blockmap"
-        size: 214110
-        sha256pre: "3f7d229a9dadd9bf"
-      "812964536":
-        name: "dbgate-7.3.7-mac_universal.dmg"
-        size: 302495920
-        sha256pre: "fc12d8507ac7905a"
-      "812964659":
+        size: 206681664
+        sha256pre: "316f438327740575"
+      "899960800":
+        name: "dbgate-7.4.0-mac_arm64.dmg"
+        size: 201327206
+        sha256pre: "6df7eec7e8f8ea5d"
+      "899960806":
+        name: "dbgate-7.4.0-mac_arm64.dmg.blockmap"
+        size: 211434
+        sha256pre: "b9eac937c363e287"
+      "899960890":
+        name: "dbgate-7.4.0-mac_universal.zip.blockmap"
+        size: 316847
+        sha256pre: "86ce0cc122532dbb"
+      "899960928":
+        name: "dbgate-latest.dmg"
+        size: 302690298
+        sha256pre: "ad9ebbc808ac102b"
+      "899960935":
         name: "latest-mac.yml"
         size: 1136
-        sha256pre: "d2fd2de457bd4950"
-      "812964666":
+        sha256pre: "67805f286321cbdd"
+      "899960941":
+        name: "dbgate-7.4.0-mac_arm64.zip.blockmap"
+        size: 211106
+        sha256pre: "878d8b871ca0eb0a"
+      "899960944":
+        name: "dbgate-7.4.0-mac_x64.zip.blockmap"
+        size: 214650
+        sha256pre: "2633459b01661ff8"
+      "899960947":
+        name: "dbgate-7.4.0-mac_universal.zip"
+        size: 302176438
+        sha256pre: "7a032ec7348b7a26"
+      "899961089":
+        name: "dbgate-7.4.0-mac_x64.dmg.blockmap"
+        size: 217332
+        sha256pre: "cd8604492db2728f"
+      "899961143":
+        name: "dbgate-7.4.0-mac_arm64.zip"
+        size: 200867479
+        sha256pre: "d188187566de8127"
+      "899961189":
+        name: "dbgate-7.4.0-mac_universal.dmg"
+        size: 302690298
+        sha256pre: "ad9ebbc808ac102b"
+      "899961192":
+        name: "dbgate-7.4.0-mac_universal.dmg.blockmap"
+        size: 318918
+        sha256pre: "ce49e1f9cc160cb2"
+      "899961197":
+        name: "dbgate-7.4.0-mac_x64.zip"
+        size: 206239712
+        sha256pre: "f41841aa67d64834"
+      "899961202":
         name: "dbgate-latest-arm64.dmg"
-        size: 201136019
-        sha256pre: "793d7f97d4b3e386"
-      "812964732":
-        name: "dbgate-7.3.7-mac_x64.zip"
-        size: 206073237
-        sha256pre: "9fc5056e9db8a8ea"
-      "812964795":
-        name: "dbgate-7.3.7-mac_universal.zip"
-        size: 302008035
-        sha256pre: "09640d01f2797146"
-      "812964799":
-        name: "dbgate-7.3.7-mac_universal.dmg.blockmap"
-        size: 316001
-        sha256pre: "d7a17f2faf3a5119"
-      "812964853":
-        name: "dbgate-7.3.7-mac_x64.dmg"
-        size: 206486369
-        sha256pre: "1f2049377b11e495"
-      "812964855":
-        name: "dbgate-7.3.7-mac_universal.zip.blockmap"
-        size: 316406
-        sha256pre: "56225bdbcc6b503d"
-      "812965004":
-        name: "dbgate-latest.dmg"
-        size: 302495920
-        sha256pre: "fc12d8507ac7905a"
-      "812965010":
-        name: "dbgate-7.3.7-mac_x64.dmg.blockmap"
-        size: 216837
-        sha256pre: "88f50d172f6430ff"
-      "812965012":
-        name: "dbgate-7.3.7-mac_arm64.zip.blockmap"
-        size: 210740
-        sha256pre: "b50adceb1a20c476"
+        size: 201327206
+        sha256pre: "6df7eec7e8f8ea5d"
+      "899961213":
+        name: "dbgate-7.4.0-mac_x64.dmg"
+        size: 206681664
+        sha256pre: "316f438327740575"

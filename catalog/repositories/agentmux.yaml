@@ -4,691 +4,851 @@ repository: "agentmuxai/agentmux"
 observation: "apps"
 history_complete: false
 releases:
-  "466540033":
-    tag: "v0.60.52"
-    title: "AgentMux v0.60.52"
-    published_at: "2026-12-02T15:49:15Z"
+  "483717912":
+    tag: "v0.60.80"
+    title: "AgentMux v0.60.80"
+    published_at: "2026-12-15T18:47:42Z"
     prerelease: false
     assets:
-      "822932320":
-        name: "AgentMux-0.60.52-1.x86_64.rpm"
-        size: 156622665
-        sha256pre: "31ebf355594cfffd"
-      "822932321":
-        name: "AgentMux-0.60.52-manifest.json"
-        size: 3249
-        sha256pre: "d92fbaa8a6ea04a7"
-      "822932325":
-        name: "AgentMux-0.60.52-envelope.json.sig"
+      "886604446":
+        name: "AgentMux-0.60.80-1.x86_64.rpm"
+        size: 161136265
+        sha256pre: "683c1c4d3730a361"
+      "886604447":
+        name: "AgentMux-0.60.80-envelope.json.sig"
         size: 92
-        sha256pre: "77e6cd23c3a48b08"
-      "822932330":
-        name: "AgentMux-0.60.52-envelope.json"
+        sha256pre: "750f92c1fd146ef4"
+      "886604448":
+        name: "AgentMux-0.60.80-envelope.json"
         size: 168
-        sha256pre: "37bdfc712b96921e"
-      "822932332":
-        name: "AgentMux-0.60.52-envelope.json.sshsig"
+        sha256pre: "8f02249bd7a5788e"
+      "886604450":
+        name: "AgentMux-0.60.80-manifest.json"
+        size: 4207
+        sha256pre: "a31e259fafb86e9e"
+      "886604451":
+        name: "AgentMux-0.60.80-envelope.json.sshsig"
         size: 310
-        sha256pre: "d286400aa35bf878"
-      "822932368":
-        name: "AgentMux-0.60.52-x64-setup.exe"
-        size: 171540229
-        sha256pre: "d97f87accd9798d4"
-      "822932371":
-        name: "AgentMux_0.60.52_amd64-portable.tar.xz"
-        size: 157338448
-        sha256pre: "c5a183f0ad3ccdf4"
-      "822932373":
-        name: "AgentMux_0.60.52_amd64.AppImage"
-        size: 202848760
-        sha256pre: "422197c25eacfd31"
-      "822932374":
-        name: "AgentMux_0.60.52_amd64.deb"
-        size: 156843560
-        sha256pre: "ffe7f0c43e28c2ef"
-      "822933258":
-        name: "AgentMux_0.60.52_arm64.dmg"
-        size: 196128430
-        sha256pre: "83b7724d40079a2b"
-      "822933290":
-        name: "AgentMux_0.60.52_macos-frontend-maps.tar.xz"
-        size: 10556240
-        sha256pre: "ccd7ac9d8aaca6af"
-      "822933328":
-        name: "AgentMux_0.60.52_windows-frontend-maps.tar.xz"
-        size: 10624840
-        sha256pre: "adeda20c46ba1eb6"
-      "822933330":
-        name: "AgentMux_0.60.52_x64.msix"
-        size: 244125482
-        sha256pre: "84fb2077d15232e1"
-      "822933348":
-        name: "agentmux-0.60.52-x64-portable.7z"
-        size: 147374707
-        sha256pre: "2e55a0b4a569aa0e"
-      "822933402":
-        name: "agentmux-headless-0.60.52-linux-arm64.tar.gz"
-        size: 77200014
-        sha256pre: "59f8dc886af05ffb"
-      "822933412":
-        name: "agentmux-headless-0.60.52-linux-x64.tar.gz"
-        size: 79338529
-        sha256pre: "1ef7e0b9adcc4560"
-      "822933815":
-        name: "agentmux-headless-0.60.52-macos-arm64.tar.gz"
-        size: 72109817
-        sha256pre: "069234e0ab869ff6"
-      "822933865":
-        name: "agentmux-headless-0.60.52-windows-x64.zip"
-        size: 83641664
-        sha256pre: "36dfdd4c778850c7"
-      "822934056":
+        sha256pre: "596fffb98135f3a9"
+      "886604527":
+        name: "AgentMux-0.60.80-x64-setup.exe"
+        size: 174571472
+        sha256pre: "d5cc5984aae8f226"
+      "886604528":
+        name: "AgentMux_0.60.80_amd64-portable.tar.xz"
+        size: 162640492
+        sha256pre: "36821354821a9279"
+      "886604532":
+        name: "AgentMux_0.60.80_amd64.deb"
+        size: 161565908
+        sha256pre: "bebd01d89d41b781"
+      "886604534":
+        name: "AgentMux_0.60.80_amd64.AppImage"
+        size: 208607736
+        sha256pre: "23155a23a0b105a0"
+      "886605511":
+        name: "AgentMux_0.60.80_arm64.dmg"
+        size: 201129932
+        sha256pre: "fee1fef7322e2ccc"
+      "886605557":
+        name: "AgentMux_0.60.80_headless-linux-arm64-frontend-maps.tar.xz"
+        size: 11323908
+        sha256pre: "3a5fca080b389869"
+      "886605628":
+        name: "AgentMux_0.60.80_headless-linux-x64-frontend-maps.tar.xz"
+        size: 11324168
+        sha256pre: "ce70341c7e25c68a"
+      "886605658":
+        name: "AgentMux_0.60.80_headless-macos-arm64-frontend-maps.tar.xz"
+        size: 11322472
+        sha256pre: "62c3598c768a9d70"
+      "886605672":
+        name: "AgentMux_0.60.80_headless-windows-x64-frontend-maps.tar.xz"
+        size: 11401376
+        sha256pre: "1abb99fa32d00e0b"
+      "886605698":
+        name: "AgentMux_0.60.80_macos-frontend-maps.tar.xz"
+        size: 11338060
+        sha256pre: "4c953d7b0f06f921"
+      "886605745":
+        name: "AgentMux_0.60.80_windows-frontend-maps.tar.xz"
+        size: 11416416
+        sha256pre: "0ff3b0cb922513f1"
+      "886605772":
+        name: "AgentMux_0.60.80_x64.msix"
+        size: 248216718
+        sha256pre: "03bebc309878315e"
+      "886605805":
+        name: "agentmux-0.60.80-1-x86_64.pkg.tar.zst"
+        size: 192872929
+        sha256pre: "48bb6e016a3ec359"
+      "886605877":
+        name: "agentmux-0.60.80-x64-portable.7z"
+        size: 149546698
+        sha256pre: "1b86dc62782b1648"
+      "886606025":
+        name: "agentmux-headless-0.60.80-linux-arm64.tar.gz"
+        size: 73468397
+        sha256pre: "b0e8e66f0dffa12c"
+      "886606119":
+        name: "agentmux-headless-0.60.80-linux-x64.tar.gz"
+        size: 75411294
+        sha256pre: "d8b0e83209c96419"
+      "886606220":
+        name: "agentmux-headless-0.60.80-macos-arm64.tar.gz"
+        size: 66283636
+        sha256pre: "f09055494d71ba7c"
+      "886606260":
+        name: "agentmux-headless-0.60.80-windows-x64.zip"
+        size: 80600121
+        sha256pre: "25ebe9cbab531ed9"
+      "886606295":
         name: "agentmux-install.ps1"
-        size: 40662
-        sha256pre: "423fcb4cb4112dc2"
-      "822934104":
+        size: 43761
+        sha256pre: "240d90ce2139a207"
+      "886606354":
         name: "agentmux-install.sh"
-        size: 30785
-        sha256pre: "c628f2e428ed00ed"
-  "467311636":
-    tag: "v0.60.53"
-    title: "AgentMux v0.60.53"
-    published_at: "2026-12-03T05:52:00Z"
+        size: 35605
+        sha256pre: "c3b20f455ecb4e0c"
+  "484542156":
+    tag: "v0.60.81"
+    title: "AgentMux v0.60.81"
+    published_at: "2026-12-16T09:29:32Z"
     prerelease: false
     assets:
-      "825761686":
-        name: "AgentMux-0.60.53-manifest.json"
-        size: 3249
-        sha256pre: "e52968b5bbc65c8a"
-      "825761687":
-        name: "AgentMux-0.60.53-1.x86_64.rpm"
-        size: 156650489
-        sha256pre: "60a70475ffc9db62"
-      "825761688":
-        name: "AgentMux-0.60.53-envelope.json.sshsig"
+      "889683489":
+        name: "AgentMux-0.60.81-1.x86_64.rpm"
+        size: 161247389
+        sha256pre: "813e4bfcd3caa1de"
+      "889683491":
+        name: "AgentMux-0.60.81-envelope.json.sshsig"
         size: 310
-        sha256pre: "1e17674e9101f145"
-      "825761689":
-        name: "AgentMux-0.60.53-envelope.json"
-        size: 168
-        sha256pre: "2e4a2a84b9cfbc90"
-      "825761691":
-        name: "AgentMux-0.60.53-envelope.json.sig"
+        sha256pre: "73e07d90ae0eb387"
+      "889683493":
+        name: "AgentMux-0.60.81-manifest.json"
+        size: 4207
+        sha256pre: "8d432d6a0f36f6ec"
+      "889683495":
+        name: "AgentMux-0.60.81-envelope.json.sig"
         size: 92
-        sha256pre: "656b92ee3b759f13"
-      "825761713":
-        name: "AgentMux-0.60.53-x64-setup.exe"
-        size: 171615291
-        sha256pre: "19bf3f0111939f1f"
-      "825761728":
-        name: "AgentMux_0.60.53_amd64.deb"
-        size: 157816696
-        sha256pre: "4d97afce65d3ab1d"
-      "825761729":
-        name: "AgentMux_0.60.53_amd64-portable.tar.xz"
-        size: 158372948
-        sha256pre: "9d74145b463a8301"
-      "825761730":
-        name: "AgentMux_0.60.53_amd64.AppImage"
-        size: 203020792
-        sha256pre: "f3b43e13a8a577d9"
-      "825762064":
-        name: "AgentMux_0.60.53_arm64.dmg"
-        size: 196203996
-        sha256pre: "382a7e61b0f44a75"
-      "825762105":
-        name: "AgentMux_0.60.53_macos-frontend-maps.tar.xz"
-        size: 10572180
-        sha256pre: "101581f901e73ca4"
-      "825762109":
-        name: "AgentMux_0.60.53_windows-frontend-maps.tar.xz"
-        size: 10642184
-        sha256pre: "4553b5037dff4929"
-      "825762114":
-        name: "AgentMux_0.60.53_x64.msix"
-        size: 244195233
-        sha256pre: "0cecae1c2cdb317c"
-      "825762151":
-        name: "agentmux-0.60.53-x64-portable.7z"
-        size: 147407455
-        sha256pre: "4bbcd53b2a7d9639"
-      "825762165":
-        name: "agentmux-headless-0.60.53-linux-arm64.tar.gz"
-        size: 77306983
-        sha256pre: "2e6091688e9bf3d7"
-      "825762188":
-        name: "agentmux-headless-0.60.53-linux-x64.tar.gz"
-        size: 79423385
-        sha256pre: "6bf47b6fc45fa9f2"
-      "825762375":
-        name: "agentmux-headless-0.60.53-macos-arm64.tar.gz"
-        size: 72215814
-        sha256pre: "9a90409c123710e3"
-      "825762390":
-        name: "agentmux-headless-0.60.53-windows-x64.zip"
-        size: 83848266
-        sha256pre: "4084f49549d1b194"
-      "825762400":
+        sha256pre: "954f683f82c23d5a"
+      "889683499":
+        name: "AgentMux-0.60.81-envelope.json"
+        size: 168
+        sha256pre: "955488da9f615bbd"
+      "889683534":
+        name: "AgentMux-0.60.81-x64-setup.exe"
+        size: 174734248
+        sha256pre: "14732f53ed9bfe79"
+      "889683543":
+        name: "AgentMux_0.60.81_amd64.AppImage"
+        size: 208767480
+        sha256pre: "c6cefc95002afd97"
+      "889683544":
+        name: "AgentMux_0.60.81_amd64.deb"
+        size: 161696172
+        sha256pre: "82d0c2a092e6f91c"
+      "889683546":
+        name: "AgentMux_0.60.81_amd64-portable.tar.xz"
+        size: 162779944
+        sha256pre: "5b3f95fc6ad40165"
+      "889683889":
+        name: "AgentMux_0.60.81_arm64.dmg"
+        size: 201279637
+        sha256pre: "34551cace4e5c9f6"
+      "889683931":
+        name: "AgentMux_0.60.81_headless-linux-arm64-frontend-maps.tar.xz"
+        size: 11351008
+        sha256pre: "d19a868d79553866"
+      "889683958":
+        name: "AgentMux_0.60.81_headless-linux-x64-frontend-maps.tar.xz"
+        size: 11350984
+        sha256pre: "58a444a3ea3546c6"
+      "889683999":
+        name: "AgentMux_0.60.81_headless-macos-arm64-frontend-maps.tar.xz"
+        size: 11349720
+        sha256pre: "e97b40281aea78c0"
+      "889684011":
+        name: "AgentMux_0.60.81_headless-windows-x64-frontend-maps.tar.xz"
+        size: 11428008
+        sha256pre: "4bb3bd3d28f2184e"
+      "889684040":
+        name: "AgentMux_0.60.81_macos-frontend-maps.tar.xz"
+        size: 11365184
+        sha256pre: "7610344548e409ac"
+      "889684082":
+        name: "AgentMux_0.60.81_windows-frontend-maps.tar.xz"
+        size: 11443512
+        sha256pre: "5e11a63e6f45acf8"
+      "889684104":
+        name: "AgentMux_0.60.81_x64.msix"
+        size: 248333576
+        sha256pre: "d2436826a3b17c0b"
+      "889684137":
+        name: "agentmux-0.60.81-1-x86_64.pkg.tar.zst"
+        size: 192993724
+        sha256pre: "b2bdf2794c1ad6d3"
+      "889684169":
+        name: "agentmux-0.60.81-x64-portable.7z"
+        size: 149667191
+        sha256pre: "89b9ce2ac87e1ff4"
+      "889684198":
+        name: "agentmux-headless-0.60.81-linux-arm64.tar.gz"
+        size: 73598599
+        sha256pre: "c758384f2079087a"
+      "889684312":
+        name: "agentmux-headless-0.60.81-linux-x64.tar.gz"
+        size: 75644310
+        sha256pre: "3c7973a23ce90e47"
+      "889684452":
+        name: "agentmux-headless-0.60.81-macos-arm64.tar.gz"
+        size: 66372018
+        sha256pre: "49a536c6c4f148d4"
+      "889684585":
+        name: "agentmux-headless-0.60.81-windows-x64.zip"
+        size: 80783265
+        sha256pre: "561ef1a599da0436"
+      "889684605":
         name: "agentmux-install.ps1"
-        size: 40662
-        sha256pre: "423fcb4cb4112dc2"
-      "825762471":
+        size: 43761
+        sha256pre: "240d90ce2139a207"
+      "889684647":
         name: "agentmux-install.sh"
-        size: 30785
-        sha256pre: "c628f2e428ed00ed"
-  "468068120":
-    tag: "v0.60.54"
-    title: "AgentMux v0.60.54"
-    published_at: "2026-12-03T17:01:56Z"
+        size: 35605
+        sha256pre: "c3b20f455ecb4e0c"
+  "485625881":
+    tag: "v0.60.82"
+    title: "AgentMux v0.60.82"
+    published_at: "2026-12-16T23:57:34Z"
     prerelease: false
     assets:
-      "828149477":
-        name: "AgentMux-0.60.54-manifest.json"
-        size: 3249
-        sha256pre: "0651e0d0a3697a46"
-      "828149479":
-        name: "AgentMux-0.60.54-envelope.json.sshsig"
-        size: 310
-        sha256pre: "1d91a6ccbb095404"
-      "828149480":
-        name: "AgentMux-0.60.54-envelope.json.sig"
-        size: 92
-        sha256pre: "94ffea4e68ed5f9c"
-      "828149485":
-        name: "AgentMux-0.60.54-1.x86_64.rpm"
-        size: 156525673
-        sha256pre: "8c4da48ca3d697df"
-      "828149490":
-        name: "AgentMux-0.60.54-envelope.json"
+      "893069644":
+        name: "AgentMux-0.60.82-manifest.json"
+        size: 4207
+        sha256pre: "f21c22029f5e4571"
+      "893069648":
+        name: "AgentMux-0.60.82-1.x86_64.rpm"
+        size: 161493185
+        sha256pre: "86aaf2aabec04d32"
+      "893069653":
+        name: "AgentMux-0.60.82-envelope.json"
         size: 168
-        sha256pre: "39a71461f2f9be46"
-      "828149506":
-        name: "AgentMux-0.60.54-x64-setup.exe"
-        size: 171477514
-        sha256pre: "b34a8a0c8bcef489"
-      "828149513":
-        name: "AgentMux_0.60.54_amd64-portable.tar.xz"
-        size: 158204772
-        sha256pre: "03fcc1bab2384bf2"
-      "828149518":
-        name: "AgentMux_0.60.54_amd64.AppImage"
-        size: 202828280
-        sha256pre: "256956e24de47873"
-      "828149520":
-        name: "AgentMux_0.60.54_amd64.deb"
-        size: 157691408
-        sha256pre: "6dfa650c0e00c1b2"
-      "828150483":
-        name: "AgentMux_0.60.54_arm64.dmg"
-        size: 196036965
-        sha256pre: "e70daf2831b3b519"
-      "828150637":
-        name: "AgentMux_0.60.54_macos-frontend-maps.tar.xz"
-        size: 10573688
-        sha256pre: "c2f89d2d66d767db"
-      "828150685":
-        name: "AgentMux_0.60.54_windows-frontend-maps.tar.xz"
-        size: 10642904
-        sha256pre: "1ff3c16082768306"
-      "828150735":
-        name: "AgentMux_0.60.54_x64.msix"
-        size: 244079544
-        sha256pre: "d0ef8049f396a57d"
-      "828150792":
-        name: "agentmux-0.60.54-x64-portable.7z"
-        size: 147210379
-        sha256pre: "77830010216ac0e3"
-      "828150795":
-        name: "agentmux-headless-0.60.54-linux-arm64.tar.gz"
-        size: 77223763
-        sha256pre: "c92ea8d57992000b"
-      "828151535":
-        name: "agentmux-headless-0.60.54-linux-x64.tar.gz"
-        size: 79352834
-        sha256pre: "5ec779d698a67482"
-      "828151611":
-        name: "agentmux-headless-0.60.54-macos-arm64.tar.gz"
-        size: 72043050
-        sha256pre: "2a33ef8d62376c2b"
-      "828151989":
-        name: "agentmux-headless-0.60.54-windows-x64.zip"
-        size: 83740026
-        sha256pre: "c184f129d6620e75"
-      "828152089":
+        sha256pre: "0f5f8a306cd5b98f"
+      "893069657":
+        name: "AgentMux-0.60.82-envelope.json.sig"
+        size: 92
+        sha256pre: "be7294589f7ccba8"
+      "893069658":
+        name: "AgentMux-0.60.82-envelope.json.sshsig"
+        size: 310
+        sha256pre: "a1e6144196ad35e2"
+      "893069690":
+        name: "AgentMux_0.60.82_amd64-portable.tar.xz"
+        size: 163308552
+        sha256pre: "5e3ef35be45c2f40"
+      "893069692":
+        name: "AgentMux_0.60.82_amd64.AppImage"
+        size: 209140216
+        sha256pre: "20b1d137fbb887bd"
+      "893069706":
+        name: "AgentMux-0.60.82-x64-setup.exe"
+        size: 175022152
+        sha256pre: "aa8369121a505f93"
+      "893069734":
+        name: "AgentMux_0.60.82_amd64.deb"
+        size: 162565512
+        sha256pre: "7b3d0bc0cfd3a847"
+      "893070129":
+        name: "AgentMux_0.60.82_arm64.dmg"
+        size: 201588168
+        sha256pre: "470b23739f30968c"
+      "893070177":
+        name: "AgentMux_0.60.82_headless-linux-arm64-frontend-maps.tar.xz"
+        size: 11383672
+        sha256pre: "93a34ad27f793a96"
+      "893070179":
+        name: "AgentMux_0.60.82_headless-linux-x64-frontend-maps.tar.xz"
+        size: 11384204
+        sha256pre: "5086a9a476941ecb"
+      "893070212":
+        name: "AgentMux_0.60.82_headless-macos-arm64-frontend-maps.tar.xz"
+        size: 11382492
+        sha256pre: "abd30336d55dd394"
+      "893070222":
+        name: "AgentMux_0.60.82_headless-windows-x64-frontend-maps.tar.xz"
+        size: 11462756
+        sha256pre: "0e50d3313d1cb370"
+      "893070247":
+        name: "AgentMux_0.60.82_macos-frontend-maps.tar.xz"
+        size: 11397928
+        sha256pre: "0e1cfdb81eb01b6b"
+      "893070284":
+        name: "AgentMux_0.60.82_windows-frontend-maps.tar.xz"
+        size: 11477512
+        sha256pre: "ee03ca90280ac11d"
+      "893070301":
+        name: "AgentMux_0.60.82_x64.msix"
+        size: 248800120
+        sha256pre: "da6a3f77008a363c"
+      "893070338":
+        name: "agentmux-0.60.82-1-x86_64.pkg.tar.zst"
+        size: 193364624
+        sha256pre: "8debcc9e3da187fb"
+      "893070362":
+        name: "agentmux-0.60.82-x64-portable.7z"
+        size: 149898896
+        sha256pre: "4ac3c957d01c74af"
+      "893070383":
+        name: "agentmux-headless-0.60.82-linux-arm64.tar.gz"
+        size: 74053905
+        sha256pre: "55551e236c77468e"
+      "893070599":
+        name: "agentmux-headless-0.60.82-linux-x64.tar.gz"
+        size: 76352999
+        sha256pre: "ee2d82930bd7eff5"
+      "893070691":
+        name: "agentmux-headless-0.60.82-macos-arm64.tar.gz"
+        size: 67014337
+        sha256pre: "91c8cc27c65837eb"
+      "893070953":
+        name: "agentmux-headless-0.60.82-windows-x64.zip"
+        size: 81423732
+        sha256pre: "108d5b5db7793650"
+      "893071068":
         name: "agentmux-install.ps1"
-        size: 40662
-        sha256pre: "423fcb4cb4112dc2"
-      "828152119":
+        size: 43761
+        sha256pre: "240d90ce2139a207"
+      "893071115":
         name: "agentmux-install.sh"
-        size: 30785
-        sha256pre: "c628f2e428ed00ed"
-  "468352610":
-    tag: "v0.60.55"
-    title: "AgentMux v0.60.55"
-    published_at: "2026-12-03T21:08:16Z"
+        size: 35605
+        sha256pre: "c3b20f455ecb4e0c"
+  "486664857":
+    tag: "v0.60.83"
+    title: "AgentMux v0.60.83"
+    published_at: "2026-12-17T16:22:44Z"
     prerelease: false
     assets:
-      "829052275":
-        name: "AgentMux-0.60.55-1.x86_64.rpm"
-        size: 156582221
-        sha256pre: "226e4eec198b6ec1"
-      "829052276":
-        name: "AgentMux-0.60.55-envelope.json.sshsig"
-        size: 310
-        sha256pre: "e3976a83cecff9e5"
-      "829052279":
-        name: "AgentMux-0.60.55-manifest.json"
-        size: 3249
-        sha256pre: "8079bc2cac779d46"
-      "829052280":
-        name: "AgentMux-0.60.55-envelope.json"
+      "896677407":
+        name: "AgentMux-0.60.83-envelope.json"
         size: 168
-        sha256pre: "2262aef18f8004a4"
-      "829052282":
-        name: "AgentMux-0.60.55-envelope.json.sig"
+        sha256pre: "6aebe91d75478c3b"
+      "896677408":
+        name: "AgentMux-0.60.83-manifest.json"
+        size: 4207
+        sha256pre: "b4de44cc78bd8784"
+      "896677409":
+        name: "AgentMux-0.60.83-envelope.json.sshsig"
+        size: 310
+        sha256pre: "004150f6bc4a3cf5"
+      "896677411":
+        name: "AgentMux-0.60.83-envelope.json.sig"
         size: 92
-        sha256pre: "2fef8d3814aac4b7"
-      "829052312":
-        name: "AgentMux-0.60.55-x64-setup.exe"
-        size: 171602000
-        sha256pre: "81538b9dbeedcb99"
-      "829052318":
-        name: "AgentMux_0.60.55_amd64-portable.tar.xz"
-        size: 157291900
-        sha256pre: "a69a054f25dce942"
-      "829052319":
-        name: "AgentMux_0.60.55_amd64.AppImage"
-        size: 202832376
-        sha256pre: "7e3e6322630b0f98"
-      "829052329":
-        name: "AgentMux_0.60.55_amd64.deb"
-        size: 156770928
-        sha256pre: "bd11f1bdcd9ac275"
-      "829052789":
-        name: "AgentMux_0.60.55_arm64.dmg"
-        size: 196050098
-        sha256pre: "753fa0a2cdeb24e7"
-      "829052888":
-        name: "AgentMux_0.60.55_macos-frontend-maps.tar.xz"
-        size: 10574636
-        sha256pre: "9dc11378ad30af75"
-      "829052893":
-        name: "AgentMux_0.60.55_windows-frontend-maps.tar.xz"
-        size: 10644692
-        sha256pre: "94c6cd6dd2f78f3a"
-      "829052924":
-        name: "AgentMux_0.60.55_x64.msix"
-        size: 244068563
-        sha256pre: "994a7faa63ea52d0"
-      "829052947":
-        name: "agentmux-0.60.55-x64-portable.7z"
-        size: 147348954
-        sha256pre: "0f5593df739c7ece"
-      "829052950":
-        name: "agentmux-headless-0.60.55-linux-arm64.tar.gz"
-        size: 77225076
-        sha256pre: "614d96de7f0d7b07"
-      "829052957":
-        name: "agentmux-headless-0.60.55-linux-x64.tar.gz"
-        size: 79307874
-        sha256pre: "79d42545e3bb2f3c"
-      "829053121":
-        name: "agentmux-headless-0.60.55-macos-arm64.tar.gz"
-        size: 72030181
-        sha256pre: "2fbc0179c5071f0e"
-      "829053137":
-        name: "agentmux-headless-0.60.55-windows-x64.zip"
-        size: 83755023
-        sha256pre: "407a393f2137b2a9"
-      "829053244":
+        sha256pre: "e6bc7f0f3af92c85"
+      "896677414":
+        name: "AgentMux-0.60.83-1.x86_64.rpm"
+        size: 162047261
+        sha256pre: "54029127cd039d93"
+      "896677475":
+        name: "AgentMux-0.60.83-x64-setup.exe"
+        size: 175510928
+        sha256pre: "0c1e6900ef65ba91"
+      "896677478":
+        name: "AgentMux_0.60.83_amd64.AppImage"
+        size: 209783288
+        sha256pre: "c5d2fe16a71cbc67"
+      "896677480":
+        name: "AgentMux_0.60.83_amd64.deb"
+        size: 163095816
+        sha256pre: "c16d3fb2209d2cfa"
+      "896677481":
+        name: "AgentMux_0.60.83_amd64-portable.tar.xz"
+        size: 163777244
+        sha256pre: "7fe25fe0a1ec9b35"
+      "896678044":
+        name: "AgentMux_0.60.83_arm64.dmg"
+        size: 202244402
+        sha256pre: "732ae722604bbab7"
+      "896678109":
+        name: "AgentMux_0.60.83_headless-linux-arm64-frontend-maps.tar.xz"
+        size: 11433532
+        sha256pre: "0ee2d0c3f5d3f615"
+      "896678142":
+        name: "AgentMux_0.60.83_headless-linux-x64-frontend-maps.tar.xz"
+        size: 11433144
+        sha256pre: "94b1873718f36eb2"
+      "896678175":
+        name: "AgentMux_0.60.83_headless-macos-arm64-frontend-maps.tar.xz"
+        size: 11431032
+        sha256pre: "212f1d3bf02d8f11"
+      "896678195":
+        name: "AgentMux_0.60.83_headless-windows-x64-frontend-maps.tar.xz"
+        size: 11511356
+        sha256pre: "deaf52d8e492b009"
+      "896678224":
+        name: "AgentMux_0.60.83_macos-frontend-maps.tar.xz"
+        size: 11446652
+        sha256pre: "47c8c4f9cdabe991"
+      "896678342":
+        name: "AgentMux_0.60.83_x64.msix"
+        size: 249501515
+        sha256pre: "da381ba58413a96f"
+      "896678343":
+        name: "AgentMux_0.60.83_windows-frontend-maps.tar.xz"
+        size: 11526624
+        sha256pre: "5d238bde44d6328a"
+      "896678365":
+        name: "agentmux-0.60.83-1-x86_64.pkg.tar.zst"
+        size: 194120538
+        sha256pre: "028d85afefc658db"
+      "896678461":
+        name: "agentmux-0.60.83-x64-portable.7z"
+        size: 150263843
+        sha256pre: "ec923bc694feeb44"
+      "896678869":
+        name: "agentmux-headless-0.60.83-linux-arm64.tar.gz"
+        size: 75127332
+        sha256pre: "99bf4620beddf224"
+      "896678940":
+        name: "agentmux-headless-0.60.83-linux-x64.tar.gz"
+        size: 77281942
+        sha256pre: "302660f1d37ac7dc"
+      "896679008":
+        name: "agentmux-headless-0.60.83-macos-arm64.tar.gz"
+        size: 67826595
+        sha256pre: "a41b46e1228acbc4"
+      "896679072":
+        name: "agentmux-headless-0.60.83-windows-x64.zip"
+        size: 82208887
+        sha256pre: "2aef666af7f4c0d2"
+      "896679121":
         name: "agentmux-install.ps1"
-        size: 40662
-        sha256pre: "423fcb4cb4112dc2"
-      "829053277":
+        size: 43761
+        sha256pre: "240d90ce2139a207"
+      "896679161":
         name: "agentmux-install.sh"
-        size: 30785
-        sha256pre: "c628f2e428ed00ed"
-  "468913941":
-    tag: "v0.60.56"
-    title: "AgentMux v0.60.56"
-    published_at: "2026-12-04T09:08:11Z"
+        size: 35605
+        sha256pre: "c3b20f455ecb4e0c"
+  "487395175":
+    tag: "v0.60.84"
+    title: "AgentMux v0.60.84"
+    published_at: "2026-12-18T04:32:23Z"
     prerelease: false
     assets:
-      "831347094":
-        name: "AgentMux-0.60.56-envelope.json.sig"
-        size: 92
-        sha256pre: "7ba5629999a9b103"
-      "831347096":
-        name: "AgentMux-0.60.56-envelope.json"
-        size: 168
-        sha256pre: "f89483de1ada23eb"
-      "831347097":
-        name: "AgentMux-0.60.56-manifest.json"
-        size: 3249
-        sha256pre: "077ca5378ee97c4c"
-      "831347099":
-        name: "AgentMux-0.60.56-envelope.json.sshsig"
+      "899345468":
+        name: "AgentMux-0.60.84-envelope.json.sshsig"
         size: 310
-        sha256pre: "bb1f848abde205a3"
-      "831347102":
-        name: "AgentMux-0.60.56-1.x86_64.rpm"
-        size: 156740981
-        sha256pre: "9f20963b8a9ff1f0"
-      "831347130":
-        name: "AgentMux-0.60.56-x64-setup.exe"
-        size: 171810960
-        sha256pre: "5e2d40807645b4ce"
-      "831347136":
-        name: "AgentMux_0.60.56_amd64-portable.tar.xz"
-        size: 158385400
-        sha256pre: "1c102a2e10582cba"
-      "831347152":
-        name: "AgentMux_0.60.56_amd64.AppImage"
-        size: 203102712
-        sha256pre: "7e848a410027089e"
-      "831347155":
-        name: "AgentMux_0.60.56_amd64.deb"
-        size: 157869220
-        sha256pre: "7413c8d1ec4ff0a2"
-      "831347566":
-        name: "AgentMux_0.60.56_arm64.dmg"
-        size: 196315944
-        sha256pre: "df7bec8dde52a9b8"
-      "831347589":
-        name: "AgentMux_0.60.56_macos-frontend-maps.tar.xz"
-        size: 10582248
-        sha256pre: "2af552c1383b86a1"
-      "831347601":
-        name: "AgentMux_0.60.56_windows-frontend-maps.tar.xz"
-        size: 10652364
-        sha256pre: "56252715bd6e3b95"
-      "831347611":
-        name: "AgentMux_0.60.56_x64.msix"
-        size: 244390828
-        sha256pre: "deb068b0b2b23c0e"
-      "831347630":
-        name: "agentmux-0.60.56-x64-portable.7z"
-        size: 147486551
-        sha256pre: "44e05fa803fc7895"
-      "831347634":
-        name: "agentmux-headless-0.60.56-linux-arm64.tar.gz"
-        size: 78722002
-        sha256pre: "ca5817ca12a89e71"
-      "831347749":
-        name: "agentmux-headless-0.60.56-linux-x64.tar.gz"
-        size: 80484812
-        sha256pre: "7dfedf182a6a520a"
-      "831347900":
-        name: "agentmux-headless-0.60.56-macos-arm64.tar.gz"
-        size: 73502832
-        sha256pre: "f06713e724e542bf"
-      "831347951":
-        name: "agentmux-headless-0.60.56-windows-x64.zip"
-        size: 85333152
-        sha256pre: "fe33a2736c372d70"
-      "831348025":
+        sha256pre: "dc168605113dc919"
+      "899345469":
+        name: "AgentMux-0.60.84-envelope.json.sig"
+        size: 92
+        sha256pre: "ede7698fc8da57f9"
+      "899345471":
+        name: "AgentMux-0.60.84-manifest.json"
+        size: 4207
+        sha256pre: "14a7fc2dac8d8f1e"
+      "899345475":
+        name: "AgentMux-0.60.84-1.x86_64.rpm"
+        size: 167728741
+        sha256pre: "8624b735f69679bb"
+      "899345497":
+        name: "AgentMux-0.60.84-envelope.json"
+        size: 168
+        sha256pre: "8b36118c6bf4932d"
+      "899345518":
+        name: "AgentMux-0.60.84-x64-setup.exe"
+        size: 175695144
+        sha256pre: "2af67db77c72def6"
+      "899345525":
+        name: "AgentMux_0.60.84_amd64-portable.tar.xz"
+        size: 169413348
+        sha256pre: "0b335652d04513ac"
+      "899345538":
+        name: "AgentMux_0.60.84_amd64.AppImage"
+        size: 218196472
+        sha256pre: "814ddde21675c177"
+      "899345556":
+        name: "AgentMux_0.60.84_amd64.deb"
+        size: 167558488
+        sha256pre: "41b40cb4fcc82d80"
+      "899345842":
+        name: "AgentMux_0.60.84_arm64.dmg"
+        size: 205575945
+        sha256pre: "a599850e7be221eb"
+      "899345860":
+        name: "AgentMux_0.60.84_headless-linux-arm64-frontend-maps.tar.xz"
+        size: 11465048
+        sha256pre: "55bea510683325b2"
+      "899345893":
+        name: "AgentMux_0.60.84_headless-linux-x64-frontend-maps.tar.xz"
+        size: 11464856
+        sha256pre: "2a0eae2b868c6d31"
+      "899345898":
+        name: "AgentMux_0.60.84_headless-macos-arm64-frontend-maps.tar.xz"
+        size: 11463272
+        sha256pre: "a5ff771ad2d51c9b"
+      "899345928":
+        name: "AgentMux_0.60.84_headless-windows-x64-frontend-maps.tar.xz"
+        size: 11533516
+        sha256pre: "ed215a14f95d2d09"
+      "899345966":
+        name: "AgentMux_0.60.84_macos-frontend-maps.tar.xz"
+        size: 11478268
+        sha256pre: "3c6d00a07ce8a18c"
+      "899345973":
+        name: "AgentMux_0.60.84_windows-frontend-maps.tar.xz"
+        size: 11547096
+        sha256pre: "348b0000e8c29d88"
+      "899345992":
+        name: "AgentMux_0.60.84_x64.msix"
+        size: 249735694
+        sha256pre: "04acd0365fc9bbb8"
+      "899346024":
+        name: "agentmux-0.60.84-1-x86_64.pkg.tar.zst"
+        size: 200997339
+        sha256pre: "eea46039168e12b2"
+      "899346039":
+        name: "agentmux-0.60.84-x64-portable.7z"
+        size: 150441750
+        sha256pre: "2af19bebd946cfd7"
+      "899346075":
+        name: "agentmux-headless-0.60.84-linux-arm64.tar.gz"
+        size: 75209652
+        sha256pre: "d3450430e695e015"
+      "899346227":
+        name: "agentmux-headless-0.60.84-linux-x64.tar.gz"
+        size: 77418985
+        sha256pre: "db0bbdc569b15086"
+      "899346241":
+        name: "agentmux-headless-0.60.84-macos-arm64.tar.gz"
+        size: 68030843
+        sha256pre: "655c92c76c9bb7ee"
+      "899346325":
+        name: "agentmux-headless-0.60.84-windows-x64.zip"
+        size: 82581415
+        sha256pre: "68a2bc5ce706f241"
+      "899346373":
         name: "agentmux-install.ps1"
-        size: 40662
-        sha256pre: "423fcb4cb4112dc2"
-      "831348043":
+        size: 43761
+        sha256pre: "240d90ce2139a207"
+      "899346380":
         name: "agentmux-install.sh"
-        size: 34374
-        sha256pre: "3052e592a3493b8a"
-  "470003481":
-    tag: "v0.60.57"
-    title: "AgentMux v0.60.57"
-    published_at: "2026-12-05T04:01:10Z"
+        size: 35605
+        sha256pre: "c3b20f455ecb4e0c"
+  "488181761":
+    tag: "v0.60.85"
+    title: "AgentMux v0.60.85"
+    published_at: "2026-12-18T16:38:49Z"
     prerelease: false
     assets:
-      "835168221":
-        name: "AgentMux-0.60.57-1.x86_64.rpm"
-        size: 156856053
-        sha256pre: "2b0e10ca79c92684"
-      "835168226":
-        name: "AgentMux-0.60.57-envelope.json.sig"
-        size: 92
-        sha256pre: "1506270bdfa44cba"
-      "835168227":
-        name: "AgentMux-0.60.57-envelope.json"
-        size: 168
-        sha256pre: "0979d7537a5f1f8c"
-      "835168228":
-        name: "AgentMux-0.60.57-envelope.json.sshsig"
+      "902007179":
+        name: "AgentMux-0.60.85-envelope.json.sshsig"
         size: 310
-        sha256pre: "1c09ce4893d65b19"
-      "835168230":
-        name: "AgentMux-0.60.57-manifest.json"
-        size: 3249
-        sha256pre: "0219b68c6db5e6ef"
-      "835168253":
-        name: "AgentMux-0.60.57-x64-setup.exe"
-        size: 171861920
-        sha256pre: "6f26b806219db697"
-      "835168258":
-        name: "AgentMux_0.60.57_amd64-portable.tar.xz"
-        size: 157894408
-        sha256pre: "7d2697889a20a172"
-      "835168263":
-        name: "AgentMux_0.60.57_amd64.deb"
-        size: 157732048
-        sha256pre: "31498758cd4bd85c"
-      "835168266":
-        name: "AgentMux_0.60.57_amd64.AppImage"
-        size: 203241976
-        sha256pre: "db2da582dbc936cc"
-      "835168635":
-        name: "AgentMux_0.60.57_arm64.dmg"
-        size: 196421673
-        sha256pre: "cefe9b8e146af3fc"
-      "835168663":
-        name: "AgentMux_0.60.57_macos-frontend-maps.tar.xz"
-        size: 10594228
-        sha256pre: "b86ff0b384bf1f4b"
-      "835168672":
-        name: "AgentMux_0.60.57_windows-frontend-maps.tar.xz"
-        size: 10664432
-        sha256pre: "c7bb8a292c09f662"
-      "835168717":
-        name: "AgentMux_0.60.57_x64.msix"
-        size: 244501431
-        sha256pre: "7a6c496368306ae4"
-      "835168728":
-        name: "agentmux-0.60.57-x64-portable.7z"
-        size: 147596982
-        sha256pre: "2ef7dddbdac114ca"
-      "835168729":
-        name: "agentmux-headless-0.60.57-linux-arm64.tar.gz"
-        size: 79947935
-        sha256pre: "94198975cd514dbd"
-      "835168780":
-        name: "agentmux-headless-0.60.57-linux-x64.tar.gz"
-        size: 82031600
-        sha256pre: "bb497cc8a4000eb3"
-      "835168972":
-        name: "agentmux-headless-0.60.57-macos-arm64.tar.gz"
-        size: 73941111
-        sha256pre: "843f71f68df0f814"
-      "835168993":
-        name: "agentmux-headless-0.60.57-windows-x64.zip"
-        size: 86724626
-        sha256pre: "154ce2167a8d5269"
-      "835169043":
+        sha256pre: "050961a8411ff177"
+      "902007180":
+        name: "AgentMux-0.60.85-1.x86_64.rpm"
+        size: 167835981
+        sha256pre: "17642cad3090dc3a"
+      "902007181":
+        name: "AgentMux-0.60.85-envelope.json"
+        size: 168
+        sha256pre: "20c910f0e0b74f21"
+      "902007182":
+        name: "AgentMux-0.60.85-manifest.json"
+        size: 4207
+        sha256pre: "31bfe4ebdbc2b924"
+      "902007183":
+        name: "AgentMux-0.60.85-envelope.json.sig"
+        size: 92
+        sha256pre: "79fbf7b54bb7ae2a"
+      "902007234":
+        name: "AgentMux-0.60.85-x64-setup.exe"
+        size: 175816504
+        sha256pre: "e6a77fd8d11f4044"
+      "902007237":
+        name: "AgentMux_0.60.85_amd64-portable.tar.xz"
+        size: 169477512
+        sha256pre: "6f293c9502e65c34"
+      "902007248":
+        name: "AgentMux_0.60.85_amd64.AppImage"
+        size: 218393080
+        sha256pre: "2c18a1f491744e61"
+      "902007253":
+        name: "AgentMux_0.60.85_amd64.deb"
+        size: 167621192
+        sha256pre: "8f774b260645ebf7"
+      "902007859":
+        name: "AgentMux_0.60.85_arm64.dmg"
+        size: 205707067
+        sha256pre: "d2a99b9d9af90067"
+      "902007892":
+        name: "AgentMux_0.60.85_headless-linux-arm64-frontend-maps.tar.xz"
+        size: 11487256
+        sha256pre: "0198aca288cb2a2f"
+      "902007894":
+        name: "AgentMux_0.60.85_headless-linux-x64-frontend-maps.tar.xz"
+        size: 11487584
+        sha256pre: "cf91349211ef3336"
+      "902007978":
+        name: "AgentMux_0.60.85_headless-macos-arm64-frontend-maps.tar.xz"
+        size: 11485148
+        sha256pre: "1ac03367b369874a"
+      "902008006":
+        name: "AgentMux_0.60.85_headless-windows-x64-frontend-maps.tar.xz"
+        size: 11558628
+        sha256pre: "3d2e833634b67ece"
+      "902008010":
+        name: "AgentMux_0.60.85_macos-frontend-maps.tar.xz"
+        size: 11501776
+        sha256pre: "11b635f3189df414"
+      "902008053":
+        name: "AgentMux_0.60.85_windows-frontend-maps.tar.xz"
+        size: 11573276
+        sha256pre: "bf8f107aac672993"
+      "902008098":
+        name: "AgentMux_0.60.85_x64.msix"
+        size: 249893926
+        sha256pre: "67724e5753fed424"
+      "902008121":
+        name: "agentmux-0.60.85-1-x86_64.pkg.tar.zst"
+        size: 201134293
+        sha256pre: "40ed2a747714f134"
+      "902008142":
+        name: "agentmux-0.60.85-x64-portable.7z"
+        size: 150561608
+        sha256pre: "a16be3b88767b1c6"
+      "902008403":
+        name: "agentmux-headless-0.60.85-linux-arm64.tar.gz"
+        size: 75406687
+        sha256pre: "c2527599c332b648"
+      "902008619":
+        name: "agentmux-headless-0.60.85-linux-x64.tar.gz"
+        size: 77426250
+        sha256pre: "978f86854b6970d5"
+      "902008831":
+        name: "agentmux-headless-0.60.85-macos-arm64.tar.gz"
+        size: 68164755
+        sha256pre: "615bf6fe60ce2b00"
+      "902009067":
+        name: "agentmux-headless-0.60.85-windows-x64.zip"
+        size: 82949426
+        sha256pre: "22e813a951c75775"
+      "902009178":
         name: "agentmux-install.ps1"
-        size: 40662
-        sha256pre: "423fcb4cb4112dc2"
-      "835169056":
+        size: 43761
+        sha256pre: "240d90ce2139a207"
+      "902009231":
         name: "agentmux-install.sh"
-        size: 35363
-        sha256pre: "55f087b34345d213"
-  "470394299":
-    tag: "v0.60.58"
-    title: "AgentMux v0.60.58"
-    published_at: "2026-12-05T14:39:08Z"
+        size: 35605
+        sha256pre: "c3b20f455ecb4e0c"
+  "488886567":
+    tag: "v0.60.87"
+    title: "AgentMux v0.60.87"
+    published_at: "2026-12-19T07:49:19Z"
     prerelease: false
     assets:
-      "837021556":
-        name: "AgentMux-0.60.58-envelope.json"
-        size: 168
-        sha256pre: "a334b39fe321cc44"
-      "837021557":
-        name: "AgentMux-0.60.58-envelope.json.sshsig"
+      "904970747":
+        name: "AgentMux-0.60.87-envelope.json.sshsig"
         size: 310
-        sha256pre: "3e97e44ced727673"
-      "837021558":
-        name: "AgentMux-0.60.58-1.x86_64.rpm"
-        size: 156892137
-        sha256pre: "3810129303d2d788"
-      "837021559":
-        name: "AgentMux-0.60.58-manifest.json"
-        size: 3249
-        sha256pre: "9afcc8a437349fb7"
-      "837021563":
-        name: "AgentMux-0.60.58-envelope.json.sig"
+        sha256pre: "db6c255a63484f17"
+      "904970748":
+        name: "AgentMux-0.60.87-envelope.json.sig"
         size: 92
-        sha256pre: "0ae18f9516352c0b"
-      "837021586":
-        name: "AgentMux-0.60.58-x64-setup.exe"
-        size: 171895528
-        sha256pre: "ff0d77797dfb5c0b"
-      "837021589":
-        name: "AgentMux_0.60.58_amd64-portable.tar.xz"
-        size: 157807480
-        sha256pre: "bb09d718b9be1919"
-      "837021595":
-        name: "AgentMux_0.60.58_amd64.AppImage"
-        size: 203246072
-        sha256pre: "14b5122ed2c091ec"
-      "837021598":
-        name: "AgentMux_0.60.58_amd64.deb"
-        size: 157573804
-        sha256pre: "b9ed62bb5b27c065"
-      "837021998":
-        name: "AgentMux_0.60.58_arm64.dmg"
-        size: 196393206
-        sha256pre: "ad5721c7a3715996"
-      "837022019":
-        name: "AgentMux_0.60.58_macos-frontend-maps.tar.xz"
-        size: 10600352
-        sha256pre: "f8cc6629e67c56d7"
-      "837022042":
-        name: "AgentMux_0.60.58_windows-frontend-maps.tar.xz"
-        size: 10670640
-        sha256pre: "9a94e032f215914c"
-      "837022099":
-        name: "AgentMux_0.60.58_x64.msix"
-        size: 244506678
-        sha256pre: "c849b5b1558b1e88"
-      "837022129":
-        name: "agentmux-0.60.58-x64-portable.7z"
-        size: 147590532
-        sha256pre: "86d926e6e7d635d5"
-      "837022176":
-        name: "agentmux-headless-0.60.58-linux-arm64.tar.gz"
-        size: 79970436
-        sha256pre: "8e56652226d70e2a"
-      "837022233":
-        name: "agentmux-headless-0.60.58-linux-x64.tar.gz"
-        size: 81815102
-        sha256pre: "df50dbeab15c5a4a"
-      "837022640":
-        name: "agentmux-headless-0.60.58-macos-arm64.tar.gz"
-        size: 73921184
-        sha256pre: "77cb6192670696b9"
-      "837022735":
-        name: "agentmux-headless-0.60.58-windows-x64.zip"
-        size: 86762337
-        sha256pre: "ff4ba7c9977f3fde"
-      "837022909":
+        sha256pre: "cc3b6fb76831937c"
+      "904970750":
+        name: "AgentMux-0.60.87-manifest.json"
+        size: 4207
+        sha256pre: "81aa372860dc8c61"
+      "904970751":
+        name: "AgentMux-0.60.87-1.x86_64.rpm"
+        size: 167986073
+        sha256pre: "c3984f5fe498f42b"
+      "904970752":
+        name: "AgentMux-0.60.87-envelope.json"
+        size: 168
+        sha256pre: "6c45f876ad2f6a0c"
+      "904970783":
+        name: "AgentMux-0.60.87-x64-setup.exe"
+        size: 175847576
+        sha256pre: "765a8ffc0e42f518"
+      "904970784":
+        name: "AgentMux_0.60.87_amd64.AppImage"
+        size: 218499576
+        sha256pre: "560b6f2fc7dfb36c"
+      "904970785":
+        name: "AgentMux_0.60.87_amd64-portable.tar.xz"
+        size: 169725380
+        sha256pre: "94771fcf0d35bc0c"
+      "904970799":
+        name: "AgentMux_0.60.87_amd64.deb"
+        size: 167842752
+        sha256pre: "4433e67a5a935e29"
+      "904971066":
+        name: "AgentMux_0.60.87_arm64.dmg"
+        size: 205748171
+        sha256pre: "452704b8f5c5c00c"
+      "904971084":
+        name: "AgentMux_0.60.87_headless-linux-arm64-frontend-maps.tar.xz"
+        size: 11506556
+        sha256pre: "4cfc378f15a7d609"
+      "904971086":
+        name: "AgentMux_0.60.87_headless-linux-x64-frontend-maps.tar.xz"
+        size: 11506748
+        sha256pre: "5105cafeffff099c"
+      "904971126":
+        name: "AgentMux_0.60.87_headless-macos-arm64-frontend-maps.tar.xz"
+        size: 11505036
+        sha256pre: "ef0530375e0c0174"
+      "904971132":
+        name: "AgentMux_0.60.87_headless-windows-x64-frontend-maps.tar.xz"
+        size: 11575740
+        sha256pre: "91b8accb50763885"
+      "904971165":
+        name: "AgentMux_0.60.87_macos-frontend-maps.tar.xz"
+        size: 11519816
+        sha256pre: "55699cf7bdf15f47"
+      "904971167":
+        name: "AgentMux_0.60.87_windows-frontend-maps.tar.xz"
+        size: 11589880
+        sha256pre: "15b893fdf438e015"
+      "904971194":
+        name: "AgentMux_0.60.87_x64.msix"
+        size: 250058573
+        sha256pre: "5458a5118d34a62a"
+      "904971213":
+        name: "agentmux-0.60.87-1-x86_64.pkg.tar.zst"
+        size: 201314580
+        sha256pre: "597002b3e1d93174"
+      "904971230":
+        name: "agentmux-0.60.87-x64-portable.7z"
+        size: 150612671
+        sha256pre: "0f12f1d99c3f8293"
+      "904971238":
+        name: "agentmux-headless-0.60.87-linux-arm64.tar.gz"
+        size: 75371941
+        sha256pre: "9351ec2686a0f342"
+      "904971333":
+        name: "agentmux-headless-0.60.87-linux-x64.tar.gz"
+        size: 77563567
+        sha256pre: "6cdb5f647fdd8256"
+      "904971385":
+        name: "agentmux-headless-0.60.87-macos-arm64.tar.gz"
+        size: 68309662
+        sha256pre: "3eff843cb9f346ce"
+      "904971458":
+        name: "agentmux-headless-0.60.87-windows-x64.zip"
+        size: 82918739
+        sha256pre: "ba12ec1244d31325"
+      "904971479":
         name: "agentmux-install.ps1"
-        size: 40662
-        sha256pre: "423fcb4cb4112dc2"
-      "837022925":
+        size: 43761
+        sha256pre: "240d90ce2139a207"
+      "904971506":
         name: "agentmux-install.sh"
-        size: 35459
-        sha256pre: "af264fe60b53e699"
-  "470832013":
-    tag: "v0.60.59"
-    title: "AgentMux v0.60.59"
-    published_at: "2026-12-06T02:19:31Z"
+        size: 35605
+        sha256pre: "c3b20f455ecb4e0c"
+  "489920307":
+    tag: "v0.60.88"
+    title: "AgentMux v0.60.88"
+    published_at: "2026-12-20T10:35:44Z"
     prerelease: false
     assets:
-      "839129789":
-        name: "AgentMux-0.60.59-1.x86_64.rpm"
-        size: 156998113
-        sha256pre: "e9b8b09b0fa60138"
-      "839129790":
-        name: "AgentMux-0.60.59-manifest.json"
-        size: 3249
-        sha256pre: "5e9186e540d5a354"
-      "839129791":
-        name: "AgentMux-0.60.59-envelope.json.sig"
-        size: 92
-        sha256pre: "610d583a6e965446"
-      "839129792":
-        name: "AgentMux-0.60.59-envelope.json.sshsig"
+      "910165108":
+        name: "AgentMux-0.60.88-envelope.json.sshsig"
         size: 310
-        sha256pre: "351979374cd37beb"
-      "839129794":
-        name: "AgentMux-0.60.59-envelope.json"
+        sha256pre: "47df54dc36f72269"
+      "910165109":
+        name: "AgentMux-0.60.88-envelope.json"
         size: 168
-        sha256pre: "45111a98788d8658"
-      "839129815":
-        name: "AgentMux-0.60.59-x64-setup.exe"
-        size: 171988368
-        sha256pre: "f2f15eb2a0a0df90"
-      "839129816":
-        name: "AgentMux_0.60.59_amd64-portable.tar.xz"
-        size: 157751380
-        sha256pre: "9ec8ceff2daa45bf"
-      "839129820":
-        name: "AgentMux_0.60.59_amd64.AppImage"
-        size: 203348472
-        sha256pre: "672ff6f5fc44b262"
-      "839129825":
-        name: "AgentMux_0.60.59_amd64.deb"
-        size: 157168160
-        sha256pre: "94b83f329308479a"
-      "839130116":
-        name: "AgentMux_0.60.59_arm64.dmg"
-        size: 196523108
-        sha256pre: "7f5bdd15093d6d5d"
-      "839130161":
-        name: "AgentMux_0.60.59_macos-frontend-maps.tar.xz"
-        size: 10613304
-        sha256pre: "deb321ca4cf2c9dc"
-      "839130175":
-        name: "AgentMux_0.60.59_windows-frontend-maps.tar.xz"
-        size: 10682620
-        sha256pre: "e49c536311baeb30"
-      "839130184":
-        name: "AgentMux_0.60.59_x64.msix"
-        size: 244628150
-        sha256pre: "a401eeb0270b0859"
-      "839130192":
-        name: "agentmux-0.60.59-x64-portable.7z"
-        size: 147647265
-        sha256pre: "21c5251015f7ecae"
-      "839130218":
-        name: "agentmux-headless-0.60.59-linux-x64.tar.gz"
-        size: 82145289
-        sha256pre: "5216c62a61518879"
-      "839130219":
-        name: "agentmux-headless-0.60.59-linux-arm64.tar.gz"
-        size: 80090118
-        sha256pre: "4f4a74e9b4975a8d"
-      "839130394":
-        name: "agentmux-headless-0.60.59-macos-arm64.tar.gz"
-        size: 74222178
-        sha256pre: "5a65a8f9b8453498"
-      "839130408":
-        name: "agentmux-headless-0.60.59-windows-x64.zip"
-        size: 87010730
-        sha256pre: "62745153c4593412"
-      "839130489":
+        sha256pre: "b82ccaac011c2e98"
+      "910165111":
+        name: "AgentMux-0.60.88-manifest.json"
+        size: 4207
+        sha256pre: "f61a93ed18655859"
+      "910165114":
+        name: "AgentMux-0.60.88-1.x86_64.rpm"
+        size: 168086549
+        sha256pre: "4b28b10a7dfcba47"
+      "910165117":
+        name: "AgentMux-0.60.88-envelope.json.sig"
+        size: 92
+        sha256pre: "355818dfe63cd628"
+      "910165175":
+        name: "AgentMux_0.60.88_amd64.AppImage"
+        size: 218667512
+        sha256pre: "27a40eecef0c081d"
+      "910165176":
+        name: "AgentMux_0.60.88_amd64-portable.tar.xz"
+        size: 169531640
+        sha256pre: "2a87c375c94af0f7"
+      "910165178":
+        name: "AgentMux-0.60.88-x64-setup.exe"
+        size: 175941096
+        sha256pre: "5cc36bc7f0672374"
+      "910165184":
+        name: "AgentMux_0.60.88_amd64.deb"
+        size: 167354696
+        sha256pre: "0af25cb90775489a"
+      "910165499":
+        name: "AgentMux_0.60.88_arm64.dmg"
+        size: 205895585
+        sha256pre: "b28567f45b5b7426"
+      "910165501":
+        name: "AgentMux_0.60.88_headless-linux-arm64-frontend-maps.tar.xz"
+        size: 11537432
+        sha256pre: "12d28613c346c7b9"
+      "910165525":
+        name: "AgentMux_0.60.88_headless-linux-x64-frontend-maps.tar.xz"
+        size: 11537428
+        sha256pre: "e1489b1fd9b55641"
+      "910165586":
+        name: "AgentMux_0.60.88_headless-macos-arm64-frontend-maps.tar.xz"
+        size: 11535568
+        sha256pre: "db3731bddc93c558"
+      "910165598":
+        name: "AgentMux_0.60.88_headless-windows-x64-frontend-maps.tar.xz"
+        size: 11607144
+        sha256pre: "a5bf0343558c0807"
+      "910165624":
+        name: "AgentMux_0.60.88_macos-frontend-maps.tar.xz"
+        size: 11551180
+        sha256pre: "a120f61f672ee7a9"
+      "910165698":
+        name: "AgentMux_0.60.88_windows-frontend-maps.tar.xz"
+        size: 11621764
+        sha256pre: "9d4c2d161404aeb8"
+      "910165709":
+        name: "AgentMux_0.60.88_x64.msix"
+        size: 250199193
+        sha256pre: "03c0447799ca3dbc"
+      "910165758":
+        name: "agentmux-0.60.88-1-x86_64.pkg.tar.zst"
+        size: 201462843
+        sha256pre: "364b10bc111ee100"
+      "910165759":
+        name: "agentmux-0.60.88-x64-portable.7z"
+        size: 150714763
+        sha256pre: "845e4b43d05f4ffd"
+      "910165787":
+        name: "agentmux-headless-0.60.88-linux-arm64.tar.gz"
+        size: 75649629
+        sha256pre: "ef31292fde05c2b9"
+      "910165883":
+        name: "agentmux-headless-0.60.88-linux-x64.tar.gz"
+        size: 77846155
+        sha256pre: "ec9ffed4ebfb146f"
+      "910165932":
+        name: "agentmux-headless-0.60.88-macos-arm64.tar.gz"
+        size: 68429466
+        sha256pre: "28325ae3c3f3bc3d"
+      "910166053":
+        name: "agentmux-headless-0.60.88-windows-x64.zip"
+        size: 83432134
+        sha256pre: "57dd05c0a551bb40"
+      "910166093":
         name: "agentmux-install.ps1"
-        size: 40662
-        sha256pre: "423fcb4cb4112dc2"
-      "839130521":
+        size: 43761
+        sha256pre: "240d90ce2139a207"
+      "910166133":
         name: "agentmux-install.sh"
-        size: 35459
-        sha256pre: "af264fe60b53e699"
+        size: 35605
+        sha256pre: "c3b20f455ecb4e0c"

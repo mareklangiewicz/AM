@@ -4,96 +4,6 @@ repository: "stenzek/duckstation"
 observation: "apps"
 history_complete: true
 releases:
-  "387562187":
-    tag: "v0.1-11894"
-    published_at: "2026-09-12T12:20:15Z"
-    prerelease: false
-    assets:
-      "559221288":
-        name: "duckstation-windows-x64-installer.exe"
-        size: 45664368
-        sha256pre: "36e77c57b7f755af"
-      "559221312":
-        name: "duckstation-windows-x64-release.zip"
-        size: 72669228
-        sha256pre: "5ba3b9624b3073d3"
-      "559221349":
-        name: "duckstation-windows-x64-release-symbols.7z"
-        size: 12155079
-        sha256pre: "13e2de3229d065cf"
-      "559221372":
-        name: "duckstation-windows-x64-sse2-installer.exe"
-        size: 45675010
-        sha256pre: "fc9ca5eaa35a165e"
-      "559221461":
-        name: "duckstation-windows-x64-sse2-release.zip"
-        size: 72675992
-        sha256pre: "04fe64893b8fe5e9"
-      "559221538":
-        name: "duckstation-windows-x64-sse2-release-symbols.7z"
-        size: 12159949
-        sha256pre: "9e1669e310915141"
-      "559221566":
-        name: "duckstation-windows-arm64-installer.exe"
-        size: 43036106
-        sha256pre: "64347b020f73b5e1"
-      "559221617":
-        name: "duckstation-windows-arm64-release.zip"
-        size: 71596513
-        sha256pre: "101aaea8936fc50b"
-      "559221664":
-        name: "duckstation-windows-arm64-release-symbols.7z"
-        size: 11847464
-        sha256pre: "ee24cfb4c5e1aab1"
-      "559221962":
-        name: "duckstation-mac-release.zip"
-        size: 94150326
-        sha256pre: "7ed339346ba82105"
-  "411315136":
-    tag: "v0.1-12083"
-    published_at: "2026-10-13T05:31:37Z"
-    prerelease: false
-    assets:
-      "636005337":
-        name: "duckstation-windows-x64-installer.exe"
-        size: 45895439
-        sha256pre: "4655f3846fcfd88f"
-      "636005434":
-        name: "duckstation-windows-x64-release.zip"
-        size: 73266939
-        sha256pre: "c7b126b98c19a87f"
-      "636005552":
-        name: "duckstation-windows-x64-release-symbols.7z"
-        size: 12228836
-        sha256pre: "5eccffa2f911fbb0"
-      "636005599":
-        name: "duckstation-windows-x64-sse2-installer.exe"
-        size: 45889136
-        sha256pre: "82ff1bf75a70e7cd"
-      "636005699":
-        name: "duckstation-windows-x64-sse2-release.zip"
-        size: 73273155
-        sha256pre: "bac7245d8b15bbdd"
-      "636006416":
-        name: "duckstation-windows-x64-sse2-release-symbols.7z"
-        size: 12228901
-        sha256pre: "b73e573fff1f6115"
-      "636006476":
-        name: "duckstation-windows-arm64-installer.exe"
-        size: 43229576
-        sha256pre: "7ee353ed4459ab6b"
-      "636006568":
-        name: "duckstation-windows-arm64-release.zip"
-        size: 72170285
-        sha256pre: "2820b1329ac7fcf4"
-      "636006689":
-        name: "duckstation-windows-arm64-release-symbols.7z"
-        size: 11924013
-        sha256pre: "35e1bc9f8d080a77"
-      "636007471":
-        name: "duckstation-mac-release.zip"
-        size: 95159712
-        sha256pre: "cd77d80b55276f15"
   "423115112":
     tag: "v0.1-12442"
     published_at: "2026-10-25T02:59:23Z"
@@ -274,71 +184,8 @@ releases:
         name: "duckstation-mac-release.zip"
         size: 97659003
         sha256pre: "f8eab1682fecc5dc"
-  "470963370":
-    tag: "preview"
-    title: "Preview Release"
-    published_at: "2026-12-06T06:39:06Z"
-    prerelease: true
-    assets:
-      "839815018":
-        name: "duckstation-windows-x64-installer.exe"
-        size: 47727402
-        sha256pre: "32d8fd22eae897dc"
-      "839815100":
-        name: "duckstation-windows-x64-release.zip"
-        size: 77445070
-        sha256pre: "dd9810a30d1a026a"
-      "839815225":
-        name: "duckstation-windows-x64-release-symbols.7z"
-        size: 12941863
-        sha256pre: "15d69eb113fcf741"
-      "839815292":
-        name: "duckstation-windows-x64-sse2-installer.exe"
-        size: 47723234
-        sha256pre: "51ea6f4eac0a3da2"
-      "839815420":
-        name: "duckstation-windows-x64-sse2-release.zip"
-        size: 77449873
-        sha256pre: "1918e97766da603b"
-      "839815529":
-        name: "duckstation-windows-x64-sse2-release-symbols.7z"
-        size: 12942655
-        sha256pre: "6b5bec67f2ec506e"
-      "839815595":
-        name: "duckstation-windows-arm64-installer.exe"
-        size: 43975213
-        sha256pre: "4a4e2cd89853aca0"
-      "839815693":
-        name: "duckstation-windows-arm64-release.zip"
-        size: 74393357
-        sha256pre: "32cc01fdcec9bc85"
-      "839815837":
-        name: "duckstation-windows-arm64-release-symbols.7z"
-        size: 12074238
-        sha256pre: "cad260d76f99b39c"
-      "839815903":
-        name: "DuckStation-x64.AppImage"
-        size: 96551200
-        sha256pre: "0c9065d80c35e116"
-      "839816023":
-        name: "DuckStation-x64-SSE2.AppImage"
-        size: 96559392
-        sha256pre: "ec7abdd55aeb5c1b"
-      "839816179":
-        name: "DuckStation-arm64.AppImage"
-        size: 89899264
-        sha256pre: "2134917a00b0936c"
-      "839816289":
-        name: "DuckStation-armhf.AppImage"
-        size: 86695580
-        sha256pre: "d26397653631cecd"
-      "839816420":
-        name: "duckstation-mac-release.zip"
-        size: 98052414
-        sha256pre: "9ad7ac0e7fe7a63a"
   "470966090":
-    tag: "latest"
-    title: "Stable Release"
+    tag: "v0.1-13119"
     published_at: "2026-12-06T06:44:50Z"
     prerelease: false
     assets:
@@ -378,23 +225,176 @@ releases:
         name: "duckstation-windows-arm64-release-symbols.7z"
         size: 12073857
         sha256pre: "76913cf907c825c0"
-      "839830733":
-        name: "DuckStation-x64.AppImage"
-        size: 96551200
-        sha256pre: "1387e44943d41405"
-      "839830968":
-        name: "DuckStation-x64-SSE2.AppImage"
-        size: 96559392
-        sha256pre: "ec4c16672828e832"
-      "839831161":
-        name: "DuckStation-arm64.AppImage"
-        size: 89899264
-        sha256pre: "60d731c2e6050cae"
-      "839831328":
-        name: "DuckStation-armhf.AppImage"
-        size: 86695580
-        sha256pre: "78af0e2ab0c15656"
       "839831506":
         name: "duckstation-mac-release.zip"
         size: 98052739
         sha256pre: "805b411e3a4b7757"
+  "479096833":
+    tag: "v0.1-13173"
+    published_at: "2026-12-12T02:39:25Z"
+    prerelease: false
+    assets:
+      "868280960":
+        name: "duckstation-windows-x64-installer.exe"
+        size: 47850116
+        sha256pre: "b52f63d5c4d2d0a6"
+      "868281054":
+        name: "duckstation-windows-x64-release.zip"
+        size: 77624629
+        sha256pre: "a412ad40640b2797"
+      "868281158":
+        name: "duckstation-windows-x64-release-symbols.7z"
+        size: 12980492
+        sha256pre: "eadeca47f191c100"
+      "868281225":
+        name: "duckstation-windows-x64-sse2-installer.exe"
+        size: 47841976
+        sha256pre: "c9d8726559dc0037"
+      "868281305":
+        name: "duckstation-windows-x64-sse2-release.zip"
+        size: 77629269
+        sha256pre: "c0c85bce4ccac3e7"
+      "868281453":
+        name: "duckstation-windows-x64-sse2-release-symbols.7z"
+        size: 12982508
+        sha256pre: "3d65ee8b45f8696a"
+      "868281527":
+        name: "duckstation-windows-arm64-installer.exe"
+        size: 44070902
+        sha256pre: "090de69f58b06182"
+      "868281649":
+        name: "duckstation-windows-arm64-release.zip"
+        size: 74543838
+        sha256pre: "f5e972b1281a2e5e"
+      "868281784":
+        name: "duckstation-windows-arm64-release-symbols.7z"
+        size: 12106454
+        sha256pre: "0ff66c71c275a14b"
+      "868282467":
+        name: "duckstation-mac-release.zip"
+        size: 98313167
+        sha256pre: "6127655b244cba28"
+  "487340315":
+    tag: "latest"
+    title: "Stable Release"
+    published_at: "2026-12-18T03:14:15Z"
+    prerelease: false
+    assets:
+      "899103268":
+        name: "duckstation-windows-x64-installer.exe"
+        size: 47987994
+        sha256pre: "80d0393d7dca64a1"
+      "899103454":
+        name: "duckstation-windows-x64-release.zip"
+        size: 77814650
+        sha256pre: "c6053aeb30704963"
+      "899103667":
+        name: "duckstation-windows-x64-release-symbols.7z"
+        size: 13069186
+        sha256pre: "0338ab7a2767ee84"
+      "899103762":
+        name: "duckstation-windows-x64-sse2-installer.exe"
+        size: 47991078
+        sha256pre: "719f078425664688"
+      "899103986":
+        name: "duckstation-windows-x64-sse2-release.zip"
+        size: 77818628
+        sha256pre: "9b6a9fefd3cf3ebf"
+      "899104267":
+        name: "duckstation-windows-x64-sse2-release-symbols.7z"
+        size: 13078240
+        sha256pre: "40d98eaeafe070cb"
+      "899104430":
+        name: "duckstation-windows-arm64-installer.exe"
+        size: 44215385
+        sha256pre: "eacd211af3118ee3"
+      "899104654":
+        name: "duckstation-windows-arm64-release.zip"
+        size: 74727357
+        sha256pre: "8f5c796b0887d614"
+      "899104870":
+        name: "duckstation-windows-arm64-release-symbols.7z"
+        size: 12195211
+        sha256pre: "620c3783d8d74b95"
+      "899104931":
+        name: "DuckStation-x64.AppImage"
+        size: 97169696
+        sha256pre: "14147d0dde7634f1"
+      "899105168":
+        name: "DuckStation-x64-SSE2.AppImage"
+        size: 97149216
+        sha256pre: "76d7d028941b6433"
+      "899105401":
+        name: "DuckStation-arm64.AppImage"
+        size: 90243328
+        sha256pre: "7c73d3931ae829b0"
+      "899105644":
+        name: "DuckStation-armhf.AppImage"
+        size: 87076508
+        sha256pre: "9e32af800a383270"
+      "899105916":
+        name: "duckstation-mac-release.zip"
+        size: 98425638
+        sha256pre: "a1e3838cf1ded2fd"
+  "489989044":
+    tag: "preview"
+    title: "Preview Release"
+    published_at: "2026-12-20T12:10:28Z"
+    prerelease: true
+    assets:
+      "910502859":
+        name: "duckstation-windows-x64-installer.exe"
+        size: 48009442
+        sha256pre: "4aeb1625dad1dc15"
+      "910502985":
+        name: "duckstation-windows-x64-release.zip"
+        size: 77843724
+        sha256pre: "333d34d9e5ec5412"
+      "910503245":
+        name: "duckstation-windows-x64-release-symbols.7z"
+        size: 13109797
+        sha256pre: "bc9a12138af03def"
+      "910503361":
+        name: "duckstation-windows-x64-sse2-installer.exe"
+        size: 47975409
+        sha256pre: "9539c8a5fe9df19d"
+      "910503554":
+        name: "duckstation-windows-x64-sse2-release.zip"
+        size: 77801869
+        sha256pre: "683a195d4ea62789"
+      "910503963":
+        name: "duckstation-windows-x64-sse2-release-symbols.7z"
+        size: 13046946
+        sha256pre: "b864fd9f940f3af6"
+      "910504075":
+        name: "duckstation-windows-arm64-installer.exe"
+        size: 44214216
+        sha256pre: "d47a2ad1b6e6bb2c"
+      "910504290":
+        name: "duckstation-windows-arm64-release.zip"
+        size: 74756384
+        sha256pre: "5b1b5aaacc5d1f94"
+      "910504445":
+        name: "duckstation-windows-arm64-release-symbols.7z"
+        size: 12230532
+        sha256pre: "af80b019e29d1c93"
+      "910504569":
+        name: "DuckStation-x64.AppImage"
+        size: 97206560
+        sha256pre: "21de01427ff8cc61"
+      "910504801":
+        name: "DuckStation-x64-SSE2.AppImage"
+        size: 97145120
+        sha256pre: "d3b3eb6ed129ac78"
+      "910505072":
+        name: "DuckStation-arm64.AppImage"
+        size: 90300672
+        sha256pre: "0ce24def5b85498c"
+      "910505336":
+        name: "DuckStation-armhf.AppImage"
+        size: 87133852
+        sha256pre: "cf17e225429d3b6f"
+      "910505614":
+        name: "duckstation-mac-release.zip"
+        size: 98749562
+        sha256pre: "a057cc854db96cdd"
