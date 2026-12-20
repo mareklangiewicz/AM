@@ -18,7 +18,7 @@ Single-context layout: `GLOSSARY.md` and `docs/adr/`. Read `docs/agents/domain.m
 
 ### History
 
-The collector commits `catalog/` to `main-marek` every hour (ticket 24), so most commits there are data. `git log -- . ':!catalog'` shows only the code history; `git log -- catalog` only the collector's.
+The collector commits `catalog/` to `main-marek` on a 12-hour schedule (ticket 24), so most commits there are data. `git log -- . ':!catalog'` shows only the code history; `git log -- catalog` only the collector's.
 
 ### Tests
 

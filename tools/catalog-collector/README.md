@@ -11,8 +11,8 @@ The collector maintains the facts. Hand edits enroll or retire apps.
 
 ## A collector run
 
-`.github/workflows/catalog.yml` runs hourly (`17 * * * *`; GitHub fired it only
-2 to 4 times a day in November 2026) and on dispatch, never two at once. One
+`.github/workflows/catalog.yml` is scheduled for 00:17 and 12:17 UTC
+(`17 0,12 * * *`) and also runs on dispatch. Runs never overlap. One
 job invokes `catalog_run.py` with `contents: write`. The command reads the
 checkout of `main-marek`'s tip, picks the repositories whose data is oldest
 (never-read first, then the newer of `observed_at` and `failed_at`) and reads one
