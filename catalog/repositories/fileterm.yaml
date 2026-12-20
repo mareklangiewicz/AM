@@ -4,1164 +4,1035 @@ repository: "St0ff3l/fileterm"
 observation: "apps"
 history_complete: false
 releases:
-  "431558859":
-    tag: "v2.3.3"
-    published_at: "2026-11-02T14:26:49Z"
+  "474059970":
+    tag: "v2.3.4-beta.23"
+    published_at: "2026-12-08T17:05:10Z"
+    prerelease: true
+    assets:
+      "851417455":
+        name: "FileTerm-2.3.4-beta.23-windows-arm64-portable.exe.sig"
+        size: 448
+        sha256pre: "14209a3ed41bd680"
+      "851417456":
+        name: "latest.json"
+        size: 7536
+        sha256pre: "960ad2de25184c74"
+      "851417464":
+        name: "FileTerm-2.3.4-beta.23-windows-arm64-setup.exe.sig"
+        size: 432
+        sha256pre: "5dc0ca4f26310854"
+      "851417466":
+        name: "FileTerm-2.3.4-beta.23-linux-x86_64.pkg.tar.zst"
+        size: 42716494
+        sha256pre: "6b05cff53d07a6b9"
+      "851417487":
+        name: "FileTerm-2.3.4-beta.23-linux-arm64.pkg.tar.zst"
+        size: 42580576
+        sha256pre: "042a0809f1ccfb1c"
+      "851417516":
+        name: "FileTerm-2.3.4-beta.23-linux-x86_64.rpm"
+        size: 45349969
+        sha256pre: "a493f58a015e87a7"
+      "851417517":
+        name: "FileTerm-2.3.4-beta.23-windows-arm64-portable.exe"
+        size: 74444288
+        sha256pre: "3dec0574a97d1f5a"
+      "851417521":
+        name: "FileTerm-2.3.4-beta.23-windows-arm64-setup.exe"
+        size: 34856062
+        sha256pre: "59d86d0cb9d63a81"
+      "851417661":
+        name: "FileTerm-2.3.4-beta.23-linux-x86_64.rpm.sig"
+        size: 432
+        sha256pre: "d969b4fd4118aead"
+      "851417691":
+        name: "FileTerm-2.3.4-beta.23-linux-x86_64.AppImage"
+        size: 122673656
+        sha256pre: "a8afeb047b95ee1e"
+      "851417708":
+        name: "FileTerm-2.3.4-beta.23-linux-x86_64.AppImage.zsync"
+        size: 209910
+        sha256pre: "c77955c348daa917"
+      "851417712":
+        name: "FileTerm-2.3.4-beta.23-linux-x86_64.AppImage.sig"
+        size: 440
+        sha256pre: "e48b94873bf7ea58"
+      "851417752":
+        name: "FileTerm-2.3.4-beta.23-linux-x86_64.deb"
+        size: 280647176
+        sha256pre: "9336e9b561153fef"
+      "851417763":
+        name: "FileTerm-2.3.4-beta.23-linux-x86_64.deb.sig"
+        size: 432
+        sha256pre: "d35f803c2120b657"
+      "851417771":
+        name: "FileTerm-2.3.4-beta.23-macos-arm64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "399489252dc324da"
+      "851417778":
+        name: "FileTerm-2.3.4-beta.23-macos-arm64.app.tar.gz"
+        size: 42949696
+        sha256pre: "54ac46f0fbd8b64e"
+      "851417816":
+        name: "FileTerm-2.3.4-beta.23-macos-arm64.dmg"
+        size: 42552042
+        sha256pre: "6712fe0224f96c05"
+      "851417831":
+        name: "FileTerm-2.3.4-beta.23-linux-arm64.rpm.sig"
+        size: 432
+        sha256pre: "2747cce1e60e40d4"
+      "851417870":
+        name: "FileTerm-2.3.4-beta.23-linux-arm64.rpm"
+        size: 45800875
+        sha256pre: "f7ea96d54970eb0f"
+      "851417925":
+        name: "FileTerm-2.3.4-beta.23-linux-arm64.AppImage.sig"
+        size: 440
+        sha256pre: "75620ccff4eb051d"
+      "851417962":
+        name: "FileTerm-2.3.4-beta.23-linux-arm64.AppImage"
+        size: 121129480
+        sha256pre: "4936c1204d63f613"
+      "851417980":
+        name: "FileTerm-2.3.4-beta.23-linux-arm64.AppImage.zsync"
+        size: 207269
+        sha256pre: "601f08a54059e642"
+      "851418046":
+        name: "FileTerm-2.3.4-beta.23-linux-arm64.deb"
+        size: 45800610
+        sha256pre: "b033e4ecf0641694"
+      "851418095":
+        name: "FileTerm-2.3.4-beta.23-macos-x64.dmg"
+        size: 44521896
+        sha256pre: "8cb1bbed972e11a5"
+      "851418096":
+        name: "FileTerm-2.3.4-beta.23-linux-arm64.deb.sig"
+        size: 432
+        sha256pre: "d2cea527a99ced65"
+      "851418143":
+        name: "FileTerm-2.3.4-beta.23-macos-x64.app.tar.gz"
+        size: 44678172
+        sha256pre: "815fea3478ff86e0"
+      "851418207":
+        name: "FileTerm-2.3.4-beta.23-macos-x64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "5952103b912537d6"
+      "851418237":
+        name: "FileTerm-2.3.4-beta.23-windows-x64-portable.exe.sig"
+        size: 444
+        sha256pre: "48044f37eb17d70e"
+      "851418267":
+        name: "FileTerm-2.3.4-beta.23-windows-x64-portable.exe"
+        size: 85488640
+        sha256pre: "6d9ed6c5356b1aec"
+      "851418285":
+        name: "FileTerm-2.3.4-beta.23-windows-x64-setup.exe"
+        size: 36577126
+        sha256pre: "20330bf8025553cb"
+      "851418286":
+        name: "FileTerm-2.3.4-beta.23-windows-x64-setup.exe.sig"
+        size: 428
+        sha256pre: "f3b007fa491f48c0"
+  "475775353":
+    tag: "v2.3.4-beta.24"
+    published_at: "2026-12-09T20:24:58Z"
+    prerelease: true
+    assets:
+      "857109871":
+        name: "FileTerm-2.3.4-beta.24-linux-arm64.pkg.tar.zst"
+        size: 42568218
+        sha256pre: "9c0b34d190a9cd6a"
+      "857109872":
+        name: "FileTerm-2.3.4-beta.24-linux-x86_64.pkg.tar.zst"
+        size: 42689213
+        sha256pre: "40f19e87dcaa4716"
+      "857109874":
+        name: "FileTerm-2.3.4-beta.24-windows-arm64-portable.exe.sig"
+        size: 448
+        sha256pre: "f67170027f923162"
+      "857109877":
+        name: "FileTerm-2.3.4-beta.24-windows-arm64-setup.exe"
+        size: 34869466
+        sha256pre: "f536648231dae19f"
+      "857109881":
+        name: "latest.json"
+        size: 7536
+        sha256pre: "f1aa9992738815b8"
+      "857109898":
+        name: "FileTerm-2.3.4-beta.24-windows-arm64-portable.exe"
+        size: 74450432
+        sha256pre: "55e492f58eab6ad0"
+      "857109924":
+        name: "FileTerm-2.3.4-beta.24-windows-arm64-setup.exe.sig"
+        size: 432
+        sha256pre: "0b2e0bef5bd9932f"
+      "857109972":
+        name: "FileTerm-2.3.4-beta.24-linux-x86_64.rpm.sig"
+        size: 432
+        sha256pre: "dd2efe1e4ad8a484"
+      "857110013":
+        name: "FileTerm-2.3.4-beta.24-linux-x86_64.rpm"
+        size: 45364107
+        sha256pre: "019a593ff2f82654"
+      "857110024":
+        name: "FileTerm-2.3.4-beta.24-linux-x86_64.AppImage.sig"
+        size: 440
+        sha256pre: "3443417ff3d74567"
+      "857110027":
+        name: "FileTerm-2.3.4-beta.24-linux-x86_64.AppImage.zsync"
+        size: 209896
+        sha256pre: "274b06dd7db12efc"
+      "857110028":
+        name: "FileTerm-2.3.4-beta.24-linux-x86_64.AppImage"
+        size: 122665464
+        sha256pre: "d86b9a06d4b6498f"
+      "857110059":
+        name: "FileTerm-2.3.4-beta.24-linux-x86_64.deb.sig"
+        size: 432
+        sha256pre: "e1f2f569bcc6f706"
+      "857110061":
+        name: "FileTerm-2.3.4-beta.24-linux-x86_64.deb"
+        size: 280811344
+        sha256pre: "ec8c5499c2f5285b"
+      "857110073":
+        name: "FileTerm-2.3.4-beta.24-macos-arm64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "f894f3ee602cbfd8"
+      "857110115":
+        name: "FileTerm-2.3.4-beta.24-macos-arm64.app.tar.gz"
+        size: 42953127
+        sha256pre: "10d267f4853e7c64"
+      "857110140":
+        name: "FileTerm-2.3.4-beta.24-macos-arm64.dmg"
+        size: 42555915
+        sha256pre: "cccf3808753e319e"
+      "857110165":
+        name: "FileTerm-2.3.4-beta.24-linux-arm64.rpm"
+        size: 45802293
+        sha256pre: "909c521f655f0cd9"
+      "857110272":
+        name: "FileTerm-2.3.4-beta.24-linux-arm64.rpm.sig"
+        size: 432
+        sha256pre: "f2e5fba84f2481f8"
+      "857110281":
+        name: "FileTerm-2.3.4-beta.24-linux-arm64.AppImage.sig"
+        size: 440
+        sha256pre: "3779c7887fbd70dc"
+      "857110320":
+        name: "FileTerm-2.3.4-beta.24-linux-arm64.AppImage"
+        size: 121145864
+        sha256pre: "fb4d65a91ba3380a"
+      "857110322":
+        name: "FileTerm-2.3.4-beta.24-linux-arm64.deb.sig"
+        size: 432
+        sha256pre: "6279c90fe91db81a"
+      "857110323":
+        name: "FileTerm-2.3.4-beta.24-linux-arm64.AppImage.zsync"
+        size: 207297
+        sha256pre: "d6213a7b41905667"
+      "857110324":
+        name: "FileTerm-2.3.4-beta.24-linux-arm64.deb"
+        size: 45801150
+        sha256pre: "dc266df8c7a48c1c"
+      "857110345":
+        name: "FileTerm-2.3.4-beta.24-macos-x64.app.tar.gz"
+        size: 44679983
+        sha256pre: "014e9ec8dbbbc3db"
+      "857110361":
+        name: "FileTerm-2.3.4-beta.24-macos-x64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "e6be4af74cf50c67"
+      "857110398":
+        name: "FileTerm-2.3.4-beta.24-macos-x64.dmg"
+        size: 44492976
+        sha256pre: "f6664f8eaddca6d5"
+      "857110502":
+        name: "FileTerm-2.3.4-beta.24-windows-x64-setup.exe.sig"
+        size: 428
+        sha256pre: "3f72472b6402619a"
+      "857110507":
+        name: "FileTerm-2.3.4-beta.24-windows-x64-setup.exe"
+        size: 36554486
+        sha256pre: "a4ed5615a1442768"
+      "857110528":
+        name: "FileTerm-2.3.4-beta.24-windows-x64-portable.exe.sig"
+        size: 444
+        sha256pre: "864cb9ec3e9c4909"
+      "857110577":
+        name: "FileTerm-2.3.4-beta.24-windows-x64-portable.exe"
+        size: 85490176
+        sha256pre: "99cf7aebfbf1951a"
+  "477594579":
+    tag: "v2.3.4-beta.25"
+    published_at: "2026-12-11T02:36:46Z"
+    prerelease: true
+    assets:
+      "863370912":
+        name: "FileTerm-2.3.4-beta.25-linux-x86_64.deb"
+        size: 280878248
+        sha256pre: "4eb21ef346109cda"
+      "863370917":
+        name: "FileTerm-2.3.4-beta.25-linux-x86_64.deb.sig"
+        size: 432
+        sha256pre: "5058c9b4a7ec223d"
+      "863370922":
+        name: "FileTerm-2.3.4-beta.25-linux-x86_64.AppImage.zsync"
+        size: 210043
+        sha256pre: "8fdfad5454e4b951"
+      "863370925":
+        name: "FileTerm-2.3.4-beta.25-linux-x86_64.rpm.sig"
+        size: 432
+        sha256pre: "9893578975296d9f"
+      "863370928":
+        name: "FileTerm-2.3.4-beta.25-linux-x86_64.rpm"
+        size: 45422616
+        sha256pre: "c2d608e00d7d84ad"
+      "863370954":
+        name: "FileTerm-2.3.4-beta.25-linux-x86_64.AppImage"
+        size: 122751480
+        sha256pre: "33b25a3a65594965"
+      "863370955":
+        name: "FileTerm-2.3.4-beta.25-linux-x86_64.AppImage.sig"
+        size: 440
+        sha256pre: "be6fe2c2cd6e161c"
+      "863370957":
+        name: "FileTerm-2.3.4-beta.25-windows-x64-portable.exe.sig"
+        size: 444
+        sha256pre: "f828dfa64ee0e632"
+      "863370994":
+        name: "FileTerm-2.3.4-beta.25-windows-x64-portable.exe"
+        size: 85552128
+        sha256pre: "c9a36f55cfa3ba20"
+      "863370996":
+        name: "FileTerm-2.3.4-beta.25-windows-x64-setup.exe.sig"
+        size: 428
+        sha256pre: "bd6347c0c6b405b6"
+      "863371017":
+        name: "FileTerm-2.3.4-beta.25-windows-x64-setup.exe"
+        size: 36666627
+        sha256pre: "c82b31e9182c48be"
+      "863371045":
+        name: "latest.json"
+        size: 7536
+        sha256pre: "6247a1a076bd82e4"
+      "863371074":
+        name: "FileTerm-2.3.4-beta.25-linux-arm64.rpm"
+        size: 45868514
+        sha256pre: "f6af7856bf3b2be8"
+      "863371137":
+        name: "FileTerm-2.3.4-beta.25-linux-arm64.rpm.sig"
+        size: 432
+        sha256pre: "85dd53cfce80ff89"
+      "863371164":
+        name: "FileTerm-2.3.4-beta.25-linux-arm64.deb"
+        size: 45868024
+        sha256pre: "056b97c5697e0b96"
+      "863371168":
+        name: "FileTerm-2.3.4-beta.25-linux-arm64.deb.sig"
+        size: 432
+        sha256pre: "d78c9691e6dab7d2"
+      "863371198":
+        name: "FileTerm-2.3.4-beta.25-linux-arm64.AppImage.zsync"
+        size: 207381
+        sha256pre: "ec74b2e0471862b2"
+      "863371200":
+        name: "FileTerm-2.3.4-beta.25-linux-arm64.AppImage.sig"
+        size: 440
+        sha256pre: "9c3b4fa790220798"
+      "863371203":
+        name: "FileTerm-2.3.4-beta.25-linux-arm64.AppImage"
+        size: 121195016
+        sha256pre: "27bdc8070b5b285e"
+      "863371225":
+        name: "FileTerm-2.3.4-beta.25-macos-arm64.app.tar.gz"
+        size: 43037809
+        sha256pre: "c35ffb47f56c6622"
+      "863371228":
+        name: "FileTerm-2.3.4-beta.25-macos-arm64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "3565ce03b2d0887a"
+      "863371276":
+        name: "FileTerm-2.3.4-beta.25-macos-arm64.dmg"
+        size: 42637674
+        sha256pre: "556310b34e29ca11"
+      "863371380":
+        name: "FileTerm-2.3.4-beta.25-macos-x64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "498f4b40ab334057"
+      "863371427":
+        name: "FileTerm-2.3.4-beta.25-macos-x64.app.tar.gz"
+        size: 44753112
+        sha256pre: "03fd16e34d3e3ea2"
+      "863371467":
+        name: "FileTerm-2.3.4-beta.25-macos-x64.dmg"
+        size: 44573701
+        sha256pre: "bee1b07615e2ba5b"
+      "863371509":
+        name: "FileTerm-2.3.4-beta.25-linux-x86_64.pkg.tar.zst"
+        size: 42790598
+        sha256pre: "8a44246521542250"
+      "863371523":
+        name: "FileTerm-2.3.4-beta.25-linux-arm64.pkg.tar.zst"
+        size: 42658919
+        sha256pre: "b01b1f9084375b19"
+      "863371718":
+        name: "FileTerm-2.3.4-beta.25-windows-arm64-portable.exe"
+        size: 74708480
+        sha256pre: "9110859c7b065946"
+      "863371935":
+        name: "FileTerm-2.3.4-beta.25-windows-arm64-setup.exe"
+        size: 35005382
+        sha256pre: "6074941a4e4770eb"
+      "863371968":
+        name: "FileTerm-2.3.4-beta.25-windows-arm64-setup.exe.sig"
+        size: 432
+        sha256pre: "de27019ab6a0b62c"
+      "863372001":
+        name: "FileTerm-2.3.4-beta.25-windows-arm64-portable.exe.sig"
+        size: 448
+        sha256pre: "9dc5bdbd29e4f755"
+  "478673853":
+    tag: "v2.3.4"
+    published_at: "2026-12-11T18:37:00Z"
     prerelease: false
     assets:
-      "702021905":
-        name: "FileTerm-2.3.3-linux-arm64.AppImage.zsync"
-        size: 189662
-        sha256pre: "49e2dbe5c08630c2"
-      "702021907":
-        name: "FileTerm-2.3.3-linux-arm64.AppImage.sig"
-        size: 428
-        sha256pre: "fab076e7380b0c0c"
-      "702021910":
-        name: "FileTerm-2.3.3-macos-x64.app.tar.gz"
-        size: 33950015
-        sha256pre: "1bc2107533659279"
-      "702021911":
-        name: "FileTerm-2.3.3-macos-x64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "daac83d22d4eb0f0"
-      "702021912":
-        name: "FileTerm-2.3.3-macos-x64.dmg"
-        size: 33880152
-        sha256pre: "721f4f4762831430"
-      "702021933":
-        name: "FileTerm-2.3.3-linux-arm64.AppImage"
-        size: 110836232
-        sha256pre: "9741df817cf69f7d"
-      "702021947":
-        name: "FileTerm-2.3.3-linux-arm64.deb.sig"
-        size: 420
-        sha256pre: "0d7376f6d474068e"
-      "702021950":
-        name: "FileTerm-2.3.3-linux-arm64.deb"
-        size: 34780298
-        sha256pre: "1a0b5a17c709aebd"
-      "702021985":
-        name: "FileTerm-2.3.3-linux-arm64.rpm.sig"
-        size: 420
-        sha256pre: "10420f720a0df283"
-      "702021990":
-        name: "FileTerm-2.3.3-linux-arm64.rpm"
-        size: 34781013
-        sha256pre: "a5e2c467ea716ee6"
-      "702021999":
-        name: "FileTerm-2.3.3-macos-arm64.dmg"
-        size: 32403771
-        sha256pre: "2689b5bbebccb028"
-      "702022036":
-        name: "FileTerm-2.3.3-macos-arm64.app.tar.gz"
-        size: 32623401
-        sha256pre: "38637df57b18f815"
-      "702022044":
-        name: "FileTerm-2.3.3-macos-arm64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "c7b59bd9460b059b"
-      "702022089":
+      "866707207":
+        name: "FileTerm-2.3.4-linux-x86_64.pkg.tar.zst"
+        size: 42791183
+        sha256pre: "8e085ff55eb9f3b5"
+      "866707211":
+        name: "FileTerm-2.3.4-windows-arm64-portable.exe.sig"
+        size: 436
+        sha256pre: "276cf690a6666c2b"
+      "866707213":
+        name: "FileTerm-2.3.4-linux-arm64.pkg.tar.zst"
+        size: 42662160
+        sha256pre: "c37229fbb58f6e5c"
+      "866707214":
         name: "latest.json"
         size: 7220
-        sha256pre: "ac574b5304b1467f"
-      "702022092":
-        name: "FileTerm-2.3.3-linux-arm64.pkg.tar.zst"
-        size: 32349263
-        sha256pre: "26ab8a81e2f550fe"
-      "702022108":
-        name: "FileTerm-2.3.3-linux-x86_64.pkg.tar.zst"
-        size: 32470236
-        sha256pre: "5466fecb1182162c"
-      "702022117":
-        name: "FileTerm-2.3.3-windows-arm64-portable.exe"
-        size: 56197120
-        sha256pre: "f36b0f17d3842ad5"
-      "702022118":
-        name: "FileTerm-2.3.3-windows-arm64-setup.exe"
-        size: 26507882
-        sha256pre: "cd870a8e61d2efb7"
-      "702022130":
-        name: "FileTerm-2.3.3-windows-arm64-portable.exe.sig"
+        sha256pre: "785b7369547eb0ab"
+      "866707215":
+        name: "FileTerm-2.3.4-windows-arm64-portable.exe"
+        size: 74670592
+        sha256pre: "8d51b381755762cd"
+      "866707263":
+        name: "FileTerm-2.3.4-windows-arm64-setup.exe"
+        size: 34932859
+        sha256pre: "104cabbedbefb939"
+      "866707266":
+        name: "FileTerm-2.3.4-windows-arm64-setup.exe.sig"
+        size: 420
+        sha256pre: "0edbd4783111a105"
+      "866707306":
+        name: "FileTerm-2.3.4-linux-x86_64.rpm.sig"
+        size: 424
+        sha256pre: "5ea85ba71600352f"
+      "866707376":
+        name: "FileTerm-2.3.4-linux-x86_64.rpm"
+        size: 45421518
+        sha256pre: "3a2ec865755475ef"
+      "866707450":
+        name: "FileTerm-2.3.4-linux-x86_64.AppImage.zsync"
+        size: 210006
+        sha256pre: "7fbc637e8e64ca74"
+      "866707454":
+        name: "FileTerm-2.3.4-linux-x86_64.AppImage"
+        size: 122739192
+        sha256pre: "e887665b19161a53"
+      "866707494":
+        name: "FileTerm-2.3.4-linux-x86_64.AppImage.sig"
+        size: 428
+        sha256pre: "c2a9981759a6396e"
+      "866707508":
+        name: "FileTerm-2.3.4-linux-x86_64.deb"
+        size: 280861000
+        sha256pre: "609c20afe58a0ec9"
+      "866707531":
+        name: "FileTerm-2.3.4-macos-arm64.app.tar.gz"
+        size: 43034374
+        sha256pre: "477856cef49ab551"
+      "866707533":
+        name: "FileTerm-2.3.4-linux-x86_64.deb.sig"
+        size: 424
+        sha256pre: "1d2f42ebaf92a2d2"
+      "866707540":
+        name: "FileTerm-2.3.4-macos-arm64.dmg"
+        size: 42636481
+        sha256pre: "2adfe66f3b8f64ee"
+      "866707588":
+        name: "FileTerm-2.3.4-macos-arm64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "7fb46b9d7f54b398"
+      "866707631":
+        name: "FileTerm-2.3.4-linux-arm64.rpm"
+        size: 45866707
+        sha256pre: "362b9ce8022b93de"
+      "866707733":
+        name: "FileTerm-2.3.4-linux-arm64.rpm.sig"
+        size: 420
+        sha256pre: "cb6e0d759c4946e4"
+      "866707737":
+        name: "FileTerm-2.3.4-linux-arm64.AppImage.sig"
+        size: 428
+        sha256pre: "41a0798ad097fb96"
+      "866707766":
+        name: "FileTerm-2.3.4-linux-arm64.AppImage"
+        size: 121199112
+        sha256pre: "c15ec095c3a675ca"
+      "866707793":
+        name: "FileTerm-2.3.4-linux-arm64.AppImage.zsync"
+        size: 207372
+        sha256pre: "ee105ccfa15671b3"
+      "866707794":
+        name: "FileTerm-2.3.4-linux-arm64.deb"
+        size: 45866448
+        sha256pre: "fa3c681ca9b893a4"
+      "866707801":
+        name: "FileTerm-2.3.4-linux-arm64.deb.sig"
+        size: 420
+        sha256pre: "7a28e46f31a11ecf"
+      "866707824":
+        name: "FileTerm-2.3.4-macos-x64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "b476156278105254"
+      "866707850":
+        name: "FileTerm-2.3.4-macos-x64.app.tar.gz"
+        size: 44751602
+        sha256pre: "fab19393d6b774b6"
+      "866707872":
+        name: "FileTerm-2.3.4-macos-x64.dmg"
+        size: 44573102
+        sha256pre: "5bb5ea3e87f3eb07"
+      "866707950":
+        name: "FileTerm-2.3.4-windows-x64-portable.exe"
+        size: 85589504
+        sha256pre: "278cffcba5500082"
+      "866708026":
+        name: "FileTerm-2.3.4-windows-x64-portable.exe.sig"
+        size: 432
+        sha256pre: "87a121977b12704c"
+      "866708028":
+        name: "FileTerm-2.3.4-windows-x64-setup.exe"
+        size: 36719333
+        sha256pre: "91c98f95aac67155"
+      "866708080":
+        name: "FileTerm-2.3.4-windows-x64-setup.exe.sig"
+        size: 420
+        sha256pre: "35bd5a0265544c15"
+  "479782148":
+    tag: "v2.3.5-beta.1"
+    published_at: "2026-12-12T19:47:29Z"
+    prerelease: true
+    assets:
+      "871539338":
+        name: "FileTerm-2.3.5-beta.1-linux-arm64.pkg.tar.zst"
+        size: 47394826
+        sha256pre: "e4cb1735cd706120"
+      "871539339":
+        name: "latest.json"
+        size: 7502
+        sha256pre: "5fa7741b44fab845"
+      "871539344":
+        name: "FileTerm-2.3.5-beta.1-linux-x86_64.pkg.tar.zst"
+        size: 47411676
+        sha256pre: "9d51486d80927398"
+      "871539346":
+        name: "FileTerm-2.3.5-beta.1-windows-arm64-setup.exe"
+        size: 40721499
+        sha256pre: "4be22866d70b3f1e"
+      "871539348":
+        name: "FileTerm-2.3.5-beta.1-windows-arm64-setup.exe.sig"
+        size: 432
+        sha256pre: "08dcc6c4b9f9719a"
+      "871539378":
+        name: "FileTerm-2.3.5-beta.1-windows-arm64-portable.exe.sig"
+        size: 444
+        sha256pre: "a85ce4d9a0120b78"
+      "871539384":
+        name: "FileTerm-2.3.5-beta.1-windows-arm64-portable.exe"
+        size: 80683008
+        sha256pre: "4fbbfbd7562c7818"
+      "871539419":
+        name: "FileTerm-2.3.5-beta.1-linux-x86_64.rpm.sig"
+        size: 432
+        sha256pre: "825e70e560e45cde"
+      "871539454":
+        name: "FileTerm-2.3.5-beta.1-linux-x86_64.rpm"
+        size: 50441854
+        sha256pre: "1b27b69e193291b8"
+      "871539598":
+        name: "FileTerm-2.3.5-beta.1-linux-x86_64.AppImage.zsync"
+        size: 218168
+        sha256pre: "afd7c1bd76bfa66c"
+      "871539635":
+        name: "FileTerm-2.3.5-beta.1-linux-x86_64.AppImage"
+        size: 127506936
+        sha256pre: "21b76446df3ac03c"
+      "871539639":
+        name: "FileTerm-2.3.5-beta.1-linux-x86_64.deb.sig"
+        size: 432
+        sha256pre: "93fe4baaf382bdb6"
+      "871539640":
+        name: "FileTerm-2.3.5-beta.1-linux-x86_64.AppImage.sig"
+        size: 440
+        sha256pre: "c2a744dcea81c1f7"
+      "871539657":
+        name: "FileTerm-2.3.5-beta.1-linux-x86_64.deb"
+        size: 290608104
+        sha256pre: "ab1a8a0d869ad04c"
+      "871539667":
+        name: "FileTerm-2.3.5-beta.1-macos-arm64.dmg"
+        size: 50530195
+        sha256pre: "f82fca507f1574a3"
+      "871539669":
+        name: "FileTerm-2.3.5-beta.1-macos-arm64.app.tar.gz"
+        size: 50332824
+        sha256pre: "116678f568594ac7"
+      "871539686":
+        name: "FileTerm-2.3.5-beta.1-macos-arm64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "acbe6371b15340ef"
+      "871539715":
+        name: "FileTerm-2.3.5-beta.1-linux-arm64.rpm"
+        size: 50881945
+        sha256pre: "85a7f960277900b2"
+      "871539874":
+        name: "FileTerm-2.3.5-beta.1-linux-arm64.rpm.sig"
+        size: 432
+        sha256pre: "fff339b4c7be211d"
+      "871539904":
+        name: "FileTerm-2.3.5-beta.1-linux-arm64.AppImage"
+        size: 125979144
+        sha256pre: "1ded837bfe8311b8"
+      "871539905":
+        name: "FileTerm-2.3.5-beta.1-linux-arm64.AppImage.zsync"
+        size: 215555
+        sha256pre: "187bdcc98378ee45"
+      "871539907":
+        name: "FileTerm-2.3.5-beta.1-linux-arm64.AppImage.sig"
         size: 436
-        sha256pre: "eec9e143a1ad0893"
-      "702022147":
-        name: "FileTerm-2.3.3-windows-arm64-setup.exe.sig"
+        sha256pre: "244ab8dca6c11249"
+      "871539956":
+        name: "FileTerm-2.3.5-beta.1-linux-arm64.deb"
+        size: 50881316
+        sha256pre: "cbe9c7ff3aa98194"
+      "871539957":
+        name: "FileTerm-2.3.5-beta.1-linux-arm64.deb.sig"
+        size: 432
+        sha256pre: "0a1140bb5cfa02c4"
+      "871539961":
+        name: "FileTerm-2.3.5-beta.1-macos-x64.dmg"
+        size: 52406921
+        sha256pre: "355d8d6e1c2b82a7"
+      "871539986":
+        name: "FileTerm-2.3.5-beta.1-macos-x64.app.tar.gz"
+        size: 52079364
+        sha256pre: "fe51677d6a75905c"
+      "871540211":
+        name: "FileTerm-2.3.5-beta.1-macos-x64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "bd73045aaa8528ca"
+      "871540236":
+        name: "FileTerm-2.3.5-beta.1-windows-x64-setup.exe"
+        size: 42394660
+        sha256pre: "ffb0874c4d12f615"
+      "871540252":
+        name: "FileTerm-2.3.5-beta.1-windows-x64-portable.exe.sig"
+        size: 444
+        sha256pre: "172466b800666bf0"
+      "871540300":
+        name: "FileTerm-2.3.5-beta.1-windows-x64-portable.exe"
+        size: 91584000
+        sha256pre: "a0ba9a51c9e307c6"
+      "871540352":
+        name: "FileTerm-2.3.5-beta.1-windows-x64-setup.exe.sig"
+        size: 428
+        sha256pre: "1930e918b9a8a867"
+  "481450198":
+    tag: "v2.3.5-beta.2"
+    published_at: "2026-12-14T10:20:03Z"
+    prerelease: true
+    assets:
+      "879064197":
+        name: "latest.json"
+        size: 7502
+        sha256pre: "47a9fa3a0643f660"
+      "879064200":
+        name: "FileTerm-2.3.5-beta.2-windows-arm64-setup.exe.sig"
+        size: 432
+        sha256pre: "4e8d19ca33e66fef"
+      "879064208":
+        name: "FileTerm-2.3.5-beta.2-linux-x86_64.pkg.tar.zst"
+        size: 47417266
+        sha256pre: "f046a2ddd2d4f117"
+      "879064209":
+        name: "FileTerm-2.3.5-beta.2-linux-arm64.pkg.tar.zst"
+        size: 47522206
+        sha256pre: "3285610c182bcf47"
+      "879064210":
+        name: "FileTerm-2.3.5-beta.2-windows-arm64-setup.exe"
+        size: 40739411
+        sha256pre: "9ba043fbe10aae08"
+      "879064245":
+        name: "FileTerm-2.3.5-beta.2-windows-arm64-portable.exe"
+        size: 81040896
+        sha256pre: "1badd4fac9ba6fd0"
+      "879064279":
+        name: "FileTerm-2.3.5-beta.2-windows-arm64-portable.exe.sig"
+        size: 444
+        sha256pre: "6de7b2adc29edf1d"
+      "879064339":
+        name: "FileTerm-2.3.5-beta.2-linux-x86_64.rpm.sig"
+        size: 432
+        sha256pre: "df44c6276410f3d8"
+      "879064396":
+        name: "FileTerm-2.3.5-beta.2-linux-x86_64.rpm"
+        size: 50545790
+        sha256pre: "cbe41f05cb10db8c"
+      "879064423":
+        name: "FileTerm-2.3.5-beta.2-linux-x86_64.AppImage.sig"
+        size: 440
+        sha256pre: "fde87c2b2fb3b217"
+      "879064428":
+        name: "FileTerm-2.3.5-beta.2-linux-x86_64.AppImage"
+        size: 127617528
+        sha256pre: "114ec0611a49f777"
+      "879064445":
+        name: "FileTerm-2.3.5-beta.2-linux-x86_64.AppImage.zsync"
+        size: 218357
+        sha256pre: "a1635fe4f85fa108"
+      "879064487":
+        name: "FileTerm-2.3.5-beta.2-linux-x86_64.deb.sig"
+        size: 432
+        sha256pre: "bcafee067c7d43c4"
+      "879064524":
+        name: "FileTerm-2.3.5-beta.2-linux-x86_64.deb"
+        size: 290657296
+        sha256pre: "55363e01ace55854"
+      "879064544":
+        name: "FileTerm-2.3.5-beta.2-macos-arm64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "accb0a0c9aa62e3c"
+      "879064569":
+        name: "FileTerm-2.3.5-beta.2-macos-arm64.dmg"
+        size: 50565056
+        sha256pre: "836e2e67b17de9a1"
+      "879064597":
+        name: "FileTerm-2.3.5-beta.2-macos-arm64.app.tar.gz"
+        size: 50463212
+        sha256pre: "19fbaded518f22f9"
+      "879064603":
+        name: "FileTerm-2.3.5-beta.2-linux-arm64.rpm.sig"
+        size: 432
+        sha256pre: "2df214da9b6414d2"
+      "879064656":
+        name: "FileTerm-2.3.5-beta.2-linux-arm64.rpm"
+        size: 50995138
+        sha256pre: "3777b00f88a93aa4"
+      "879064745":
+        name: "FileTerm-2.3.5-beta.2-linux-arm64.AppImage.zsync"
+        size: 215716
+        sha256pre: "c0531ad835561c8f"
+      "879064777":
+        name: "FileTerm-2.3.5-beta.2-linux-arm64.AppImage"
+        size: 126073352
+        sha256pre: "4eacc9374983573e"
+      "879064823":
+        name: "FileTerm-2.3.5-beta.2-linux-arm64.AppImage.sig"
+        size: 436
+        sha256pre: "8d32b9c13ddeb477"
+      "879064858":
+        name: "FileTerm-2.3.5-beta.2-linux-arm64.deb.sig"
+        size: 432
+        sha256pre: "26089502ee62abaf"
+      "879064929":
+        name: "FileTerm-2.3.5-beta.2-linux-arm64.deb"
+        size: 50993122
+        sha256pre: "406a1172ea39ac4b"
+      "879064974":
+        name: "FileTerm-2.3.5-beta.2-macos-x64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "55f4385d108b4beb"
+      "879064979":
+        name: "FileTerm-2.3.5-beta.2-macos-x64.app.tar.gz"
+        size: 52240736
+        sha256pre: "6e044fae85a8f42c"
+      "879065041":
+        name: "FileTerm-2.3.5-beta.2-macos-x64.dmg"
+        size: 52522970
+        sha256pre: "b0c5143430defc5e"
+      "879065184":
+        name: "FileTerm-2.3.5-beta.2-windows-x64-setup.exe.sig"
+        size: 428
+        sha256pre: "d38ca1ea23445c5d"
+      "879065232":
+        name: "FileTerm-2.3.5-beta.2-windows-x64-portable.exe"
+        size: 92001792
+        sha256pre: "71e1327946b37d4b"
+      "879065265":
+        name: "FileTerm-2.3.5-beta.2-windows-x64-portable.exe.sig"
+        size: 444
+        sha256pre: "26bd084e0dcba166"
+      "879065289":
+        name: "FileTerm-2.3.5-beta.2-windows-x64-setup.exe"
+        size: 42374404
+        sha256pre: "dfb602bceef970ff"
+  "483434632":
+    tag: "v2.3.5-beta.3"
+    published_at: "2026-12-15T15:19:08Z"
+    prerelease: true
+    assets:
+      "885727727":
+        name: "FileTerm-2.3.5-beta.3-windows-arm64-portable.exe.sig"
+        size: 444
+        sha256pre: "348dea0759ca0298"
+      "885727731":
+        name: "latest.json"
+        size: 7502
+        sha256pre: "2a5158a663d802e3"
+      "885727733":
+        name: "FileTerm-2.3.5-beta.3-windows-arm64-setup.exe.sig"
+        size: 432
+        sha256pre: "410e5506dc446fb8"
+      "885727734":
+        name: "FileTerm-2.3.5-beta.3-linux-x86_64.pkg.tar.zst"
+        size: 47412097
+        sha256pre: "77ac8a856941f174"
+      "885727737":
+        name: "FileTerm-2.3.5-beta.3-linux-arm64.pkg.tar.zst"
+        size: 47535851
+        sha256pre: "1397502c4930f4a0"
+      "885727799":
+        name: "FileTerm-2.3.5-beta.3-windows-arm64-setup.exe"
+        size: 40840428
+        sha256pre: "d07639dc5d713830"
+      "885727800":
+        name: "FileTerm-2.3.5-beta.3-windows-arm64-portable.exe"
+        size: 81041408
+        sha256pre: "fcfcf7dff5d12d7b"
+      "885727805":
+        name: "FileTerm-2.3.5-beta.3-linux-x86_64.rpm.sig"
+        size: 432
+        sha256pre: "2a409784aeaddb0f"
+      "885727891":
+        name: "FileTerm-2.3.5-beta.3-linux-x86_64.rpm"
+        size: 50549528
+        sha256pre: "6ca512c4a007928e"
+      "885728026":
+        name: "FileTerm-2.3.5-beta.3-linux-x86_64.AppImage.sig"
+        size: 440
+        sha256pre: "69ee40d24cda8c30"
+      "885728057":
+        name: "FileTerm-2.3.5-beta.3-linux-x86_64.AppImage"
+        size: 127609336
+        sha256pre: "2fd9b073746b63cd"
+      "885728135":
+        name: "FileTerm-2.3.5-beta.3-linux-x86_64.AppImage.zsync"
+        size: 218343
+        sha256pre: "229e8e1ce0546902"
+      "885728142":
+        name: "FileTerm-2.3.5-beta.3-linux-x86_64.deb.sig"
+        size: 432
+        sha256pre: "f66d582398b30649"
+      "885728169":
+        name: "FileTerm-2.3.5-beta.3-linux-x86_64.deb"
+        size: 290650672
+        sha256pre: "1369a3e74a90fe63"
+      "885728193":
+        name: "FileTerm-2.3.5-beta.3-macos-arm64.app.tar.gz"
+        size: 50465731
+        sha256pre: "9a68fa3189628268"
+      "885728197":
+        name: "FileTerm-2.3.5-beta.3-macos-arm64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "29ca18b9f8469b54"
+      "885728200":
+        name: "FileTerm-2.3.5-beta.3-macos-arm64.dmg"
+        size: 50568235
+        sha256pre: "28665d5fe28bcd46"
+      "885728262":
+        name: "FileTerm-2.3.5-beta.3-linux-arm64.rpm"
+        size: 50996565
+        sha256pre: "c6ba6f4d6830169e"
+      "885728475":
+        name: "FileTerm-2.3.5-beta.3-linux-arm64.rpm.sig"
+        size: 432
+        sha256pre: "c828e870d9355eb9"
+      "885728484":
+        name: "FileTerm-2.3.5-beta.3-linux-arm64.AppImage"
+        size: 126073352
+        sha256pre: "2b56e2b137efc0c0"
+      "885728502":
+        name: "FileTerm-2.3.5-beta.3-linux-arm64.AppImage.sig"
+        size: 436
+        sha256pre: "a995a40538fe5cbb"
+      "885728550":
+        name: "FileTerm-2.3.5-beta.3-linux-arm64.AppImage.zsync"
+        size: 215716
+        sha256pre: "b0d6cb88af43b851"
+      "885728570":
+        name: "FileTerm-2.3.5-beta.3-linux-arm64.deb.sig"
+        size: 432
+        sha256pre: "f2133c74b5ffb1ce"
+      "885728581":
+        name: "FileTerm-2.3.5-beta.3-linux-arm64.deb"
+        size: 50999458
+        sha256pre: "d31fdd7c65be1f14"
+      "885728628":
+        name: "FileTerm-2.3.5-beta.3-macos-x64.app.tar.gz"
+        size: 52239718
+        sha256pre: "0f2d17e8b6426f08"
+      "885728680":
+        name: "FileTerm-2.3.5-beta.3-macos-x64.app.tar.gz.sig"
+        size: 408
+        sha256pre: "1c6b4dfc0d2a5baf"
+      "885728732":
+        name: "FileTerm-2.3.5-beta.3-macos-x64.dmg"
+        size: 52521892
+        sha256pre: "9138401086af1894"
+      "885728811":
+        name: "FileTerm-2.3.5-beta.3-windows-x64-portable.exe"
+        size: 92001280
+        sha256pre: "947c1cfe65d11f0c"
+      "885728863":
+        name: "FileTerm-2.3.5-beta.3-windows-x64-setup.exe.sig"
+        size: 428
+        sha256pre: "3403801d6b0fbc8d"
+      "885728944":
+        name: "FileTerm-2.3.5-beta.3-windows-x64-portable.exe.sig"
+        size: 444
+        sha256pre: "83e7fc2bfebb6a20"
+      "885729001":
+        name: "FileTerm-2.3.5-beta.3-windows-x64-setup.exe"
+        size: 42483909
+        sha256pre: "f92875f747814d76"
+  "489812304":
+    tag: "v2.3.5"
+    published_at: "2026-12-20T07:51:35Z"
+    prerelease: false
+    assets:
+      "909610455":
+        name: "FileTerm-2.3.5-linux-arm64.AppImage.zsync"
+        size: 215744
+        sha256pre: "f4aee814e22b61a0"
+      "909610456":
+        name: "FileTerm-2.3.5-linux-arm64.deb.sig"
         size: 420
-        sha256pre: "dc691323a4ab3304"
-      "702022161":
-        name: "FileTerm-2.3.3-linux-x86_64.AppImage.sig"
+        sha256pre: "a40afa937fb3e8d0"
+      "909610459":
+        name: "FileTerm-2.3.5-linux-arm64.deb"
+        size: 51038686
+        sha256pre: "6ca56914f8fc5c1b"
+      "909610460":
+        name: "FileTerm-2.3.5-linux-arm64.AppImage"
+        size: 126097928
+        sha256pre: "367cadb5bcb5d0f5"
+      "909610462":
+        name: "FileTerm-2.3.5-linux-arm64.AppImage.sig"
         size: 428
-        sha256pre: "d60c07f70676bb07"
-      "702022188":
-        name: "FileTerm-2.3.3-linux-x86_64.AppImage"
-        size: 112531960
-        sha256pre: "727a470f4cab3de2"
-      "702022196":
-        name: "FileTerm-2.3.3-linux-x86_64.AppImage.zsync"
-        size: 192562
-        sha256pre: "bd55df79fb7d67d0"
-      "702022197":
-        name: "FileTerm-2.3.3-linux-x86_64.deb.sig"
-        size: 424
-        sha256pre: "00ae7d21ef9f1781"
-      "702022203":
-        name: "FileTerm-2.3.3-linux-x86_64.deb"
-        size: 263467376
-        sha256pre: "0b443f2b48702fa5"
-      "702022223":
-        name: "FileTerm-2.3.3-linux-x86_64.rpm"
-        size: 34501845
-        sha256pre: "d16bdaf9ba98e813"
-      "702022235":
-        name: "FileTerm-2.3.3-linux-x86_64.rpm.sig"
-        size: 424
-        sha256pre: "06a7c8e36ac652e0"
-      "702022236":
-        name: "FileTerm-2.3.3-windows-x64-portable.exe"
-        size: 64372224
-        sha256pre: "979dc8f531446344"
-      "702022257":
-        name: "FileTerm-2.3.3-windows-x64-portable.exe.sig"
-        size: 432
-        sha256pre: "775b6df4ee242699"
-      "702022314":
-        name: "FileTerm-2.3.3-windows-x64-setup.exe.sig"
+        sha256pre: "eb817be8c743f40f"
+      "909610502":
+        name: "FileTerm-2.3.5-linux-arm64.rpm"
+        size: 51037572
+        sha256pre: "5768ddcc85652e1d"
+      "909610503":
+        name: "FileTerm-2.3.5-linux-arm64.rpm.sig"
         size: 420
-        sha256pre: "6fd101ba668b1797"
-      "702022318":
-        name: "FileTerm-2.3.3-windows-x64-setup.exe"
-        size: 27617939
-        sha256pre: "0148dadbf89ccae1"
-  "457089003":
-    tag: "v2.3.4-beta.13"
-    published_at: "2026-11-24T17:15:11Z"
-    prerelease: true
-    assets:
-      "788107523":
-        name: "FileTerm-2.3.4-beta.13-macos-x64.dmg"
-        size: 40577307
-        sha256pre: "dcfb57982fb432e2"
-      "788107525":
-        name: "FileTerm-2.3.4-beta.13-linux-arm64.pkg.tar.zst"
-        size: 38906833
-        sha256pre: "245ff3d8680cff1f"
-      "788107527":
-        name: "FileTerm-2.3.4-beta.13-macos-x64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "03c6634d817f9edf"
-      "788107529":
-        name: "FileTerm-2.3.4-beta.13-linux-x86_64.pkg.tar.zst"
-        size: 39030741
-        sha256pre: "ea9da020e12ea222"
-      "788107536":
-        name: "FileTerm-2.3.4-beta.13-macos-x64.app.tar.gz"
-        size: 40651342
-        sha256pre: "c64818c9a27be47f"
-      "788107561":
-        name: "FileTerm-2.3.4-beta.13-windows-x64-portable.exe"
-        size: 72841728
-        sha256pre: "7e90e3b3881dcaef"
-      "788107669":
-        name: "FileTerm-2.3.4-beta.13-windows-x64-setup.exe"
-        size: 34281736
-        sha256pre: "db1157f87a0fd415"
-      "788107674":
-        name: "FileTerm-2.3.4-beta.13-windows-x64-portable.exe.sig"
-        size: 444
-        sha256pre: "9161cbd041191ef5"
-      "788107682":
-        name: "FileTerm-2.3.4-beta.13-windows-x64-setup.exe.sig"
+        sha256pre: "d4d052caad090399"
+      "909610521":
+        name: "FileTerm-2.3.5-linux-x86_64.AppImage.sig"
         size: 428
-        sha256pre: "c5011a103735cc1f"
-      "788107712":
+        sha256pre: "5e95613636746807"
+      "909610547":
+        name: "FileTerm-2.3.5-linux-x86_64.AppImage"
+        size: 127674872
+        sha256pre: "aedbfd108c0313e0"
+      "909610559":
+        name: "FileTerm-2.3.5-linux-x86_64.AppImage.zsync"
+        size: 218441
+        sha256pre: "0b511c8a0d87e1e8"
+      "909610593":
+        name: "FileTerm-2.3.5-linux-x86_64.deb"
+        size: 290876432
+        sha256pre: "5119ba4e4371e313"
+      "909610680":
+        name: "FileTerm-2.3.5-linux-x86_64.deb.sig"
+        size: 424
+        sha256pre: "8301f3efd3cc23af"
+      "909610713":
+        name: "FileTerm-2.3.5-linux-x86_64.rpm"
+        size: 50616548
+        sha256pre: "ea9ef42ab0145b9b"
+      "909610721":
+        name: "FileTerm-2.3.5-linux-x86_64.rpm.sig"
+        size: 424
+        sha256pre: "3c4ce0379ba5bd2e"
+      "909610763":
         name: "latest.json"
-        size: 7536
-        sha256pre: "94732541ca3c030b"
-      "788107714":
-        name: "FileTerm-2.3.4-beta.13-macos-arm64.dmg"
-        size: 39028754
-        sha256pre: "c839f9b193f78bec"
-      "788107722":
-        name: "FileTerm-2.3.4-beta.13-macos-arm64.app.tar.gz.sig"
+        size: 7220
+        sha256pre: "7153e9e04b802865"
+      "909610799":
+        name: "FileTerm-2.3.5-linux-arm64.pkg.tar.zst"
+        size: 47451350
+        sha256pre: "5f86c06853f55ee1"
+      "909610900":
+        name: "FileTerm-2.3.5-linux-x86_64.pkg.tar.zst"
+        size: 47599041
+        sha256pre: "b3e511835bef977e"
+      "909610905":
+        name: "FileTerm-2.3.5-macos-x64.dmg"
+        size: 52600160
+        sha256pre: "f1b7e70b9b345cf6"
+      "909610941":
+        name: "FileTerm-2.3.5-macos-x64.app.tar.gz.sig"
         size: 408
-        sha256pre: "28c194bf45af6ff6"
-      "788107748":
-        name: "FileTerm-2.3.4-beta.13-macos-arm64.app.tar.gz"
-        size: 39258284
-        sha256pre: "2b4d5a0be28b32b6"
-      "788107779":
-        name: "FileTerm-2.3.4-beta.13-linux-arm64.deb"
-        size: 41429598
-        sha256pre: "7b5eca932a3e56fc"
-      "788107803":
-        name: "FileTerm-2.3.4-beta.13-linux-arm64.deb.sig"
-        size: 432
-        sha256pre: "76eab8ff735a43b1"
-      "788107813":
-        name: "FileTerm-2.3.4-beta.13-linux-arm64.rpm"
-        size: 41429754
-        sha256pre: "4094abb72e3a19ff"
-      "788107847":
-        name: "FileTerm-2.3.4-beta.13-linux-arm64.rpm.sig"
-        size: 432
-        sha256pre: "1779a0cc476eb509"
-      "788107849":
-        name: "FileTerm-2.3.4-beta.13-linux-arm64.AppImage"
-        size: 117393928
-        sha256pre: "1a795a496e5244a2"
-      "788107881":
-        name: "FileTerm-2.3.4-beta.13-linux-arm64.AppImage.sig"
-        size: 440
-        sha256pre: "cfc88314afbdbc8a"
-      "788107887":
-        name: "FileTerm-2.3.4-beta.13-linux-arm64.AppImage.zsync"
-        size: 200885
-        sha256pre: "133b3e7eb2251256"
-      "788107922":
-        name: "FileTerm-2.3.4-beta.13-linux-x86_64.deb"
-        size: 276011088
-        sha256pre: "1af419f491b318ea"
-      "788107929":
-        name: "FileTerm-2.3.4-beta.13-linux-x86_64.rpm"
-        size: 41169648
-        sha256pre: "13b132700e1d6296"
-      "788107930":
-        name: "FileTerm-2.3.4-beta.13-linux-x86_64.deb.sig"
-        size: 432
-        sha256pre: "b093222c42182928"
-      "788107955":
-        name: "FileTerm-2.3.4-beta.13-linux-x86_64.rpm.sig"
-        size: 432
-        sha256pre: "a7401c9e225b3ae5"
-      "788107964":
-        name: "FileTerm-2.3.4-beta.13-linux-x86_64.AppImage"
-        size: 119114232
-        sha256pre: "565693adee433336"
-      "788107996":
-        name: "FileTerm-2.3.4-beta.13-linux-x86_64.AppImage.sig"
-        size: 440
-        sha256pre: "4a9d21c0646cba4e"
-      "788108037":
-        name: "FileTerm-2.3.4-beta.13-linux-x86_64.AppImage.zsync"
-        size: 203827
-        sha256pre: "33d45098589c67de"
-      "788108068":
-        name: "FileTerm-2.3.4-beta.13-windows-arm64-portable.exe.sig"
-        size: 448
-        sha256pre: "3927ebb02db963e2"
-      "788108101":
-        name: "FileTerm-2.3.4-beta.13-windows-arm64-setup.exe.sig"
-        size: 432
-        sha256pre: "eb3bafb8dee437d5"
-      "788108102":
-        name: "FileTerm-2.3.4-beta.13-windows-arm64-setup.exe"
-        size: 32968676
-        sha256pre: "510942355fabb9b2"
-      "788108130":
-        name: "FileTerm-2.3.4-beta.13-windows-arm64-portable.exe"
-        size: 64214528
-        sha256pre: "98a7f2fbc881540c"
-  "460167033":
-    tag: "v2.3.4-beta.14"
-    published_at: "2026-11-27T04:28:17Z"
-    prerelease: true
-    assets:
-      "798961746":
-        name: "FileTerm-2.3.4-beta.14-linux-x86_64.pkg.tar.zst"
-        size: 39212257
-        sha256pre: "91c0bf9f3a1a7b8a"
-      "798961748":
-        name: "latest.json"
-        size: 7536
-        sha256pre: "0724598dffd3747f"
-      "798961749":
-        name: "FileTerm-2.3.4-beta.14-linux-arm64.pkg.tar.zst"
-        size: 39064752
-        sha256pre: "782e05df09794917"
-      "798961752":
-        name: "FileTerm-2.3.4-beta.14-windows-arm64-portable.exe.sig"
-        size: 448
-        sha256pre: "a287b11a657296d6"
-      "798961754":
-        name: "FileTerm-2.3.4-beta.14-windows-arm64-portable.exe"
-        size: 64542208
-        sha256pre: "6e6e380dff0c3f62"
-      "798961780":
-        name: "FileTerm-2.3.4-beta.14-windows-arm64-setup.exe"
-        size: 33143795
-        sha256pre: "bc5b5109db85f88e"
-      "798961782":
-        name: "FileTerm-2.3.4-beta.14-windows-arm64-setup.exe.sig"
-        size: 432
-        sha256pre: "4c40b32211891f3e"
-      "798961802":
-        name: "FileTerm-2.3.4-beta.14-linux-x86_64.rpm"
-        size: 41326742
-        sha256pre: "86a9f16d84b8bcbe"
-      "798961856":
-        name: "FileTerm-2.3.4-beta.14-linux-x86_64.rpm.sig"
-        size: 432
-        sha256pre: "3c3f552257ca429a"
-      "798961858":
-        name: "FileTerm-2.3.4-beta.14-linux-x86_64.AppImage.zsync"
-        size: 204023
-        sha256pre: "95b802330aac4192"
-      "798961859":
-        name: "FileTerm-2.3.4-beta.14-linux-x86_64.AppImage"
-        size: 119228920
-        sha256pre: "fe54fb201c9d1929"
-      "798961871":
-        name: "FileTerm-2.3.4-beta.14-linux-x86_64.deb"
-        size: 276279148
-        sha256pre: "b633a99dc7b0dd7f"
-      "798961873":
-        name: "FileTerm-2.3.4-beta.14-linux-x86_64.deb.sig"
-        size: 432
-        sha256pre: "d40ccfb808f0f4b8"
-      "798961875":
-        name: "FileTerm-2.3.4-beta.14-linux-x86_64.AppImage.sig"
-        size: 440
-        sha256pre: "11a22b14596a4516"
-      "798961878":
-        name: "FileTerm-2.3.4-beta.14-macos-arm64.app.tar.gz.sig"
+        sha256pre: "9338248ab896ed8e"
+      "909610949":
+        name: "FileTerm-2.3.5-macos-x64.app.tar.gz"
+        size: 52278449
+        sha256pre: "c2040ab2a86c698a"
+      "909610978":
+        name: "FileTerm-2.3.5-windows-arm64-portable.exe"
+        size: 81111552
+        sha256pre: "c272847c4d01a53a"
+      "909611108":
+        name: "FileTerm-2.3.5-windows-arm64-portable.exe.sig"
+        size: 436
+        sha256pre: "67af3437a9788cb4"
+      "909611129":
+        name: "FileTerm-2.3.5-windows-arm64-setup.exe.sig"
+        size: 420
+        sha256pre: "e2ebe49155831641"
+      "909611140":
+        name: "FileTerm-2.3.5-windows-arm64-setup.exe"
+        size: 40856355
+        sha256pre: "03a1c2b84ec03b0e"
+      "909611165":
+        name: "FileTerm-2.3.5-macos-arm64.app.tar.gz"
+        size: 50526053
+        sha256pre: "7f63e9e3e0a3afdf"
+      "909611176":
+        name: "FileTerm-2.3.5-macos-arm64.dmg"
+        size: 50628461
+        sha256pre: "1efe511045b2471c"
+      "909611207":
+        name: "FileTerm-2.3.5-macos-arm64.app.tar.gz.sig"
         size: 408
-        sha256pre: "a9d4f466930717dc"
-      "798961892":
-        name: "FileTerm-2.3.4-beta.14-macos-arm64.dmg"
-        size: 39206138
-        sha256pre: "24b01b0b5c383702"
-      "798961896":
-        name: "FileTerm-2.3.4-beta.14-macos-arm64.app.tar.gz"
-        size: 39441703
-        sha256pre: "2837c156414596c4"
-      "798961897":
-        name: "FileTerm-2.3.4-beta.14-linux-arm64.rpm"
-        size: 41620311
-        sha256pre: "8e219a1784fa0785"
-      "798961977":
-        name: "FileTerm-2.3.4-beta.14-linux-arm64.rpm.sig"
+        sha256pre: "2e761d4f78798a2e"
+      "909611240":
+        name: "FileTerm-2.3.5-windows-x64-setup.exe.sig"
+        size: 420
+        sha256pre: "ca1639e21e9b5748"
+      "909611285":
+        name: "FileTerm-2.3.5-windows-x64-portable.exe"
+        size: 92111360
+        sha256pre: "c46f7223880684a4"
+      "909611309":
+        name: "FileTerm-2.3.5-windows-x64-portable.exe.sig"
         size: 432
-        sha256pre: "78c52bb1fbefef0a"
-      "798961980":
-        name: "FileTerm-2.3.4-beta.14-linux-arm64.AppImage.zsync"
-        size: 201228
-        sha256pre: "73cb85222e5c161e"
-      "798961987":
-        name: "FileTerm-2.3.4-beta.14-linux-arm64.AppImage.sig"
-        size: 440
-        sha256pre: "b756386ef19f7da4"
-      "798961988":
-        name: "FileTerm-2.3.4-beta.14-linux-arm64.deb"
-        size: 41620264
-        sha256pre: "41cc623d312a8efd"
-      "798961989":
-        name: "FileTerm-2.3.4-beta.14-linux-arm64.AppImage"
-        size: 117594632
-        sha256pre: "ed51debef092e454"
-      "798962000":
-        name: "FileTerm-2.3.4-beta.14-linux-arm64.deb.sig"
-        size: 432
-        sha256pre: "e2d20c2e58271cbe"
-      "798962042":
-        name: "FileTerm-2.3.4-beta.14-macos-x64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "cd3aeaf9a23ec3e1"
-      "798962052":
-        name: "FileTerm-2.3.4-beta.14-macos-x64.app.tar.gz"
-        size: 40878228
-        sha256pre: "45d1b9f249502d6d"
-      "798962070":
-        name: "FileTerm-2.3.4-beta.14-macos-x64.dmg"
-        size: 40805015
-        sha256pre: "8ab377eb0b8b729a"
-      "798962103":
-        name: "FileTerm-2.3.4-beta.14-windows-x64-setup.exe.sig"
-        size: 428
-        sha256pre: "bfef4fde8a6be30f"
-      "798962123":
-        name: "FileTerm-2.3.4-beta.14-windows-x64-portable.exe"
-        size: 73296384
-        sha256pre: "23a86c4d0124b4ec"
-      "798962139":
-        name: "FileTerm-2.3.4-beta.14-windows-x64-portable.exe.sig"
-        size: 444
-        sha256pre: "7383bba79bf97039"
-      "798962151":
-        name: "FileTerm-2.3.4-beta.14-windows-x64-setup.exe"
-        size: 34455634
-        sha256pre: "fe819fb3557cdc38"
-  "461397533":
-    tag: "v2.3.4-beta.15"
-    published_at: "2026-11-28T08:01:49Z"
-    prerelease: true
-    assets:
-      "803755379":
-        name: "FileTerm-2.3.4-beta.15-linux-arm64.pkg.tar.zst"
-        size: 38664111
-        sha256pre: "92cf2eecbc66f7a0"
-      "803755382":
-        name: "latest.json"
-        size: 7536
-        sha256pre: "499ada97fedc4672"
-      "803755383":
-        name: "FileTerm-2.3.4-beta.15-windows-arm64-setup.exe"
-        size: 32759251
-        sha256pre: "3cc08df82da1bd28"
-      "803755384":
-        name: "FileTerm-2.3.4-beta.15-linux-x86_64.pkg.tar.zst"
-        size: 38649895
-        sha256pre: "448760aecb096a39"
-      "803755385":
-        name: "FileTerm-2.3.4-beta.15-windows-arm64-setup.exe.sig"
-        size: 432
-        sha256pre: "2d05827f3ae4c7b0"
-      "803755423":
-        name: "FileTerm-2.3.4-beta.15-windows-arm64-portable.exe.sig"
-        size: 448
-        sha256pre: "6401189b31541c28"
-      "803755424":
-        name: "FileTerm-2.3.4-beta.15-windows-arm64-portable.exe"
-        size: 64840704
-        sha256pre: "e516020501444f0e"
-      "803755438":
-        name: "FileTerm-2.3.4-beta.15-linux-x86_64.rpm.sig"
-        size: 432
-        sha256pre: "db827a96b823620f"
-      "803755456":
-        name: "FileTerm-2.3.4-beta.15-linux-x86_64.rpm"
-        size: 40909793
-        sha256pre: "7c7b65f7b7600a05"
-      "803755484":
-        name: "FileTerm-2.3.4-beta.15-linux-x86_64.AppImage.sig"
-        size: 440
-        sha256pre: "cef975cd369a79e9"
-      "803755489":
-        name: "FileTerm-2.3.4-beta.15-linux-x86_64.AppImage"
-        size: 118790648
-        sha256pre: "971a5173e1b2a566"
-      "803755498":
-        name: "FileTerm-2.3.4-beta.15-linux-x86_64.AppImage.zsync"
-        size: 203274
-        sha256pre: "f7f673c8af86bcdc"
-      "803755505":
-        name: "FileTerm-2.3.4-beta.15-linux-x86_64.deb.sig"
-        size: 432
-        sha256pre: "4e4797cc71c13822"
-      "803755509":
-        name: "FileTerm-2.3.4-beta.15-linux-x86_64.deb"
-        size: 275327540
-        sha256pre: "41fe98648aebecc2"
-      "803755517":
-        name: "FileTerm-2.3.4-beta.15-macos-arm64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "91c446098112affe"
-      "803755520":
-        name: "FileTerm-2.3.4-beta.15-macos-arm64.app.tar.gz"
-        size: 38982263
-        sha256pre: "7eade6c7070438a7"
-      "803755534":
-        name: "FileTerm-2.3.4-beta.15-macos-arm64.dmg"
-        size: 38749275
-        sha256pre: "3ad5fa9b74d5706e"
-      "803755544":
-        name: "FileTerm-2.3.4-beta.15-linux-arm64.rpm.sig"
-        size: 432
-        sha256pre: "45b75c9b8c45413d"
-      "803755567":
-        name: "FileTerm-2.3.4-beta.15-linux-arm64.rpm"
-        size: 41284270
-        sha256pre: "cdd322fc96643b6d"
-      "803755632":
-        name: "FileTerm-2.3.4-beta.15-linux-arm64.AppImage"
-        size: 117197320
-        sha256pre: "99ceaeb0304a43fd"
-      "803755647":
-        name: "FileTerm-2.3.4-beta.15-linux-arm64.AppImage.zsync"
-        size: 200549
-        sha256pre: "a730787f4ecc951c"
-      "803755674":
-        name: "FileTerm-2.3.4-beta.15-linux-arm64.AppImage.sig"
-        size: 440
-        sha256pre: "7ede6f68a48ef93f"
-      "803755678":
-        name: "FileTerm-2.3.4-beta.15-linux-arm64.deb"
-        size: 41284160
-        sha256pre: "7d7bcea8b2a13e83"
-      "803755699":
-        name: "FileTerm-2.3.4-beta.15-linux-arm64.deb.sig"
-        size: 432
-        sha256pre: "104dad204640fdc0"
-      "803755713":
-        name: "FileTerm-2.3.4-beta.15-macos-x64.app.tar.gz"
-        size: 40444704
-        sha256pre: "7e4e337f90dae849"
-      "803755716":
-        name: "FileTerm-2.3.4-beta.15-macos-x64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "0627f8293a224cf4"
-      "803755734":
-        name: "FileTerm-2.3.4-beta.15-macos-x64.dmg"
-        size: 40358473
-        sha256pre: "9d370136b4f769ae"
-      "803755752":
-        name: "FileTerm-2.3.4-beta.15-windows-x64-portable.exe.sig"
-        size: 444
-        sha256pre: "e666fbc18ec5f2a7"
-      "803755777":
-        name: "FileTerm-2.3.4-beta.15-windows-x64-setup.exe.sig"
-        size: 428
-        sha256pre: "0b8ac926f41ce874"
-      "803755791":
-        name: "FileTerm-2.3.4-beta.15-windows-x64-portable.exe"
-        size: 73870336
-        sha256pre: "4b5f328c98970d07"
-      "803755798":
-        name: "FileTerm-2.3.4-beta.15-windows-x64-setup.exe"
-        size: 34055671
-        sha256pre: "89adc4e35e54c8ce"
-  "461813132":
-    tag: "v2.3.4-beta.16"
-    published_at: "2026-11-28T19:43:41Z"
-    prerelease: true
-    assets:
-      "805777758":
-        name: "FileTerm-2.3.4-beta.16-windows-arm64-portable.exe.sig"
-        size: 448
-        sha256pre: "0b286bd7f95de18f"
-      "805777759":
-        name: "FileTerm-2.3.4-beta.16-linux-x86_64.pkg.tar.zst"
-        size: 38873553
-        sha256pre: "2ac9326c27ae1d6e"
-      "805777762":
-        name: "latest.json"
-        size: 7536
-        sha256pre: "486401ea99cc2c0a"
-      "805777764":
-        name: "FileTerm-2.3.4-beta.16-linux-arm64.pkg.tar.zst"
-        size: 38731009
-        sha256pre: "f92d05a137d946af"
-      "805777766":
-        name: "FileTerm-2.3.4-beta.16-windows-arm64-setup.exe"
-        size: 32784447
-        sha256pre: "04126706b535c1b4"
-      "805777777":
-        name: "FileTerm-2.3.4-beta.16-windows-arm64-setup.exe.sig"
-        size: 432
-        sha256pre: "f22791f1f845b00e"
-      "805777778":
-        name: "FileTerm-2.3.4-beta.16-windows-arm64-portable.exe"
-        size: 65020928
-        sha256pre: "ff059e6c2d810250"
-      "805777801":
-        name: "FileTerm-2.3.4-beta.16-linux-x86_64.rpm"
-        size: 41055386
-        sha256pre: "4dd3ef1fb8a7edd4"
-      "805777839":
-        name: "FileTerm-2.3.4-beta.16-linux-x86_64.rpm.sig"
-        size: 432
-        sha256pre: "e180c49fc6a08556"
-      "805777845":
-        name: "FileTerm-2.3.4-beta.16-linux-x86_64.AppImage.sig"
-        size: 440
-        sha256pre: "fddbe01e8c8dc7e0"
-      "805777854":
-        name: "FileTerm-2.3.4-beta.16-linux-x86_64.AppImage"
-        size: 118921720
-        sha256pre: "5ace5db82e153898"
-      "805777862":
-        name: "FileTerm-2.3.4-beta.16-linux-x86_64.AppImage.zsync"
-        size: 203498
-        sha256pre: "3a5bdc61df79594f"
-      "805777868":
-        name: "FileTerm-2.3.4-beta.16-linux-x86_64.deb"
-        size: 275538808
-        sha256pre: "1b0704a8794092f8"
-      "805777875":
-        name: "FileTerm-2.3.4-beta.16-linux-x86_64.deb.sig"
-        size: 432
-        sha256pre: "1f27c53f7a58e2fc"
-      "805777879":
-        name: "FileTerm-2.3.4-beta.16-macos-arm64.app.tar.gz"
-        size: 39079859
-        sha256pre: "8ea19fb9e4167d0b"
-      "805777886":
-        name: "FileTerm-2.3.4-beta.16-macos-arm64.dmg"
-        size: 38825085
-        sha256pre: "f801a54714f35d6f"
-      "805777902":
-        name: "FileTerm-2.3.4-beta.16-macos-arm64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "5083936334387689"
-      "805777912":
-        name: "FileTerm-2.3.4-beta.16-linux-arm64.rpm.sig"
-        size: 432
-        sha256pre: "42dfdd036d5940ca"
-      "805777948":
-        name: "FileTerm-2.3.4-beta.16-linux-arm64.rpm"
-        size: 41295796
-        sha256pre: "4c04d9396de7a73b"
-      "805777960":
-        name: "FileTerm-2.3.4-beta.16-linux-arm64.AppImage.zsync"
-        size: 200577
-        sha256pre: "243d6e766cd4c862"
-      "805777963":
-        name: "FileTerm-2.3.4-beta.16-linux-arm64.AppImage"
-        size: 117213704
-        sha256pre: "91e0c9ce0e0d99c4"
-      "805777980":
-        name: "FileTerm-2.3.4-beta.16-linux-arm64.AppImage.sig"
-        size: 440
-        sha256pre: "4db8536bede660cb"
-      "805777996":
-        name: "FileTerm-2.3.4-beta.16-linux-arm64.deb"
-        size: 41294896
-        sha256pre: "ce0c060411e31fe0"
-      "805778007":
-        name: "FileTerm-2.3.4-beta.16-linux-arm64.deb.sig"
-        size: 432
-        sha256pre: "88abd3ea84ed6e57"
-      "805778022":
-        name: "FileTerm-2.3.4-beta.16-macos-x64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "0ac1d1679f573d28"
-      "805778023":
-        name: "FileTerm-2.3.4-beta.16-macos-x64.app.tar.gz"
-        size: 40533910
-        sha256pre: "de831ade68c1b6cf"
-      "805778044":
-        name: "FileTerm-2.3.4-beta.16-macos-x64.dmg"
-        size: 40442124
-        sha256pre: "ef5cc392ee005e65"
-      "805778081":
-        name: "FileTerm-2.3.4-beta.16-windows-x64-setup.exe.sig"
-        size: 428
-        sha256pre: "f0e77e01f3efe7f0"
-      "805778108":
-        name: "FileTerm-2.3.4-beta.16-windows-x64-portable.exe"
-        size: 74280960
-        sha256pre: "7300683de0d8aeb0"
-      "805778117":
-        name: "FileTerm-2.3.4-beta.16-windows-x64-portable.exe.sig"
-        size: 444
-        sha256pre: "8ba0305b40d71486"
-      "805778134":
-        name: "FileTerm-2.3.4-beta.16-windows-x64-setup.exe"
-        size: 34191567
-        sha256pre: "bcd468fbdafa2994"
-  "462517072":
-    tag: "v2.3.4-beta.17"
-    published_at: "2026-11-29T17:08:41Z"
-    prerelease: true
-    assets:
-      "809171246":
-        name: "FileTerm-2.3.4-beta.17-linux-arm64.pkg.tar.zst"
-        size: 38858515
-        sha256pre: "3379d435277bb27c"
-      "809171247":
-        name: "FileTerm-2.3.4-beta.17-windows-arm64-setup.exe.sig"
-        size: 432
-        sha256pre: "5a06644fd77ee262"
-      "809171248":
-        name: "FileTerm-2.3.4-beta.17-windows-arm64-portable.exe.sig"
-        size: 448
-        sha256pre: "aff6962d15707ac0"
-      "809171250":
-        name: "latest.json"
-        size: 7536
-        sha256pre: "c40aa20681852991"
-      "809171252":
-        name: "FileTerm-2.3.4-beta.17-linux-x86_64.pkg.tar.zst"
-        size: 38960875
-        sha256pre: "4dec884e8937f182"
-      "809171275":
-        name: "FileTerm-2.3.4-beta.17-windows-arm64-portable.exe"
-        size: 65550336
-        sha256pre: "fc4e077cbcc607fe"
-      "809171277":
-        name: "FileTerm-2.3.4-beta.17-windows-arm64-setup.exe"
-        size: 32781082
-        sha256pre: "cdae259633747d0a"
-      "809171282":
-        name: "FileTerm-2.3.4-beta.17-linux-x86_64.rpm.sig"
-        size: 432
-        sha256pre: "920d88e5f449e62d"
-      "809171298":
-        name: "FileTerm-2.3.4-beta.17-linux-x86_64.rpm"
-        size: 41145615
-        sha256pre: "87fff4f80a5068e1"
-      "809171340":
-        name: "FileTerm-2.3.4-beta.17-linux-x86_64.AppImage"
-        size: 119032312
-        sha256pre: "b09cd9b51e393f9e"
-      "809171355":
-        name: "FileTerm-2.3.4-beta.17-linux-x86_64.AppImage.zsync"
-        size: 203687
-        sha256pre: "ef6d3edb144d0e2e"
-      "809171375":
-        name: "FileTerm-2.3.4-beta.17-linux-x86_64.AppImage.sig"
-        size: 440
-        sha256pre: "f93df1080906fd42"
-      "809171389":
-        name: "FileTerm-2.3.4-beta.17-linux-x86_64.deb"
-        size: 275435036
-        sha256pre: "8fbf8eec006c94cc"
-      "809171396":
-        name: "FileTerm-2.3.4-beta.17-linux-x86_64.deb.sig"
-        size: 432
-        sha256pre: "a53448c47020939b"
-      "809171398":
-        name: "FileTerm-2.3.4-beta.17-macos-arm64.app.tar.gz"
-        size: 39226680
-        sha256pre: "6241b28f8bbe80fa"
-      "809171400":
-        name: "FileTerm-2.3.4-beta.17-macos-arm64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "7f558661a4446848"
-      "809171412":
-        name: "FileTerm-2.3.4-beta.17-macos-arm64.dmg"
-        size: 38970801
-        sha256pre: "856182b7f1536296"
-      "809171416":
-        name: "FileTerm-2.3.4-beta.17-linux-arm64.rpm.sig"
-        size: 432
-        sha256pre: "101a4e278a291f2a"
-      "809171430":
-        name: "FileTerm-2.3.4-beta.17-linux-arm64.rpm"
-        size: 41409378
-        sha256pre: "42b300e355699c59"
-      "809171489":
-        name: "FileTerm-2.3.4-beta.17-linux-arm64.AppImage.zsync"
-        size: 200780
-        sha256pre: "a0638a797f21252b"
-      "809171508":
-        name: "FileTerm-2.3.4-beta.17-linux-arm64.AppImage.sig"
-        size: 440
-        sha256pre: "ed1619f154269c06"
-      "809171529":
-        name: "FileTerm-2.3.4-beta.17-linux-arm64.AppImage"
-        size: 117332488
-        sha256pre: "c8fe2c6561304e5f"
-      "809171537":
-        name: "FileTerm-2.3.4-beta.17-linux-arm64.deb.sig"
-        size: 432
-        sha256pre: "aacd314fed8cd9da"
-      "809171576":
-        name: "FileTerm-2.3.4-beta.17-linux-arm64.deb"
-        size: 41408400
-        sha256pre: "5d392e2db7654b05"
-      "809171579":
-        name: "FileTerm-2.3.4-beta.17-macos-x64.app.tar.gz"
-        size: 40664309
-        sha256pre: "4a7db59ede4e0ba7"
-      "809171581":
-        name: "FileTerm-2.3.4-beta.17-macos-x64.dmg"
-        size: 40588780
-        sha256pre: "4baadfb79770665b"
-      "809171790":
-        name: "FileTerm-2.3.4-beta.17-macos-x64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "e8af1b72c6f7406c"
-      "809171798":
-        name: "FileTerm-2.3.4-beta.17-windows-x64-portable.exe"
-        size: 74513920
-        sha256pre: "79b18b1a48615030"
-      "809171803":
-        name: "FileTerm-2.3.4-beta.17-windows-x64-setup.exe.sig"
-        size: 428
-        sha256pre: "33b1ed199c959f38"
-      "809171818":
-        name: "FileTerm-2.3.4-beta.17-windows-x64-portable.exe.sig"
-        size: 444
-        sha256pre: "ec6822d64da318d9"
-      "809171833":
-        name: "FileTerm-2.3.4-beta.17-windows-x64-setup.exe"
-        size: 34103522
-        sha256pre: "96b10c94095d4fdc"
-  "463065639":
-    tag: "v2.3.4-beta.18"
-    published_at: "2026-11-30T08:05:19Z"
-    prerelease: true
-    assets:
-      "811729614":
-        name: "FileTerm-2.3.4-beta.18-windows-arm64-setup.exe"
-        size: 32789679
-        sha256pre: "e692c61e3194cd0e"
-      "811729617":
-        name: "latest.json"
-        size: 7536
-        sha256pre: "2bab218fd8520e84"
-      "811729619":
-        name: "FileTerm-2.3.4-beta.18-windows-arm64-portable.exe.sig"
-        size: 448
-        sha256pre: "0bdda86b2703db54"
-      "811729621":
-        name: "FileTerm-2.3.4-beta.18-linux-x86_64.pkg.tar.zst"
-        size: 38987219
-        sha256pre: "f9d9bb8622f05814"
-      "811729626":
-        name: "FileTerm-2.3.4-beta.18-linux-arm64.pkg.tar.zst"
-        size: 38858519
-        sha256pre: "cfb8494d1dc9ecba"
-      "811729660":
-        name: "FileTerm-2.3.4-beta.18-windows-arm64-portable.exe"
-        size: 65556480
-        sha256pre: "c38f74d91994a9b6"
-      "811729663":
-        name: "FileTerm-2.3.4-beta.18-windows-arm64-setup.exe.sig"
-        size: 432
-        sha256pre: "982c0089cc461021"
-      "811729715":
-        name: "FileTerm-2.3.4-beta.18-linux-x86_64.rpm.sig"
-        size: 432
-        sha256pre: "d103db412fb51ab6"
-      "811729732":
-        name: "FileTerm-2.3.4-beta.18-linux-x86_64.rpm"
-        size: 41151709
-        sha256pre: "2d8ce15ee8df2da9"
-      "811729755":
-        name: "FileTerm-2.3.4-beta.18-linux-x86_64.AppImage.sig"
-        size: 440
-        sha256pre: "f1d4c26cc2d208ae"
-      "811729756":
-        name: "FileTerm-2.3.4-beta.18-linux-x86_64.AppImage.zsync"
-        size: 203708
-        sha256pre: "e6a5397c05cffd53"
-      "811729767":
-        name: "FileTerm-2.3.4-beta.18-linux-x86_64.AppImage"
-        size: 119044600
-        sha256pre: "164a9cc06ed54bb8"
-      "811729808":
-        name: "FileTerm-2.3.4-beta.18-linux-x86_64.deb.sig"
-        size: 432
-        sha256pre: "826613a278c15b1f"
-      "811729810":
-        name: "FileTerm-2.3.4-beta.18-linux-x86_64.deb"
-        size: 275469340
-        sha256pre: "90ccca2ed62ca46c"
-      "811729814":
-        name: "FileTerm-2.3.4-beta.18-macos-arm64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "20ec56181b747db4"
-      "811729855":
-        name: "FileTerm-2.3.4-beta.18-macos-arm64.dmg"
-        size: 38972027
-        sha256pre: "e50921cfa787fcf7"
-      "811729856":
-        name: "FileTerm-2.3.4-beta.18-macos-arm64.app.tar.gz"
-        size: 39230770
-        sha256pre: "748a8cd26fabe0b2"
-      "811729866":
-        name: "FileTerm-2.3.4-beta.18-linux-arm64.rpm"
-        size: 41410241
-        sha256pre: "e9bcfd6f6c93576e"
-      "811729967":
-        name: "FileTerm-2.3.4-beta.18-linux-arm64.rpm.sig"
-        size: 432
-        sha256pre: "3d9d656d76c4d462"
-      "811729974":
-        name: "FileTerm-2.3.4-beta.18-linux-arm64.AppImage.zsync"
-        size: 200787
-        sha256pre: "bfdbd2becdbc64a9"
-      "811729989":
-        name: "FileTerm-2.3.4-beta.18-linux-arm64.AppImage"
-        size: 117336584
-        sha256pre: "0cf9adf3096bfe07"
-      "811729995":
-        name: "FileTerm-2.3.4-beta.18-linux-arm64.AppImage.sig"
-        size: 440
-        sha256pre: "d9033d5f43317db6"
-      "811729996":
-        name: "FileTerm-2.3.4-beta.18-linux-arm64.deb.sig"
-        size: 432
-        sha256pre: "0f8e6f136bbe2573"
-      "811730008":
-        name: "FileTerm-2.3.4-beta.18-linux-arm64.deb"
-        size: 41409780
-        sha256pre: "ed5364fe64f02f5a"
-      "811730022":
-        name: "FileTerm-2.3.4-beta.18-macos-x64.app.tar.gz"
-        size: 40668891
-        sha256pre: "e0f5def8e6babcf7"
-      "811730027":
-        name: "FileTerm-2.3.4-beta.18-macos-x64.dmg"
-        size: 40596619
-        sha256pre: "cc643df4e21107f8"
-      "811730092":
-        name: "FileTerm-2.3.4-beta.18-macos-x64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "0594893d7807d014"
-      "811730098":
-        name: "FileTerm-2.3.4-beta.18-windows-x64-setup.exe"
-        size: 34111528
-        sha256pre: "88ac57e4c69a655a"
-      "811730100":
-        name: "FileTerm-2.3.4-beta.18-windows-x64-setup.exe.sig"
-        size: 428
-        sha256pre: "1513176e1c3eb433"
-      "811730129":
-        name: "FileTerm-2.3.4-beta.18-windows-x64-portable.exe"
-        size: 74525184
-        sha256pre: "f850b6359d153fb9"
-      "811730148":
-        name: "FileTerm-2.3.4-beta.18-windows-x64-portable.exe.sig"
-        size: 444
-        sha256pre: "abdefad4004e56c0"
-  "467291024":
-    tag: "v2.3.4-beta.19"
-    published_at: "2026-12-03T05:22:04Z"
-    prerelease: true
-    assets:
-      "825667205":
-        name: "FileTerm-2.3.4-beta.19-windows-arm64-portable.exe"
-        size: 74065408
-        sha256pre: "2d5cfbe9c00ae7fe"
-      "825667207":
-        name: "FileTerm-2.3.4-beta.19-linux-arm64.pkg.tar.zst"
-        size: 42495844
-        sha256pre: "b64eda4557cd358d"
-      "825667208":
-        name: "FileTerm-2.3.4-beta.19-linux-x86_64.pkg.tar.zst"
-        size: 42683772
-        sha256pre: "3a2170226637ba0f"
-      "825667211":
-        name: "latest.json"
-        size: 7536
-        sha256pre: "d6a109b5ea801d0b"
-      "825667218":
-        name: "FileTerm-2.3.4-beta.19-windows-arm64-portable.exe.sig"
-        size: 448
-        sha256pre: "ed67ce439591fc5a"
-      "825667247":
-        name: "FileTerm-2.3.4-beta.19-windows-arm64-setup.exe"
-        size: 34781165
-        sha256pre: "f82b16d36566644e"
-      "825667252":
-        name: "FileTerm-2.3.4-beta.19-windows-arm64-setup.exe.sig"
-        size: 432
-        sha256pre: "3b7012931cb6669e"
-      "825667288":
-        name: "FileTerm-2.3.4-beta.19-linux-x86_64.rpm"
-        size: 45284291
-        sha256pre: "69a2d8c62874efd9"
-      "825667349":
-        name: "FileTerm-2.3.4-beta.19-linux-x86_64.rpm.sig"
-        size: 432
-        sha256pre: "606b38e5b32ffebe"
-      "825667361":
-        name: "FileTerm-2.3.4-beta.19-linux-x86_64.AppImage.sig"
-        size: 440
-        sha256pre: "fb76294a7bd14e8e"
-      "825667391":
-        name: "FileTerm-2.3.4-beta.19-linux-x86_64.AppImage"
-        size: 122644984
-        sha256pre: "6cf4dc035f895d7b"
-      "825667392":
-        name: "FileTerm-2.3.4-beta.19-linux-x86_64.AppImage.zsync"
-        size: 209861
-        sha256pre: "8a7aac342785588a"
-      "825667395":
-        name: "FileTerm-2.3.4-beta.19-linux-x86_64.deb.sig"
-        size: 432
-        sha256pre: "0f3e77ab5256ca32"
-      "825667407":
-        name: "FileTerm-2.3.4-beta.19-linux-x86_64.deb"
-        size: 280596240
-        sha256pre: "abe418b6ff6d18e5"
-      "825667411":
-        name: "FileTerm-2.3.4-beta.19-macos-arm64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "f6e26853a875ad87"
-      "825667416":
-        name: "FileTerm-2.3.4-beta.19-macos-arm64.app.tar.gz"
-        size: 42902376
-        sha256pre: "aebd118b5af877bc"
-      "825667436":
-        name: "FileTerm-2.3.4-beta.19-macos-arm64.dmg"
-        size: 42513020
-        sha256pre: "1887d6e1d3168d55"
-      "825667455":
-        name: "FileTerm-2.3.4-beta.19-linux-arm64.rpm"
-        size: 45702577
-        sha256pre: "f1df1a7eaf37708b"
-      "825667540":
-        name: "FileTerm-2.3.4-beta.19-linux-arm64.rpm.sig"
-        size: 432
-        sha256pre: "d015a10a581ed1ad"
-      "825667553":
-        name: "FileTerm-2.3.4-beta.19-linux-arm64.AppImage.zsync"
-        size: 207164
-        sha256pre: "f8bbfa84cc702333"
-      "825667569":
-        name: "FileTerm-2.3.4-beta.19-linux-arm64.AppImage.sig"
-        size: 440
-        sha256pre: "cf7d2b88ea605a64"
-      "825667573":
-        name: "FileTerm-2.3.4-beta.19-linux-arm64.AppImage"
-        size: 121068040
-        sha256pre: "c25e0d0c08262f2d"
-      "825667577":
-        name: "FileTerm-2.3.4-beta.19-linux-arm64.deb.sig"
-        size: 432
-        sha256pre: "a018385bec12853d"
-      "825667600":
-        name: "FileTerm-2.3.4-beta.19-linux-arm64.deb"
-        size: 45701342
-        sha256pre: "c6bb22e54a1f0784"
-      "825667602":
-        name: "FileTerm-2.3.4-beta.19-macos-x64.dmg"
-        size: 44469821
-        sha256pre: "be051c38bac8aeaf"
-      "825667609":
-        name: "FileTerm-2.3.4-beta.19-macos-x64.app.tar.gz"
-        size: 44655593
-        sha256pre: "0c49ab15311284d1"
-      "825667772":
-        name: "FileTerm-2.3.4-beta.19-macos-x64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "64792df4b194c72e"
-      "825667802":
-        name: "FileTerm-2.3.4-beta.19-windows-x64-setup.exe"
-        size: 36400664
-        sha256pre: "a8eb7071e65888dd"
-      "825667819":
-        name: "FileTerm-2.3.4-beta.19-windows-x64-setup.exe.sig"
-        size: 428
-        sha256pre: "583edd72262f0748"
-      "825667830":
-        name: "FileTerm-2.3.4-beta.19-windows-x64-portable.exe"
-        size: 85051392
-        sha256pre: "9b16229e9d37f76e"
-      "825667854":
-        name: "FileTerm-2.3.4-beta.19-windows-x64-portable.exe.sig"
-        size: 444
-        sha256pre: "3199560d102c8501"
-  "469023573":
-    tag: "v2.3.4-beta.20"
-    published_at: "2026-12-04T10:45:46Z"
-    prerelease: true
-    assets:
-      "831701754":
-        name: "FileTerm-2.3.4-beta.20-windows-arm64-setup.exe.sig"
-        size: 432
-        sha256pre: "0be9b7710e5069c2"
-      "831701755":
-        name: "FileTerm-2.3.4-beta.20-windows-arm64-portable.exe"
-        size: 74340864
-        sha256pre: "4b11d50c8203b7c9"
-      "831701757":
-        name: "FileTerm-2.3.4-beta.20-linux-x86_64.pkg.tar.zst"
-        size: 42543782
-        sha256pre: "6a0c4f39449e17bc"
-      "831701758":
-        name: "latest.json"
-        size: 7536
-        sha256pre: "26b8bfbaa02972d6"
-      "831701766":
-        name: "FileTerm-2.3.4-beta.20-linux-arm64.pkg.tar.zst"
-        size: 42598101
-        sha256pre: "701a25bfda717e18"
-      "831701809":
-        name: "FileTerm-2.3.4-beta.20-windows-arm64-setup.exe"
-        size: 34843658
-        sha256pre: "24112f8c8e1c3d7c"
-      "831701810":
-        name: "FileTerm-2.3.4-beta.20-windows-arm64-portable.exe.sig"
-        size: 448
-        sha256pre: "f4640c8ceec7b1a5"
-      "831701855":
-        name: "FileTerm-2.3.4-beta.20-linux-x86_64.rpm"
-        size: 45337778
-        sha256pre: "7cacae2ab2e08930"
-      "831701947":
-        name: "FileTerm-2.3.4-beta.20-linux-x86_64.rpm.sig"
-        size: 432
-        sha256pre: "2651c2eb381e2c10"
-      "831701993":
-        name: "FileTerm-2.3.4-beta.20-linux-x86_64.AppImage.zsync"
-        size: 209896
-        sha256pre: "f2e56f068c5f3bbb"
-      "831702001":
-        name: "FileTerm-2.3.4-beta.20-linux-x86_64.AppImage"
-        size: 122665464
-        sha256pre: "2f16dbd2fe05418b"
-      "831702004":
-        name: "FileTerm-2.3.4-beta.20-linux-x86_64.AppImage.sig"
-        size: 440
-        sha256pre: "41a5bbaba52f5d65"
-      "831702689":
-        name: "FileTerm-2.3.4-beta.20-macos-arm64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "d61c7f7f6d53eb00"
-      "831702690":
-        name: "FileTerm-2.3.4-beta.20-macos-arm64.app.tar.gz"
-        size: 42961868
-        sha256pre: "e33be4f16df6e929"
-      "831702692":
-        name: "FileTerm-2.3.4-beta.20-linux-x86_64.deb.sig"
-        size: 432
-        sha256pre: "a006429c5fb61e4e"
-      "831702695":
-        name: "FileTerm-2.3.4-beta.20-linux-x86_64.deb"
-        size: 280667660
-        sha256pre: "ab0548d31f88597e"
-      "831702726":
-        name: "FileTerm-2.3.4-beta.20-macos-arm64.dmg"
-        size: 42562548
-        sha256pre: "14dd73f7228d9f62"
-      "831702727":
-        name: "FileTerm-2.3.4-beta.20-linux-arm64.rpm.sig"
-        size: 432
-        sha256pre: "ff607d03cbab6569"
-      "831702805":
-        name: "FileTerm-2.3.4-beta.20-linux-arm64.rpm"
-        size: 45762138
-        sha256pre: "46e90b3764d684bf"
-      "831702822":
-        name: "FileTerm-2.3.4-beta.20-linux-arm64.AppImage"
-        size: 121100808
-        sha256pre: "9267bfb7d1939fd7"
-      "831702858":
-        name: "FileTerm-2.3.4-beta.20-linux-arm64.AppImage.zsync"
-        size: 207220
-        sha256pre: "e51c258454f4e1db"
-      "831702913":
-        name: "FileTerm-2.3.4-beta.20-linux-arm64.AppImage.sig"
-        size: 440
-        sha256pre: "0b47d3776940d0c5"
-      "831702924":
-        name: "FileTerm-2.3.4-beta.20-linux-arm64.deb"
-        size: 45762364
-        sha256pre: "abc5e1ec44b6e555"
-      "831702954":
-        name: "FileTerm-2.3.4-beta.20-linux-arm64.deb.sig"
-        size: 432
-        sha256pre: "224b1378aed75bc6"
-      "831702963":
-        name: "FileTerm-2.3.4-beta.20-macos-x64.app.tar.gz"
-        size: 44681723
-        sha256pre: "0cdec9df73cb64b2"
-      "831702994":
-        name: "FileTerm-2.3.4-beta.20-macos-x64.dmg"
-        size: 44493831
-        sha256pre: "932c4fa3fbce84e5"
-      "831703142":
-        name: "FileTerm-2.3.4-beta.20-macos-x64.app.tar.gz.sig"
-        size: 408
-        sha256pre: "2b7ee5f03654b9ca"
-      "831703144":
-        name: "FileTerm-2.3.4-beta.20-windows-x64-setup.exe.sig"
-        size: 428
-        sha256pre: "a53045904df09f56"
-      "831703176":
-        name: "FileTerm-2.3.4-beta.20-windows-x64-setup.exe"
-        size: 36526778
-        sha256pre: "32e1996c6b6885f7"
-      "831703185":
-        name: "FileTerm-2.3.4-beta.20-windows-x64-portable.exe"
-        size: 85238272
-        sha256pre: "5a1b8cbc3a3c817f"
-      "831703200":
-        name: "FileTerm-2.3.4-beta.20-windows-x64-portable.exe.sig"
-        size: 444
-        sha256pre: "e073e9d835da2dab"
+        sha256pre: "737029b9306329f6"
+      "909611327":
+        name: "FileTerm-2.3.5-windows-x64-setup.exe"
+        size: 42508745
+        sha256pre: "621bc3e284033167"

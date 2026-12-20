@@ -4,678 +4,735 @@ repository: "Blockether/vis"
 observation: "apps"
 history_complete: false
 releases:
-  "463529772":
-    tag: "beta-34e2226860dc8468e7420961ac7dc756ffd9f520"
-    title: "Beta 34e2226860dc"
-    published_at: "2026-11-30T15:54:05Z"
-    prerelease: true
-    assets:
-      "813163545":
-        name: "vis-web.tar.gz"
-        size: 3966339
-        sha256pre: "07178f8eecc477b2"
-      "813177592":
-        name: "vis-companion-0.8.0-linux-x64.AppImage"
-        size: 85232120
-        sha256pre: "93c841f18b44f4dd"
-      "813177594":
-        name: "vis-companion-0.8.0-linux-x64.deb"
-        size: 6822210
-        sha256pre: "29d15ee6abfd7edc"
-      "813183218":
-        name: "vis-companion-0.8.0-linux-arm64.AppImage"
-        size: 83192328
-        sha256pre: "845a24a5f5877a99"
-      "813183226":
-        name: "vis-companion-0.8.0-linux-arm64.deb"
-        size: 6886112
-        sha256pre: "ee2404dd3e8e6e32"
-      "813185553":
-        name: "vis-companion-0.8.0-windows-x64.msi"
-        size: 5574656
-        sha256pre: "555e88d3b4d4a9b5"
-      "813266730":
-        name: "vis-tui-macos-arm64.tar.gz"
-        size: 37054139
-        sha256pre: "62f2d8405313201a"
-      "813266731":
-        name: "vis-agent-macos-arm64.tar.gz"
-        size: 153989388
-        sha256pre: "8831d495e8673f7d"
-      "813280944":
-        name: "vis-companion-0.8.0-macos-universal.dmg"
-        size: 13976802
-        sha256pre: "2737b138240c5a70"
-      "813354127":
-        name: "vis-tui-linux-x64.tar.gz"
-        size: 38889478
-        sha256pre: "706c2b420dbb20fd"
-      "813354128":
-        name: "vis-agent-linux-x64.tar.gz"
-        size: 167749382
-        sha256pre: "c028ce4641f6eb15"
-      "813361723":
-        name: "vis-agent-linux-arm64.tar.gz"
-        size: 158410590
-        sha256pre: "ae9278f907d277d4"
-      "813361726":
-        name: "vis-tui-linux-arm64.tar.gz"
-        size: 38686901
-        sha256pre: "1f9b9d02352e7536"
-      "813363659":
-        name: "install-vis-agent"
-        size: 13718
-        sha256pre: "26212f640b95a7ee"
-      "813363661":
-        name: "vis-agent"
-        size: 114489
-        sha256pre: "20b7f9ce373dfccf"
-      "813363868":
-        name: "SHA256SUMS"
-        size: 1423
-        sha256pre: "6d89baa4ef4e1237"
-  "463625922":
-    tag: "v0.8.1"
-    published_at: "2026-11-30T17:39:29Z"
+  "476042225":
+    tag: "v1.2.1"
+    title: "Vis 1.2.1"
+    published_at: "2026-12-10T02:04:25Z"
     prerelease: false
     assets:
-      "813452729":
-        name: "install-vis-agent"
-        size: 13718
-        sha256pre: "26212f640b95a7ee"
-      "813452730":
-        name: "vis-agent"
-        size: 114489
-        sha256pre: "20b7f9ce373dfccf"
-      "813460598":
-        name: "vis-web.tar.gz"
-        size: 3965830
-        sha256pre: "1b7d201ca4fb1fc6"
-      "813556011":
-        name: "vis-agent-macos-arm64.tar.gz"
-        size: 153982434
-        sha256pre: "0c9607aa69accdfd"
-      "813556017":
-        name: "vis-tui-macos-arm64.tar.gz"
-        size: 37056468
-        sha256pre: "fd47f7c57fccb6c4"
-      "813622500":
-        name: "vis-agent-linux-arm64.tar.gz"
-        size: 158402862
-        sha256pre: "5e22b5e25f5da32d"
-      "813622504":
-        name: "vis-tui-linux-arm64.tar.gz"
-        size: 38678267
-        sha256pre: "6a7ac1088ba930e3"
-      "813658597":
-        name: "vis-agent-linux-x64.tar.gz"
-        size: 167748388
-        sha256pre: "61415d6b4fdb416f"
-      "813658609":
-        name: "vis-tui-linux-x64.tar.gz"
-        size: 38885265
-        sha256pre: "36b76ec675cf8a0c"
-      "813720436":
-        name: "vis-companion-0.8.1-android.aab"
-        size: 25051685
-        sha256pre: "d5c97d910bd34851"
-      "813723917":
-        name: "vis-companion-0.8.1-ios.ipa"
-        size: 5484343
-        sha256pre: "f18f547b5bc134b5"
-      "813725329":
-        name: "vis-companion-0.8.1-linux-arm64.AppImage"
-        size: 83192328
-        sha256pre: "4830f33f09005e5b"
-      "813725333":
-        name: "vis-companion-0.8.1-linux-arm64.deb"
-        size: 6886262
-        sha256pre: "5f225f143f039885"
-      "813731548":
-        name: "vis-companion-0.8.1-linux-x64.AppImage"
-        size: 85228024
-        sha256pre: "12c988ba1480f547"
-      "813731550":
-        name: "vis-companion-0.8.1-linux-x64.deb"
-        size: 6822032
-        sha256pre: "1af5120e43826d10"
-      "813735475":
-        name: "vis-companion-0.8.1-macos-universal.dmg"
-        size: 13976569
-        sha256pre: "27b5defc0431b9fd"
-      "813736798":
-        name: "vis-companion-0.8.1-windows-x64.msi"
-        size: 5574656
-        sha256pre: "a204b149b50a48d1"
-      "813740555":
+      "858219988":
+        name: "vis-1.2.1-aarch64-unknown-linux-gnu.tar.gz"
+        size: 139991202
+        sha256pre: "15025b998bdcc698"
+      "858219990":
+        name: "vis-1.2.1-aarch64-apple-darwin.tar.gz"
+        size: 121526556
+        sha256pre: "7967c6087351b130"
+      "858219991":
         name: "SHA256SUMS"
-        size: 1615
-        sha256pre: "e0d2dbc293bf4726"
-  "464039533":
-    tag: "beta-1d0ee153ed0c9e1331dcfe1e0e52e2874a8f8135"
-    title: "Beta 1d0ee153ed0c"
-    published_at: "2026-11-30T23:31:33Z"
-    prerelease: true
-    assets:
-      "814783760":
-        name: "vis-web.tar.gz"
-        size: 3961409
-        sha256pre: "5229a7dac4217646"
-      "814798343":
-        name: "vis-companion-0.8.1-linux-x64.deb"
-        size: 6822018
-        sha256pre: "27140c5dfa319ecd"
-      "814798346":
-        name: "vis-companion-0.8.1-linux-x64.AppImage"
-        size: 85232120
-        sha256pre: "afe41d72f5498398"
-      "814800404":
-        name: "vis-companion-0.8.1-linux-arm64.deb"
-        size: 6886294
-        sha256pre: "e75b4612b2e4296b"
-      "814800405":
-        name: "vis-companion-0.8.1-linux-arm64.AppImage"
-        size: 83192328
-        sha256pre: "51121bbc49387da2"
-      "814804396":
-        name: "vis-companion-0.8.1-windows-x64.msi"
-        size: 5574656
-        sha256pre: "5d49599788cf01d2"
-      "814870615":
-        name: "vis-agent-macos-arm64.tar.gz"
-        size: 153896573
-        sha256pre: "61720f255d6ed16a"
-      "814870617":
-        name: "vis-tui-macos-arm64.tar.gz"
-        size: 36995312
-        sha256pre: "d47948b583a9c88b"
-      "814880504":
-        name: "vis-agent-linux-x64.tar.gz"
-        size: 167639078
-        sha256pre: "1cfc25c99e8bf8a3"
-      "814880505":
-        name: "vis-tui-linux-x64.tar.gz"
-        size: 38840293
-        sha256pre: "b17ae3bca433c4d0"
-      "814880764":
-        name: "vis-companion-0.8.1-macos-universal.dmg"
-        size: 13976494
-        sha256pre: "b2985928b65ab85d"
-      "814915569":
-        name: "vis-tui-linux-arm64.tar.gz"
-        size: 38637572
-        sha256pre: "fc975773d0074daa"
-      "814915574":
-        name: "vis-agent-linux-arm64.tar.gz"
-        size: 158315706
-        sha256pre: "d410844f63635f8c"
-      "814916634":
-        name: "vis-agent"
-        size: 114489
-        sha256pre: "20b7f9ce373dfccf"
-      "814916635":
-        name: "install-vis-agent"
-        size: 13718
-        sha256pre: "26212f640b95a7ee"
-      "814916743":
-        name: "SHA256SUMS"
-        size: 1423
-        sha256pre: "48df56a26746eb40"
-  "464864040":
-    tag: "v0.8.4"
-    published_at: "2026-12-01T17:39:44Z"
+        size: 2044
+        sha256pre: "48454c217504ded9"
+      "858219994":
+        name: "install.sh"
+        size: 3074
+        sha256pre: "619d23e6bcc9a060"
+      "858220005":
+        name: "install.ps1"
+        size: 3062
+        sha256pre: "d37a976cd851a02b"
+      "858220033":
+        name: "vis-1.2.1-x86_64-pc-windows-msvc.zip"
+        size: 95640873
+        sha256pre: "3bea21935ad643d2"
+      "858220041":
+        name: "vis-1.2.1-x86_64-unknown-linux-gnu.tar.gz"
+        size: 156786619
+        sha256pre: "7ff65cc1f13ce231"
+      "858220043":
+        name: "vis-agent-aarch64-apple-darwin"
+        size: 10771792
+        sha256pre: "90921e28b7a5b22e"
+      "858220104":
+        name: "vis-agent-aarch64-unknown-linux-gnu"
+        size: 13245016
+        sha256pre: "f3767797bda9eaf5"
+      "858220141":
+        name: "vis-agent-x86_64-pc-windows-msvc.exe"
+        size: 19485184
+        sha256pre: "837638c36417190d"
+      "858220195":
+        name: "vis-agent-x86_64-unknown-linux-gnu"
+        size: 19637520
+        sha256pre: "b7f3e8c629a9f56e"
+      "858220197":
+        name: "vis-companion-1.2.1-linux-arm64.AppImage"
+        size: 83307016
+        sha256pre: "63b5522138f4695c"
+      "858220217":
+        name: "vis-companion-1.2.1-linux-arm64.deb"
+        size: 6998066
+        sha256pre: "33e3e1d8c064b841"
+      "858220241":
+        name: "vis-companion-1.2.1-linux-x64.AppImage"
+        size: 85338616
+        sha256pre: "ae1f279e41a6abc0"
+      "858220258":
+        name: "vis-companion-1.2.1-linux-x64.deb"
+        size: 6935562
+        sha256pre: "c618191021be8bae"
+      "858220292":
+        name: "vis-companion-1.2.1-macos-universal.dmg"
+        size: 14209859
+        sha256pre: "7588a52f19c02822"
+      "858220312":
+        name: "vis-companion-1.2.1-windows-x64.msi"
+        size: 5685248
+        sha256pre: "bf39de2636ba6a28"
+      "858220329":
+        name: "vis-tui-1.2.1-aarch64-apple-darwin.tar.gz"
+        size: 5641831
+        sha256pre: "e7de8f16ae053a81"
+      "858220365":
+        name: "vis-tui-1.2.1-aarch64-unknown-linux-gnu.tar.gz"
+        size: 6145611
+        sha256pre: "c1e65dd8757588f9"
+      "858220367":
+        name: "vis-tui-1.2.1-x86_64-pc-windows-msvc.zip"
+        size: 5312876
+        sha256pre: "0d4d71765a8cf7ff"
+      "858220383":
+        name: "vis-tui-1.2.1-x86_64-unknown-linux-gnu.tar.gz"
+        size: 6444992
+        sha256pre: "6fd2b5fa2fea4ee6"
+  "477935306":
+    tag: "v1.3.0"
+    title: "Vis 1.3.0"
+    published_at: "2026-12-11T09:16:40Z"
     prerelease: false
     assets:
-      "817676852":
-        name: "vis-agent"
-        size: 114489
-        sha256pre: "20b7f9ce373dfccf"
-      "817676853":
-        name: "install-vis-agent"
-        size: 13718
-        sha256pre: "26212f640b95a7ee"
-      "817683145":
-        name: "vis-web.tar.gz"
-        size: 3965140
-        sha256pre: "b7259083eccf18b5"
-      "817826804":
-        name: "vis-agent-linux-x64.tar.gz"
-        size: 160308943
-        sha256pre: "033e3ac49a68c7de"
-      "817826806":
-        name: "vis-tui-linux-x64.tar.gz"
-        size: 38837983
-        sha256pre: "fdfb6706609fdcd0"
-      "817871894":
-        name: "vis-agent-linux-arm64.tar.gz"
-        size: 150977382
-        sha256pre: "0647b5ef2ff970cc"
-      "817871901":
-        name: "vis-tui-linux-arm64.tar.gz"
-        size: 38633944
-        sha256pre: "8887e0eeac413378"
-      "817935242":
-        name: "vis-tui-macos-arm64.tar.gz"
-        size: 36999880
-        sha256pre: "2647c7872c182a76"
-      "817935245":
-        name: "vis-agent-macos-arm64.tar.gz"
-        size: 146554867
-        sha256pre: "fcd02ef55a33d3be"
-      "818443224":
-        name: "vis-companion-0.8.4-android.aab"
-        size: 25051721
-        sha256pre: "b71a898074142e5e"
-      "818445133":
-        name: "vis-companion-0.8.4-linux-arm64.deb"
-        size: 6886116
-        sha256pre: "6381e1861764c653"
-      "818445134":
-        name: "vis-companion-0.8.4-linux-arm64.AppImage"
-        size: 83192328
-        sha256pre: "42da952500f1fa28"
-      "818453831":
-        name: "vis-companion-0.8.4-windows-x64.msi"
-        size: 5574656
-        sha256pre: "84de2410160bd089"
-      "818473332":
-        name: "vis-companion-0.8.4-linux-x64.deb"
-        size: 6823344
-        sha256pre: "315d1c8bf1221363"
-      "818473333":
-        name: "vis-companion-0.8.4-linux-x64.AppImage"
-        size: 85232120
-        sha256pre: "b580e58db3cf564a"
-      "818488839":
-        name: "vis-companion-0.8.4-ios.ipa"
-        size: 5484394
-        sha256pre: "5da5634b0ad9e928"
-      "818506989":
-        name: "vis-companion-0.8.4-macos-universal.dmg"
-        size: 13976951
-        sha256pre: "6eaabc908aba6334"
-      "818511812":
+      "864613704":
         name: "SHA256SUMS"
-        size: 1615
-        sha256pre: "cfb39e19fe53e5bb"
-  "465998062":
-    tag: "v0.8.8"
-    published_at: "2026-12-02T10:48:45Z"
-    prerelease: false
-    assets:
-      "821295865":
-        name: "vis-agent"
-        size: 120839
-        sha256pre: "6ba625995b80f8c8"
-      "821295881":
-        name: "install-vis-agent"
-        size: 14160
-        sha256pre: "bcbbdf5c24c63498"
-      "821299216":
-        name: "vis-runtime-babashka-macos-x64.tar.gz"
-        size: 23460923
-        sha256pre: "3ec9b9f2340ebd69"
-      "821300273":
-        name: "vis-runtime-babashka-macos-arm64.tar.gz"
-        size: 23910358
-        sha256pre: "34acec8599ee91d4"
-      "821300750":
-        name: "vis-runtime-babashka-linux-arm64.tar.gz"
-        size: 25320604
-        sha256pre: "18f9763fd18411f9"
-      "821301061":
-        name: "vis-runtime-babashka-windows-x64.tar.gz"
-        size: 23702679
-        sha256pre: "f9be628bf5be0b35"
-      "821301504":
-        name: "vis-runtime-babashka-linux-x64.tar.gz"
-        size: 23563454
-        sha256pre: "d5a006c54d3e9025"
-      "821302784":
-        name: "vis-web.tar.gz"
-        size: 4037066
-        sha256pre: "e2ce26434a77a5e5"
-      "821402997":
-        name: "vis-agent-macos-arm64.tar.gz"
-        size: 147390730
-        sha256pre: "e63b348b84eaf955"
-      "821402999":
-        name: "vis-tui-macos-arm64.tar.gz"
-        size: 37345418
-        sha256pre: "d77bc43bd8ed16b1"
-      "821449250":
-        name: "vis-agent-linux-arm64.tar.gz"
-        size: 151774876
-        sha256pre: "157cf199299fd39f"
-      "821449275":
-        name: "vis-tui-linux-arm64.tar.gz"
-        size: 38962723
-        sha256pre: "b637a9119465bdf9"
-      "821451256":
-        name: "vis-agent-linux-x64.tar.gz"
-        size: 161091378
-        sha256pre: "57cb89bb3ed28173"
-      "821451261":
-        name: "vis-tui-linux-x64.tar.gz"
-        size: 39169232
-        sha256pre: "61aebb2c112fab61"
-      "821729230":
-        name: "vis-companion-0.8.8-linux-x64.AppImage"
-        size: 85248504
-        sha256pre: "c3b79b08c86f2d7a"
-      "821729232":
-        name: "vis-companion-0.8.8-linux-x64.deb"
-        size: 6838376
-        sha256pre: "423684d24db33a39"
-      "821730505":
-        name: "vis-companion-0.8.8-android.aab"
-        size: 25084828
-        sha256pre: "d451c6ce934090b5"
-      "821735722":
-        name: "vis-companion-0.8.8-linux-arm64.deb"
-        size: 6901372
-        sha256pre: "f12ae2415866300c"
-      "821735723":
-        name: "vis-companion-0.8.8-linux-arm64.AppImage"
-        size: 83208712
-        sha256pre: "2d3fe4f07298d0a6"
-      "821751027":
-        name: "vis-companion-0.8.8-windows-x64.msi"
-        size: 5591040
-        sha256pre: "cca700d2e50bbddf"
-      "821783401":
-        name: "vis-companion-0.8.8-ios.ipa"
-        size: 5516150
-        sha256pre: "f05d4a379950f7d1"
-      "821800301":
-        name: "vis-companion-0.8.8-macos-universal.dmg"
-        size: 14036617
-        sha256pre: "00455c85f6c3c4fe"
-      "821805003":
-        name: "SHA256SUMS"
-        size: 2141
-        sha256pre: "6838d34e5b334b74"
-  "466401680":
-    tag: "beta-f1270669244f41269445a85e06bccad5da89082f"
-    title: "Beta f1270669244f"
-    published_at: "2026-12-02T15:05:28Z"
-    prerelease: true
-    assets:
-      "822535312":
-        name: "vis-runtime-babashka-macos-arm64.tar.gz"
-        size: 23910273
-        sha256pre: "5fc388b5284a2b4d"
-      "822535321":
-        name: "vis-runtime-babashka-linux-arm64.tar.gz"
-        size: 25320613
-        sha256pre: "072322f38f40f292"
-      "822535389":
-        name: "vis-runtime-babashka-linux-x64.tar.gz"
-        size: 23563434
-        sha256pre: "dc6ec9f81ea415d2"
-      "822535430":
-        name: "vis-runtime-babashka-windows-x64.tar.gz"
-        size: 23702675
-        sha256pre: "e08265617f7f92c0"
-      "822535511":
-        name: "vis-runtime-babashka-macos-x64.tar.gz"
-        size: 23460849
-        sha256pre: "da91d75b17311e12"
-      "822538854":
-        name: "vis-web.tar.gz"
-        size: 4030048
-        sha256pre: "4df73c1677d83086"
-      "822555304":
-        name: "vis-companion-0.8.9-linux-x64.deb"
-        size: 6839480
-        sha256pre: "0aa293820ef9d2bd"
-      "822555306":
-        name: "vis-companion-0.8.9-linux-x64.AppImage"
-        size: 85252600
-        sha256pre: "b0c99187d2ace14c"
-      "822557826":
-        name: "vis-companion-0.8.9-linux-arm64.deb"
-        size: 6903846
-        sha256pre: "2907bd8a0f23295b"
-      "822557829":
-        name: "vis-companion-0.8.9-linux-arm64.AppImage"
-        size: 83200520
-        sha256pre: "8707b463e95de668"
-      "822570551":
-        name: "vis-companion-0.8.9-windows-x64.msi"
-        size: 5591040
-        sha256pre: "5aa520060958283d"
-      "822660070":
-        name: "vis-agent-macos-arm64.tar.gz"
-        size: 147436009
-        sha256pre: "bc54f350c8f4f411"
-      "822660071":
-        name: "vis-tui-macos-arm64.tar.gz"
-        size: 37342642
-        sha256pre: "34242c3ad69072c2"
-      "822677286":
-        name: "vis-companion-0.8.9-macos-universal.dmg"
-        size: 14041135
-        sha256pre: "7a7caa76725d33fb"
-      "822732542":
-        name: "vis-agent-linux-arm64.tar.gz"
-        size: 151850303
-        sha256pre: "e694661136e7f3cc"
-      "822732548":
-        name: "vis-tui-linux-arm64.tar.gz"
-        size: 38978140
-        sha256pre: "efae8f92ea775b12"
-      "822759443":
-        name: "vis-tui-linux-x64.tar.gz"
-        size: 39173169
-        sha256pre: "0ce30b17064e47b3"
-      "822759444":
-        name: "vis-agent-linux-x64.tar.gz"
-        size: 161166858
-        sha256pre: "ac9ca302a9c22b01"
-      "822761149":
-        name: "install-vis-agent"
-        size: 14176
-        sha256pre: "0ed7f9323c813470"
-      "822761150":
-        name: "vis-agent"
-        size: 122788
-        sha256pre: "e35ca5c694f9bf61"
-      "822761521":
-        name: "SHA256SUMS"
-        size: 1949
-        sha256pre: "890fd3c0cdc89a8e"
-  "467008594":
-    tag: "v0.8.14"
-    published_at: "2026-12-03T00:32:51Z"
-    prerelease: false
-    assets:
-      "824496258":
-        name: "vis-agent"
-        size: 122788
-        sha256pre: "e35ca5c694f9bf61"
-      "824496259":
-        name: "install-vis-agent"
-        size: 14176
-        sha256pre: "0ed7f9323c813470"
-      "824496991":
-        name: "vis-runtime-babashka-macos-x64.tar.gz"
-        size: 23474447
-        sha256pre: "4e0de4bccca5a2b4"
-      "824497003":
-        name: "vis-runtime-babashka-macos-arm64.tar.gz"
-        size: 23925077
-        sha256pre: "e4e8d531b40d39fa"
-      "824497055":
-        name: "vis-runtime-babashka-linux-x64.tar.gz"
-        size: 23576983
-        sha256pre: "5a083bb9851e32d7"
-      "824497085":
-        name: "vis-runtime-babashka-linux-arm64.tar.gz"
-        size: 25334565
-        sha256pre: "ba22f53db9ff7147"
-      "824497142":
-        name: "vis-runtime-babashka-windows-x64.tar.gz"
-        size: 23717559
-        sha256pre: "eb0a19b1d45de43c"
-      "824501132":
-        name: "vis-web.tar.gz"
-        size: 4041327
-        sha256pre: "2e7aeea75dfa4447"
-      "824576942":
-        name: "vis-tui-macos-arm64.tar.gz"
-        size: 37354321
-        sha256pre: "91dfd1b979526823"
-      "824576944":
-        name: "vis-agent-macos-arm64.tar.gz"
-        size: 145532503
-        sha256pre: "2e45d98a2f34e839"
-      "824643196":
-        name: "vis-agent-linux-arm64.tar.gz"
-        size: 151280508
-        sha256pre: "b586543e84e6184b"
-      "824643204":
-        name: "vis-tui-linux-arm64.tar.gz"
-        size: 38990681
-        sha256pre: "ca6047b8ef4c800a"
-      "824669754":
-        name: "vis-agent-linux-x64.tar.gz"
-        size: 160882750
-        sha256pre: "92dd4f7d9fa78a16"
-      "824669755":
-        name: "vis-tui-linux-x64.tar.gz"
-        size: 39190901
-        sha256pre: "2752cdbb6aa067c6"
-      "824756081":
-        name: "vis-companion-0.8.14-android.aab"
-        size: 25091909
-        sha256pre: "6e046745e91a7db8"
-      "824760722":
-        name: "vis-companion-0.8.14-ios.ipa"
-        size: 5523029
-        sha256pre: "7538068cfca37c23"
-      "824763971":
-        name: "vis-companion-0.8.14-linux-x64.AppImage"
-        size: 85273080
-        sha256pre: "f7378849ddf2ba60"
-      "824763975":
-        name: "vis-companion-0.8.14-linux-x64.deb"
-        size: 6855948
-        sha256pre: "8eb1a39803fd10e8"
-      "824764937":
-        name: "vis-companion-0.8.14-linux-arm64.AppImage"
-        size: 83221000
-        sha256pre: "00e933b33155308b"
-      "824764941":
-        name: "vis-companion-0.8.14-linux-arm64.deb"
-        size: 6919076
-        sha256pre: "173fd452df78893c"
-      "824771212":
-        name: "vis-companion-0.8.14-macos-universal.dmg"
-        size: 14048710
-        sha256pre: "6f2d96fa7dbef196"
-      "824772812":
-        name: "vis-companion-0.8.14-windows-x64.msi"
-        size: 5607424
-        sha256pre: "5f67e22e685098bb"
-      "824776663":
-        name: "SHA256SUMS"
-        size: 2149
-        sha256pre: "454fb956f53dd43b"
-  "468868947":
-    tag: "v0.9.2"
-    published_at: "2026-12-04T09:30:46Z"
-    prerelease: false
-    assets:
-      "831190086":
-        name: "vis-agent"
-        size: 123606
-        sha256pre: "e53ea89565e2ea29"
-      "831190087":
-        name: "install-vis-agent"
-        size: 14176
-        sha256pre: "0ed7f9323c813470"
-      "831190871":
-        name: "vis-runtime-babashka-linux-arm64.tar.gz"
-        size: 25323653
-        sha256pre: "69d84a3d488bea44"
-      "831190922":
-        name: "vis-runtime-babashka-windows-x64.tar.gz"
-        size: 23705868
-        sha256pre: "e9d381a8ff91634b"
-      "831190945":
-        name: "vis-runtime-babashka-macos-arm64.tar.gz"
-        size: 23913483
-        sha256pre: "03c7dce53470bf8f"
-      "831190954":
-        name: "vis-runtime-babashka-macos-x64.tar.gz"
-        size: 23463814
-        sha256pre: "2e5a2a1cd9d89228"
-      "831190961":
-        name: "vis-runtime-babashka-linux-x64.tar.gz"
-        size: 23566273
-        sha256pre: "e66f37318fc0d227"
-      "831194669":
-        name: "vis-web.tar.gz"
-        size: 4073056
-        sha256pre: "6cbb96f8bb1f22f6"
-      "831289623":
-        name: "vis-tui-macos-arm64.tar.gz"
-        size: 37449044
-        sha256pre: "1861207bc3eaa24e"
-      "831289624":
-        name: "vis-agent-macos-arm64.tar.gz"
-        size: 142701618
-        sha256pre: "96c2ff3f8873e283"
-      "831315819":
-        name: "vis-agent-linux-arm64.tar.gz"
-        size: 148441795
-        sha256pre: "856176b5e2fd9608"
-      "831315827":
-        name: "vis-tui-linux-arm64.tar.gz"
-        size: 39074012
-        sha256pre: "46e7a4ebd058c04c"
-      "831383907":
-        name: "vis-companion-0.9.2-android.aab"
-        size: 25112156
-        sha256pre: "321ed377ec54a942"
-      "831385020":
-        name: "vis-companion-0.9.2-linux-arm64.AppImage"
-        size: 83229192
-        sha256pre: "e25d84e06846d018"
-      "831385031":
-        name: "vis-companion-0.9.2-linux-arm64.deb"
-        size: 6936822
-        sha256pre: "0264fe3f31d08b78"
-      "831385616":
-        name: "vis-companion-0.9.2-linux-x64.AppImage"
-        size: 85301752
-        sha256pre: "52fc7340cc20f90b"
-      "831385621":
-        name: "vis-companion-0.9.2-linux-x64.deb"
-        size: 6872266
-        sha256pre: "28749bf74fa671de"
-      "831392563":
-        name: "vis-agent-linux-x64.tar.gz"
-        size: 158054769
-        sha256pre: "27799dd8bfe92c48"
-      "831392564":
-        name: "vis-tui-linux-x64.tar.gz"
-        size: 39276072
-        sha256pre: "55aec2bb91b9044a"
-      "831400787":
-        name: "vis-companion-0.9.2-windows-x64.msi"
+        size: 2044
+        sha256pre: "a78819c1fd7536b6"
+      "864613707":
+        name: "vis-1.3.0-aarch64-apple-darwin.tar.gz"
+        size: 30075675
+        sha256pre: "ece2181c31cf1bf3"
+      "864613710":
+        name: "install.ps1"
+        size: 3062
+        sha256pre: "d37a976cd851a02b"
+      "864613711":
+        name: "vis-1.3.0-aarch64-unknown-linux-gnu.tar.gz"
+        size: 30933763
+        sha256pre: "9e38d74690737fba"
+      "864613713":
+        name: "install.sh"
+        size: 3074
+        sha256pre: "619d23e6bcc9a060"
+      "864613772":
+        name: "vis-1.3.0-x86_64-pc-windows-msvc.zip"
+        size: 27415832
+        sha256pre: "44f9d80f413739d8"
+      "864613774":
+        name: "vis-1.3.0-x86_64-unknown-linux-gnu.tar.gz"
+        size: 34306255
+        sha256pre: "2abbc16591c28a4f"
+      "864613779":
+        name: "vis-agent-aarch64-apple-darwin"
+        size: 11454544
+        sha256pre: "a492fe7ba1937d96"
+      "864613864":
+        name: "vis-agent-aarch64-unknown-linux-gnu"
+        size: 13987544
+        sha256pre: "9a54e31631cb3f79"
+      "864613883":
+        name: "vis-agent-x86_64-pc-windows-msvc.exe"
+        size: 20211200
+        sha256pre: "7cbe8b57319b21b7"
+      "864613919":
+        name: "vis-companion-1.3.0-linux-arm64.AppImage"
+        size: 83225096
+        sha256pre: "a374775b8adb83ee"
+      "864613920":
+        name: "vis-agent-x86_64-unknown-linux-gnu"
+        size: 20569360
+        sha256pre: "dc43ed5708a6318b"
+      "864613925":
+        name: "vis-companion-1.3.0-linux-arm64.deb"
+        size: 6932908
+        sha256pre: "c7dd1d26c3fdd0f1"
+      "864613933":
+        name: "vis-companion-1.3.0-linux-x64.AppImage"
+        size: 85293560
+        sha256pre: "a5162c626d152d7c"
+      "864614007":
+        name: "vis-companion-1.3.0-linux-x64.deb"
+        size: 6870392
+        sha256pre: "473a43daf5b912b5"
+      "864614031":
+        name: "vis-companion-1.3.0-macos-universal.dmg"
+        size: 14095102
+        sha256pre: "c412a24a0bba175c"
+      "864614043":
+        name: "vis-companion-1.3.0-windows-x64.msi"
         size: 5623808
-        sha256pre: "71791ce4ddc2f033"
-      "831408857":
-        name: "vis-companion-0.9.2-ios.ipa"
-        size: 5543276
-        sha256pre: "ff78ebb77954a3f0"
-      "831420766":
-        name: "vis-companion-0.9.2-macos-universal.dmg"
-        size: 14102821
-        sha256pre: "ebfb47ff06755cb5"
-      "831427649":
+        sha256pre: "e4edd29c46cfa01d"
+      "864614087":
+        name: "vis-tui-1.3.0-aarch64-apple-darwin.tar.gz"
+        size: 5867433
+        sha256pre: "1fcb0edca35e7acc"
+      "864614118":
+        name: "vis-tui-1.3.0-aarch64-unknown-linux-gnu.tar.gz"
+        size: 6382749
+        sha256pre: "1151e32bfa784ad7"
+      "864614125":
+        name: "vis-tui-1.3.0-x86_64-pc-windows-msvc.zip"
+        size: 5550588
+        sha256pre: "2cd0f623aed18d6d"
+      "864614165":
+        name: "vis-tui-1.3.0-x86_64-unknown-linux-gnu.tar.gz"
+        size: 6710696
+        sha256pre: "5ae6ba0c4aad3f84"
+  "479690462":
+    tag: "v1.5.0"
+    title: "Vis 1.5.0"
+    published_at: "2026-12-12T18:29:09Z"
+    prerelease: false
+    assets:
+      "871266110":
+        name: "vis-1.5.0-aarch64-pc-windows-msvc.zip"
+        size: 25907912
+        sha256pre: "e0f8ed6d632559f2"
+      "871266111":
+        name: "install.ps1"
+        size: 3063
+        sha256pre: "b51597375bae2432"
+      "871266112":
+        name: "install.sh"
+        size: 3074
+        sha256pre: "619d23e6bcc9a060"
+      "871266117":
+        name: "vis-1.5.0-aarch64-apple-darwin.tar.gz"
+        size: 30401227
+        sha256pre: "9d640cf131cba155"
+      "871266151":
+        name: "vis-1.5.0-aarch64-unknown-linux-gnu.tar.gz"
+        size: 31236143
+        sha256pre: "f00f3eede1c7b7fa"
+      "871266154":
+        name: "vis-1.5.0-x86_64-pc-windows-msvc.zip"
+        size: 27823671
+        sha256pre: "1f2a6b72a4c5f99a"
+      "871266171":
+        name: "vis-1.5.0-x86_64-unknown-linux-gnu.tar.gz"
+        size: 34668884
+        sha256pre: "a5a8017fcb3d4ad8"
+      "871266204":
+        name: "vis-agent-aarch64-apple-darwin"
+        size: 12003232
+        sha256pre: "8d8d766865725086"
+      "871266242":
+        name: "vis-agent-aarch64-pc-windows-msvc.exe"
+        size: 15770624
+        sha256pre: "26dfc5cbcd2bae30"
+      "871266270":
+        name: "vis-agent-aarch64-unknown-linux-gnu"
+        size: 14531288
+        sha256pre: "1661f168769c86a6"
+      "871266271":
+        name: "vis-agent-x86_64-pc-windows-msvc.exe"
+        size: 21028352
+        sha256pre: "08f0fcb4abe86e6a"
+      "871266322":
+        name: "vis-agent-x86_64-unknown-linux-gnu"
+        size: 21285136
+        sha256pre: "5ab035d63e53061a"
+      "871266338":
+        name: "vis-companion-1.5.0-linux-arm64.AppImage"
+        size: 83245576
+        sha256pre: "cad281bc9fc99638"
+      "871266387":
+        name: "vis-companion-1.5.0-linux-arm64.deb"
+        size: 6942052
+        sha256pre: "8325274bc868b842"
+      "871266388":
+        name: "vis-companion-1.5.0-linux-x64.AppImage"
+        size: 85301752
+        sha256pre: "b47e4839bd449d4c"
+      "871266394":
+        name: "vis-companion-1.5.0-linux-x64.deb"
+        size: 6878478
+        sha256pre: "56da50779a7e11a6"
+      "871266489":
+        name: "vis-companion-1.5.0-macos-universal.dmg"
+        size: 14092217
+        sha256pre: "4b3384429839da3a"
+      "871266496":
+        name: "vis-companion-1.5.0-windows-arm64.msi"
+        size: 5505024
+        sha256pre: "7bf75457fd3991d4"
+      "871266498":
+        name: "vis-companion-1.5.0-windows-x64.msi"
+        size: 5636096
+        sha256pre: "6dedc74fa0602de2"
+      "871273823":
+        name: "vis-web.tar.gz"
+        size: 4004116
+        sha256pre: "ea44ef15ef4ce233"
+      "871273892":
         name: "SHA256SUMS"
-        size: 2141
-        sha256pre: "1f492f40ca8c8e17"
+        size: 1997
+        sha256pre: "d04d28905cb33db2"
+  "479723102":
+    tag: "beta-a15b0a68632e14fd6fb120e077ea76f18f194c24"
+    title: "Vis 1.5.0 beta"
+    published_at: "2026-12-12T18:29:05Z"
+    prerelease: true
+    assets:
+      "871274511":
+        name: "vis-1.5.0-aarch64-pc-windows-msvc.zip"
+        size: 25907914
+        sha256pre: "8c26690bf8238ba3"
+      "871274516":
+        name: "vis-1.5.0-aarch64-apple-darwin.tar.gz"
+        size: 30401219
+        sha256pre: "8e105b50e230e267"
+      "871274519":
+        name: "SHA256SUMS"
+        size: 1997
+        sha256pre: "36057bd3e0e9a7da"
+      "871274520":
+        name: "install.ps1"
+        size: 3063
+        sha256pre: "b51597375bae2432"
+      "871274521":
+        name: "install.sh"
+        size: 3074
+        sha256pre: "619d23e6bcc9a060"
+      "871274580":
+        name: "vis-1.5.0-aarch64-unknown-linux-gnu.tar.gz"
+        size: 31236122
+        sha256pre: "3072ce5a5cd0dfc5"
+      "871274588":
+        name: "vis-1.5.0-x86_64-pc-windows-msvc.zip"
+        size: 27823671
+        sha256pre: "42bb00cad187c093"
+      "871274608":
+        name: "vis-1.5.0-x86_64-unknown-linux-gnu.tar.gz"
+        size: 34668883
+        sha256pre: "a8dce5118563182b"
+      "871275972":
+        name: "vis-agent-aarch64-apple-darwin"
+        size: 12003232
+        sha256pre: "8d8d766865725086"
+      "871276076":
+        name: "vis-agent-aarch64-pc-windows-msvc.exe"
+        size: 15770624
+        sha256pre: "26dfc5cbcd2bae30"
+      "871276325":
+        name: "vis-agent-aarch64-unknown-linux-gnu"
+        size: 14531288
+        sha256pre: "1661f168769c86a6"
+      "871276923":
+        name: "vis-agent-x86_64-pc-windows-msvc.exe"
+        size: 21028352
+        sha256pre: "08f0fcb4abe86e6a"
+      "871277282":
+        name: "vis-agent-x86_64-unknown-linux-gnu"
+        size: 21285136
+        sha256pre: "5ab035d63e53061a"
+      "871277464":
+        name: "vis-companion-1.5.0-linux-arm64.AppImage"
+        size: 83245576
+        sha256pre: "cad281bc9fc99638"
+      "871278187":
+        name: "vis-companion-1.5.0-linux-arm64.deb"
+        size: 6942052
+        sha256pre: "8325274bc868b842"
+      "871278367":
+        name: "vis-companion-1.5.0-linux-x64.AppImage"
+        size: 85301752
+        sha256pre: "b47e4839bd449d4c"
+      "871278448":
+        name: "vis-companion-1.5.0-linux-x64.deb"
+        size: 6878478
+        sha256pre: "56da50779a7e11a6"
+      "871278677":
+        name: "vis-companion-1.5.0-macos-universal.dmg"
+        size: 14092217
+        sha256pre: "4b3384429839da3a"
+      "871278717":
+        name: "vis-companion-1.5.0-windows-arm64.msi"
+        size: 5505024
+        sha256pre: "7bf75457fd3991d4"
+      "871278976":
+        name: "vis-companion-1.5.0-windows-x64.msi"
+        size: 5636096
+        sha256pre: "6dedc74fa0602de2"
+      "871279204":
+        name: "vis-web.tar.gz"
+        size: 4004116
+        sha256pre: "ea44ef15ef4ce233"
+  "480783625":
+    tag: "v1.6.1"
+    title: "Vis 1.6.1"
+    published_at: "2026-12-13T20:52:11Z"
+    prerelease: false
+    assets:
+      "876345815":
+        name: "vis-1.6.1-aarch64-apple-darwin.tar.gz"
+        size: 29607569
+        sha256pre: "79c29f025e77199d"
+      "876345818":
+        name: "vis-1.6.1-aarch64-pc-windows-msvc.zip"
+        size: 25604942
+        sha256pre: "1865715cbbc810a9"
+      "876345823":
+        name: "install.ps1"
+        size: 3063
+        sha256pre: "b51597375bae2432"
+      "876345832":
+        name: "install.sh"
+        size: 3074
+        sha256pre: "619d23e6bcc9a060"
+      "876345833":
+        name: "SHA256SUMS"
+        size: 1916
+        sha256pre: "07bdcd388fd48bd6"
+      "876345869":
+        name: "vis-1.6.1-aarch64-unknown-linux-gnu.tar.gz"
+        size: 30284053
+        sha256pre: "69f9e39138f7aaee"
+      "876345898":
+        name: "vis-1.6.1-x86_64-pc-windows-msvc.zip"
+        size: 27398218
+        sha256pre: "9f5dcf7f4b759a56"
+      "876345902":
+        name: "vis-1.6.1-x86_64-unknown-linux-gnu.tar.gz"
+        size: 33677997
+        sha256pre: "ba5bb572792adf2c"
+      "876345931":
+        name: "vis-agent-aarch64-apple-darwin"
+        size: 13698384
+        sha256pre: "c86f6d1b34d5b279"
+      "876345935":
+        name: "vis-agent-aarch64-pc-windows-msvc.exe"
+        size: 19409920
+        sha256pre: "dbe8f0fd48e5b334"
+      "876345992":
+        name: "vis-agent-aarch64-unknown-linux-gnu"
+        size: 16275568
+        sha256pre: "b7339a9670cbdcfe"
+      "876345994":
+        name: "vis-agent-x86_64-pc-windows-msvc.exe"
+        size: 25111552
+        sha256pre: "139922c60369edb1"
+      "876346007":
+        name: "vis-agent-x86_64-unknown-linux-gnu"
+        size: 23566296
+        sha256pre: "d31665ace6a2d3d4"
+      "876346008":
+        name: "vis-companion-1.6.1-linux-arm64.AppImage"
+        size: 83241480
+        sha256pre: "69339d664abde58c"
+      "876346009":
+        name: "vis-companion-1.6.1-linux-arm64.deb"
+        size: 6938966
+        sha256pre: "b702455b33eb04d9"
+      "876346067":
+        name: "vis-companion-1.6.1-linux-x64.AppImage"
+        size: 85301752
+        sha256pre: "0a1c04003ab9bc19"
+      "876346082":
+        name: "vis-companion-1.6.1-linux-x64.deb"
+        size: 6874144
+        sha256pre: "80fc15ca885b0217"
+      "876346091":
+        name: "vis-companion-1.6.1-macos-universal.dmg"
+        size: 14085614
+        sha256pre: "cc7c0629ab07bcf0"
+      "876346105":
+        name: "vis-companion-1.6.1-windows-arm64.msi"
+        size: 5500928
+        sha256pre: "ffdd290c4957e6b8"
+      "876346133":
+        name: "vis-companion-1.6.1-windows-x64.msi"
+        size: 5632000
+        sha256pre: "a4130fd25c6863ac"
+  "482497576":
+    tag: "v1.7.1"
+    title: "Vis 1.7.1"
+    published_at: "2026-12-15T01:17:26Z"
+    prerelease: false
+    assets:
+      "882571847":
+        name: "install.ps1"
+        size: 3063
+        sha256pre: "b51597375bae2432"
+      "882571848":
+        name: "install.sh"
+        size: 3074
+        sha256pre: "619d23e6bcc9a060"
+      "882571850":
+        name: "vis-1.7.1-aarch64-apple-darwin.tar.gz"
+        size: 30547376
+        sha256pre: "1d4d4107a7e17966"
+      "882571852":
+        name: "vis-1.7.1-aarch64-pc-windows-msvc.zip"
+        size: 26557678
+        sha256pre: "46b58bd60ecc9972"
+      "882571887":
+        name: "vis-1.7.1-aarch64-unknown-linux-gnu.tar.gz"
+        size: 31214378
+        sha256pre: "db06e5a7030f7705"
+      "882571890":
+        name: "vis-1.7.1-x86_64-pc-windows-msvc.zip"
+        size: 28355546
+        sha256pre: "9eaae39a3a383dba"
+      "882571891":
+        name: "vis-1.7.1-x86_64-unknown-linux-gnu.tar.gz"
+        size: 34631627
+        sha256pre: "ffe3b63db0ee2a01"
+      "882572012":
+        name: "vis-agent-aarch64-apple-darwin"
+        size: 14772864
+        sha256pre: "e2d9868340fee9ee"
+      "882572024":
+        name: "vis-agent-aarch64-pc-windows-msvc.exe"
+        size: 20538880
+        sha256pre: "aa5070eccb229c47"
+      "882572029":
+        name: "vis-agent-aarch64-unknown-linux-gnu"
+        size: 17376624
+        sha256pre: "20b312c628b1014a"
+      "882572051":
+        name: "vis-agent-x86_64-pc-windows-msvc.exe"
+        size: 26269184
+        sha256pre: "90811e31ac6ad4bb"
+      "882572060":
+        name: "vis-agent-x86_64-unknown-linux-gnu"
+        size: 24732504
+        sha256pre: "4f6c3107d6819b20"
+      "882572108":
+        name: "vis-companion-1.7.1-linux-arm64.AppImage"
+        size: 83233288
+        sha256pre: "3ce454e9f0c232e9"
+      "882572110":
+        name: "vis-companion-1.7.1-linux-arm64.deb"
+        size: 6929084
+        sha256pre: "db5c54b2204279aa"
+      "882572126":
+        name: "vis-companion-1.7.1-linux-x64.AppImage"
+        size: 85293560
+        sha256pre: "de1fc71e9cfa700a"
+      "882572146":
+        name: "vis-companion-1.7.1-linux-x64.deb"
+        size: 6868148
+        sha256pre: "e0d56a2e3ade4406"
+      "882572162":
+        name: "vis-companion-1.7.1-windows-arm64.msi"
+        size: 5492736
+        sha256pre: "3bffc012a94fd7d1"
+      "882572212":
+        name: "vis-companion-1.7.1-windows-x64.msi"
+        size: 5623808
+        sha256pre: "d26ecd911f0afeeb"
+      "882572224":
+        name: "vis-web.tar.gz"
+        size: 4039935
+        sha256pre: "a9cc0e3fa9a21567"
+      "882609582":
+        name: "vis-companion-1.7.1-macos-universal.dmg"
+        size: 14092275
+        sha256pre: "55d3c91560d0cf5e"
+      "882635777":
+        name: "vis-companion-1.7.1-ios.ipa"
+        size: 5545234
+        sha256pre: "701a8e164d8e1fda"
+      "882635779":
+        name: "vis-companion-1.7.1-android.aab"
+        size: 25113439
+        sha256pre: "4e71d887d28c6688"
+      "882635812":
+        name: "SHA256SUMS"
+        size: 2189
+        sha256pre: "d2d892c16f9fe4b3"
+  "484522892":
+    tag: "v1.8.0"
+    title: "Vis 1.8.0"
+    published_at: "2026-12-16T09:58:22Z"
+    prerelease: false
+    assets:
+      "889623457":
+        name: "install.sh"
+        size: 3074
+        sha256pre: "619d23e6bcc9a060"
+      "889623458":
+        name: "vis-1.8.0-aarch64-apple-darwin.tar.gz"
+        size: 30725021
+        sha256pre: "0bdc0866c4406e1e"
+      "889623459":
+        name: "vis-1.8.0-aarch64-pc-windows-msvc.zip"
+        size: 26746632
+        sha256pre: "c1114cabdaf0e6f6"
+      "889623460":
+        name: "install.ps1"
+        size: 3063
+        sha256pre: "b51597375bae2432"
+      "889623461":
+        name: "SHA256SUMS"
+        size: 1997
+        sha256pre: "0d7c8bae25fa2110"
+      "889623509":
+        name: "vis-1.8.0-aarch64-unknown-linux-gnu.tar.gz"
+        size: 31491899
+        sha256pre: "e2f5832812e953a2"
+      "889623515":
+        name: "vis-1.8.0-x86_64-pc-windows-msvc.zip"
+        size: 28560914
+        sha256pre: "203128a22c6f0937"
+      "889623532":
+        name: "vis-1.8.0-x86_64-unknown-linux-gnu.tar.gz"
+        size: 34963010
+        sha256pre: "97c28d8ee8895a7a"
+      "889623594":
+        name: "vis-agent-aarch64-apple-darwin"
+        size: 15023008
+        sha256pre: "62a6be490d3b6972"
+      "889623667":
+        name: "vis-agent-aarch64-pc-windows-msvc.exe"
+        size: 20860416
+        sha256pre: "ada6bf4019cc2d62"
+      "889623711":
+        name: "vis-agent-aarch64-unknown-linux-gnu"
+        size: 17682680
+        sha256pre: "8f2acb940e92f684"
+      "889623736":
+        name: "vis-agent-x86_64-pc-windows-msvc.exe"
+        size: 26681856
+        sha256pre: "795e3e4b09c39b50"
+      "889623804":
+        name: "vis-agent-x86_64-unknown-linux-gnu"
+        size: 25192664
+        sha256pre: "7c1e9ccf1b5d6c07"
+      "889623840":
+        name: "vis-companion-1.8.0-linux-arm64.AppImage"
+        size: 83229192
+        sha256pre: "8a6aa77195026eb8"
+      "889623878":
+        name: "vis-companion-1.8.0-linux-arm64.deb"
+        size: 6935140
+        sha256pre: "0f7a2fc5e824cd2d"
+      "889623885":
+        name: "vis-companion-1.8.0-linux-x64.AppImage"
+        size: 85297656
+        sha256pre: "79f03f6cbcc1e803"
+      "889623965":
+        name: "vis-companion-1.8.0-linux-x64.deb"
+        size: 6872314
+        sha256pre: "014d37ece0551cf3"
+      "889623968":
+        name: "vis-companion-1.8.0-macos-universal.dmg"
+        size: 14079230
+        sha256pre: "0b5d9e98efc7a975"
+      "889624005":
+        name: "vis-companion-1.8.0-windows-arm64.msi"
+        size: 5496832
+        sha256pre: "96e00479a6f26bc5"
+      "889624105":
+        name: "vis-companion-1.8.0-windows-x64.msi"
+        size: 5627904
+        sha256pre: "3bb9c5fc194ae20e"
+      "889624106":
+        name: "vis-web.tar.gz"
+        size: 4041684
+        sha256pre: "7d33a6b8de352d97"
+  "484886002":
+    tag: "v1.9.0"
+    title: "Vis 1.9.0"
+    published_at: "2026-12-16T14:16:49Z"
+    prerelease: false
+    assets:
+      "890722376":
+        name: "SHA256SUMS"
+        size: 1997
+        sha256pre: "37ca5f5c4df145d4"
+      "890722378":
+        name: "vis-1.9.0-aarch64-apple-darwin.tar.gz"
+        size: 19659855
+        sha256pre: "79a5a6ab6e416581"
+      "890722379":
+        name: "install.sh"
+        size: 3074
+        sha256pre: "619d23e6bcc9a060"
+      "890722380":
+        name: "vis-1.9.0-aarch64-pc-windows-msvc.zip"
+        size: 20324949
+        sha256pre: "348f899d3fe939f5"
+      "890722381":
+        name: "install.ps1"
+        size: 3063
+        sha256pre: "b51597375bae2432"
+      "890722433":
+        name: "vis-1.9.0-x86_64-pc-windows-msvc.zip"
+        size: 22103154
+        sha256pre: "e69ad3466e8217e0"
+      "890722441":
+        name: "vis-1.9.0-x86_64-unknown-linux-gnu.tar.gz"
+        size: 23604764
+        sha256pre: "bcaa139a48d8f2a8"
+      "890722443":
+        name: "vis-1.9.0-aarch64-unknown-linux-gnu.tar.gz"
+        size: 21167527
+        sha256pre: "e032d77a45dc7d9a"
+      "890722507":
+        name: "vis-agent-aarch64-apple-darwin"
+        size: 14491808
+        sha256pre: "fbf307ac5efa714c"
+      "890722537":
+        name: "vis-agent-aarch64-pc-windows-msvc.exe"
+        size: 20091392
+        sha256pre: "748b61cf3d3fadcc"
+      "890722541":
+        name: "vis-agent-aarch64-unknown-linux-gnu"
+        size: 16947848
+        sha256pre: "db576f0af0b552ec"
+      "890722558":
+        name: "vis-agent-x86_64-pc-windows-msvc.exe"
+        size: 25863680
+        sha256pre: "c732626e8c78ce07"
+      "890722563":
+        name: "vis-agent-x86_64-unknown-linux-gnu"
+        size: 24361432
+        sha256pre: "99dd1bc366a49281"
+      "890722599":
+        name: "vis-companion-1.9.0-linux-arm64.AppImage"
+        size: 83241480
+        sha256pre: "8216fcd7ab64e5f0"
+      "890722663":
+        name: "vis-companion-1.9.0-linux-arm64.deb"
+        size: 6939464
+        sha256pre: "993c4b40101363d1"
+      "890722680":
+        name: "vis-companion-1.9.0-linux-x64.AppImage"
+        size: 85305848
+        sha256pre: "ca158a3c1e5756f8"
+      "890722709":
+        name: "vis-companion-1.9.0-linux-x64.deb"
+        size: 6875492
+        sha256pre: "017d60a97a165764"
+      "890722750":
+        name: "vis-companion-1.9.0-macos-universal.dmg"
+        size: 14088597
+        sha256pre: "a4f344db2f70b036"
+      "890722763":
+        name: "vis-companion-1.9.0-windows-arm64.msi"
+        size: 5505024
+        sha256pre: "208f3bf4936643d4"
+      "890722783":
+        name: "vis-companion-1.9.0-windows-x64.msi"
+        size: 5636096
+        sha256pre: "4dab4e918f3fe4de"
+      "890722811":
+        name: "vis-web.tar.gz"
+        size: 4056588
+        sha256pre: "109fc7dfff0c4501"
+      "890740805":
+        name: "vis-companion-1.9.0-android.aab"
+        size: 25126847
+        sha256pre: "0a1b365a9a83ea94"
+      "890787457":
+        name: "vis-companion-1.9.0-ios.ipa"
+        size: 5558271
+        sha256pre: "2d1b3ca2e27333c3"

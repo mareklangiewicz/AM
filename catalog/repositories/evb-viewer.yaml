@@ -8,6 +8,7 @@ releases:
     tag: "v0.1.459"
     published_at: "2026-09-20T09:59:32Z"
     prerelease: false
+    observed_at: "2026-12-05T21:07:19Z"
     assets:
       "576562865":
         name: "EVB-Viewer-0.1.459-arm64.zip.blockmap"
@@ -98,6 +99,7 @@ releases:
     title: "Runtime binaries v2"
     published_at: "2026-09-26T14:23:54Z"
     prerelease: true
+    observed_at: "2026-12-05T21:07:19Z"
     assets:
       "590806484":
         name: "tesseract-darwin-arm64-5.5.3.tar.gz"
@@ -215,555 +217,747 @@ releases:
         name: "evb-tesseract-5.5.3-r3.wasm"
         size: 2537313
         sha256pre: "a4661ea18cf70b11"
-  "468197648":
-    tag: "v0.1.538"
-    published_at: "2026-12-03T18:51:10Z"
+  "489523014":
+    tag: "v0.1.631"
+    published_at: "2026-12-19T22:57:55Z"
     prerelease: false
     assets:
-      "828558568":
-        name: "EVB-Viewer-0.1.538-arm64-setup.exe.blockmap"
-        size: 190534
-        sha256pre: "bc13d30c8993366a"
-      "828558569":
-        name: "EVB-Viewer-0.1.538-arm64-setup.exe"
-        size: 180179562
-        sha256pre: "93ceee2047803a06"
-      "828558571":
-        name: "EVB-Viewer-0.1.538-amd64.deb"
-        size: 136581868
-        sha256pre: "420e07d1c81b8b05"
-      "828558573":
-        name: "EVB-Viewer-0.1.538-arm64.deb"
-        size: 130191652
-        sha256pre: "431b71ab3e0f2e84"
-      "828558673":
-        name: "EVB-Viewer-0.1.538-arm64.dmg"
-        size: 182853623
-        sha256pre: "a382c418889b0dfe"
-      "828558963":
-        name: "EVB-Viewer-0.1.538-arm64.dmg.blockmap"
-        size: 191980
-        sha256pre: "63596db6e4e6c6fd"
-      "828558977":
-        name: "EVB-Viewer-0.1.538-arm64.zip"
-        size: 182923403
-        sha256pre: "2f7c1632b7860faf"
-      "828559039":
-        name: "EVB-Viewer-0.1.538-arm64.zip.blockmap"
-        size: 192855
-        sha256pre: "75d5448b17a16aef"
-      "828559121":
-        name: "EVB-Viewer-0.1.538-win-arm64-provenance.json"
-        size: 98412
-        sha256pre: "8b561cf83a3259b3"
-      "828559205":
-        name: "EVB-Viewer-0.1.538-win-x64-provenance.json"
-        size: 77027
-        sha256pre: "32fa259ee73f792a"
-      "828559285":
-        name: "EVB-Viewer-0.1.538-x64-setup.exe"
-        size: 172138849
-        sha256pre: "c3f527529289ecae"
-      "828559348":
+      "908062646":
+        name: "EVB-Viewer-0.1.631-x64-setup.exe"
+        size: 137952828
+        sha256pre: "67c765b27e0f499c"
+      "908062647":
+        name: "EVB-Viewer-0.1.631-arm64.zip"
+        size: 146004237
+        sha256pre: "9ed92b1ae54620aa"
+      "908062648":
+        name: "EVB-Viewer-0.1.631-arm64.dmg"
+        size: 144536487
+        sha256pre: "3400396c4e32ed6d"
+      "908062649":
+        name: "EVB-Viewer-0.1.631-amd64.deb"
+        size: 110359348
+        sha256pre: "5a768f9e545f70f6"
+      "908062651":
+        name: "EVB-Viewer-0.1.631-arm64-setup.exe"
+        size: 130485736
+        sha256pre: "ec8b55198fd5828f"
+      "908062653":
+        name: "EVB-Viewer-0.1.631-android-arm64.apk"
+        size: 103137408
+        sha256pre: "ee60b3325ffcc19a"
+      "908062655":
+        name: "release-shared-build.tar"
+        size: 104560640
+        sha256pre: "d927263968db3025"
+      "908062656":
+        name: "EVB-Viewer-0.1.631-arm64.deb"
+        size: 104367488
+        sha256pre: "1015f6bf09149df4"
+      "908062918":
+        name: "EVB-Viewer-0.1.631-android-web.zip"
+        size: 24741953
+        sha256pre: "01d3d42c9b20f023"
+      "908062933":
+        name: "EVB-Viewer-0.1.631-arm64.zip.blockmap"
+        size: 151449
+        sha256pre: "e5bfbb091f58f065"
+      "908062975":
+        name: "EVB-Viewer-0.1.631-arm64.dmg.blockmap"
+        size: 151413
+        sha256pre: "af3333ece0f22267"
+      "908062978":
+        name: "EVB-Viewer-0.1.631-x64-setup.exe.blockmap"
+        size: 144181
+        sha256pre: "3e088649bfe1b16c"
+      "908063024":
+        name: "EVB-Viewer-0.1.631-arm64-setup.exe.blockmap"
+        size: 137056
+        sha256pre: "3a5eb8740770cde3"
+      "908063049":
+        name: "EVB-Viewer-0.1.631-android-arm64-provenance.json"
+        size: 109702
+        sha256pre: "ef830896b4ab8513"
+      "908063085":
+        name: "EVB-Viewer-0.1.631-win-arm64-provenance.json"
+        size: 10955
+        sha256pre: "aecc93841e37796c"
+      "908063088":
+        name: "EVB-Viewer-0.1.631-android-web-manifest.json"
+        size: 50085
+        sha256pre: "503f46e91b9a9999"
+      "908063093":
+        name: "EVB-Viewer-0.1.631-win-x64-provenance.json"
+        size: 10944
+        sha256pre: "bfa164ba03525bae"
+      "908063110":
+        name: "SHA256SUMS"
+        size: 2115
+        sha256pre: "30fe3653733cb3b7"
+      "908063114":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "21fe61a3b6a9a347"
-      "828559357":
-        name: "EVB-Viewer-0.1.538-x64-setup.exe.blockmap"
-        size: 180904
-        sha256pre: "04d96eb01cfaec10"
-      "828559375":
+        sha256pre: "d78d4013aad2ada9"
+      "908063140":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "9bc91495ca87dbd9"
-      "828559427":
+        sha256pre: "b10a707deb83907f"
+      "908063166":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "391ea23525d0a94e"
-      "828560000":
+        sha256pre: "c9b6102f868bfdb8"
+      "908063188":
+        name: "EVB-Viewer-0.1.631-android-web-manifest.json.sig"
+        size: 158
+        sha256pre: "db0273b376c91270"
+  "489814943":
+    tag: "v0.1.632-nightly.20261220.1"
+    published_at: "2026-12-20T07:56:40Z"
+    prerelease: true
+    assets:
+      "909623057":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-x64-setup.exe"
+        size: 138137700
+        sha256pre: "8941209f859f5c78"
+      "909623061":
+        name: "release-shared-build.tar"
+        size: 105052160
+        sha256pre: "0d97e561c6a00977"
+      "909623062":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-arm64.zip"
+        size: 146199434
+        sha256pre: "eaaa76a32a9b2ca8"
+      "909623064":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-android-arm64.apk"
+        size: 103837824
+        sha256pre: "28cecf38d552cdee"
+      "909623065":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-arm64.deb"
+        size: 104548924
+        sha256pre: "5f49e5b74ae7d965"
+      "909623066":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-amd64.deb"
+        size: 110676732
+        sha256pre: "d6e1ad6114434b40"
+      "909623067":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-arm64-setup.exe"
+        size: 130629123
+        sha256pre: "5b9995152d76a415"
+      "909623068":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-arm64.dmg"
+        size: 144680400
+        sha256pre: "ac3b22499b4852fa"
+      "909623293":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-android-web.zip"
+        size: 24805188
+        sha256pre: "4b5eab447f2e911c"
+      "909623312":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-arm64.zip.blockmap"
+        size: 152750
+        sha256pre: "181b93638026933b"
+      "909623321":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-arm64.dmg.blockmap"
+        size: 151977
+        sha256pre: "ba729e12095db806"
+      "909623327":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-x64-setup.exe.blockmap"
+        size: 145493
+        sha256pre: "e24bbeffcf55238a"
+      "909623330":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-arm64-setup.exe.blockmap"
+        size: 137054
+        sha256pre: "be27ee82579fcc31"
+      "909623350":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-android-arm64-provenance.json"
+        size: 109740
+        sha256pre: "3c5211d04053e86d"
+      "909623365":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-android-web-manifest.json"
+        size: 50143
+        sha256pre: "6b1cda4a08e902a6"
+      "909623369":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-win-arm64-provenance.json"
+        size: 10974
+        sha256pre: "84757a97e877f373"
+      "909623380":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-win-x64-provenance.json"
+        size: 10963
+        sha256pre: "44b84e027bfaa578"
+      "909623405":
         name: "SHA256SUMS"
-        size: 1479
-        sha256pre: "2bdf4a96f0c2628a"
-  "468796934":
-    tag: "v0.1.539"
-    published_at: "2026-12-04T07:01:42Z"
+        size: 2438
+        sha256pre: "a7ad2e1adbea551f"
+      "909623410":
+        name: "latest-mac.yml"
+        size: 590
+        sha256pre: "66098dddf564d483"
+      "909623417":
+        name: "latest-win-arm64.yml"
+        size: 424
+        sha256pre: "2d2fcc502021f3e2"
+      "909623422":
+        name: "latest-win-x64.yml"
+        size: 420
+        sha256pre: "b27e997a7172db59"
+      "909623432":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.1-android-web-manifest.json.sig"
+        size: 158
+        sha256pre: "a1f9d9ea293dbe87"
+  "489953968":
+    tag: "v0.1.632-nightly.20261220.3"
+    published_at: "2026-12-20T11:23:35Z"
+    prerelease: true
+    assets:
+      "910329777":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-x64-setup.exe"
+        size: 138400200
+        sha256pre: "84d9dd6747a36bf4"
+      "910329778":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-android-arm64.apk"
+        size: 103952568
+        sha256pre: "1341be0a7d915219"
+      "910329779":
+        name: "release-shared-build.tar"
+        size: 105134080
+        sha256pre: "7fc17847664bd284"
+      "910329780":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-arm64.zip"
+        size: 146251084
+        sha256pre: "2431da5276981722"
+      "910329781":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-arm64-setup.exe"
+        size: 130881238
+        sha256pre: "b00843ac1731b7c8"
+      "910329782":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-arm64.dmg"
+        size: 144703072
+        sha256pre: "97ef0a8deaf28e82"
+      "910329783":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-arm64.deb"
+        size: 104480492
+        sha256pre: "c8f6bef01f5f5f3b"
+      "910329786":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-amd64.deb"
+        size: 110651284
+        sha256pre: "2240b70293a42348"
+      "910330156":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-android-web.zip"
+        size: 24822022
+        sha256pre: "f79f3253298422a1"
+      "910330164":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-arm64.dmg.blockmap"
+        size: 152346
+        sha256pre: "d2cdc286852d6af4"
+      "910330167":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-x64-setup.exe.blockmap"
+        size: 144852
+        sha256pre: "27b2a916ced425f5"
+      "910330172":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-arm64.zip.blockmap"
+        size: 152320
+        sha256pre: "5d1856e35c7f3ff6"
+      "910330208":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-arm64-setup.exe.blockmap"
+        size: 137634
+        sha256pre: "201c212f704c3739"
+      "910330252":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-android-arm64-provenance.json"
+        size: 109886
+        sha256pre: "1d258940fb956697"
+      "910330261":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-win-arm64-provenance.json"
+        size: 10974
+        sha256pre: "e4ee4475d8cd1370"
+      "910330262":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-android-web-manifest.json"
+        size: 50145
+        sha256pre: "19dc81a1c81ac7e2"
+      "910330266":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-win-x64-provenance.json"
+        size: 10963
+        sha256pre: "bc97f5e117f6b327"
+      "910330268":
+        name: "SHA256SUMS"
+        size: 2438
+        sha256pre: "efc55fba72d752e5"
+      "910330320":
+        name: "latest-mac.yml"
+        size: 590
+        sha256pre: "758752d60b584bbb"
+      "910330346":
+        name: "latest-win-arm64.yml"
+        size: 424
+        sha256pre: "a56000260e34a7eb"
+      "910330362":
+        name: "latest-win-x64.yml"
+        size: 420
+        sha256pre: "1dc40657ca9d8ba9"
+      "910330368":
+        name: "EVB-Viewer-0.1.632-nightly.20261220.3-android-web-manifest.json.sig"
+        size: 158
+        sha256pre: "4dc64ce6ac2b407b"
+  "489973592":
+    tag: "v0.1.632"
+    published_at: "2026-12-20T11:50:14Z"
     prerelease: false
     assets:
-      "830922127":
-        name: "EVB-Viewer-0.1.539-arm64-setup.exe.blockmap"
-        size: 160360
-        sha256pre: "b8f1462b2955e78e"
-      "830922128":
-        name: "EVB-Viewer-0.1.539-arm64-setup.exe"
-        size: 151129161
-        sha256pre: "a78c9516a739b767"
-      "830922132":
-        name: "EVB-Viewer-0.1.539-amd64.deb"
-        size: 128952692
-        sha256pre: "0d777988d8229f4d"
-      "830922133":
-        name: "EVB-Viewer-0.1.539-arm64.deb"
-        size: 123641980
-        sha256pre: "5fcf38dfcf1439bb"
-      "830922189":
-        name: "EVB-Viewer-0.1.539-arm64.dmg"
-        size: 167237163
-        sha256pre: "31d6c6654a859fb1"
-      "830922340":
-        name: "EVB-Viewer-0.1.539-arm64.dmg.blockmap"
-        size: 175859
-        sha256pre: "b4c29314535308f0"
-      "830922385":
-        name: "EVB-Viewer-0.1.539-arm64.zip.blockmap"
-        size: 176247
-        sha256pre: "6fa04b3b772a7b64"
-      "830922397":
-        name: "EVB-Viewer-0.1.539-arm64.zip"
-        size: 167001744
-        sha256pre: "6082f696f5e74743"
-      "830922399":
-        name: "EVB-Viewer-0.1.539-win-arm64-provenance.json"
-        size: 14326
-        sha256pre: "7d74a9364c6cd7ce"
-      "830922481":
-        name: "EVB-Viewer-0.1.539-x64-setup.exe"
-        size: 156763805
-        sha256pre: "7814d7209e4b23ff"
-      "830922493":
-        name: "EVB-Viewer-0.1.539-win-x64-provenance.json"
-        size: 14319
-        sha256pre: "53d0cebc8a4a238d"
-      "830922495":
-        name: "EVB-Viewer-0.1.539-x64-setup.exe.blockmap"
-        size: 165528
-        sha256pre: "16f5d4459aef6ab0"
-      "830922549":
+      "910426684":
+        name: "EVB-Viewer-0.1.632-amd64.deb"
+        size: 110754908
+        sha256pre: "4f1e0b2683345b3a"
+      "910426686":
+        name: "EVB-Viewer-0.1.632-arm64.dmg"
+        size: 144733223
+        sha256pre: "0415914f089edbce"
+      "910426690":
+        name: "EVB-Viewer-0.1.632-android-arm64.apk"
+        size: 104321208
+        sha256pre: "25ed17d1ba71754e"
+      "910426691":
+        name: "release-shared-build.tar"
+        size: 105451520
+        sha256pre: "b14c681ac8ce2dd2"
+      "910426692":
+        name: "EVB-Viewer-0.1.632-arm64-setup.exe"
+        size: 130891662
+        sha256pre: "875170c9cb5d398a"
+      "910426693":
+        name: "EVB-Viewer-0.1.632-arm64.zip"
+        size: 146329609
+        sha256pre: "558688cedea8a269"
+      "910426694":
+        name: "EVB-Viewer-0.1.632-x64-setup.exe"
+        size: 138441001
+        sha256pre: "e99823cef01f6408"
+      "910426699":
+        name: "EVB-Viewer-0.1.632-arm64.deb"
+        size: 104537540
+        sha256pre: "e64d0f888f489ec5"
+      "910426982":
+        name: "EVB-Viewer-0.1.632-android-web.zip"
+        size: 24841205
+        sha256pre: "9284080d49477a02"
+      "910427030":
+        name: "EVB-Viewer-0.1.632-arm64.zip.blockmap"
+        size: 152699
+        sha256pre: "7e48f94567865cce"
+      "910427036":
+        name: "EVB-Viewer-0.1.632-arm64.dmg.blockmap"
+        size: 151494
+        sha256pre: "460e22a2e8e11344"
+      "910427051":
+        name: "EVB-Viewer-0.1.632-x64-setup.exe.blockmap"
+        size: 145609
+        sha256pre: "eab70e4ec7749630"
+      "910427066":
+        name: "EVB-Viewer-0.1.632-arm64-setup.exe.blockmap"
+        size: 137605
+        sha256pre: "910aed6841b9fe29"
+      "910427085":
+        name: "EVB-Viewer-0.1.632-android-arm64-provenance.json"
+        size: 109848
+        sha256pre: "b08c7094e1731010"
+      "910427163":
+        name: "EVB-Viewer-0.1.632-android-web-manifest.json"
+        size: 50088
+        sha256pre: "38d82efee1aa69ee"
+      "910427168":
+        name: "EVB-Viewer-0.1.632-win-x64-provenance.json"
+        size: 10944
+        sha256pre: "f89cfcc3aec1e45e"
+      "910427171":
+        name: "EVB-Viewer-0.1.632-win-arm64-provenance.json"
+        size: 10955
+        sha256pre: "f4f8d95dc9619fce"
+      "910427172":
+        name: "SHA256SUMS"
+        size: 2115
+        sha256pre: "5659bc93bc6acbb0"
+      "910427184":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "6025481e791180f7"
-      "830922557":
+        sha256pre: "bdb9f7c79d7b1fac"
+      "910427197":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "222d6a728c5d23ee"
-      "830922612":
+        sha256pre: "6c5ecea3b0d4e1a5"
+      "910427220":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "20f49668ef946747"
-      "830923010":
-        name: "SHA256SUMS"
-        size: 1479
-        sha256pre: "3327d98351c373ad"
-  "469100954":
-    tag: "v0.1.540"
-    published_at: "2026-12-04T11:59:10Z"
+        sha256pre: "a947fc2ce12594fb"
+      "910427244":
+        name: "EVB-Viewer-0.1.632-android-web-manifest.json.sig"
+        size: 158
+        sha256pre: "a1f61d0ee1556574"
+  "490013064":
+    tag: "v0.1.633"
+    published_at: "2026-12-20T12:42:52Z"
     prerelease: false
     assets:
-      "831967804":
-        name: "EVB-Viewer-0.1.540-arm64-setup.exe"
-        size: 151173237
-        sha256pre: "d4667191966942f4"
-      "831967808":
-        name: "EVB-Viewer-0.1.540-amd64.deb"
-        size: 128971996
-        sha256pre: "1e55dcfafdbf0586"
-      "831967809":
-        name: "EVB-Viewer-0.1.540-arm64-setup.exe.blockmap"
-        size: 160119
-        sha256pre: "e0067b1fadb2d648"
-      "831967811":
-        name: "EVB-Viewer-0.1.540-arm64.deb"
-        size: 123657024
-        sha256pre: "a334ff933fbb465b"
-      "831967850":
-        name: "EVB-Viewer-0.1.540-arm64.dmg"
-        size: 167241012
-        sha256pre: "c535d88ccdb696f8"
-      "831968071":
-        name: "EVB-Viewer-0.1.540-arm64.dmg.blockmap"
-        size: 175839
-        sha256pre: "067ce888cae927d2"
-      "831968085":
-        name: "EVB-Viewer-0.1.540-arm64.zip"
-        size: 166998426
-        sha256pre: "4734da4dc9a37cbb"
-      "831968121":
-        name: "EVB-Viewer-0.1.540-arm64.zip.blockmap"
-        size: 176070
-        sha256pre: "fb8a892f45914417"
-      "831968136":
-        name: "EVB-Viewer-0.1.540-win-arm64-provenance.json"
-        size: 14326
-        sha256pre: "56c3f8175f078596"
-      "831968170":
-        name: "EVB-Viewer-0.1.540-win-x64-provenance.json"
-        size: 14319
-        sha256pre: "d11c4f0cf4ecb2b8"
-      "831968185":
-        name: "EVB-Viewer-0.1.540-x64-setup.exe"
-        size: 156807752
-        sha256pre: "93b116429f197619"
-      "831968191":
-        name: "EVB-Viewer-0.1.540-x64-setup.exe.blockmap"
-        size: 165282
-        sha256pre: "e761e9853c1224f8"
-      "831968218":
+      "910627386":
+        name: "EVB-Viewer-0.1.633-arm64-setup.exe"
+        size: 130938990
+        sha256pre: "591b453ca8cd512b"
+      "910627387":
+        name: "EVB-Viewer-0.1.633-arm64.dmg"
+        size: 144847713
+        sha256pre: "49a9bd7105c63cc8"
+      "910627389":
+        name: "release-shared-build.tar"
+        size: 105605120
+        sha256pre: "a7fd803a2572f168"
+      "910627390":
+        name: "EVB-Viewer-0.1.633-amd64.deb"
+        size: 110794816
+        sha256pre: "158eec3ec55a1824"
+      "910627393":
+        name: "EVB-Viewer-0.1.633-arm64.deb"
+        size: 104545928
+        sha256pre: "4d58130736aaa536"
+      "910627394":
+        name: "EVB-Viewer-0.1.633-android-arm64.apk"
+        size: 104480952
+        sha256pre: "99d3b1c41c09bcc5"
+      "910627395":
+        name: "EVB-Viewer-0.1.633-x64-setup.exe"
+        size: 138498479
+        sha256pre: "5f8fe4abcd77981f"
+      "910627397":
+        name: "EVB-Viewer-0.1.633-arm64.zip"
+        size: 146365487
+        sha256pre: "fe1df37036775a14"
+      "910627666":
+        name: "EVB-Viewer-0.1.633-android-web.zip"
+        size: 24866750
+        sha256pre: "c528bbb926e0b189"
+      "910627667":
+        name: "EVB-Viewer-0.1.633-arm64.dmg.blockmap"
+        size: 152084
+        sha256pre: "c25fbead7b7a119c"
+      "910627673":
+        name: "EVB-Viewer-0.1.633-arm64.zip.blockmap"
+        size: 152477
+        sha256pre: "72963088231dfef4"
+      "910627684":
+        name: "EVB-Viewer-0.1.633-arm64-setup.exe.blockmap"
+        size: 136921
+        sha256pre: "9f7003aab609cde0"
+      "910627686":
+        name: "EVB-Viewer-0.1.633-x64-setup.exe.blockmap"
+        size: 145207
+        sha256pre: "33d2deb78d095315"
+      "910627722":
+        name: "EVB-Viewer-0.1.633-android-arm64-provenance.json"
+        size: 109848
+        sha256pre: "9ccf199883a9e187"
+      "910627760":
+        name: "EVB-Viewer-0.1.633-android-web-manifest.json"
+        size: 50088
+        sha256pre: "629742353e8fe8af"
+      "910627761":
+        name: "EVB-Viewer-0.1.633-win-arm64-provenance.json"
+        size: 10955
+        sha256pre: "e142575de4e2dab3"
+      "910627765":
+        name: "EVB-Viewer-0.1.633-win-x64-provenance.json"
+        size: 10944
+        sha256pre: "c3024328b28bc284"
+      "910627767":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "a8ad94ef3c16a628"
-      "831968232":
+        sha256pre: "ebf194b9397ea447"
+      "910627769":
+        name: "SHA256SUMS"
+        size: 2115
+        sha256pre: "3b3ed8eb9fd258e3"
+      "910627837":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "3630af6bdb655c66"
-      "831968263":
+        sha256pre: "35c2a21d3f87e62e"
+      "910627846":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "1aca2943e18a61bd"
-      "831968690":
-        name: "SHA256SUMS"
-        size: 1479
-        sha256pre: "9da6d67a3b6c6eab"
-  "469160823":
-    tag: "v0.1.541"
-    published_at: "2026-12-04T12:54:35Z"
+        sha256pre: "d30757881a86b5cc"
+      "910627881":
+        name: "EVB-Viewer-0.1.633-android-web-manifest.json.sig"
+        size: 158
+        sha256pre: "37e38021b1f98990"
+  "490095821":
+    tag: "v0.1.634"
+    published_at: "2026-12-20T14:28:49Z"
     prerelease: false
     assets:
-      "832163771":
-        name: "EVB-Viewer-0.1.541-arm64-setup.exe.blockmap"
-        size: 159999
-        sha256pre: "d6d5c1231aebd405"
-      "832163772":
-        name: "EVB-Viewer-0.1.541-arm64-setup.exe"
-        size: 151113535
-        sha256pre: "a6ffd16df08f286a"
-      "832163774":
-        name: "EVB-Viewer-0.1.541-arm64.deb"
-        size: 123640792
-        sha256pre: "f7fd494f856743d9"
-      "832163781":
-        name: "EVB-Viewer-0.1.541-amd64.deb"
-        size: 128943480
-        sha256pre: "87effc8995b6d596"
-      "832163851":
-        name: "EVB-Viewer-0.1.541-arm64.dmg"
-        size: 167238260
-        sha256pre: "8f05a1af3c51f6b7"
-      "832164048":
-        name: "EVB-Viewer-0.1.541-arm64.dmg.blockmap"
-        size: 174862
-        sha256pre: "a655233d791c4825"
-      "832164063":
-        name: "EVB-Viewer-0.1.541-arm64.zip"
-        size: 166999975
-        sha256pre: "97005ef42c4a9ff8"
-      "832164065":
-        name: "EVB-Viewer-0.1.541-arm64.zip.blockmap"
-        size: 176324
-        sha256pre: "f0adbf42eeee15ea"
-      "832164102":
-        name: "EVB-Viewer-0.1.541-win-arm64-provenance.json"
-        size: 14326
-        sha256pre: "91476b589a69c626"
-      "832164127":
-        name: "EVB-Viewer-0.1.541-win-x64-provenance.json"
-        size: 14319
-        sha256pre: "c33933dd592affd1"
-      "832164129":
-        name: "EVB-Viewer-0.1.541-x64-setup.exe"
-        size: 156748070
-        sha256pre: "686e81aad65f9d48"
-      "832164148":
-        name: "EVB-Viewer-0.1.541-x64-setup.exe.blockmap"
-        size: 165097
-        sha256pre: "4288bd443e71ebc4"
-      "832164231":
+      "911031371":
+        name: "EVB-Viewer-0.1.634-arm64.dmg"
+        size: 144822059
+        sha256pre: "e38eeefcdb60629b"
+      "911031372":
+        name: "EVB-Viewer-0.1.634-arm64.zip"
+        size: 146359276
+        sha256pre: "b896fbd1a556a0b8"
+      "911031373":
+        name: "EVB-Viewer-0.1.634-android-arm64.apk"
+        size: 104485048
+        sha256pre: "1452c7b5320fd27b"
+      "911031374":
+        name: "EVB-Viewer-0.1.634-x64-setup.exe"
+        size: 138504933
+        sha256pre: "ccc31c3ce38f228f"
+      "911031375":
+        name: "EVB-Viewer-0.1.634-arm64.deb"
+        size: 104550876
+        sha256pre: "5de81582838ce256"
+      "911031377":
+        name: "release-shared-build.tar"
+        size: 105625600
+        sha256pre: "059a1d9e2d3a1552"
+      "911031378":
+        name: "EVB-Viewer-0.1.634-arm64-setup.exe"
+        size: 130931610
+        sha256pre: "2bcbce5a76cbf43d"
+      "911031384":
+        name: "EVB-Viewer-0.1.634-amd64.deb"
+        size: 110798824
+        sha256pre: "a0a91ee0dca2bfdf"
+      "911031620":
+        name: "EVB-Viewer-0.1.634-android-web.zip"
+        size: 24864370
+        sha256pre: "8ff5cbce9dfbadb4"
+      "911031636":
+        name: "EVB-Viewer-0.1.634-arm64.zip.blockmap"
+        size: 152872
+        sha256pre: "fa867a3a7da8db26"
+      "911031637":
+        name: "EVB-Viewer-0.1.634-arm64.dmg.blockmap"
+        size: 151240
+        sha256pre: "537c03d7c748caa8"
+      "911031654":
+        name: "EVB-Viewer-0.1.634-x64-setup.exe.blockmap"
+        size: 146169
+        sha256pre: "17ecdc608830f531"
+      "911031662":
+        name: "EVB-Viewer-0.1.634-arm64-setup.exe.blockmap"
+        size: 137232
+        sha256pre: "765c9e26ce95ad76"
+      "911031684":
+        name: "EVB-Viewer-0.1.634-android-arm64-provenance.json"
+        size: 109848
+        sha256pre: "f950aedf14c3ef23"
+      "911031698":
+        name: "EVB-Viewer-0.1.634-android-web-manifest.json"
+        size: 50088
+        sha256pre: "d8291f901b1d2452"
+      "911031724":
+        name: "EVB-Viewer-0.1.634-win-arm64-provenance.json"
+        size: 10955
+        sha256pre: "45a3fc33a0cdbf9c"
+      "911031726":
+        name: "EVB-Viewer-0.1.634-win-x64-provenance.json"
+        size: 10944
+        sha256pre: "18152d0ab87594a1"
+      "911031729":
+        name: "SHA256SUMS"
+        size: 2115
+        sha256pre: "c369e09b7e3921d9"
+      "911031754":
         name: "latest-mac.yml"
         size: 514
-        sha256pre: "338de18b584af982"
-      "832164264":
+        sha256pre: "5f2eedb88f6060a4"
+      "911031763":
         name: "latest-win-arm64.yml"
         size: 367
-        sha256pre: "9d0a79fedd94da9e"
-      "832164299":
+        sha256pre: "d98f5e15f502d002"
+      "911031781":
         name: "latest-win-x64.yml"
         size: 363
-        sha256pre: "a7449400d7ec2a46"
-      "832164654":
-        name: "SHA256SUMS"
-        size: 1479
-        sha256pre: "c3c25f4b594940b8"
-  "469384643":
-    tag: "v0.1.542"
-    published_at: "2026-12-04T15:58:42Z"
-    prerelease: false
+        sha256pre: "adb9c55bafdfef51"
+      "911031783":
+        name: "EVB-Viewer-0.1.634-android-web-manifest.json.sig"
+        size: 158
+        sha256pre: "9c7b93177249618b"
+  "490118958":
+    tag: "v0.1.635-nightly.20261220.1"
+    published_at: "2026-12-20T14:56:49Z"
+    prerelease: true
     assets:
-      "832861875":
-        name: "EVB-Viewer-0.1.542-arm64-setup.exe.blockmap"
-        size: 160345
-        sha256pre: "2b416cc033ce3fbb"
-      "832861877":
-        name: "EVB-Viewer-0.1.542-amd64.deb"
-        size: 129041532
-        sha256pre: "d06e6fc73e50ef92"
-      "832861880":
-        name: "EVB-Viewer-0.1.542-arm64.deb"
-        size: 123717620
-        sha256pre: "83cd816ff6537ff6"
-      "832861886":
-        name: "EVB-Viewer-0.1.542-arm64-setup.exe"
-        size: 151144075
-        sha256pre: "6236994c91ddd4e4"
-      "832861938":
-        name: "EVB-Viewer-0.1.542-arm64.dmg"
-        size: 167351542
-        sha256pre: "f1de8fff0858f0a0"
-      "832862157":
-        name: "EVB-Viewer-0.1.542-arm64.dmg.blockmap"
-        size: 174472
-        sha256pre: "da4fdfc8e447dfe3"
-      "832862175":
-        name: "EVB-Viewer-0.1.542-arm64.zip"
-        size: 167102320
-        sha256pre: "297fd9d9a7edb3ea"
-      "832862212":
-        name: "EVB-Viewer-0.1.542-arm64.zip.blockmap"
-        size: 175611
-        sha256pre: "4c301674e5cb63e5"
-      "832862219":
-        name: "EVB-Viewer-0.1.542-win-arm64-provenance.json"
-        size: 14326
-        sha256pre: "cf369859dc8a9b0e"
-      "832862265":
-        name: "EVB-Viewer-0.1.542-win-x64-provenance.json"
-        size: 14319
-        sha256pre: "8316806175761afa"
-      "832862268":
-        name: "EVB-Viewer-0.1.542-x64-setup.exe"
-        size: 156778619
-        sha256pre: "b21b6a2a63707202"
-      "832862279":
-        name: "EVB-Viewer-0.1.542-x64-setup.exe.blockmap"
-        size: 165508
-        sha256pre: "54ef356905d8bee6"
-      "832862358":
-        name: "latest-mac.yml"
-        size: 514
-        sha256pre: "e7171d24853aca68"
-      "832862380":
-        name: "latest-win-arm64.yml"
-        size: 367
-        sha256pre: "fae4f31df64096ed"
-      "832862410":
-        name: "latest-win-x64.yml"
-        size: 363
-        sha256pre: "784bf597e3442559"
-      "832862782":
+      "911146623":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-arm64.zip"
+        size: 146358514
+        sha256pre: "c1fb5652941d3457"
+      "911146635":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-x64-setup.exe"
+        size: 138496539
+        sha256pre: "e7d9ee1f5265b042"
+      "911146636":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-arm64.dmg"
+        size: 144804974
+        sha256pre: "1c063dbda02d3567"
+      "911146637":
+        name: "release-shared-build.tar"
+        size: 105625600
+        sha256pre: "f35773d97f476c80"
+      "911146639":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-arm64.deb"
+        size: 104546792
+        sha256pre: "8b3ef21f67c78210"
+      "911146640":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-amd64.deb"
+        size: 110808876
+        sha256pre: "e776ff152b76d248"
+      "911146642":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-arm64-setup.exe"
+        size: 130925336
+        sha256pre: "99ab350d35976858"
+      "911146645":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-android-arm64.apk"
+        size: 104485048
+        sha256pre: "2f461d7cd052b97d"
+      "911146905":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-android-web.zip"
+        size: 24864381
+        sha256pre: "1de593f5437ba7cd"
+      "911146906":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-arm64.zip.blockmap"
+        size: 152444
+        sha256pre: "ae1a11c157437123"
+      "911146911":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-arm64.dmg.blockmap"
+        size: 151418
+        sha256pre: "d85344e3ee36e444"
+      "911146941":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-x64-setup.exe.blockmap"
+        size: 145989
+        sha256pre: "b8262a812c072ad6"
+      "911146950":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-arm64-setup.exe.blockmap"
+        size: 137114
+        sha256pre: "235ef0e390642ccb"
+      "911146976":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-win-arm64-provenance.json"
+        size: 10974
+        sha256pre: "eb4bf8779ff4840c"
+      "911146977":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-android-arm64-provenance.json"
+        size: 109886
+        sha256pre: "9e2b85b8318257f1"
+      "911146978":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-android-web-manifest.json"
+        size: 50146
+        sha256pre: "e2cf60f577237d9e"
+      "911146982":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-win-x64-provenance.json"
+        size: 10963
+        sha256pre: "ae75be736d5ce92e"
+      "911147002":
         name: "SHA256SUMS"
-        size: 1479
-        sha256pre: "d0c2f719e2ea8345"
-  "469671107":
-    tag: "v0.1.543"
-    published_at: "2026-12-04T20:20:30Z"
-    prerelease: false
+        size: 2438
+        sha256pre: "e8988d7a6ee1305e"
+      "911147040":
+        name: "latest-mac.yml"
+        size: 590
+        sha256pre: "ea1b41deddbe4b7a"
+      "911147042":
+        name: "latest-win-arm64.yml"
+        size: 424
+        sha256pre: "8595fe232fbf340f"
+      "911147044":
+        name: "latest-win-x64.yml"
+        size: 420
+        sha256pre: "b1569d1928881d4d"
+      "911147060":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.1-android-web-manifest.json.sig"
+        size: 158
+        sha256pre: "1e8c9794c58c13c9"
+  "490178643":
+    tag: "v0.1.635-nightly.20261220.2"
+    published_at: "2026-12-20T16:09:19Z"
+    prerelease: true
     assets:
-      "833808333":
-        name: "EVB-Viewer-0.1.543-arm64.deb"
-        size: 123703396
-        sha256pre: "8591d9891b76ec5d"
-      "833808338":
-        name: "EVB-Viewer-0.1.543-arm64-setup.exe"
-        size: 151198364
-        sha256pre: "15a2d8e483d58bb3"
-      "833808342":
-        name: "EVB-Viewer-0.1.543-arm64-setup.exe.blockmap"
-        size: 160346
-        sha256pre: "ff895b91a074df43"
-      "833808346":
-        name: "EVB-Viewer-0.1.543-amd64.deb"
-        size: 129017472
-        sha256pre: "233c558085c92672"
-      "833808397":
-        name: "EVB-Viewer-0.1.543-arm64.dmg"
-        size: 167361922
-        sha256pre: "0fe102f5648b6960"
-      "833808565":
-        name: "EVB-Viewer-0.1.543-arm64.dmg.blockmap"
-        size: 175730
-        sha256pre: "34d1d0d0be868f28"
-      "833808579":
-        name: "EVB-Viewer-0.1.543-arm64.zip"
-        size: 167116921
-        sha256pre: "bb10fbbfaac66386"
-      "833808617":
-        name: "EVB-Viewer-0.1.543-win-arm64-provenance.json"
-        size: 14326
-        sha256pre: "3d89914ab8ecd26c"
-      "833808620":
-        name: "EVB-Viewer-0.1.543-arm64.zip.blockmap"
-        size: 176162
-        sha256pre: "6a736504974968e7"
-      "833808673":
-        name: "EVB-Viewer-0.1.543-win-x64-provenance.json"
-        size: 14319
-        sha256pre: "a3e19dfa8707639d"
-      "833808686":
-        name: "EVB-Viewer-0.1.543-x64-setup.exe"
-        size: 156832900
-        sha256pre: "99040ab80938f423"
-      "833808733":
-        name: "EVB-Viewer-0.1.543-x64-setup.exe.blockmap"
-        size: 165510
-        sha256pre: "7b4abe88ba24ba31"
-      "833808743":
+      "911442541":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-arm64.zip"
+        size: 146422775
+        sha256pre: "d1dc6f6f7b9d9aac"
+      "911442544":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-arm64.dmg"
+        size: 144876073
+        sha256pre: "596d7eeb95963a5e"
+      "911442546":
+        name: "release-shared-build.tar"
+        size: 105646080
+        sha256pre: "59b49d36cfa8922a"
+      "911442549":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-arm64.deb"
+        size: 104590192
+        sha256pre: "f17ee7b7d7ced6a2"
+      "911442556":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-android-arm64.apk"
+        size: 104489144
+        sha256pre: "9ef8e801a854b8d5"
+      "911442557":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-arm64-setup.exe"
+        size: 130945195
+        sha256pre: "a3d3cf83f904a736"
+      "911442559":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-x64-setup.exe"
+        size: 138518613
+        sha256pre: "177dce1b207475f2"
+      "911442560":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-amd64.deb"
+        size: 110808280
+        sha256pre: "37b387b045b7744b"
+      "911442761":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-android-web.zip"
+        size: 24869318
+        sha256pre: "2e02a138a04c4a83"
+      "911442778":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-arm64.zip.blockmap"
+        size: 152678
+        sha256pre: "71a88c7a2c43f253"
+      "911442784":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-arm64.dmg.blockmap"
+        size: 152162
+        sha256pre: "4a4d4d54cdfd40e4"
+      "911442795":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-x64-setup.exe.blockmap"
+        size: 146138
+        sha256pre: "77a510043b0b12e5"
+      "911442820":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-arm64-setup.exe.blockmap"
+        size: 137361
+        sha256pre: "6f9241436324d7f2"
+      "911442834":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-android-arm64-provenance.json"
+        size: 109886
+        sha256pre: "f5fd394987d30904"
+      "911442835":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-android-web-manifest.json"
+        size: 50146
+        sha256pre: "efd5078689b43492"
+      "911442841":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-win-arm64-provenance.json"
+        size: 10974
+        sha256pre: "aa75af7f090484f8"
+      "911442846":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-win-x64-provenance.json"
+        size: 10963
+        sha256pre: "8bbc01639343a668"
+      "911442852":
         name: "latest-mac.yml"
-        size: 514
-        sha256pre: "8dbd6b45a1f8cdb1"
-      "833808791":
-        name: "latest-win-arm64.yml"
-        size: 367
-        sha256pre: "07d249ea6b0698ab"
-      "833808844":
-        name: "latest-win-x64.yml"
-        size: 363
-        sha256pre: "73908e69ecb4a632"
-      "833809192":
+        size: 590
+        sha256pre: "e79919c153a67945"
+      "911442853":
         name: "SHA256SUMS"
-        size: 1479
-        sha256pre: "6f035dc072b094a6"
-  "470127472":
-    tag: "v0.1.544"
-    published_at: "2026-12-05T07:47:22Z"
-    prerelease: false
-    assets:
-      "835765243":
-        name: "EVB-Viewer-0.1.544-amd64.deb"
-        size: 129078248
-        sha256pre: "dc082e6de04a3aa0"
-      "835765244":
-        name: "EVB-Viewer-0.1.544-arm64.deb"
-        size: 123756152
-        sha256pre: "91e182b679254e95"
-      "835765246":
-        name: "EVB-Viewer-0.1.544-arm64-setup.exe.blockmap"
-        size: 159963
-        sha256pre: "13f4cc7c29de1b6f"
-      "835765253":
-        name: "EVB-Viewer-0.1.544-arm64-setup.exe"
-        size: 151240430
-        sha256pre: "b941cabf787b6cb0"
-      "835765309":
-        name: "EVB-Viewer-0.1.544-arm64.dmg"
-        size: 167441049
-        sha256pre: "9fb18c944d8ae5fc"
-      "835765530":
-        name: "EVB-Viewer-0.1.544-arm64.dmg.blockmap"
-        size: 176388
-        sha256pre: "ec9db85fc2aec05c"
-      "835765598":
-        name: "EVB-Viewer-0.1.544-arm64.zip"
-        size: 167162069
-        sha256pre: "e039a156fe80f707"
-      "835765617":
-        name: "EVB-Viewer-0.1.544-arm64.zip.blockmap"
-        size: 176629
-        sha256pre: "851f8e4d69c2b317"
-      "835765657":
-        name: "EVB-Viewer-0.1.544-win-arm64-provenance.json"
-        size: 14326
-        sha256pre: "81eda79aefa663c1"
-      "835765671":
-        name: "EVB-Viewer-0.1.544-win-x64-provenance.json"
-        size: 14319
-        sha256pre: "2ee7835610691d11"
-      "835765710":
-        name: "EVB-Viewer-0.1.544-x64-setup.exe"
-        size: 156875024
-        sha256pre: "84c634bf7fb6038e"
-      "835765719":
-        name: "EVB-Viewer-0.1.544-x64-setup.exe.blockmap"
-        size: 165209
-        sha256pre: "d71ea78240107223"
-      "835765720":
-        name: "latest-mac.yml"
-        size: 514
-        sha256pre: "e08ba07277a9e870"
-      "835765760":
-        name: "latest-win-x64.yml"
-        size: 363
-        sha256pre: "56a90276f452be59"
-      "835765762":
+        size: 2438
+        sha256pre: "731a8adec65b5b09"
+      "911442876":
         name: "latest-win-arm64.yml"
-        size: 367
-        sha256pre: "c2f4da8ab21a81f9"
-      "835766303":
-        name: "SHA256SUMS"
-        size: 1479
-        sha256pre: "71cb456cd55290a8"
-  "470484922":
-    tag: "v0.1.545"
-    published_at: "2026-12-05T16:47:30Z"
-    prerelease: false
-    assets:
-      "837435515":
-        name: "EVB-Viewer-0.1.545-amd64.deb"
-        size: 128997952
-        sha256pre: "3bf64e7cb6b82725"
-      "837435518":
-        name: "EVB-Viewer-0.1.545-arm64.deb"
-        size: 123693968
-        sha256pre: "eb09b99417395ffb"
-      "837435523":
-        name: "EVB-Viewer-0.1.545-arm64-setup.exe"
-        size: 152556109
-        sha256pre: "95c787181f3e32eb"
-      "837435524":
-        name: "EVB-Viewer-0.1.545-arm64-setup.exe.blockmap"
-        size: 161663
-        sha256pre: "71d7a98a756db000"
-      "837435624":
-        name: "EVB-Viewer-0.1.545-arm64.dmg"
-        size: 169544469
-        sha256pre: "87c53bba933d5a07"
-      "837435938":
-        name: "EVB-Viewer-0.1.545-arm64.dmg.blockmap"
-        size: 178054
-        sha256pre: "9816e4bae1862ee4"
-      "837435961":
-        name: "EVB-Viewer-0.1.545-arm64.zip"
-        size: 169274702
-        sha256pre: "063267ae4de5eddc"
-      "837435974":
-        name: "EVB-Viewer-0.1.545-arm64.zip.blockmap"
-        size: 178131
-        sha256pre: "fd8052af7746d824"
-      "837436020":
-        name: "EVB-Viewer-0.1.545-win-arm64-provenance.json"
-        size: 14111
-        sha256pre: "b1712f0c189f9a59"
-      "837436067":
-        name: "EVB-Viewer-0.1.545-win-x64-provenance.json"
-        size: 14104
-        sha256pre: "32aed136a9b66e3f"
-      "837436229":
-        name: "EVB-Viewer-0.1.545-x64-setup.exe"
-        size: 158190780
-        sha256pre: "bb445c8e3a9a813f"
-      "837436288":
-        name: "EVB-Viewer-0.1.545-x64-setup.exe.blockmap"
-        size: 166620
-        sha256pre: "e24d58be3e4765c0"
-      "837436354":
-        name: "latest-mac.yml"
-        size: 514
-        sha256pre: "d4ad37c804e0fe69"
-      "837436405":
-        name: "latest-win-arm64.yml"
-        size: 367
-        sha256pre: "ffac4aea13ceb121"
-      "837436437":
+        size: 424
+        sha256pre: "7eba8a4de21c5dcc"
+      "911442909":
         name: "latest-win-x64.yml"
-        size: 363
-        sha256pre: "d6ecc3675fc7eeb5"
-      "837436855":
-        name: "SHA256SUMS"
-        size: 1479
-        sha256pre: "eb56f6de63c39a7c"
+        size: 420
+        sha256pre: "5f2241617c8cddb5"
+      "911442914":
+        name: "EVB-Viewer-0.1.635-nightly.20261220.2-android-web-manifest.json.sig"
+        size: 158
+        sha256pre: "c09705d2d2c9e86b"

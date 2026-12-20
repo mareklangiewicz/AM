@@ -1,1818 +1,1358 @@
 $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1196626979
 repository: "Porabuild/Poracode"
-observed_at: "2026-11-27T02:57:06Z"
+observation: "apps"
 history_complete: false
-failed_at: "2026-12-05T21:32:47Z"
-failed_with: "not_found"
 releases:
-  "409791497":
-    tag: "v1.8.2"
-    title: "Poracode v1.8.2"
-    published_at: "2026-10-11T16:43:49Z"
+  "479388391":
+    tag: "v2.0.0-nightly.202612121023"
+    title: "Poracode Nightly v2.0.0-nightly.202612121023"
+    published_at: "2026-12-12T10:48:49Z"
+    prerelease: true
+    assets:
+      "869689736":
+        name: "standalone-win32-x64.json"
+        size: 1225
+        sha256pre: "f818b39b3a34d9e0"
+      "869689737":
+        name: "standalone-linux-x64.json"
+        size: 1225
+        sha256pre: "72fffd26a9700683"
+      "869689738":
+        name: "standalone-darwin-arm64.json"
+        size: 1243
+        sha256pre: "c079c20376d6ae6b"
+      "869689739":
+        name: "poracode-tui-win32-arm64.exe"
+        size: 135303168
+        sha256pre: "f74fb85ad116fed7"
+      "869689740":
+        name: "server-artifact-win32-x64.json"
+        size: 3609
+        sha256pre: "73b75a0444a1dbc0"
+      "869689741":
+        name: "standalone-linux-arm64.json"
+        size: 1235
+        sha256pre: "a238ecc6c017f4a5"
+      "869689742":
+        name: "standalone-darwin-x64.json"
+        size: 1233
+        sha256pre: "808e6c4fb1e2f4a8"
+      "869689744":
+        name: "poracode-tui-linux-x64"
+        size: 176552776
+        sha256pre: "ebd3c68605ee7b9d"
+      "869689745":
+        name: "poracode-server-2.0.0-nightly.202612121023-win32-x64.tar.gz"
+        size: 31498594
+        sha256pre: "ba285ce45cf44a28"
+      "869689747":
+        name: "poracode-server-2.0.0-nightly.202612121023-linux-x64.tar.gz"
+        size: 42438849
+        sha256pre: "4ed3ffa37b5157ac"
+      "869689748":
+        name: "server-artifact-linux-x64.json"
+        size: 3293
+        sha256pre: "9c899c89824da25d"
+      "869689749":
+        name: "poracode-server-2.0.0-nightly.202612121023-darwin-arm64.tar.gz.sha256"
+        size: 129
+        sha256pre: "a77ee485030f1f4e"
+      "869689750":
+        name: "poracode-tui-darwin-x64"
+        size: 133475808
+        sha256pre: "ce46e253d15a3f22"
+      "869689752":
+        name: "poracode-2.0.0-nightly.202612121023-win32-x64.zip"
+        size: 140970966
+        sha256pre: "e420f72c0dbf16a1"
+      "869689753":
+        name: "poracode-tui-linux-arm64"
+        size: 144493560
+        sha256pre: "3306db98c23fa750"
+      "869689754":
+        name: "poracode-runtime-manifest.json"
+        size: 1678
+        sha256pre: "ab7af1bf5b3c7cc6"
+      "869689755":
+        name: "poracode-server-2.0.0-nightly.202612121023-win32-x64.tar.gz.sha256"
+        size: 126
+        sha256pre: "a5345ad5a12b74a0"
+      "869689756":
+        name: "poracode-tui-win32-x64.exe"
+        size: 152020480
+        sha256pre: "8f9c1efcd8206f41"
+      "869689757":
+        name: "poracode-server-2.0.0-nightly.202612121023-darwin-arm64.tar.gz"
+        size: 36482093
+        sha256pre: "356927643f83c906"
+      "869689758":
+        name: "poracode-2.0.0-nightly.202612121023-linux-x64.tar.gz.sha256"
+        size: 119
+        sha256pre: "d12696e709b7a573"
+      "869689759":
+        name: "poracode-2.0.0-nightly.202612121023-linux-arm64.tar.gz"
+        size: 152600736
+        sha256pre: "9255544065b0f960"
+      "869689760":
+        name: "poracode-server-2.0.0-nightly.202612121023-linux-x64.tar.gz.sha256"
+        size: 126
+        sha256pre: "dc835643b0feb05f"
+      "869689761":
+        name: "server-artifact-darwin-arm64.json"
+        size: 3253
+        sha256pre: "6ef840d8e73f7287"
+      "869689763":
+        name: "poracode-2.0.0-nightly.202612121023-darwin-x64.tar.gz.sha256"
+        size: 120
+        sha256pre: "23c32f50001ff44e"
+      "869689764":
+        name: "poracode-tui-darwin-arm64"
+        size: 123884642
+        sha256pre: "c23a52533221bfd4"
+      "869689766":
+        name: "poracode-2.0.0-nightly.202612121023-linux-arm64.tar.gz.sha256"
+        size: 121
+        sha256pre: "7b56f8d3d4ee9585"
+      "869689770":
+        name: "install.sh"
+        size: 20339
+        sha256pre: "c439ec5d89876f9b"
+      "869689771":
+        name: "poracode-2.0.0-nightly.202612121023-win32-x64.zip.sha256"
+        size: 116
+        sha256pre: "404e11783f9815c7"
+      "869689772":
+        name: "nightly-mac.yml"
+        size: 631
+        sha256pre: "360e72e5aff9c525"
+      "869689773":
+        name: "poracode-2.0.0-nightly.202612121023-darwin-arm64.tar.gz.sha256"
+        size: 122
+        sha256pre: "79b2baad96e85314"
+      "869689775":
+        name: "install.ps1"
+        size: 16773
+        sha256pre: "b639e2383a69971b"
+      "869689776":
+        name: "poracode-2.0.0-nightly.202612121023-linux-x64.tar.gz"
+        size: 152939704
+        sha256pre: "1827a3b15a673146"
+      "869689778":
+        name: "nightly-linux-arm64.yml"
+        size: 790
+        sha256pre: "65ee071bf47d5d31"
+      "869689779":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612121023-x64.exe.blockmap"
+        size: 196306
+        sha256pre: "9d302ecc66a0621f"
+      "869689780":
+        name: "Poracode-Nightly-Linux-x86_64.AppImage"
+        size: 198503662
+        sha256pre: "113029db90aaa60b"
+      "869689781":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-x64.dmg"
+        size: 213310370
+        sha256pre: "9685d85942252f81"
+      "869689782":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-arm64.zip"
+        size: 200084638
+        sha256pre: "eb6e3f7b707147cc"
+      "869689783":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612121023-x64.exe"
+        size: 187768994
+        sha256pre: "968d0b6d17d5d594"
+      "869689785":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612121023-arm64.exe.blockmap"
+        size: 190483
+        sha256pre: "86fc1608b1fb6a1c"
+      "869689787":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-arm64.zip.blockmap"
+        size: 210064
+        sha256pre: "418eb854914ff32b"
+      "869689788":
+        name: "Poracode-Nightly-Linux-arm64.AppImage"
+        size: 197592345
+        sha256pre: "446ae8acd772a041"
+      "869689789":
+        name: "nightly.yml"
+        size: 622
+        sha256pre: "65a94cda0c101fac"
+      "869689790":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-x64.pacman"
+        size: 198626402
+        sha256pre: "630efc28998b94e2"
+      "869689791":
+        name: "poracode-2.0.0-nightly.202612121023-darwin-x64.tar.gz"
+        size: 144248213
+        sha256pre: "dac86cd26093bdd7"
+      "869689792":
+        name: "poracode-2.0.0-nightly.202612121023-darwin-arm64.tar.gz"
+        size: 141915960
+        sha256pre: "8e6621778e1cfd2a"
+      "869689793":
+        name: "SHA256SUMS"
+        size: 5855
+        sha256pre: "2ac27e655db8deeb"
+      "869689794":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-amd64.deb"
+        size: 167955212
+        sha256pre: "418c0215826f6c5c"
+      "869689795":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-x64.zip"
+        size: 206221908
+        sha256pre: "9f1be735cc50234c"
+      "869689796":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-x64.zip.blockmap"
+        size: 216889
+        sha256pre: "316772f2e0ac0869"
+      "869689798":
+        name: "nightly-linux.yml"
+        size: 788
+        sha256pre: "67bf41a9289ff35a"
+      "869689799":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-arm64.deb"
+        size: 159348480
+        sha256pre: "96429896be413304"
+      "869689800":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-aarch64.pacman"
+        size: 199226490
+        sha256pre: "2db75260224ceeff"
+      "869689801":
+        name: "Poracode-Nightly-2.0.0-nightly.202612121023-arm64.dmg"
+        size: 207186728
+        sha256pre: "3209599ea3e41e0a"
+      "869689805":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612121023-arm64.exe"
+        size: 181693373
+        sha256pre: "8996c21dc77f46f3"
+  "480708201":
+    tag: "chrome-extension-v0.2.4"
+    title: "Poracode Chrome Extension chrome-extension-v0.2.4"
+    published_at: "2026-12-13T18:53:06Z"
     prerelease: false
     assets:
-      "631256195":
-        name: "latest.yml"
-        size: 514
-        sha256pre: "f8dd3c18695704bf"
-      "631256197":
-        name: "latest-linux.yml"
-        size: 537
-        sha256pre: "b4e39af5400ce4a5"
-      "631256198":
-        name: "Poracode-Setup-1.8.2-x64.exe"
-        size: 136011255
-        sha256pre: "5e52221c620f199b"
-      "631256199":
-        name: "latest-mac.yml"
-        size: 523
-        sha256pre: "07a298625b5a615f"
-      "631256200":
-        name: "Poracode-1.8.2-arm64.dmg"
-        size: 161323609
-        sha256pre: "d88a0913f49b7387"
-      "631256201":
-        name: "Poracode-1.8.2-arm64.zip"
-        size: 161009154
-        sha256pre: "07fee33a7d9261b4"
-      "631256203":
-        name: "Poracode-1.8.2-x64.zip.blockmap"
-        size: 176515
-        sha256pre: "f84acddddf6ab652"
-      "631256204":
-        name: "Poracode-1.8.2-arm64.dmg.blockmap"
-        size: 166810
-        sha256pre: "217b83d8f52c4c60"
-      "631256205":
-        name: "Poracode-1.8.2-x86_64.AppImage"
-        size: 160513454
-        sha256pre: "681afa1dcb3ca584"
-      "631256206":
-        name: "Poracode-1.8.2-x64.dmg"
-        size: 167067338
-        sha256pre: "44fcc5b8706d0321"
-      "631256207":
-        name: "Poracode-Setup-1.8.2-arm64.exe.blockmap"
-        size: 135344
-        sha256pre: "4495b362bf5b7da8"
-      "631256208":
-        name: "Poracode-Setup-1.8.2-x64.exe.blockmap"
-        size: 141560
-        sha256pre: "48026802d1e471ec"
-      "631256209":
-        name: "Poracode-1.8.2-x64.zip"
-        size: 166790519
-        sha256pre: "54b4098c5be33801"
-      "631256210":
-        name: "Poracode-1.8.2-x64.dmg.blockmap"
-        size: 174464
-        sha256pre: "c75be7dc7c6ae249"
-      "631256212":
-        name: "Poracode-1.8.2-arm64.zip.blockmap"
-        size: 167637
-        sha256pre: "90edf1daaf2c073f"
-      "631256213":
-        name: "Poracode-Setup-1.8.2-arm64.exe"
-        size: 129477039
-        sha256pre: "019f9b29f012a44e"
-      "631256215":
-        name: "Poracode-1.8.2-amd64.deb"
-        size: 122153652
-        sha256pre: "354abf20b9e8bd5c"
-  "451270215":
-    tag: "v2.0.0-nightly.202611191110"
-    title: "Poracode Nightly v2.0.0-nightly.202611191110"
-    published_at: "2026-11-19T11:46:53Z"
+      "875928053":
+        name: "poracode-chrome-extension-v0.2.4.zip"
+        size: 18701184
+        sha256pre: "1aa508c84d1e1434"
+  "481942940":
+    tag: "v2.0.0-nightly.202612141554"
+    title: "Poracode Nightly v2.0.0-nightly.202612141554"
+    published_at: "2026-12-14T16:24:00Z"
     prerelease: true
     assets:
-      "767479804":
+      "880575698":
         name: "standalone-linux-x64.json"
         size: 1225
-        sha256pre: "26cf6793829adf0b"
-      "767479806":
-        name: "server-artifact-darwin-arm64.json"
-        size: 3214
-        sha256pre: "7a1a59f080ccc8ea"
-      "767479808":
-        name: "standalone-win32-x64.json"
-        size: 1225
-        sha256pre: "903f5495d1b97b05"
-      "767479809":
-        name: "standalone-darwin-x64.json"
-        size: 1233
-        sha256pre: "63674df60f40b00b"
-      "767479810":
-        name: "standalone-darwin-arm64.json"
-        size: 1243
-        sha256pre: "f2432a6e0d748ad1"
-      "767479811":
-        name: "poracode-tui-win32-arm64.exe"
-        size: 134923776
-        sha256pre: "5315e377aa15a518"
-      "767479813":
-        name: "standalone-linux-arm64.json"
-        size: 1235
-        sha256pre: "c2e367b9adb17476"
-      "767479814":
-        name: "server-artifact-win32-x64.json"
-        size: 3678
-        sha256pre: "3b14983a35bbb98b"
-      "767479815":
-        name: "server-artifact-linux-x64.json"
-        size: 3254
-        sha256pre: "4be865426f7f7ddb"
-      "767479817":
-        name: "poracode-2.0.0-nightly.202611191110-win32-x64.zip.sha256"
-        size: 116
-        sha256pre: "fc482823f7f8001a"
-      "767479819":
-        name: "poracode-server-2.0.0-nightly.202611191110-darwin-arm64.tar.gz.sha256"
-        size: 129
-        sha256pre: "86f3d31605d3651b"
-      "767479820":
-        name: "poracode-tui-win32-x64.exe"
-        size: 151641088
-        sha256pre: "81c94c20401e8a06"
-      "767479821":
-        name: "poracode-tui-darwin-x64"
-        size: 133098976
-        sha256pre: "3412b525bcd5a279"
-      "767479823":
-        name: "poracode-server-2.0.0-nightly.202611191110-linux-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "331cffc7b61405c0"
-      "767479825":
-        name: "poracode-tui-linux-arm64"
-        size: 144100344
-        sha256pre: "bee549bf5841b8bf"
-      "767479826":
-        name: "poracode-server-2.0.0-nightly.202611191110-win32-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "6fadbc13b40300a7"
-      "767479827":
-        name: "poracode-tui-linux-x64"
-        size: 176175944
-        sha256pre: "2b28bdc93f423ec8"
-      "767479829":
-        name: "nightly-linux.yml"
-        size: 603
-        sha256pre: "c4d0ffe0f243fbb1"
-      "767479830":
-        name: "poracode-2.0.0-nightly.202611191110-darwin-x64.tar.gz.sha256"
-        size: 120
-        sha256pre: "a26fc3505b73d2bc"
-      "767479831":
-        name: "poracode-server-2.0.0-nightly.202611191110-linux-x64.tar.gz"
-        size: 33414992
-        sha256pre: "6dbc9b6dcb5818e5"
-      "767479832":
-        name: "poracode-server-2.0.0-nightly.202611191110-win32-x64.tar.gz"
-        size: 29664523
-        sha256pre: "6c69066785391139"
-      "767479833":
-        name: "poracode-2.0.0-nightly.202611191110-darwin-arm64.tar.gz.sha256"
-        size: 122
-        sha256pre: "124866b2359daefc"
-      "767479834":
-        name: "poracode-2.0.0-nightly.202611191110-linux-x64.tar.gz.sha256"
-        size: 119
-        sha256pre: "152252844113aa32"
-      "767479835":
-        name: "poracode-server-2.0.0-nightly.202611191110-darwin-arm64.tar.gz"
-        size: 29807491
-        sha256pre: "367bd831ee8e7871"
-      "767479836":
+        sha256pre: "09ef55ac42bdf061"
+      "880575699":
         name: "poracode-tui-darwin-arm64"
-        size: 123504866
-        sha256pre: "c12cd60844592cb3"
-      "767479837":
-        name: "poracode-runtime-manifest.json"
-        size: 1678
-        sha256pre: "14a960e0c8e22c1a"
-      "767479838":
-        name: "SHA256SUMS"
-        size: 5295
-        sha256pre: "bd6f9471152c50c0"
-      "767479839":
-        name: "poracode-2.0.0-nightly.202611191110-linux-arm64.tar.gz.sha256"
-        size: 121
-        sha256pre: "df0f9488da69c58b"
-      "767479841":
-        name: "Poracode-Nightly-2.0.0-nightly.202611191110-arm64.zip.blockmap"
-        size: 197307
-        sha256pre: "c724ad4c067b5226"
-      "767479844":
-        name: "nightly-mac.yml"
-        size: 631
-        sha256pre: "ede54348187f7aca"
-      "767479845":
-        name: "poracode-2.0.0-nightly.202611191110-darwin-arm64.tar.gz"
-        size: 140702669
-        sha256pre: "ade711fd08f3d7b8"
-      "767479846":
+        size: 123884642
+        sha256pre: "ea80920d70b733ce"
+      "880575700":
         name: "nightly.yml"
         size: 622
-        sha256pre: "815fa09827863cb3"
-      "767479847":
-        name: "poracode-2.0.0-nightly.202611191110-win32-x64.zip"
-        size: 144045781
-        sha256pre: "b47679b6facb0b21"
-      "767479848":
-        name: "poracode-2.0.0-nightly.202611191110-darwin-x64.tar.gz"
-        size: 143021373
-        sha256pre: "346f54cd89e9d7a4"
-      "767479849":
-        name: "poracode-2.0.0-nightly.202611191110-linux-x64.tar.gz"
-        size: 149358609
-        sha256pre: "797ae8dd9f62ceeb"
-      "767479850":
-        name: "Poracode-Nightly-2.0.0-nightly.202611191110-x64.zip.blockmap"
-        size: 204689
-        sha256pre: "be465bac5da7f0e2"
-      "767479851":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611191110-arm64.exe"
-        size: 170073717
-        sha256pre: "7365744ebbf7e82f"
-      "767479852":
-        name: "poracode-2.0.0-nightly.202611191110-linux-arm64.tar.gz"
-        size: 149057746
-        sha256pre: "2da8417a8879c8ef"
-      "767479853":
-        name: "install.sh"
-        size: 20133
-        sha256pre: "d84a3e9aaabae3c2"
-      "767479854":
-        name: "Poracode-Nightly-2.0.0-nightly.202611191110-amd64.deb"
-        size: 159823784
-        sha256pre: "c4ac4133341ff3c7"
-      "767479855":
-        name: "install.ps1"
-        size: 16773
-        sha256pre: "b639e2383a69971b"
-      "767479857":
-        name: "Poracode-Nightly-2.0.0-nightly.202611191110-x64.zip"
-        size: 194593692
-        sha256pre: "cb245fd4ce286dd2"
-      "767479858":
-        name: "Poracode-Nightly-2.0.0-nightly.202611191110-x64.dmg"
-        size: 201353589
-        sha256pre: "311fdc08b3c9242a"
-      "767479859":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611191110-x64.exe"
-        size: 176160732
-        sha256pre: "9005db3501144f81"
-      "767479860":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611191110-arm64.exe.blockmap"
-        size: 176325
-        sha256pre: "db6cd7a0fd141da9"
-      "767479861":
-        name: "Poracode-Nightly-2.0.0-nightly.202611191110-arm64.zip"
-        size: 188875064
-        sha256pre: "5bf663a50445e7a8"
-      "767479862":
-        name: "Poracode-Nightly-2.0.0-nightly.202611191110-arm64.dmg"
-        size: 195649444
-        sha256pre: "20a15f34fc2c5d38"
-      "767479864":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611191110-x64.exe.blockmap"
-        size: 183502
-        sha256pre: "2469834bb9216c0b"
-      "767479867":
-        name: "Poracode-Nightly-Linux-x86_64.AppImage"
-        size: 203788623
-        sha256pre: "534c16888bddef09"
-  "453011799":
-    tag: "v2.0.0-nightly.202611201730"
-    title: "Poracode Nightly v2.0.0-nightly.202611201730"
-    published_at: "2026-11-20T17:54:37Z"
-    prerelease: true
-    assets:
-      "772779665":
-        name: "server-artifact-win32-x64.json"
-        size: 3678
-        sha256pre: "747929d2ee7025c4"
-      "772779666":
-        name: "standalone-linux-arm64.json"
-        size: 1235
-        sha256pre: "cc0fc485a27affa8"
-      "772779667":
-        name: "server-artifact-linux-x64.json"
-        size: 3254
-        sha256pre: "69c67877cf2617ef"
-      "772779669":
-        name: "standalone-win32-x64.json"
-        size: 1225
-        sha256pre: "7371fe9235967dab"
-      "772779670":
-        name: "standalone-darwin-arm64.json"
-        size: 1243
-        sha256pre: "bab868abaddbbead"
-      "772779671":
+        sha256pre: "88bbcb1654697cf5"
+      "880575701":
         name: "standalone-darwin-x64.json"
         size: 1233
-        sha256pre: "0c23d3159b9628b5"
-      "772779674":
-        name: "server-artifact-darwin-arm64.json"
-        size: 3214
-        sha256pre: "150255292c17099f"
-      "772779675":
-        name: "poracode-tui-darwin-arm64"
-        size: 123504866
-        sha256pre: "e2e55d66ac255fac"
-      "772779676":
-        name: "standalone-linux-x64.json"
-        size: 1225
-        sha256pre: "d4102fc601d5610d"
-      "772779677":
-        name: "poracode-tui-win32-arm64.exe"
-        size: 134930432
-        sha256pre: "469b675aae19a6f9"
-      "772779679":
-        name: "poracode-server-2.0.0-nightly.202611201730-linux-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "98e7a41311101b10"
-      "772779680":
-        name: "poracode-tui-linux-x64"
-        size: 176180040
-        sha256pre: "2dd8a85cdcd3cbad"
-      "772779681":
+        sha256pre: "c8b1e5979eafbc7a"
+      "880575703":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-x64.dmg"
+        size: 201218136
+        sha256pre: "75665e01681e894c"
+      "880575708":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-arm64.deb"
+        size: 147681840
+        sha256pre: "ba37db776cb8deeb"
+      "880575709":
         name: "poracode-tui-darwin-x64"
-        size: 133115360
-        sha256pre: "5062245260c1826e"
-      "772779682":
-        name: "poracode-server-2.0.0-nightly.202611201730-win32-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "36e9b394eee8fc70"
-      "772779683":
-        name: "poracode-tui-win32-x64.exe"
-        size: 151647744
-        sha256pre: "f6baec5541d0e734"
-      "772779685":
-        name: "poracode-server-2.0.0-nightly.202611201730-darwin-arm64.tar.gz.sha256"
-        size: 129
-        sha256pre: "61f122004b222e39"
-      "772779686":
-        name: "poracode-2.0.0-nightly.202611201730-win32-x64.zip.sha256"
-        size: 116
-        sha256pre: "8443afe0afbd8f79"
-      "772779687":
-        name: "poracode-tui-linux-arm64"
-        size: 144100344
-        sha256pre: "df0e93cbf7c503fc"
-      "772779689":
-        name: "poracode-2.0.0-nightly.202611201730-linux-x64.tar.gz.sha256"
+        size: 133492192
+        sha256pre: "30cdddc7632d0fa4"
+      "880575710":
+        name: "poracode-2.0.0-nightly.202612141554-linux-x64.tar.gz.sha256"
         size: 119
-        sha256pre: "5d16b2f364df5cc7"
-      "772779690":
-        name: "poracode-2.0.0-nightly.202611201730-darwin-x64.tar.gz.sha256"
-        size: 120
-        sha256pre: "6ef4ced3f78e3585"
-      "772779691":
-        name: "poracode-2.0.0-nightly.202611201730-linux-arm64.tar.gz.sha256"
-        size: 121
-        sha256pre: "5b54f263bb42f5b6"
-      "772779692":
-        name: "poracode-server-2.0.0-nightly.202611201730-linux-x64.tar.gz"
-        size: 33447158
-        sha256pre: "a28257da19ce4858"
-      "772779695":
-        name: "poracode-2.0.0-nightly.202611201730-darwin-arm64.tar.gz.sha256"
-        size: 122
-        sha256pre: "057c25fac1889deb"
-      "772779696":
-        name: "nightly-linux.yml"
-        size: 603
-        sha256pre: "071895fa7a07ec20"
-      "772779697":
-        name: "poracode-2.0.0-nightly.202611201730-darwin-x64.tar.gz"
-        size: 143068342
-        sha256pre: "7d8c178e21628ebb"
-      "772779698":
-        name: "poracode-server-2.0.0-nightly.202611201730-win32-x64.tar.gz"
-        size: 29668006
-        sha256pre: "bf77146d082da855"
-      "772779699":
-        name: "poracode-2.0.0-nightly.202611201730-linux-arm64.tar.gz"
-        size: 149098685
-        sha256pre: "49e3f2d5cf1a2ba1"
-      "772779700":
-        name: "poracode-2.0.0-nightly.202611201730-darwin-arm64.tar.gz"
-        size: 140755986
-        sha256pre: "fb82c1e3c3be74a2"
-      "772779701":
-        name: "install.sh"
-        size: 20133
-        sha256pre: "d84a3e9aaabae3c2"
-      "772779702":
-        name: "nightly-mac.yml"
-        size: 631
-        sha256pre: "502db9e8b716fd5b"
-      "772779703":
-        name: "poracode-server-2.0.0-nightly.202611201730-darwin-arm64.tar.gz"
-        size: 29816766
-        sha256pre: "e1daf36e8a0f1a8e"
-      "772779704":
-        name: "install.ps1"
-        size: 16773
-        sha256pre: "b639e2383a69971b"
-      "772779705":
-        name: "nightly.yml"
-        size: 622
-        sha256pre: "7bb6cd8bfd717fad"
-      "772779706":
-        name: "poracode-2.0.0-nightly.202611201730-win32-x64.zip"
-        size: 144145125
-        sha256pre: "0fe22c178e1d2542"
-      "772779708":
-        name: "SHA256SUMS"
-        size: 5295
-        sha256pre: "6ff50fe08b58d0be"
-      "772779709":
-        name: "poracode-runtime-manifest.json"
-        size: 1678
-        sha256pre: "041d424b324546f7"
-      "772779710":
-        name: "poracode-2.0.0-nightly.202611201730-linux-x64.tar.gz"
-        size: 149427223
-        sha256pre: "882fc431e643a133"
-      "772779711":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611201730-x64.exe"
-        size: 176399754
-        sha256pre: "ef081dd79ff3c6e8"
-      "772779713":
-        name: "Poracode-Nightly-2.0.0-nightly.202611201730-x64.zip.blockmap"
-        size: 205884
-        sha256pre: "8a24fd71bdb10fb0"
-      "772779714":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611201730-arm64.exe.blockmap"
-        size: 176687
-        sha256pre: "750fbe4e7e2fe5d7"
-      "772779715":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611201730-x64.exe.blockmap"
-        size: 182291
-        sha256pre: "afbd91e52e5b7d8e"
-      "772779718":
-        name: "Poracode-Nightly-Linux-x86_64.AppImage"
-        size: 203887228
-        sha256pre: "1d155ee37e3181e9"
-      "772779719":
-        name: "Poracode-Nightly-2.0.0-nightly.202611201730-x64.zip"
-        size: 194787639
-        sha256pre: "82a7b92c0a4bebfa"
-      "772779720":
-        name: "Poracode-Nightly-2.0.0-nightly.202611201730-arm64.zip"
-        size: 188762661
-        sha256pre: "74f19ee0865c922d"
-      "772779721":
-        name: "Poracode-Nightly-2.0.0-nightly.202611201730-amd64.deb"
-        size: 159324976
-        sha256pre: "ce0740e340409976"
-      "772779722":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611201730-arm64.exe"
-        size: 170259590
-        sha256pre: "cf9cb866bf876d58"
-      "772779724":
-        name: "Poracode-Nightly-2.0.0-nightly.202611201730-arm64.dmg"
-        size: 195527168
-        sha256pre: "1282fa26debc386e"
-      "772779726":
-        name: "Poracode-Nightly-2.0.0-nightly.202611201730-x64.dmg"
-        size: 201540002
-        sha256pre: "a3b8121e7f261cca"
-      "772779727":
-        name: "Poracode-Nightly-2.0.0-nightly.202611201730-arm64.zip.blockmap"
-        size: 198085
-        sha256pre: "fe8a5f5420c73478"
-  "453591571":
-    tag: "v2.0.0-nightly.202611210931"
-    title: "Poracode Nightly v2.0.0-nightly.202611210931"
-    published_at: "2026-11-21T09:54:35Z"
-    prerelease: true
-    assets:
-      "775119751":
-        name: "standalone-linux-x64.json"
-        size: 1225
-        sha256pre: "d3fb28ea181334be"
-      "775119752":
-        name: "poracode-tui-linux-x64"
-        size: 176388936
-        sha256pre: "f4af318dd9d3eadb"
-      "775119754":
-        name: "poracode-2.0.0-nightly.202611210931-darwin-x64.tar.gz"
-        size: 143200380
-        sha256pre: "27b18ecde6cb2b25"
-      "775119755":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-x64.zip.blockmap"
-        size: 205860
-        sha256pre: "9321044f6b341f27"
-      "775119756":
-        name: "standalone-darwin-x64.json"
-        size: 1233
-        sha256pre: "46cabcbfe907c259"
-      "775119758":
-        name: "poracode-2.0.0-nightly.202611210931-linux-x64.tar.gz"
-        size: 149547666
-        sha256pre: "50252fe1ad03c202"
-      "775119759":
+        sha256pre: "a325be8e5db041cf"
+      "880575711":
         name: "Poracode-Nightly-Linux-arm64.AppImage"
-        size: 189845844
-        sha256pre: "847c2b269b161203"
-      "775119760":
-        name: "poracode-tui-darwin-x64"
-        size: 133311968
-        sha256pre: "aa35622421dead4a"
-      "775119761":
-        name: "poracode-server-2.0.0-nightly.202611210931-win32-x64.tar.gz"
-        size: 29806023
-        sha256pre: "4be7de10583b9ad0"
-      "775119762":
-        name: "nightly.yml"
-        size: 622
-        sha256pre: "8fc311c2e38bce68"
-      "775119763":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-x64.pacman"
-        size: 189176458
-        sha256pre: "0f20100ef5330d4c"
-      "775119764":
-        name: "standalone-darwin-arm64.json"
-        size: 1243
-        sha256pre: "eda6e99dbd3560c5"
-      "775119766":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-amd64.deb"
-        size: 159496452
-        sha256pre: "07c1c48f207abadb"
-      "775119768":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-aarch64.pacman"
-        size: 189577225
-        sha256pre: "99d2094b057fcd75"
-      "775119769":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-x64.dmg"
-        size: 201797520
-        sha256pre: "639cdfe68a9a36d6"
-      "775119770":
-        name: "poracode-2.0.0-nightly.202611210931-linux-arm64.tar.gz"
-        size: 149244249
-        sha256pre: "9a87af95bf92194c"
-      "775119771":
-        name: "poracode-server-2.0.0-nightly.202611210931-linux-x64.tar.gz"
-        size: 33581603
-        sha256pre: "6fab33a7ca3adb26"
-      "775119772":
-        name: "poracode-server-2.0.0-nightly.202611210931-darwin-arm64.tar.gz.sha256"
-        size: 129
-        sha256pre: "9ea654265decf6ef"
-      "775119773":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-arm64.deb"
-        size: 152282944
-        sha256pre: "c0025ef3eafdabe9"
-      "775119774":
-        name: "install.sh"
-        size: 20133
-        sha256pre: "d84a3e9aaabae3c2"
-      "775119775":
-        name: "poracode-2.0.0-nightly.202611210931-win32-x64.zip.sha256"
-        size: 116
-        sha256pre: "0ac4fe49b78ab6ad"
-      "775119776":
+        size: 183291314
+        sha256pre: "1eb1712ca9047534"
+      "880575712":
+        name: "nightly-mac.yml"
+        size: 631
+        sha256pre: "1a65e12ca537ba94"
+      "880575713":
         name: "SHA256SUMS"
         size: 5855
-        sha256pre: "04117e43e3a3089f"
-      "775119777":
-        name: "poracode-tui-win32-arm64.exe"
-        size: 135138816
-        sha256pre: "2797613b518758cb"
-      "775119778":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611210931-x64.exe"
-        size: 176594815
-        sha256pre: "5819f1d0f435be12"
-      "775119779":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611210931-x64.exe.blockmap"
-        size: 182405
-        sha256pre: "cc1a45417f0cf47b"
-      "775119780":
-        name: "poracode-runtime-manifest.json"
-        size: 1678
-        sha256pre: "9d1816c40398443a"
-      "775119781":
-        name: "nightly-linux.yml"
-        size: 788
-        sha256pre: "d2206ef324ac90f7"
-      "775119782":
-        name: "poracode-2.0.0-nightly.202611210931-darwin-arm64.tar.gz"
-        size: 140884541
-        sha256pre: "e82d57de71fd4c13"
-      "775119783":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-arm64.zip"
-        size: 189012793
-        sha256pre: "ac20ed92c04a4cd1"
-      "775119784":
-        name: "server-artifact-darwin-arm64.json"
-        size: 3214
-        sha256pre: "b762c2df30eb9617"
-      "775119785":
-        name: "server-artifact-win32-x64.json"
-        size: 3678
-        sha256pre: "7058cde124f58196"
-      "775119786":
-        name: "poracode-2.0.0-nightly.202611210931-linux-x64.tar.gz.sha256"
-        size: 119
-        sha256pre: "bf43b740c182be49"
-      "775119787":
-        name: "server-artifact-linux-x64.json"
-        size: 3254
-        sha256pre: "60b366a37219984e"
-      "775119788":
-        name: "poracode-tui-linux-arm64"
-        size: 144362488
-        sha256pre: "251e4d3b37719563"
-      "775119789":
-        name: "poracode-2.0.0-nightly.202611210931-darwin-x64.tar.gz.sha256"
-        size: 120
-        sha256pre: "d69ecfa786b0af18"
-      "775119790":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611210931-arm64.exe"
-        size: 170454706
-        sha256pre: "045248a2de454f91"
-      "775119791":
-        name: "poracode-2.0.0-nightly.202611210931-darwin-arm64.tar.gz.sha256"
-        size: 122
-        sha256pre: "c14b025364bee2cf"
-      "775119792":
-        name: "poracode-2.0.0-nightly.202611210931-linux-arm64.tar.gz.sha256"
-        size: 121
-        sha256pre: "3cabd74002e9539e"
-      "775119793":
-        name: "poracode-tui-win32-x64.exe"
-        size: 151856128
-        sha256pre: "d33ec0253dbe3603"
-      "775119794":
-        name: "poracode-server-2.0.0-nightly.202611210931-linux-x64.tar.gz.sha256"
+        sha256pre: "53b69de68bb625a6"
+      "880575714":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612141554-x64.exe.blockmap"
+        size: 189104
+        sha256pre: "7c78ac9bfd6753ba"
+      "880575715":
+        name: "poracode-2.0.0-nightly.202612141554-linux-x64.tar.gz"
+        size: 157121487
+        sha256pre: "bb000b3f1c999632"
+      "880575716":
+        name: "poracode-server-2.0.0-nightly.202612141554-linux-x64.tar.gz.sha256"
         size: 126
-        sha256pre: "b8cf4a700c90874f"
-      "775119795":
-        name: "nightly-linux-arm64.yml"
-        size: 790
-        sha256pre: "80f0619cdcf9c46f"
-      "775119796":
-        name: "poracode-server-2.0.0-nightly.202611210931-win32-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "c0e207ab2fedc42b"
-      "775119797":
+        sha256pre: "db3531da67f02127"
+      "880575719":
         name: "standalone-linux-arm64.json"
         size: 1235
-        sha256pre: "c147309db881261c"
-      "775119799":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-x64.zip"
-        size: 195037714
-        sha256pre: "050f56ead1aa55b4"
-      "775119800":
-        name: "install.ps1"
-        size: 16773
-        sha256pre: "b639e2383a69971b"
-      "775119801":
-        name: "poracode-2.0.0-nightly.202611210931-win32-x64.zip"
-        size: 144280857
-        sha256pre: "cd9a2430ab8ef3c6"
-      "775119802":
-        name: "nightly-mac.yml"
-        size: 631
-        sha256pre: "68e2ca7fa2efb5ac"
-      "775119803":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611210931-arm64.exe.blockmap"
-        size: 176862
-        sha256pre: "ed8b7a6e0d2373b2"
-      "775119804":
-        name: "poracode-tui-darwin-arm64"
-        size: 123719522
-        sha256pre: "13439dc2dd7d8c4d"
-      "775119805":
-        name: "poracode-server-2.0.0-nightly.202611210931-darwin-arm64.tar.gz"
-        size: 29953704
-        sha256pre: "7ea70b3af0fc2890"
-      "775119806":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-arm64.zip.blockmap"
-        size: 198165
-        sha256pre: "373af7a1dad71e3b"
-      "775119808":
-        name: "Poracode-Nightly-2.0.0-nightly.202611210931-arm64.dmg"
-        size: 195757274
-        sha256pre: "3e7d2bc2fbbd86aa"
-      "775119810":
-        name: "Poracode-Nightly-Linux-x86_64.AppImage"
-        size: 190030820
-        sha256pre: "732ba5423812e03b"
-      "775119811":
-        name: "standalone-win32-x64.json"
-        size: 1225
-        sha256pre: "b5604782c33a84f8"
-  "454362059":
-    tag: "v2.0.0-nightly.202611221003"
-    title: "Poracode Nightly v2.0.0-nightly.202611221003"
-    published_at: "2026-11-22T10:21:45Z"
-    prerelease: true
-    assets:
-      "778665335":
-        name: "standalone-linux-x64.json"
-        size: 1225
-        sha256pre: "be3f360acfc3bb48"
-      "778665336":
-        name: "poracode-tui-darwin-arm64"
-        size: 123719522
-        sha256pre: "20ad4a5b304fbc0f"
-      "778665337":
-        name: "server-artifact-linux-x64.json"
-        size: 3217
-        sha256pre: "ab8c9429f4eaae73"
-      "778665338":
-        name: "poracode-server-2.0.0-nightly.202611221003-darwin-arm64.tar.gz.sha256"
-        size: 129
-        sha256pre: "b2802a15527c866e"
-      "778665339":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611221003-x64.exe"
-        size: 176365736
-        sha256pre: "e95883e0dc9ad12a"
-      "778665340":
-        name: "server-artifact-darwin-arm64.json"
-        size: 3177
-        sha256pre: "799b792eca50bd73"
-      "778665341":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-x64.zip.blockmap"
-        size: 204786
-        sha256pre: "883e40d5b945ecf6"
-      "778665342":
-        name: "poracode-2.0.0-nightly.202611221003-darwin-arm64.tar.gz"
-        size: 140524693
-        sha256pre: "58135c954976ff4f"
-      "778665343":
+        sha256pre: "f3735a0c9799bf77"
+      "880575720":
+        name: "install.sh"
+        size: 20339
+        sha256pre: "c439ec5d89876f9b"
+      "880575721":
+        name: "server-artifact-win32-x64.json"
+        size: 3610
+        sha256pre: "6ca61314c36c7404"
+      "880575723":
         name: "standalone-darwin-arm64.json"
         size: 1243
-        sha256pre: "d888c3005e30f946"
-      "778665344":
-        name: "poracode-server-2.0.0-nightly.202611221003-win32-x64.tar.gz"
-        size: 29541112
-        sha256pre: "89ccff4ad3d52360"
-      "778665346":
-        name: "poracode-server-2.0.0-nightly.202611221003-darwin-arm64.tar.gz"
-        size: 29687054
-        sha256pre: "188ffdbfa432d52f"
-      "778665347":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611221003-arm64.exe"
-        size: 170225719
-        sha256pre: "b4be229cf77f3cb8"
-      "778665348":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-arm64.zip"
-        size: 188504647
-        sha256pre: "72d673f5011bf052"
-      "778665349":
-        name: "poracode-2.0.0-nightly.202611221003-win32-x64.zip.sha256"
-        size: 116
-        sha256pre: "a655b421373e1650"
-      "778665351":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611221003-x64.exe.blockmap"
-        size: 182273
-        sha256pre: "903e7df7071af991"
-      "778665352":
-        name: "poracode-2.0.0-nightly.202611221003-linux-x64.tar.gz.sha256"
-        size: 119
-        sha256pre: "5d616557698bfdb6"
-      "778665353":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-amd64.deb"
-        size: 159899496
-        sha256pre: "ec6a5fb5ee3069cc"
-      "778665354":
-        name: "poracode-tui-linux-arm64"
-        size: 144362488
-        sha256pre: "bae0371e18de53fd"
-      "778665355":
-        name: "poracode-tui-linux-x64"
-        size: 176393032
-        sha256pre: "debdc8dc63f76c07"
-      "778665356":
-        name: "poracode-server-2.0.0-nightly.202611221003-linux-x64.tar.gz"
-        size: 33311491
-        sha256pre: "84fcad278d92c9a3"
-      "778665357":
-        name: "poracode-2.0.0-nightly.202611221003-linux-arm64.tar.gz"
-        size: 148861827
-        sha256pre: "3c46114ed477ebd7"
-      "778665358":
-        name: "standalone-linux-arm64.json"
-        size: 1235
-        sha256pre: "558589fb838d4aeb"
-      "778665359":
-        name: "poracode-tui-win32-x64.exe"
-        size: 151858176
-        sha256pre: "3c8dc2a7ea8e1071"
-      "778665360":
-        name: "poracode-2.0.0-nightly.202611221003-darwin-x64.tar.gz"
-        size: 142826268
-        sha256pre: "710adeca3ace75dd"
-      "778665361":
-        name: "poracode-2.0.0-nightly.202611221003-linux-arm64.tar.gz.sha256"
-        size: 121
-        sha256pre: "b75c380b90b9aa30"
-      "778665362":
-        name: "poracode-tui-win32-arm64.exe"
-        size: 135140864
-        sha256pre: "1c8ead5f8ac10aeb"
-      "778665363":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-x64.pacman"
-        size: 188854846
-        sha256pre: "3dd3475fe0ab985a"
-      "778665364":
-        name: "nightly-linux.yml"
-        size: 788
-        sha256pre: "0943ba3d93179307"
-      "778665365":
-        name: "poracode-2.0.0-nightly.202611221003-darwin-x64.tar.gz.sha256"
-        size: 120
-        sha256pre: "165363cca8fe3a35"
-      "778665366":
-        name: "poracode-tui-darwin-x64"
-        size: 133311968
-        sha256pre: "7b404e083d8b0b5c"
-      "778665367":
-        name: "SHA256SUMS"
-        size: 5855
-        sha256pre: "e4c2e8cb48104b68"
-      "778665368":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-arm64.zip.blockmap"
-        size: 197076
-        sha256pre: "4ddab1df1e96b6af"
-      "778665369":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-aarch64.pacman"
-        size: 189133141
-        sha256pre: "71ba9e279ea9be54"
-      "778665370":
-        name: "poracode-2.0.0-nightly.202611221003-linux-x64.tar.gz"
-        size: 149187187
-        sha256pre: "e7e77b4b584450eb"
-      "778665371":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-x64.zip"
-        size: 194529588
-        sha256pre: "96065c707fe8c79f"
-      "778665372":
-        name: "standalone-darwin-x64.json"
-        size: 1233
-        sha256pre: "3818d230778c2854"
-      "778665373":
-        name: "poracode-2.0.0-nightly.202611221003-win32-x64.zip"
-        size: 143881141
-        sha256pre: "ed299056fb478ef6"
-      "778665374":
+        sha256pre: "bc7f2127ef576465"
+      "880575725":
         name: "nightly-linux-arm64.yml"
         size: 790
-        sha256pre: "e8be1a6277c81c20"
-      "778665375":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-arm64.dmg"
-        size: 195232576
-        sha256pre: "34b56f074f728eb1"
-      "778665376":
-        name: "standalone-win32-x64.json"
-        size: 1225
-        sha256pre: "ae7bf49d4bf892a8"
-      "778665377":
+        sha256pre: "74f92552904de77d"
+      "880575726":
+        name: "poracode-2.0.0-nightly.202612141554-darwin-arm64.tar.gz"
+        size: 150973343
+        sha256pre: "359e6bc2584a85eb"
+      "880575727":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612141554-arm64.exe.blockmap"
+        size: 182047
+        sha256pre: "b586e70c18549a0e"
+      "880575728":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612141554-x64.exe"
+        size: 179620342
+        sha256pre: "9a9735c735dd7837"
+      "880575730":
+        name: "poracode-server-2.0.0-nightly.202612141554-win32-x64.tar.gz.sha256"
+        size: 126
+        sha256pre: "d142fb48791d6fd5"
+      "880575732":
+        name: "server-artifact-linux-x64.json"
+        size: 3294
+        sha256pre: "31919e1071e9c37d"
+      "880575733":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-x64.pacman"
+        size: 184888646
+        sha256pre: "1c9447dfa16155ac"
+      "880575734":
+        name: "server-artifact-darwin-arm64.json"
+        size: 3256
+        sha256pre: "68963b9ea27aafe0"
+      "880575736":
         name: "poracode-runtime-manifest.json"
         size: 1678
-        sha256pre: "b1d59d6a0e1127b3"
-      "778665378":
-        name: "nightly-mac.yml"
-        size: 631
-        sha256pre: "6ab5d20d717eba28"
-      "778665379":
+        sha256pre: "56be8ce7e017e717"
+      "880575737":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-aarch64.pacman"
+        size: 185182228
+        sha256pre: "936c32869a8acbe0"
+      "880575738":
+        name: "poracode-2.0.0-nightly.202612141554-win32-x64.zip.sha256"
+        size: 116
+        sha256pre: "d1358538f45dfeb9"
+      "880575739":
+        name: "poracode-tui-linux-x64"
+        size: 176565064
+        sha256pre: "23a8c93c0b491ac6"
+      "880575740":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-amd64.deb"
+        size: 156907352
+        sha256pre: "059a3b3d16a9b380"
+      "880575742":
+        name: "standalone-win32-x64.json"
+        size: 1225
+        sha256pre: "73c431eb25f68788"
+      "880575743":
+        name: "poracode-server-2.0.0-nightly.202612141554-win32-x64.tar.gz"
+        size: 35773642
+        sha256pre: "7d7e88604a9e73af"
+      "880575744":
         name: "install.ps1"
         size: 16773
         sha256pre: "b639e2383a69971b"
-      "778665380":
-        name: "poracode-server-2.0.0-nightly.202611221003-win32-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "aee2c75bd88db34e"
-      "778665381":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611221003-arm64.exe.blockmap"
-        size: 176655
-        sha256pre: "7433fff499e218bf"
-      "778665382":
+      "880575745":
+        name: "poracode-2.0.0-nightly.202612141554-linux-arm64.tar.gz"
+        size: 156784296
+        sha256pre: "8a35a03502cb68af"
+      "880575746":
+        name: "poracode-server-2.0.0-nightly.202612141554-darwin-arm64.tar.gz"
+        size: 45533045
+        sha256pre: "696a7b6da1de4553"
+      "880575747":
+        name: "poracode-2.0.0-nightly.202612141554-win32-x64.zip"
+        size: 145254798
+        sha256pre: "8d8644e8c2beb58c"
+      "880575749":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-arm64.zip.blockmap"
+        size: 197713
+        sha256pre: "89025a8fd5d10898"
+      "880575750":
+        name: "poracode-tui-win32-x64.exe"
+        size: 152031232
+        sha256pre: "d6362b097f124a25"
+      "880575754":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-arm64.zip"
+        size: 188490314
+        sha256pre: "f8fac5f9c12b8de6"
+      "880575756":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-x64.zip"
+        size: 194678667
+        sha256pre: "7da38e26da548278"
+      "880575757":
         name: "Poracode-Nightly-Linux-x86_64.AppImage"
-        size: 189535849
-        sha256pre: "9a27245fc0ffb416"
-      "778665383":
-        name: "poracode-server-2.0.0-nightly.202611221003-linux-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "3adc067999750c28"
-      "778665384":
-        name: "poracode-2.0.0-nightly.202611221003-darwin-arm64.tar.gz.sha256"
+        size: 184247083
+        sha256pre: "2aab8f8942c6da1d"
+      "880575758":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612141554-arm64.exe"
+        size: 173548737
+        sha256pre: "48c39c68efd3f252"
+      "880575760":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-arm64.dmg"
+        size: 195024786
+        sha256pre: "7cc8b5dc5492bf55"
+      "880575761":
+        name: "nightly-linux.yml"
+        size: 788
+        sha256pre: "40ac0127d5ce0e8d"
+      "880575762":
+        name: "poracode-2.0.0-nightly.202612141554-linux-arm64.tar.gz.sha256"
+        size: 121
+        sha256pre: "69b796706f5aa885"
+      "880575763":
+        name: "poracode-tui-linux-arm64"
+        size: 144493560
+        sha256pre: "cfe3b68eae36b4b0"
+      "880575766":
+        name: "poracode-2.0.0-nightly.202612141554-darwin-x64.tar.gz.sha256"
+        size: 120
+        sha256pre: "476eec1cdacf89b1"
+      "880575769":
+        name: "poracode-2.0.0-nightly.202612141554-darwin-arm64.tar.gz.sha256"
         size: 122
-        sha256pre: "3da2a80298bb3dea"
-      "778665385":
-        name: "Poracode-Nightly-Linux-arm64.AppImage"
-        size: 189333808
-        sha256pre: "3b92db50eb9711f2"
-      "778665386":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-x64.dmg"
-        size: 201248016
-        sha256pre: "bdeb3bba4520a218"
-      "778665387":
-        name: "install.sh"
-        size: 20133
-        sha256pre: "d84a3e9aaabae3c2"
-      "778665388":
-        name: "Poracode-Nightly-2.0.0-nightly.202611221003-arm64.deb"
-        size: 151931632
-        sha256pre: "fd89f93408694226"
-      "778665389":
-        name: "server-artifact-win32-x64.json"
-        size: 3641
-        sha256pre: "4769146e62576828"
-      "778665392":
-        name: "nightly.yml"
-        size: 622
-        sha256pre: "a0dc2c3f405eb43e"
-  "454864424":
-    tag: "v2.0.0-nightly.202611230020"
-    title: "Poracode Nightly v2.0.0-nightly.202611230020"
-    published_at: "2026-11-23T00:39:33Z"
+        sha256pre: "ed39a7775d949842"
+      "880575770":
+        name: "poracode-server-2.0.0-nightly.202612141554-darwin-arm64.tar.gz.sha256"
+        size: 129
+        sha256pre: "f9c1d4c93ff34091"
+      "880575774":
+        name: "poracode-2.0.0-nightly.202612141554-darwin-x64.tar.gz"
+        size: 153289903
+        sha256pre: "42d3c30c3099bc0d"
+      "880575780":
+        name: "poracode-server-2.0.0-nightly.202612141554-linux-x64.tar.gz"
+        size: 46614630
+        sha256pre: "4d3a2e8deed7aa3f"
+      "880575782":
+        name: "poracode-tui-win32-arm64.exe"
+        size: 135313920
+        sha256pre: "4be7fe138e703421"
+      "880575786":
+        name: "Poracode-Nightly-2.0.0-nightly.202612141554-x64.zip.blockmap"
+        size: 205742
+        sha256pre: "ff50bda73413c049"
+  "482034169":
+    tag: "chrome-extension-v0.2.5"
+    title: "Poracode Chrome Extension chrome-extension-v0.2.5"
+    published_at: "2026-12-14T17:29:44Z"
+    prerelease: false
+    assets:
+      "880867089":
+        name: "poracode-chrome-extension-v0.2.5.zip"
+        size: 4304553
+        sha256pre: "8e4267abae20fd52"
+  "484207726":
+    tag: "v2.0.0-nightly.202612160240"
+    title: "Poracode Nightly v2.0.0-nightly.202612160240"
+    published_at: "2026-12-16T03:14:09Z"
     prerelease: true
     assets:
-      "780975036":
-        name: "server-artifact-linux-x64.json"
-        size: 3217
-        sha256pre: "f2a5364c6878419c"
-      "780975038":
-        name: "poracode-tui-darwin-x64"
-        size: 133311968
-        sha256pre: "b91a0b2b2653cb23"
-      "780975039":
-        name: "poracode-2.0.0-nightly.202611230020-linux-x64.tar.gz"
-        size: 149209868
-        sha256pre: "ba61b5fead4fc044"
-      "780975040":
-        name: "poracode-2.0.0-nightly.202611230020-darwin-x64.tar.gz.sha256"
-        size: 120
-        sha256pre: "eb30bacf8af9c4e9"
-      "780975041":
-        name: "poracode-2.0.0-nightly.202611230020-linux-x64.tar.gz.sha256"
-        size: 119
-        sha256pre: "14d4c9e751edc52c"
-      "780975042":
-        name: "standalone-win32-x64.json"
-        size: 1225
-        sha256pre: "f4e68cf6d7f51fcd"
-      "780975043":
-        name: "standalone-linux-arm64.json"
-        size: 1235
-        sha256pre: "1213bf35abcc2af0"
-      "780975044":
-        name: "poracode-2.0.0-nightly.202611230020-darwin-arm64.tar.gz.sha256"
-        size: 122
-        sha256pre: "c20174c36428d8b5"
-      "780975045":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-arm64.deb"
-        size: 151957116
-        sha256pre: "e7a37a8b4bd62c60"
-      "780975046":
-        name: "nightly-mac.yml"
-        size: 631
-        sha256pre: "ed550a417489093b"
-      "780975047":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611230020-x64.exe.blockmap"
-        size: 181722
-        sha256pre: "f8c298255b9d764e"
-      "780975048":
-        name: "standalone-linux-x64.json"
-        size: 1225
-        sha256pre: "42732312670e8001"
-      "780975049":
-        name: "poracode-tui-win32-arm64.exe"
-        size: 135140864
-        sha256pre: "5e9e3f3afbb3d6ea"
-      "780975050":
-        name: "poracode-server-2.0.0-nightly.202611230020-linux-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "e67753963713487b"
-      "780975051":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-arm64.dmg"
-        size: 195262223
-        sha256pre: "12bb72b956d94771"
-      "780975052":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-x64.zip.blockmap"
-        size: 204706
-        sha256pre: "f0d8e9b33b8a76ec"
-      "780975053":
-        name: "poracode-tui-linux-x64"
-        size: 176393032
-        sha256pre: "a37739613c941872"
-      "780975054":
-        name: "poracode-2.0.0-nightly.202611230020-darwin-x64.tar.gz"
-        size: 142843118
-        sha256pre: "728ed3c90134bc79"
-      "780975055":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-x64.zip"
-        size: 194545496
-        sha256pre: "91020b1f8399ef70"
-      "780975056":
-        name: "poracode-tui-linux-arm64"
-        size: 144362488
-        sha256pre: "6ad9b8a8ccb8f485"
-      "780975057":
-        name: "poracode-server-2.0.0-nightly.202611230020-win32-x64.tar.gz"
-        size: 29550881
-        sha256pre: "eede98a1c6bed01d"
-      "780975059":
-        name: "poracode-server-2.0.0-nightly.202611230020-linux-x64.tar.gz"
-        size: 33335313
-        sha256pre: "a24faf1032a2bc43"
-      "780975060":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611230020-x64.exe"
-        size: 176347670
-        sha256pre: "66b6d3a44dc5adb8"
-      "780975061":
-        name: "server-artifact-win32-x64.json"
-        size: 3641
-        sha256pre: "f97dd689bc0885c0"
-      "780975062":
+      "888402756":
         name: "standalone-darwin-arm64.json"
         size: 1243
-        sha256pre: "3a7655120f8f39fc"
-      "780975063":
-        name: "poracode-2.0.0-nightly.202611230020-linux-arm64.tar.gz.sha256"
-        size: 121
-        sha256pre: "cb643153c26f6948"
-      "780975064":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-amd64.deb"
-        size: 159260876
-        sha256pre: "7abe24cbaa7f4b46"
-      "780975065":
+        sha256pre: "648c5439d06b321e"
+      "888402757":
         name: "standalone-darwin-x64.json"
         size: 1233
-        sha256pre: "a5ba8ce5a45babc2"
-      "780975066":
-        name: "poracode-server-2.0.0-nightly.202611230020-darwin-arm64.tar.gz"
-        size: 29700683
-        sha256pre: "202ad6f8c6a3eaed"
-      "780975067":
-        name: "poracode-server-2.0.0-nightly.202611230020-darwin-arm64.tar.gz.sha256"
-        size: 129
-        sha256pre: "fb33620618786915"
-      "780975068":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-x64.dmg"
-        size: 201323977
-        sha256pre: "90d311e335cdce5e"
-      "780975069":
+        sha256pre: "7b7264d2eecab65d"
+      "888402758":
+        name: "standalone-linux-x64.json"
+        size: 1225
+        sha256pre: "a24614d60b568c27"
+      "888402761":
+        name: "standalone-win32-x64.json"
+        size: 1225
+        sha256pre: "f2e29e9b05724e95"
+      "888402762":
         name: "server-artifact-darwin-arm64.json"
-        size: 3177
-        sha256pre: "e9aa70da83f44eeb"
-      "780975070":
+        size: 3256
+        sha256pre: "d59d9b12fd4254b2"
+      "888402763":
+        name: "poracode-tui-linux-arm64"
+        size: 144493560
+        sha256pre: "c3ff5fe7ec868a9b"
+      "888402764":
+        name: "server-artifact-linux-x64.json"
+        size: 3294
+        sha256pre: "140ce6c457480b17"
+      "888402765":
+        name: "poracode-server-2.0.0-nightly.202612160240-darwin-arm64.tar.gz.sha256"
+        size: 129
+        sha256pre: "ead3fef10043e532"
+      "888402766":
+        name: "poracode-tui-win32-x64.exe"
+        size: 152039936
+        sha256pre: "ea1042750ba9df38"
+      "888402767":
+        name: "poracode-tui-darwin-arm64"
+        size: 123901154
+        sha256pre: "5555d8180c8b488e"
+      "888402768":
+        name: "poracode-2.0.0-nightly.202612160240-win32-x64.zip.sha256"
+        size: 116
+        sha256pre: "896483c721e9a37e"
+      "888402769":
+        name: "poracode-server-2.0.0-nightly.202612160240-linux-x64.tar.gz.sha256"
+        size: 126
+        sha256pre: "e8be1e0115abb820"
+      "888402770":
+        name: "poracode-tui-darwin-x64"
+        size: 133508576
+        sha256pre: "be293167df7a140f"
+      "888402771":
+        name: "poracode-2.0.0-nightly.202612160240-linux-arm64.tar.gz.sha256"
+        size: 121
+        sha256pre: "4c32c6849a4972ab"
+      "888402772":
+        name: "poracode-2.0.0-nightly.202612160240-darwin-x64.tar.gz.sha256"
+        size: 120
+        sha256pre: "077e831f139ff269"
+      "888402773":
+        name: "poracode-server-2.0.0-nightly.202612160240-win32-x64.tar.gz.sha256"
+        size: 126
+        sha256pre: "409c8427ce7b8d06"
+      "888402775":
+        name: "server-artifact-win32-x64.json"
+        size: 3610
+        sha256pre: "772139e4e7144f84"
+      "888402777":
+        name: "poracode-tui-linux-x64"
+        size: 176573256
+        sha256pre: "8606af0cb62ae641"
+      "888402780":
+        name: "poracode-2.0.0-nightly.202612160240-darwin-arm64.tar.gz.sha256"
+        size: 122
+        sha256pre: "25a674bf7e4e3091"
+      "888402781":
+        name: "poracode-server-2.0.0-nightly.202612160240-darwin-arm64.tar.gz"
+        size: 45609882
+        sha256pre: "3d55449b0bb205b8"
+      "888402783":
+        name: "poracode-server-2.0.0-nightly.202612160240-win32-x64.tar.gz"
+        size: 36011184
+        sha256pre: "4be8be28558f7f93"
+      "888402784":
+        name: "poracode-server-2.0.0-nightly.202612160240-linux-x64.tar.gz"
+        size: 46684372
+        sha256pre: "ca51cfa94ddba53f"
+      "888402785":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612160240-x64.exe.blockmap"
+        size: 188935
+        sha256pre: "fa432d838bd982eb"
+      "888402786":
         name: "nightly.yml"
         size: 622
-        sha256pre: "c5708aaa799b78bc"
-      "780975071":
-        name: "poracode-2.0.0-nightly.202611230020-darwin-arm64.tar.gz"
-        size: 140527230
-        sha256pre: "2480e13ff95553a0"
-      "780975072":
-        name: "install.sh"
-        size: 20133
-        sha256pre: "d84a3e9aaabae3c2"
-      "780975073":
+        sha256pre: "09736dd2629c53a5"
+      "888402787":
+        name: "poracode-2.0.0-nightly.202612160240-darwin-x64.tar.gz"
+        size: 153478193
+        sha256pre: "a3847ceb3bd16609"
+      "888402788":
+        name: "poracode-2.0.0-nightly.202612160240-linux-arm64.tar.gz"
+        size: 156967468
+        sha256pre: "4c7c61074d1b6cf7"
+      "888402789":
+        name: "poracode-2.0.0-nightly.202612160240-linux-x64.tar.gz"
+        size: 157304528
+        sha256pre: "271a1289ba258035"
+      "888402790":
+        name: "standalone-linux-arm64.json"
+        size: 1235
+        sha256pre: "10a2ea4c49c1bd45"
+      "888402791":
+        name: "nightly-linux.yml"
+        size: 788
+        sha256pre: "0099d084173b047e"
+      "888402793":
+        name: "SHA256SUMS"
+        size: 5855
+        sha256pre: "4b90fa5dfde152bd"
+      "888402794":
+        name: "nightly-linux-arm64.yml"
+        size: 790
+        sha256pre: "711ed6ad4e2773bd"
+      "888402795":
+        name: "poracode-2.0.0-nightly.202612160240-linux-x64.tar.gz.sha256"
+        size: 119
+        sha256pre: "98a3ebe005c6169e"
+      "888402796":
+        name: "poracode-runtime-manifest.json"
+        size: 1678
+        sha256pre: "c1db35e4d0218046"
+      "888402797":
+        name: "poracode-2.0.0-nightly.202612160240-win32-x64.zip"
+        size: 145645649
+        sha256pre: "2a3df3634160c0e6"
+      "888402798":
+        name: "poracode-tui-win32-arm64.exe"
+        size: 135322624
+        sha256pre: "090217705d5af7be"
+      "888402801":
+        name: "nightly-mac.yml"
+        size: 631
+        sha256pre: "6bf95a386a862c7f"
+      "888402802":
         name: "Poracode-Nightly-Linux-arm64.AppImage"
-        size: 189370642
-        sha256pre: "914f2045bd52a6e6"
-      "780975074":
+        size: 183451605
+        sha256pre: "ba01ad6b752b18f7"
+      "888402803":
+        name: "poracode-2.0.0-nightly.202612160240-darwin-arm64.tar.gz"
+        size: 151160848
+        sha256pre: "d84d96a62c92ce2a"
+      "888402804":
+        name: "install.sh"
+        size: 20339
+        sha256pre: "c439ec5d89876f9b"
+      "888402805":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-x64.dmg"
+        size: 201331377
+        sha256pre: "36c0ed7607e2dd54"
+      "888402806":
         name: "install.ps1"
         size: 16773
         sha256pre: "b639e2383a69971b"
-      "780975075":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611230020-arm64.exe.blockmap"
-        size: 176065
-        sha256pre: "c9b6c049a5ff77c5"
-      "780975076":
-        name: "poracode-runtime-manifest.json"
-        size: 1678
-        sha256pre: "fc56f5da10bbeb3a"
-      "780975077":
-        name: "poracode-server-2.0.0-nightly.202611230020-win32-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "0cbc709939250342"
-      "780975078":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-arm64.zip"
-        size: 188520556
-        sha256pre: "1037dedf7c12f796"
-      "780975079":
-        name: "nightly-linux-arm64.yml"
-        size: 790
-        sha256pre: "585350254ad1d274"
-      "780975081":
-        name: "poracode-2.0.0-nightly.202611230020-win32-x64.zip"
-        size: 143892695
-        sha256pre: "12630f2ea590d45c"
-      "780975082":
+      "888402807":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-x64.zip"
+        size: 194788616
+        sha256pre: "87bae7893b2378ad"
+      "888402808":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612160240-arm64.exe.blockmap"
+        size: 181783
+        sha256pre: "78280bf4ae4ea528"
+      "888402809":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-x64.zip.blockmap"
+        size: 205724
+        sha256pre: "4412995efa03cd7d"
+      "888402810":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-arm64.dmg"
+        size: 195136691
+        sha256pre: "4349327b53317d06"
+      "888402811":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612160240-arm64.exe"
+        size: 173882665
+        sha256pre: "72c2305ddabbc407"
+      "888402812":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612160240-x64.exe"
+        size: 179954326
+        sha256pre: "0665d3b9c8b09525"
+      "888402814":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-x64.pacman"
+        size: 185089420
+        sha256pre: "6fce03eff6fe4001"
+      "888402815":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-arm64.zip"
+        size: 188600463
+        sha256pre: "787bffc44889aa6d"
+      "888402816":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-arm64.zip.blockmap"
+        size: 197974
+        sha256pre: "e868381a20fcd7c0"
+      "888402817":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-arm64.deb"
+        size: 148369412
+        sha256pre: "706bcffb6a337e4c"
+      "888402818":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-aarch64.pacman"
+        size: 185182692
+        sha256pre: "3a93e0305d08c49d"
+      "888402819":
         name: "Poracode-Nightly-Linux-x86_64.AppImage"
-        size: 189520216
-        sha256pre: "f84151d9035b494b"
-      "780975083":
-        name: "poracode-tui-win32-x64.exe"
-        size: 151858176
-        sha256pre: "7b470154864a3da5"
-      "780975084":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611230020-arm64.exe"
-        size: 170207360
-        sha256pre: "e29356860f32af59"
-      "780975085":
-        name: "poracode-tui-darwin-arm64"
-        size: 123719522
-        sha256pre: "78cb89e0242e758a"
-      "780975086":
-        name: "nightly-linux.yml"
-        size: 788
-        sha256pre: "34fc71734b2932df"
-      "780975087":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-x64.pacman"
-        size: 188680636
-        sha256pre: "07177641722ed9c0"
-      "780975088":
-        name: "poracode-2.0.0-nightly.202611230020-win32-x64.zip.sha256"
-        size: 116
-        sha256pre: "35d724616eb6887d"
-      "780975089":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-arm64.zip.blockmap"
-        size: 197171
-        sha256pre: "a803b8f8b3ea3391"
-      "780975091":
-        name: "poracode-2.0.0-nightly.202611230020-linux-arm64.tar.gz"
-        size: 148881740
-        sha256pre: "ce9626474194f661"
-      "780975092":
-        name: "Poracode-Nightly-2.0.0-nightly.202611230020-aarch64.pacman"
-        size: 189117139
-        sha256pre: "30e2ae4fe3bf3032"
-      "780975093":
-        name: "SHA256SUMS"
-        size: 5855
-        sha256pre: "f5e9e8980f1eb64e"
-  "456051614":
-    tag: "v2.0.0-nightly.202611232127"
-    title: "Poracode Nightly v2.0.0-nightly.202611232127"
-    published_at: "2026-11-23T22:04:44Z"
+        size: 184361655
+        sha256pre: "06375e13a9eb3b19"
+      "888402820":
+        name: "Poracode-Nightly-2.0.0-nightly.202612160240-amd64.deb"
+        size: 156957868
+        sha256pre: "e9f3dc2d126818af"
+  "486043212":
+    tag: "v2.0.0-nightly.202612170747"
+    title: "Poracode Nightly v2.0.0-nightly.202612170747"
+    published_at: "2026-12-17T08:27:21Z"
     prerelease: true
     assets:
-      "784711968":
+      "894799574":
         name: "standalone-linux-x64.json"
         size: 1225
-        sha256pre: "893764c92509d2e8"
-      "784711969":
-        name: "standalone-win32-x64.json"
-        size: 1225
-        sha256pre: "fd16b66cb09a093b"
-      "784711971":
-        name: "standalone-linux-arm64.json"
-        size: 1235
-        sha256pre: "7639b1dc86031257"
-      "784711975":
+        sha256pre: "cfb90ca165f722d8"
+      "894799576":
         name: "standalone-darwin-x64.json"
         size: 1233
-        sha256pre: "da3ae81d69acafca"
-      "784711976":
+        sha256pre: "de85f2d594ddf724"
+      "894799580":
+        name: "poracode-tui-win32-arm64.exe"
+        size: 135322624
+        sha256pre: "2e5e734eb9320106"
+      "894799581":
         name: "standalone-darwin-arm64.json"
         size: 1243
-        sha256pre: "b675a6ac8f50a81a"
-      "784711977":
-        name: "poracode-tui-linux-arm64"
-        size: 144362488
-        sha256pre: "56b42933ee5257d1"
-      "784711978":
-        name: "poracode-server-2.0.0-nightly.202611232127-win32-x64.tar.gz"
-        size: 29582314
-        sha256pre: "2478b434ab98712d"
-      "784711980":
-        name: "poracode-runtime-manifest.json"
-        size: 1678
-        sha256pre: "e4c1f41cc0d3b882"
-      "784711981":
-        name: "poracode-server-2.0.0-nightly.202611232127-linux-x64.tar.gz.sha256"
+        sha256pre: "6477ab52fa274a03"
+      "894799582":
+        name: "poracode-server-2.0.0-nightly.202612170747-win32-x64.tar.gz.sha256"
         size: 126
-        sha256pre: "a45bf5f2ff354f6b"
-      "784711982":
-        name: "poracode-server-2.0.0-nightly.202611232127-darwin-arm64.tar.gz.sha256"
-        size: 129
-        sha256pre: "10a4c542bab9862c"
-      "784711983":
+        sha256pre: "5992a7649c1aed28"
+      "894799583":
         name: "poracode-tui-darwin-x64"
-        size: 133328352
-        sha256pre: "461cc8f80d5a2b30"
-      "784711984":
-        name: "poracode-server-2.0.0-nightly.202611232127-win32-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "540d93df6d814fd9"
-      "784711986":
-        name: "poracode-tui-win32-x64.exe"
-        size: 151860736
-        sha256pre: "0a1538dc8ad8362c"
-      "784711987":
-        name: "poracode-2.0.0-nightly.202611232127-win32-x64.zip.sha256"
-        size: 116
-        sha256pre: "a9bc426e54e7f134"
-      "784711988":
-        name: "server-artifact-darwin-arm64.json"
-        size: 3177
-        sha256pre: "fffad5138e24fb07"
-      "784711989":
-        name: "poracode-2.0.0-nightly.202611232127-darwin-x64.tar.gz.sha256"
-        size: 120
-        sha256pre: "4e60278faecf0d44"
-      "784711990":
-        name: "server-artifact-win32-x64.json"
-        size: 3641
-        sha256pre: "63d050e55a34984b"
-      "784711992":
-        name: "poracode-tui-darwin-arm64"
-        size: 123719522
-        sha256pre: "d8c99a98900f1075"
-      "784711993":
-        name: "poracode-2.0.0-nightly.202611232127-linux-x64.tar.gz.sha256"
-        size: 119
-        sha256pre: "3dd6e6f5199d0921"
-      "784711994":
-        name: "poracode-2.0.0-nightly.202611232127-linux-arm64.tar.gz.sha256"
-        size: 121
-        sha256pre: "4ab8aece50408b09"
-      "784711995":
-        name: "poracode-tui-win32-arm64.exe"
-        size: 135143424
-        sha256pre: "572f8b340488c7c7"
-      "784711996":
-        name: "poracode-server-2.0.0-nightly.202611232127-linux-x64.tar.gz"
-        size: 33359533
-        sha256pre: "f7f0e0bb88017323"
-      "784711998":
-        name: "server-artifact-linux-x64.json"
-        size: 3217
-        sha256pre: "330427ba7a4bb198"
-      "784711999":
+        size: 133508576
+        sha256pre: "7b43550328c6843c"
+      "894799584":
         name: "poracode-tui-linux-x64"
-        size: 176393032
-        sha256pre: "3e20a85a4620ff52"
-      "784712000":
-        name: "poracode-2.0.0-nightly.202611232127-darwin-arm64.tar.gz.sha256"
+        size: 176573256
+        sha256pre: "116f5d3b0ea7e5ee"
+      "894799585":
+        name: "poracode-2.0.0-nightly.202612170747-win32-x64.zip.sha256"
+        size: 116
+        sha256pre: "158e46ec25c6e36b"
+      "894799586":
+        name: "poracode-2.0.0-nightly.202612170747-linux-x64.tar.gz.sha256"
+        size: 119
+        sha256pre: "7c057bb42b26f581"
+      "894799587":
+        name: "server-artifact-win32-x64.json"
+        size: 3610
+        sha256pre: "bc51e051f36b77e6"
+      "894799588":
+        name: "poracode-2.0.0-nightly.202612170747-darwin-arm64.tar.gz"
+        size: 166155488
+        sha256pre: "74a566a55dda4ca2"
+      "894799589":
+        name: "standalone-win32-x64.json"
+        size: 1225
+        sha256pre: "c393ca66fede8e5a"
+      "894799590":
+        name: "standalone-linux-arm64.json"
+        size: 1235
+        sha256pre: "563d08bb3bd7ddb5"
+      "894799591":
+        name: "poracode-2.0.0-nightly.202612170747-darwin-arm64.tar.gz.sha256"
         size: 122
-        sha256pre: "6e5c13fef9ace862"
-      "784712001":
-        name: "nightly-linux.yml"
-        size: 788
-        sha256pre: "12964542d9581cd8"
-      "784712002":
-        name: "poracode-server-2.0.0-nightly.202611232127-darwin-arm64.tar.gz"
-        size: 29737257
-        sha256pre: "32030545b0e33142"
-      "784712003":
-        name: "poracode-2.0.0-nightly.202611232127-linux-x64.tar.gz"
-        size: 149274387
-        sha256pre: "9d945eb57d0d71cd"
-      "784712004":
-        name: "poracode-2.0.0-nightly.202611232127-darwin-arm64.tar.gz"
-        size: 140615036
-        sha256pre: "d61eb587b8b659a4"
-      "784712005":
-        name: "poracode-2.0.0-nightly.202611232127-win32-x64.zip"
-        size: 143981264
-        sha256pre: "a7dc4771011813d0"
-      "784712006":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611232127-arm64.exe"
-        size: 170258347
-        sha256pre: "6559a4344a84cdc7"
-      "784712007":
-        name: "poracode-2.0.0-nightly.202611232127-linux-arm64.tar.gz"
-        size: 148946487
-        sha256pre: "1ad747d930c40671"
-      "784712008":
-        name: "nightly-linux-arm64.yml"
-        size: 790
-        sha256pre: "d0c9a7cd15b36c04"
-      "784712009":
-        name: "nightly-mac.yml"
-        size: 631
-        sha256pre: "5c640c4bf896a9a8"
-      "784712010":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-arm64.deb"
-        size: 151981444
-        sha256pre: "8a557f64a3c9c110"
-      "784712011":
-        name: "install.sh"
-        size: 20133
-        sha256pre: "d84a3e9aaabae3c2"
-      "784712013":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611232127-x64.exe.blockmap"
-        size: 181935
-        sha256pre: "2717e48373a1c9b4"
-      "784712014":
-        name: "SHA256SUMS"
-        size: 5855
-        sha256pre: "be3ddb5415388d74"
-      "784712015":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-amd64.deb"
-        size: 159294972
-        sha256pre: "5f010f38e9a85724"
-      "784712016":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611232127-x64.exe"
-        size: 176398587
-        sha256pre: "07401929b013c9dc"
-      "784712017":
+        sha256pre: "8288d213dc590e12"
+      "894799592":
+        name: "server-artifact-darwin-arm64.json"
+        size: 3256
+        sha256pre: "da74475a6cbfc5ad"
+      "894799593":
         name: "nightly.yml"
         size: 622
-        sha256pre: "26a06b07d8c4dfc5"
-      "784712018":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-x64.zip"
-        size: 194602584
-        sha256pre: "c78ea3d4a8cf87bc"
-      "784712019":
-        name: "poracode-2.0.0-nightly.202611232127-darwin-x64.tar.gz"
-        size: 142918069
-        sha256pre: "dec199a888e4114b"
-      "784712020":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-arm64.zip"
-        size: 188577667
-        sha256pre: "8ec3f35e4cc0ebe9"
-      "784712021":
-        name: "Poracode-Nightly-Linux-arm64.AppImage"
-        size: 189403191
-        sha256pre: "e1c0a0f9ed5904f5"
-      "784712022":
-        name: "Poracode-Nightly-Linux-x86_64.AppImage"
-        size: 189597486
-        sha256pre: "0514b781f727a5f5"
-      "784712023":
+        sha256pre: "5dc7f5e71c43b4f4"
+      "894799594":
+        name: "poracode-runtime-manifest.json"
+        size: 1678
+        sha256pre: "a250e9adbe81f492"
+      "894799595":
         name: "install.ps1"
         size: 16773
         sha256pre: "b639e2383a69971b"
-      "784712024":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-arm64.dmg"
-        size: 195364404
-        sha256pre: "02446c6d8d716a59"
-      "784712025":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-x64.pacman"
-        size: 188748533
-        sha256pre: "3209e613a15396ad"
-      "784712026":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-x64.dmg"
-        size: 201338920
-        sha256pre: "a79ae9623f2d04fb"
-      "784712027":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611232127-arm64.exe.blockmap"
-        size: 176318
-        sha256pre: "90b2bf4e670e203b"
-      "784712028":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-arm64.zip.blockmap"
-        size: 195533
-        sha256pre: "1a21df28e41f0354"
-      "784712029":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-x64.zip.blockmap"
-        size: 202042
-        sha256pre: "1e62ee1cbfaf0060"
-      "784712030":
-        name: "Poracode-Nightly-2.0.0-nightly.202611232127-aarch64.pacman"
-        size: 189136323
-        sha256pre: "6e62cd35a44cc6f9"
-  "457812719":
-    tag: "v2.0.0-nightly.202611250745"
-    title: "Poracode Nightly v2.0.0-nightly.202611250745"
-    published_at: "2026-11-25T08:09:36Z"
+      "894799596":
+        name: "poracode-tui-linux-arm64"
+        size: 144493560
+        sha256pre: "802cea86439c302a"
+      "894799597":
+        name: "poracode-2.0.0-nightly.202612170747-darwin-x64.tar.gz"
+        size: 168470979
+        sha256pre: "8a0a44eb5b0f5824"
+      "894799598":
+        name: "server-artifact-linux-x64.json"
+        size: 3294
+        sha256pre: "373cd7bcf3d9f301"
+      "894799599":
+        name: "poracode-2.0.0-nightly.202612170747-linux-x64.tar.gz"
+        size: 178815282
+        sha256pre: "ad039548a4158455"
+      "894799600":
+        name: "nightly-mac.yml"
+        size: 631
+        sha256pre: "e97352ebff430acb"
+      "894799601":
+        name: "poracode-2.0.0-nightly.202612170747-win32-x64.zip"
+        size: 153437916
+        sha256pre: "6c3b406e07a8b06b"
+      "894799602":
+        name: "poracode-server-2.0.0-nightly.202612170747-darwin-arm64.tar.gz.sha256"
+        size: 129
+        sha256pre: "44e12dd65c332e03"
+      "894799603":
+        name: "install.sh"
+        size: 20339
+        sha256pre: "c439ec5d89876f9b"
+      "894799604":
+        name: "poracode-tui-darwin-arm64"
+        size: 123901154
+        sha256pre: "3101ad01a3b6b86e"
+      "894799605":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-x64.pacman"
+        size: 191407385
+        sha256pre: "0414fe32e16c4896"
+      "894799606":
+        name: "poracode-2.0.0-nightly.202612170747-linux-arm64.tar.gz"
+        size: 178481499
+        sha256pre: "14efda827f21558a"
+      "894799607":
+        name: "poracode-2.0.0-nightly.202612170747-linux-arm64.tar.gz.sha256"
+        size: 121
+        sha256pre: "e9720be4ff3f27ae"
+      "894799608":
+        name: "poracode-tui-win32-x64.exe"
+        size: 152039936
+        sha256pre: "e09a760a39aabb8d"
+      "894799609":
+        name: "poracode-server-2.0.0-nightly.202612170747-darwin-arm64.tar.gz"
+        size: 60542308
+        sha256pre: "e9fee04d5267e679"
+      "894799610":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-x64.dmg"
+        size: 213077656
+        sha256pre: "505ae5f0eb6420b1"
+      "894799611":
+        name: "SHA256SUMS"
+        size: 5855
+        sha256pre: "e505aa377cf2ec4a"
+      "894799612":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-arm64.dmg"
+        size: 206856823
+        sha256pre: "2be69ea7ff9f0755"
+      "894799613":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612170747-arm64.exe.blockmap"
+        size: 202618
+        sha256pre: "c9a8543af700a96a"
+      "894799614":
+        name: "poracode-server-2.0.0-nightly.202612170747-linux-x64.tar.gz"
+        size: 68135257
+        sha256pre: "04b2875603260d8b"
+      "894799615":
+        name: "poracode-server-2.0.0-nightly.202612170747-linux-x64.tar.gz.sha256"
+        size: 126
+        sha256pre: "4417128d69b220f0"
+      "894799616":
+        name: "nightly-linux-arm64.yml"
+        size: 790
+        sha256pre: "78eb86e72dbbb640"
+      "894799617":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612170747-arm64.exe"
+        size: 193917305
+        sha256pre: "76ef4eaa6531120f"
+      "894799618":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612170747-x64.exe"
+        size: 199988880
+        sha256pre: "f6f70c08bc45a36b"
+      "894799619":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612170747-x64.exe.blockmap"
+        size: 208976
+        sha256pre: "95b812d8c3086733"
+      "894799620":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-x64.zip.blockmap"
+        size: 216631
+        sha256pre: "677d9d52116c0160"
+      "894799621":
+        name: "Poracode-Nightly-Linux-arm64.AppImage"
+        size: 188215656
+        sha256pre: "a52019e1595d18af"
+      "894799622":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-arm64.deb"
+        size: 153026948
+        sha256pre: "efacef0c67635918"
+      "894799623":
+        name: "Poracode-Nightly-Linux-x86_64.AppImage"
+        size: 189675751
+        sha256pre: "0946bec5a2c56606"
+      "894799624":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-amd64.deb"
+        size: 161990624
+        sha256pre: "4663b6b0becd3177"
+      "894799625":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-x64.zip"
+        size: 206435096
+        sha256pre: "39c40370048395a7"
+      "894799627":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-arm64.zip.blockmap"
+        size: 210338
+        sha256pre: "313e0066ca9d8881"
+      "894799628":
+        name: "poracode-server-2.0.0-nightly.202612170747-win32-x64.tar.gz"
+        size: 43716446
+        sha256pre: "5dacd549cd15d51d"
+      "894799629":
+        name: "poracode-2.0.0-nightly.202612170747-darwin-x64.tar.gz.sha256"
+        size: 120
+        sha256pre: "10959d8e572958b0"
+      "894799630":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-arm64.zip"
+        size: 200246901
+        sha256pre: "1f5578142d34e346"
+      "894799631":
+        name: "nightly-linux.yml"
+        size: 788
+        sha256pre: "a6511a1fc9f06210"
+      "894799632":
+        name: "Poracode-Nightly-2.0.0-nightly.202612170747-aarch64.pacman"
+        size: 191415270
+        sha256pre: "766d0e9fa18d02b2"
+  "487132231":
+    tag: "v2.0.0-nightly.202612172136"
+    title: "Poracode Nightly v2.0.0-nightly.202612172136"
+    published_at: "2026-12-17T22:45:59Z"
     prerelease: true
     assets:
-      "790657110":
-        name: "poracode-server-2.0.0-nightly.202611250745-linux-x64.tar.gz"
-        size: 33400441
-        sha256pre: "120708f59dd79194"
-      "790657111":
-        name: "poracode-2.0.0-nightly.202611250745-linux-arm64.tar.gz.sha256"
-        size: 121
-        sha256pre: "45f8e5b71c7ea557"
-      "790657112":
-        name: "standalone-linux-x64.json"
-        size: 1225
-        sha256pre: "58daedaa7a42454f"
-      "790657114":
-        name: "poracode-2.0.0-nightly.202611250745-win32-x64.zip"
-        size: 145430556
-        sha256pre: "33044d1d62343ec1"
-      "790657115":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-x64.dmg"
-        size: 201612976
-        sha256pre: "ac8276b76f1d2127"
-      "790657116":
-        name: "server-artifact-darwin-arm64.json"
-        size: 3176
-        sha256pre: "8335c5230fa1885c"
-      "790657117":
-        name: "nightly-linux.yml"
-        size: 788
-        sha256pre: "bc4a95667ba2e701"
-      "790657118":
-        name: "poracode-server-2.0.0-nightly.202611250745-win32-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "eb81e5a51660094f"
-      "790657119":
-        name: "poracode-server-2.0.0-nightly.202611250745-linux-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "0652dbc66914224a"
-      "790657120":
-        name: "poracode-server-2.0.0-nightly.202611250745-win32-x64.tar.gz"
-        size: 29641039
-        sha256pre: "ed984a0f13cda151"
-      "790657121":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-arm64.zip.blockmap"
-        size: 198801
-        sha256pre: "e169198f843773af"
-      "790657122":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611250745-x64.exe.blockmap"
-        size: 182037
-        sha256pre: "f2c0355b92454fe2"
-      "790657123":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-amd64.deb"
-        size: 159543168
-        sha256pre: "49c4f8190b9df055"
-      "790657126":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-arm64.dmg"
-        size: 195577359
-        sha256pre: "650008b5803e44e2"
-      "790657127":
-        name: "nightly-linux-arm64.yml"
-        size: 790
-        sha256pre: "2806ac41ac28c457"
-      "790657128":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-x64.zip"
-        size: 194867273
-        sha256pre: "de243b31be6f1b51"
-      "790657129":
-        name: "poracode-tui-darwin-arm64"
-        size: 123719522
-        sha256pre: "4156f15c14da6478"
-      "790657130":
-        name: "poracode-2.0.0-nightly.202611250745-darwin-arm64.tar.gz"
-        size: 141824344
-        sha256pre: "7a222cd12f671837"
-      "790657131":
-        name: "nightly.yml"
-        size: 622
-        sha256pre: "dbc3298d0cf01151"
-      "790657132":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-x64.zip.blockmap"
-        size: 206679
-        sha256pre: "82d47fdae266a6cc"
-      "790657133":
-        name: "server-artifact-win32-x64.json"
-        size: 3640
-        sha256pre: "f1f6c5f4bb75559e"
-      "790657134":
-        name: "poracode-server-2.0.0-nightly.202611250745-darwin-arm64.tar.gz"
-        size: 29790718
-        sha256pre: "344b9acad5278321"
-      "790657135":
-        name: "SHA256SUMS"
-        size: 5855
-        sha256pre: "aa75597ac942fe3e"
-      "790657136":
-        name: "standalone-darwin-arm64.json"
-        size: 1243
-        sha256pre: "7b263427e7addd65"
-      "790657138":
-        name: "poracode-2.0.0-nightly.202611250745-darwin-arm64.tar.gz.sha256"
-        size: 122
-        sha256pre: "9e4db61cd3d5e5fe"
-      "790657139":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-aarch64.pacman"
-        size: 189576135
-        sha256pre: "8b957ce191ffb931"
-      "790657141":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-arm64.zip"
-        size: 188842288
-        sha256pre: "dcbabeb315b6872f"
-      "790657142":
-        name: "poracode-tui-linux-arm64"
-        size: 144362488
-        sha256pre: "ed4ecdf4d3c45cbd"
-      "790657144":
-        name: "install.ps1"
-        size: 16773
-        sha256pre: "b639e2383a69971b"
-      "790657145":
-        name: "poracode-tui-darwin-x64"
-        size: 133328352
-        sha256pre: "0e5eb1d012172e8f"
-      "790657147":
+      "898207948":
+        name: "poracode-2.0.0-nightly.202612172136-linux-x64.tar.gz"
+        size: 89010805
+        sha256pre: "49d3c300f59281ab"
+      "898207949":
         name: "poracode-runtime-manifest.json"
         size: 1678
-        sha256pre: "6d89008a2b35e157"
-      "790657148":
-        name: "Poracode-Nightly-Linux-arm64.AppImage"
-        size: 189673092
-        sha256pre: "c44382fda1580c4b"
-      "790657149":
+        sha256pre: "d59274b1c5fa929d"
+      "898207950":
         name: "standalone-win32-x64.json"
-        size: 1225
-        sha256pre: "a41529ac4c38b870"
-      "790657150":
-        name: "poracode-2.0.0-nightly.202611250745-win32-x64.zip.sha256"
-        size: 116
-        sha256pre: "3111281a6caad47c"
-      "790657151":
-        name: "standalone-linux-arm64.json"
-        size: 1235
-        sha256pre: "ca19d449ae1becb4"
-      "790657152":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611250745-x64.exe"
-        size: 176571119
-        sha256pre: "4edc1974950d276c"
-      "790657153":
-        name: "poracode-2.0.0-nightly.202611250745-linux-x64.tar.gz"
-        size: 150507763
-        sha256pre: "3630865b454ebf15"
-      "790657155":
-        name: "poracode-tui-win32-arm64.exe"
-        size: 135150080
-        sha256pre: "eba643108294f703"
-      "790657156":
-        name: "poracode-server-2.0.0-nightly.202611250745-darwin-arm64.tar.gz.sha256"
+        size: 985
+        sha256pre: "0f6fda07017dbc53"
+      "898207951":
+        name: "standalone-linux-x64.json"
+        size: 980
+        sha256pre: "1d4e6c9f0d22fd13"
+      "898207952":
+        name: "poracode-server-2.0.0-nightly.202612172136-darwin-arm64.tar.gz"
+        size: 62813143
+        sha256pre: "64f15123fe6e1302"
+      "898207954":
+        name: "poracode-server-2.0.0-nightly.202612172136-linux-x64.tar.gz.sha256"
+        size: 126
+        sha256pre: "1eea9cd9f4358bb0"
+      "898207955":
+        name: "poracode-tui-win32-x64.exe"
+        size: 152039936
+        sha256pre: "969faeb7e5ba1b12"
+      "898207956":
+        name: "standalone-darwin-arm64.json"
+        size: 992
+        sha256pre: "623d457469032768"
+      "898207957":
+        name: "server-artifact-win32-x64.json"
+        size: 3096
+        sha256pre: "7747cad8a673dc8c"
+      "898207958":
+        name: "poracode-server-2.0.0-nightly.202612172136-linux-x64.tar.gz"
+        size: 88641074
+        sha256pre: "c05601ba43c24c40"
+      "898207959":
+        name: "poracode-server-2.0.0-nightly.202612172136-darwin-arm64.tar.gz.sha256"
         size: 129
-        sha256pre: "579b05f4c761be9f"
-      "790657158":
-        name: "Poracode-Nightly-Linux-x86_64.AppImage"
-        size: 189863610
-        sha256pre: "280451c0f4c01c30"
-      "790657159":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-arm64.deb"
-        size: 152396928
-        sha256pre: "d23b27b029b7f671"
-      "790657160":
-        name: "poracode-2.0.0-nightly.202611250745-darwin-x64.tar.gz"
-        size: 144144323
-        sha256pre: "26d60e7a32febd94"
-      "790657161":
-        name: "poracode-2.0.0-nightly.202611250745-darwin-x64.tar.gz.sha256"
+        sha256pre: "24b7cfa647d6b812"
+      "898207960":
+        name: "poracode-2.0.0-nightly.202612172136-linux-arm64.tar.gz.sha256"
+        size: 121
+        sha256pre: "c44b137f16c69608"
+      "898207961":
+        name: "poracode-server-2.0.0-nightly.202612172136-win32-x64.tar.gz.sha256"
+        size: 126
+        sha256pre: "1cc4c146b6ef4628"
+      "898207962":
+        name: "server-artifact-linux-x64.json"
+        size: 2780
+        sha256pre: "50df8749f60baeab"
+      "898207964":
+        name: "standalone-darwin-x64.json"
+        size: 986
+        sha256pre: "4ae8107321d3a161"
+      "898207966":
+        name: "poracode-2.0.0-nightly.202612172136-win32-x64.zip.sha256"
+        size: 116
+        sha256pre: "17fab52716ddd5af"
+      "898207967":
+        name: "poracode-2.0.0-nightly.202612172136-darwin-x64.tar.gz.sha256"
         size: 120
-        sha256pre: "db2e735b13deaa36"
-      "790657162":
+        sha256pre: "ae3479107b7c4d97"
+      "898207968":
+        name: "standalone-linux-arm64.json"
+        size: 986
+        sha256pre: "3164ac6705ad0cfa"
+      "898207969":
+        name: "poracode-2.0.0-nightly.202612172136-win32-x64.zip"
+        size: 55129794
+        sha256pre: "6ae006efee4eaf69"
+      "898207970":
+        name: "poracode-server-2.0.0-nightly.202612172136-win32-x64.tar.gz"
+        size: 53968083
+        sha256pre: "32973923344103a5"
+      "898207971":
+        name: "nightly-linux.yml"
+        size: 788
+        sha256pre: "105e8fe4389bdd4e"
+      "898207972":
         name: "nightly-mac.yml"
         size: 631
-        sha256pre: "0a1d1e64e0b9bfeb"
-      "790657163":
-        name: "Poracode-Nightly-2.0.0-nightly.202611250745-x64.pacman"
-        size: 189186508
-        sha256pre: "bd82b8178774489d"
-      "790657164":
-        name: "poracode-2.0.0-nightly.202611250745-linux-arm64.tar.gz"
-        size: 150148794
-        sha256pre: "707f21eec698d818"
-      "790657165":
-        name: "poracode-2.0.0-nightly.202611250745-linux-x64.tar.gz.sha256"
+        sha256pre: "b1e30f6c15e5ef5b"
+      "898207973":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-arm64.zip"
+        size: 187244375
+        sha256pre: "5e808166cf0c3314"
+      "898207974":
+        name: "poracode-2.0.0-nightly.202612172136-linux-x64.tar.gz.sha256"
         size: 119
-        sha256pre: "deab63835acd413f"
-      "790657166":
-        name: "standalone-darwin-x64.json"
-        size: 1233
-        sha256pre: "a21ca075327462e6"
-      "790657168":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611250745-arm64.exe.blockmap"
-        size: 176575
-        sha256pre: "638fc360b119be05"
-      "790657169":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611250745-arm64.exe"
-        size: 170430910
-        sha256pre: "d50d6b283c7b1b3f"
-      "790657170":
+        sha256pre: "3f254292ce49b062"
+      "898207975":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-arm64.deb"
+        size: 148029796
+        sha256pre: "36119bad93044800"
+      "898207976":
+        name: "poracode-2.0.0-nightly.202612172136-darwin-arm64.tar.gz"
+        size: 63376380
+        sha256pre: "284b34febed99bd6"
+      "898207977":
+        name: "server-artifact-darwin-arm64.json"
+        size: 2742
+        sha256pre: "3d2f2c15eb6a7a9f"
+      "898207978":
+        name: "poracode-tui-win32-arm64.exe"
+        size: 135322624
+        sha256pre: "ce1090c8b1e5ee94"
+      "898207979":
+        name: "install.ps1"
+        size: 16836
+        sha256pre: "70955a72f55815f9"
+      "898207980":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-x64.pacman"
+        size: 184272189
+        sha256pre: "c0dfaac8baa6e3f7"
+      "898207981":
+        name: "Poracode-Nightly-Linux-x86_64.AppImage"
+        size: 183463784
+        sha256pre: "4355e4238da49398"
+      "898207982":
         name: "install.sh"
-        size: 20133
-        sha256pre: "d84a3e9aaabae3c2"
-      "790657171":
-        name: "poracode-tui-win32-x64.exe"
-        size: 151867392
-        sha256pre: "45608432d5281bbd"
-      "790657172":
-        name: "server-artifact-linux-x64.json"
-        size: 3216
-        sha256pre: "a935f9c277b0e351"
-      "790657173":
+        size: 21743
+        sha256pre: "dd502745e3491eb5"
+      "898207983":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-arm64.dmg"
+        size: 193431043
+        sha256pre: "4ccb9e79a2efa7fa"
+      "898207984":
+        name: "Poracode-Nightly-Linux-arm64.AppImage"
+        size: 180921528
+        sha256pre: "bfe334bc9ff64078"
+      "898207986":
+        name: "poracode-2.0.0-nightly.202612172136-darwin-arm64.tar.gz.sha256"
+        size: 122
+        sha256pre: "8f40b2d6c4cec420"
+      "898207987":
+        name: "nightly.yml"
+        size: 622
+        sha256pre: "d8bf86529c5781a4"
+      "898207988":
+        name: "SHA256SUMS"
+        size: 5855
+        sha256pre: "15377e617a8a97b5"
+      "898207989":
+        name: "poracode-tui-darwin-x64"
+        size: 133508576
+        sha256pre: "fbc0dd853364a9a2"
+      "898207990":
+        name: "poracode-tui-linux-arm64"
+        size: 144493560
+        sha256pre: "ce548526b38dbeee"
+      "898207991":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612172136-arm64.exe"
+        size: 204053000
+        sha256pre: "69a3439fd1347ef8"
+      "898207992":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612172136-x64.exe"
+        size: 209990350
+        sha256pre: "4358bc14c654abac"
+      "898207993":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-arm64.zip.blockmap"
+        size: 197181
+        sha256pre: "b21939f2903ab18c"
+      "898207994":
+        name: "poracode-2.0.0-nightly.202612172136-darwin-x64.tar.gz"
+        size: 63376351
+        sha256pre: "a12f9869f1fae30a"
+      "898207995":
+        name: "nightly-linux-arm64.yml"
+        size: 790
+        sha256pre: "3d1a43cf5b3e13c0"
+      "898207996":
+        name: "poracode-tui-darwin-arm64"
+        size: 123901154
+        sha256pre: "4b1fe30db4983229"
+      "898207997":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-amd64.deb"
+        size: 157547848
+        sha256pre: "13f14058860385c8"
+      "898207998":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612172136-x64.exe.blockmap"
+        size: 219637
+        sha256pre: "50d4af6e4a4945ba"
+      "898207999":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-x64.dmg"
+        size: 199532515
+        sha256pre: "94c962b8aa0dd384"
+      "898208001":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-aarch64.pacman"
+        size: 183173643
+        sha256pre: "4914efaadf603f47"
+      "898208002":
+        name: "Poracode-Nightly-Setup-2.0.0-nightly.202612172136-arm64.exe.blockmap"
+        size: 212758
+        sha256pre: "161e0a9a213ff0c0"
+      "898208004":
+        name: "poracode-2.0.0-nightly.202612172136-linux-arm64.tar.gz"
+        size: 88977419
+        sha256pre: "88ccf91193d9db0f"
+      "898208005":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-x64.zip"
+        size: 193345405
+        sha256pre: "6c397d520f50997e"
+      "898208008":
         name: "poracode-tui-linux-x64"
-        size: 176401224
-        sha256pre: "412a2a5685f55162"
-  "459662126":
-    tag: "v2.0.0-nightly.202611261547"
-    title: "Poracode Nightly v2.0.0-nightly.202611261547"
-    published_at: "2026-11-26T16:31:29Z"
+        size: 176573256
+        sha256pre: "b4c1690529a9f080"
+      "898208010":
+        name: "Poracode-Nightly-2.0.0-nightly.202612172136-x64.zip.blockmap"
+        size: 205204
+        sha256pre: "622181dba48f1354"
+  "487527449":
+    tag: "v2.0.0-nightly.202612180649"
+    title: "Poracode Nightly v2.0.0-nightly.202612180649"
+    published_at: "2026-12-18T07:23:18Z"
     prerelease: true
     assets:
-      "796757516":
-        name: "standalone-darwin-x64.json"
-        size: 1233
-        sha256pre: "47c389a4777182ae"
-      "796757517":
-        name: "standalone-darwin-arm64.json"
-        size: 1243
-        sha256pre: "5315c8c0c4876234"
-      "796757518":
-        name: "standalone-linux-x64.json"
-        size: 1225
-        sha256pre: "da8cd2d6adfbcd50"
-      "796757519":
-        name: "server-artifact-linux-x64.json"
-        size: 3216
-        sha256pre: "178596b42f4d35c1"
-      "796757520":
-        name: "server-artifact-win32-x64.json"
-        size: 3640
-        sha256pre: "62d87a09ca6e0b65"
-      "796757522":
-        name: "standalone-win32-x64.json"
-        size: 1225
-        sha256pre: "b5493f096b790f5f"
-      "796757525":
-        name: "standalone-linux-arm64.json"
-        size: 1235
-        sha256pre: "3a35b1df9aff974f"
-      "796757526":
-        name: "poracode-tui-win32-x64.exe"
-        size: 151873536
-        sha256pre: "5299f309b9e9f177"
-      "796757527":
-        name: "poracode-tui-win32-arm64.exe"
-        size: 135156224
-        sha256pre: "15f93d23204f46a9"
-      "796757528":
-        name: "poracode-server-2.0.0-nightly.202611261547-win32-x64.tar.gz"
-        size: 29734299
-        sha256pre: "6e5ffe6209a4d961"
-      "796757529":
-        name: "poracode-server-2.0.0-nightly.202611261547-win32-x64.tar.gz.sha256"
+      "899892123":
+        name: "server-artifact-darwin-arm64.json"
+        size: 2742
+        sha256pre: "080e504ee5905cd5"
+      "899892124":
+        name: "poracode-server-2.0.0-nightly.202612180649-linux-x64.tar.gz.sha256"
         size: 126
-        sha256pre: "3bfc4c60eda9839d"
-      "796757530":
-        name: "poracode-tui-linux-x64"
-        size: 176405320
-        sha256pre: "692684cdfda82b9d"
-      "796757531":
-        name: "poracode-tui-darwin-x64"
-        size: 133328352
-        sha256pre: "89ab5009bbb2b94f"
-      "796757533":
-        name: "poracode-2.0.0-nightly.202611261547-win32-x64.zip.sha256"
-        size: 116
-        sha256pre: "7f82818d4d003a27"
-      "796757535":
+        sha256pre: "78f96c456ce238f2"
+      "899892125":
+        name: "poracode-server-2.0.0-nightly.202612180649-darwin-arm64.tar.gz.sha256"
+        size: 129
+        sha256pre: "0482b2596890a08b"
+      "899892126":
         name: "poracode-runtime-manifest.json"
         size: 1678
-        sha256pre: "acd1a8f38cfcb312"
-      "796757536":
-        name: "poracode-tui-linux-arm64"
-        size: 144362488
-        sha256pre: "abb3d85249ec51cd"
-      "796757537":
-        name: "poracode-server-2.0.0-nightly.202611261547-linux-x64.tar.gz"
-        size: 33514938
-        sha256pre: "a11fd921b2fd62a7"
-      "796757539":
-        name: "poracode-tui-darwin-arm64"
-        size: 123736034
-        sha256pre: "1792da26a3b6b4e4"
-      "796757540":
-        name: "poracode-server-2.0.0-nightly.202611261547-darwin-arm64.tar.gz"
-        size: 29888464
-        sha256pre: "75f413259e6a9b38"
-      "796757541":
-        name: "poracode-2.0.0-nightly.202611261547-darwin-arm64.tar.gz.sha256"
-        size: 122
-        sha256pre: "923b519824352a20"
-      "796757543":
-        name: "poracode-server-2.0.0-nightly.202611261547-darwin-arm64.tar.gz.sha256"
-        size: 129
-        sha256pre: "f6ade9cf450fd83c"
-      "796757544":
-        name: "poracode-2.0.0-nightly.202611261547-linux-arm64.tar.gz.sha256"
-        size: 121
-        sha256pre: "bf2e3b5eb18afdb1"
-      "796757545":
-        name: "poracode-server-2.0.0-nightly.202611261547-linux-x64.tar.gz.sha256"
-        size: 126
-        sha256pre: "deedeea6d766067d"
-      "796757546":
-        name: "poracode-2.0.0-nightly.202611261547-linux-x64.tar.gz.sha256"
-        size: 119
-        sha256pre: "7b37d5273db30000"
-      "796757548":
-        name: "poracode-2.0.0-nightly.202611261547-darwin-x64.tar.gz"
-        size: 144232425
-        sha256pre: "086d541cb702b7c9"
-      "796757549":
-        name: "poracode-2.0.0-nightly.202611261547-darwin-x64.tar.gz.sha256"
+        sha256pre: "9cfe4d9e4aa3827e"
+      "899892127":
+        name: "poracode-server-2.0.0-nightly.202612180649-darwin-arm64.tar.gz"
+        size: 67947542
+        sha256pre: "66fa41de74459254"
+      "899892128":
+        name: "standalone-darwin-arm64.json"
+        size: 992
+        sha256pre: "3f14eab0c11c57d5"
+      "899892129":
+        name: "poracode-server-2.0.0-nightly.202612180649-win32-x64.tar.gz"
+        size: 58492071
+        sha256pre: "755184a4fe36eabc"
+      "899892130":
+        name: "server-artifact-linux-x64.json"
+        size: 2780
+        sha256pre: "2b89cfd721d484b2"
+      "899892131":
+        name: "poracode-tui-linux-x64"
+        size: 176573256
+        sha256pre: "61889fef0d2a0b65"
+      "899892132":
+        name: "poracode-tui-win32-x64.exe"
+        size: 152039936
+        sha256pre: "c6126e46332188d4"
+      "899892133":
+        name: "poracode-tui-darwin-x64"
+        size: 133508576
+        sha256pre: "748b08ef3fa26faa"
+      "899892134":
+        name: "standalone-linux-arm64.json"
+        size: 986
+        sha256pre: "7f55034c47633169"
+      "899892135":
+        name: "standalone-linux-x64.json"
+        size: 980
+        sha256pre: "9a9b40c7fa306122"
+      "899892136":
+        name: "poracode-2.0.0-nightly.202612180649-darwin-x64.tar.gz.sha256"
         size: 120
-        sha256pre: "1bff125d085577b5"
-      "796757550":
-        name: "nightly.yml"
-        size: 622
-        sha256pre: "00f850fca7d59a82"
-      "796757552":
-        name: "server-artifact-darwin-arm64.json"
-        size: 3176
-        sha256pre: "5294c80cfe880ffb"
-      "796757553":
-        name: "poracode-2.0.0-nightly.202611261547-darwin-arm64.tar.gz"
-        size: 141917423
-        sha256pre: "facf90689826dc0f"
-      "796757554":
-        name: "nightly-linux.yml"
-        size: 788
-        sha256pre: "4f2a76d557d53196"
-      "796757555":
-        name: "poracode-2.0.0-nightly.202611261547-win32-x64.zip"
-        size: 145530953
-        sha256pre: "690bdf0a3613d49d"
-      "796757557":
-        name: "nightly-mac.yml"
-        size: 631
-        sha256pre: "a919baa20c36c732"
-      "796757558":
-        name: "poracode-2.0.0-nightly.202611261547-linux-x64.tar.gz"
-        size: 150590261
-        sha256pre: "87b46f206ae13cf1"
-      "796757559":
+        sha256pre: "75bed95a1a6d88de"
+      "899892137":
+        name: "poracode-server-2.0.0-nightly.202612180649-linux-x64.tar.gz"
+        size: 99177903
+        sha256pre: "419b94e03229263e"
+      "899892138":
+        name: "poracode-tui-darwin-arm64"
+        size: 123901154
+        sha256pre: "f4f2a91eeca04ba8"
+      "899892139":
+        name: "poracode-2.0.0-nightly.202612180649-win32-x64.zip"
+        size: 59657254
+        sha256pre: "44ed816f43e1c8b4"
+      "899892140":
         name: "SHA256SUMS"
-        size: 5855
-        sha256pre: "376b80c48414d647"
-      "796757560":
-        name: "poracode-2.0.0-nightly.202611261547-linux-arm64.tar.gz"
-        size: 150249586
-        sha256pre: "f0724bca55a1734a"
-      "796757561":
-        name: "nightly-linux-arm64.yml"
-        size: 790
-        sha256pre: "c830ee1e75754cc7"
-      "796757563":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611261547-x64.exe"
-        size: 176669882
-        sha256pre: "93d5a9c0cc3b134b"
-      "796757564":
-        name: "install.sh"
-        size: 20133
-        sha256pre: "d84a3e9aaabae3c2"
-      "796757565":
-        name: "install.ps1"
-        size: 16773
-        sha256pre: "b639e2383a69971b"
-      "796757566":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611261547-arm64.exe.blockmap"
-        size: 176655
-        sha256pre: "c0b840b80ff7111c"
-      "796757568":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-x64.zip"
-        size: 195041103
-        sha256pre: "46ea6e3604689542"
-      "796757570":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611261547-arm64.exe"
-        size: 170529610
-        sha256pre: "b2f43eb483df8940"
-      "796757572":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-x64.dmg"
-        size: 201793473
-        sha256pre: "86e623c35ee9a709"
-      "796757573":
+        size: 5719
+        sha256pre: "8d55ced0feaad641"
+      "899892141":
+        name: "poracode-server-2.0.0-nightly.202612180649-win32-x64.tar.gz.sha256"
+        size: 126
+        sha256pre: "1b28d8ca2cb2f3f0"
+      "899892142":
+        name: "poracode-2.0.0-nightly.202612180649-linux-arm64.tar.gz.sha256"
+        size: 121
+        sha256pre: "9cba582490914268"
+      "899892143":
+        name: "server-artifact-win32-x64.json"
+        size: 3096
+        sha256pre: "e3e2d6cadf945fda"
+      "899892145":
+        name: "standalone-darwin-x64.json"
+        size: 986
+        sha256pre: "5b0a2423615cc93c"
+      "899892146":
+        name: "poracode-tui-win32-arm64.exe"
+        size: 135322624
+        sha256pre: "154febfb2c18dd4d"
+      "899892147":
+        name: "poracode-2.0.0-nightly.202612180649-linux-x64.tar.gz.sha256"
+        size: 119
+        sha256pre: "3b7af660d842e0e0"
+      "899892149":
+        name: "nightly-linux.yml"
+        size: 772
+        sha256pre: "29dad37073e11b56"
+      "899892150":
         name: "Poracode-Nightly-Linux-x86_64.AppImage"
-        size: 190043914
-        sha256pre: "9af981a0df464148"
-      "796757575":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-x64.pacman"
-        size: 189308619
-        sha256pre: "f508800dc0b4a3ab"
-      "796757576":
-        name: "Poracode-Nightly-Setup-2.0.0-nightly.202611261547-x64.exe.blockmap"
-        size: 182259
-        sha256pre: "839b9905ab9e4f10"
-      "796757577":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-amd64.deb"
-        size: 159630024
-        sha256pre: "df5f278f5fdab443"
-      "796757578":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-arm64.zip"
-        size: 189016324
-        sha256pre: "09853ab45b3b9bbc"
-      "796757579":
+        size: 187977315
+        sha256pre: "62267c6aff5159b0"
+      "899892151":
+        name: "poracode-2.0.0-nightly.202612180649-darwin-arm64.tar.gz.sha256"
+        size: 122
+        sha256pre: "1948a3d651f6e8e3"
+      "899892152":
+        name: "nightly.yml"
+        size: 580
+        sha256pre: "45f9a926ca4d56ec"
+      "899892153":
+        name: "install.ps1"
+        size: 16836
+        sha256pre: "70955a72f55815f9"
+      "899892155":
+        name: "install.sh"
+        size: 21743
+        sha256pre: "dd502745e3491eb5"
+      "899892156":
+        name: "Poracode-2.0.0-nightly.202612180649-x64.pacman"
+        size: 189082378
+        sha256pre: "6a084d20641eac69"
+      "899892157":
+        name: "standalone-win32-x64.json"
+        size: 985
+        sha256pre: "e2b82731ae9534d5"
+      "899892158":
+        name: "poracode-2.0.0-nightly.202612180649-darwin-x64.tar.gz"
+        size: 68569403
+        sha256pre: "8536b386d5778823"
+      "899892159":
         name: "Poracode-Nightly-Linux-arm64.AppImage"
-        size: 189862375
-        sha256pre: "9d282ea2bc5d8b66"
-      "796757580":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-x64.zip.blockmap"
-        size: 205714
-        sha256pre: "06a848c24cf146b2"
-      "796757581":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-aarch64.pacman"
-        size: 189875643
-        sha256pre: "6efaef13e491ecfe"
-      "796757582":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-arm64.deb"
-        size: 152529456
-        sha256pre: "804f375bf00c6ef8"
-      "796757583":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-arm64.zip.blockmap"
-        size: 197697
-        sha256pre: "fd217f0fca0fd3e2"
-      "796757584":
-        name: "Poracode-Nightly-2.0.0-nightly.202611261547-arm64.dmg"
-        size: 195770636
-        sha256pre: "8587096f93b2fa7d"
+        size: 184464268
+        sha256pre: "261a01ac6b57f493"
+      "899892160":
+        name: "nightly-linux-arm64.yml"
+        size: 774
+        sha256pre: "499045dca71b77fc"
+      "899892161":
+        name: "poracode-2.0.0-nightly.202612180649-win32-x64.zip.sha256"
+        size: 116
+        sha256pre: "b9bf3a1e6ef9f8ea"
+      "899892162":
+        name: "nightly-mac.yml"
+        size: 607
+        sha256pre: "9656f9607873172f"
+      "899892163":
+        name: "poracode-2.0.0-nightly.202612180649-linux-arm64.tar.gz"
+        size: 99546610
+        sha256pre: "44d029503434d169"
+      "899892164":
+        name: "Poracode-2.0.0-nightly.202612180649-aarch64.pacman"
+        size: 186618994
+        sha256pre: "dd4572e4998f77d8"
+      "899892165":
+        name: "Poracode-2.0.0-nightly.202612180649-x64.zip.blockmap"
+        size: 209417
+        sha256pre: "dd1fd8432ff7e28e"
+      "899892166":
+        name: "poracode-2.0.0-nightly.202612180649-darwin-arm64.tar.gz"
+        size: 68569368
+        sha256pre: "2bfc053c0f5aa414"
+      "899892167":
+        name: "Poracode-2.0.0-nightly.202612180649-x64.exe.blockmap"
+        size: 225651
+        sha256pre: "248b90136fe561b6"
+      "899892168":
+        name: "poracode-tui-linux-arm64"
+        size: 144493560
+        sha256pre: "8b97bd4d84bee2cf"
+      "899892169":
+        name: "Poracode-2.0.0-nightly.202612180649-arm64.exe"
+        size: 209180410
+        sha256pre: "6c71b25b75046b49"
+      "899892171":
+        name: "Poracode-2.0.0-nightly.202612180649-x64.zip"
+        size: 198150290
+        sha256pre: "9c1f6229abe1b722"
+      "899892172":
+        name: "Poracode-2.0.0-nightly.202612180649-x64.exe"
+        size: 215190923
+        sha256pre: "e1dbcd2ecd8a5759"
+      "899892173":
+        name: "Poracode-2.0.0-nightly.202612180649-arm64.exe.blockmap"
+        size: 219644
+        sha256pre: "3ff49d76868535a8"
+      "899892175":
+        name: "Poracode-2.0.0-nightly.202612180649-arm64.deb"
+        size: 150489076
+        sha256pre: "323540cf8d3643e8"
+      "899892176":
+        name: "Poracode-2.0.0-nightly.202612180649-x64.dmg"
+        size: 204408137
+        sha256pre: "ad603b065854aef2"
+      "899892177":
+        name: "Poracode-2.0.0-nightly.202612180649-arm64.zip.blockmap"
+        size: 201827
+        sha256pre: "5f689547368ef009"
+      "899892178":
+        name: "Poracode-2.0.0-nightly.202612180649-amd64.deb"
+        size: 161736392
+        sha256pre: "107575a579812f6f"
+      "899892179":
+        name: "poracode-2.0.0-nightly.202612180649-linux-x64.tar.gz"
+        size: 99573693
+        sha256pre: "4dd56cfe47c23433"
+      "899892180":
+        name: "Poracode-2.0.0-nightly.202612180649-arm64.dmg"
+        size: 198302647
+        sha256pre: "a62c35f8eb92067e"
+      "899892181":
+        name: "Poracode-2.0.0-nightly.202612180649-arm64.zip"
+        size: 192049284
+        sha256pre: "7d8b76d5b185d7b7"

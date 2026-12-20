@@ -4,50 +4,6 @@ repository: "Wyze3306/BedrockOnLinux"
 observation: "apps"
 history_complete: true
 releases:
-  "460929357":
-    tag: "xodus-64d39eb87a56-p15-aarch64"
-    title: "xodus-cli 64d39eb87a56-p15-aarch64 (from source)"
-    published_at: "2026-11-27T18:11:36Z"
-    prerelease: true
-    assets:
-      "801537423":
-        name: "xodus-cli-64d39eb87a56-p15-aarch64.tar.gz.sha256"
-        size: 108
-        sha256pre: "dcdc0b10701421bb"
-      "801537426":
-        name: "xodus-cli-64d39eb87a56-p15-aarch64.tar.gz"
-        size: 6901843
-        sha256pre: "9720e533f3e464be"
-      "801537427":
-        name: "xodus-webview-trixie-2-aarch64.tar.xz.sha256"
-        size: 104
-        sha256pre: "2efce9efc5ca252f"
-      "801537428":
-        name: "xodus-src-64d39eb87a56-p15.tar.gz.sha256"
-        size: 100
-        sha256pre: "3d93542313cbd6db"
-      "801537429":
-        name: "xodus-src-64d39eb87a56-p15.tar.gz"
-        size: 3000026
-        sha256pre: "b70ea35dea22be39"
-      "801537433":
-        name: "xodus-webview-trixie-2-aarch64.tar.xz"
-        size: 74636812
-        sha256pre: "ed7fa489eca99468"
-  "460991843":
-    tag: "vkd3d-arm64x-3.0.1-nv-dgc-3bd519b4cb37"
-    title: "vkd3d-proton universal DGC 3.0.1 (ARM64X, experimental)"
-    published_at: "2026-11-27T19:29:40Z"
-    prerelease: true
-    assets:
-      "801777394":
-        name: "vkd3d-arm64x-3.0.1-nv-dgc.tar.gz.sha256"
-        size: 99
-        sha256pre: "a0c93147499266ef"
-      "801777395":
-        name: "vkd3d-arm64x-3.0.1-nv-dgc.tar.gz"
-        size: 3818151
-        sha256pre: "4bc85125a674e836"
   "461035177":
     tag: "winegdk-75637b674e1f-1ca76fabc4d8-stripped-aarch64"
     title: "WineGDK prefix winegdk-75637b674e1f-1ca76fabc4d8-stripped-aarch64"
@@ -128,44 +84,70 @@ releases:
         name: "GDK-Proton-xuser-wow64-archs-native30.tar.gz.sha256"
         size: 111
         sha256pre: "4a1c4e2b40132fe8"
-  "470468226":
-    tag: "nightly"
-    title: "BedrockOnLinux nightly 2.3.1 (2026-12-05, 8ed2e52)"
-    published_at: "2026-12-05T16:21:40Z"
-    prerelease: true
-    assets:
-      "837356314":
-        name: "BedrockOnLinux-2.3.1-x86_64.AppImage"
-        size: 174418424
-        sha256pre: "5d315d3aaecb2a2c"
-      "837356315":
-        name: "BedrockOnLinux-2.3.1-x86_64.flatpak"
-        size: 94454936
-        sha256pre: "ca4eac931cf07284"
-      "837356316":
-        name: "bedrock-on-linux-2.3.1-1.x86_64.rpm"
-        size: 97227763
-        sha256pre: "cc437cd7f681e5a4"
-      "837356318":
-        name: "BedrockOnLinux-2.3.1-x86_64.AppImage.zsync"
-        size: 298325
-        sha256pre: "2c7fd4a7921f2c34"
-      "837356320":
-        name: "BedrockOnLinux-2.3.1-SHA256SUMS"
-        size: 608
-        sha256pre: "21b74e96f8247cde"
-      "837356321":
-        name: "bedrock-on-linux_2.3.1_amd64.deb"
-        size: 70286226
-        sha256pre: "aaa7de46cb4d3417"
-      "837356329":
-        name: "BedrockOnLinux-2.3.1-inputs.sha256"
-        size: 215
-        sha256pre: "8cf5ca472e4f48cb"
-      "837356330":
-        name: "bedrock-on-linux-2.3.1.pyz"
-        size: 1583369
-        sha256pre: "380558351e9787ad"
+      "852272898":
+        name: "winegdk-prefix-75637b674e1f-bc26476365d6-stripped.tar.gz"
+        size: 112028283
+        sha256pre: "f2d4af6f6aae913b"
+      "852273210":
+        name: "winegdk-prefix-75637b674e1f-bc26476365d6-stripped.tar.gz.sha256"
+        size: 123
+        sha256pre: "e6c6b49da7eb17fe"
+      "852276361":
+        name: "wine-uwp-v2026.11.17-p6-229c030a02b9-x86_64.tar.xz"
+        size: 77945288
+        sha256pre: "229c030a02b9a9b0"
+      "852276583":
+        name: "wine-uwp-v2026.11.17-p6-229c030a02b9-x86_64.tar.xz.sha256"
+        size: 117
+        sha256pre: "476329f2b2fb3c31"
+      "852276671":
+        name: "wine-uwp-src-v2026.11.17-p6-229c030a02b9.tar.xz"
+        size: 47683520
+        sha256pre: "755e0f7b78ad0617"
+      "852276825":
+        name: "wine-uwp-src-v2026.11.17-p6-229c030a02b9.tar.xz.sha256"
+        size: 114
+        sha256pre: "0e2bb295159fcd2f"
+      "852294599":
+        name: "GDK-Proton-xuser-wow64-archs-native31.tar.gz"
+        size: 417279746
+        sha256pre: "80852ba9db9e0b45"
+      "852295682":
+        name: "GDK-Proton-xuser-wow64-archs-native31.tar.gz.sha256"
+        size: 111
+        sha256pre: "b10f0248ff0e5777"
+      "860867267":
+        name: "winegdk-prefix-75637b674e1f-a55a60011f72-stripped-aarch64.tar.gz"
+        size: 185130624
+        sha256pre: "4303be484cd420f8"
+      "860867740":
+        name: "winegdk-prefix-75637b674e1f-a55a60011f72-stripped-aarch64.tar.gz.sha256"
+        size: 131
+        sha256pre: "8d139903b91b4894"
+      "860891376":
+        name: "winegdk-prefix-75637b674e1f-a55a60011f72-stripped.tar.gz"
+        size: 112028389
+        sha256pre: "790b8edec1747816"
+      "860891690":
+        name: "winegdk-prefix-75637b674e1f-a55a60011f72-stripped.tar.gz.sha256"
+        size: 123
+        sha256pre: "1cfc4a8389446c04"
+      "860925099":
+        name: "GDK-Proton-xuser-wow64-archs-native32.tar.gz"
+        size: 417272505
+        sha256pre: "2c0d2275b44de4b5"
+      "860926305":
+        name: "GDK-Proton-xuser-wow64-archs-native32.tar.gz.sha256"
+        size: 111
+        sha256pre: "150c2f52a1b65f21"
+      "860931669":
+        name: "GDK-Proton-xuser-arm64ec-native2.tar.gz"
+        size: 547255387
+        sha256pre: "4c048682d0bf2dba"
+      "860933013":
+        name: "GDK-Proton-xuser-arm64ec-native2.tar.gz.sha256"
+        size: 106
+        sha256pre: "387738e84b75d84c"
   "470650661":
     tag: "v3.0.0"
     title: "BedrockOnLinux 3.0.0"
@@ -204,3 +186,117 @@ releases:
         name: "BedrockOnLinux-3.0.0-x86_64.flatpak"
         size: 85390568
         sha256pre: "f46b68c2967be719"
+  "474360396":
+    tag: "v3.0.1"
+    title: "BedrockOnLinux 3.0.1"
+    published_at: "2026-12-08T21:30:56Z"
+    prerelease: false
+    assets:
+      "852384210":
+        name: "BedrockOnLinux-3.0.1-inputs.sha256"
+        size: 215
+        sha256pre: "d0354bae5c59cab0"
+      "852384211":
+        name: "bedrock-on-linux-3.0.1-1.x86_64.rpm"
+        size: 98979040
+        sha256pre: "4865583097e860d4"
+      "852384212":
+        name: "bedrock-on-linux-3.0.1.pyz"
+        size: 5752231
+        sha256pre: "c19ed1e4603e302f"
+      "852384215":
+        name: "BedrockOnLinux-3.0.1-x86_64.AppImage.zsync"
+        size: 301125
+        sha256pre: "7d1772d7deba18c4"
+      "852384219":
+        name: "BedrockOnLinux-3.0.1-x86_64.flatpak"
+        size: 85675360
+        sha256pre: "3d4f6e03dd7c86b8"
+      "852384221":
+        name: "BedrockOnLinux-3.0.1-x86_64.AppImage"
+        size: 176056824
+        sha256pre: "487a0251eb592ae1"
+      "852384225":
+        name: "bedrock-on-linux_3.0.1_amd64.deb"
+        size: 71679352
+        sha256pre: "808a148cae918955"
+      "852384231":
+        name: "BedrockOnLinux-3.0.1-SHA256SUMS"
+        size: 608
+        sha256pre: "eb5d6933410164c4"
+  "476896451":
+    tag: "v3.0.2"
+    title: "BedrockOnLinux 3.0.2"
+    published_at: "2026-12-10T15:34:10Z"
+    prerelease: false
+    assets:
+      "861027430":
+        name: "BedrockOnLinux-3.0.2-SHA256SUMS"
+        size: 608
+        sha256pre: "a9abcd2b817c0c7d"
+      "861027442":
+        name: "bedrock-on-linux-3.0.2.pyz"
+        size: 6124568
+        sha256pre: "dbbf9f10d5090d02"
+      "861027444":
+        name: "bedrock-on-linux_3.0.2_amd64.deb"
+        size: 71888366
+        sha256pre: "47d02f3b3f437db2"
+      "861027451":
+        name: "BedrockOnLinux-3.0.2-x86_64.flatpak"
+        size: 85853248
+        sha256pre: "6d1b435cca96b056"
+      "861027453":
+        name: "BedrockOnLinux-3.0.2-inputs.sha256"
+        size: 215
+        sha256pre: "6504a4a8f9508c0d"
+      "861027460":
+        name: "bedrock-on-linux-3.0.2-1.x86_64.rpm"
+        size: 99209331
+        sha256pre: "88ebcbb3146de08d"
+      "861027463":
+        name: "BedrockOnLinux-3.0.2-x86_64.AppImage"
+        size: 176294392
+        sha256pre: "807f5b2aba78915b"
+      "861027472":
+        name: "BedrockOnLinux-3.0.2-x86_64.AppImage.zsync"
+        size: 301531
+        sha256pre: "58b403eeb84161a9"
+  "490039879":
+    tag: "nightly"
+    title: "Daily test build, not for playing (BedrockOnLinux 3.0.2, 2026-12-20, b1ad99a)"
+    published_at: "2026-12-20T13:16:57Z"
+    prerelease: true
+    assets:
+      "910758779":
+        name: "BedrockOnLinux-3.0.2-inputs.sha256"
+        size: 215
+        sha256pre: "6504a4a8f9508c0d"
+      "910758781":
+        name: "bedrock-on-linux-3.0.2-1.x86_64.rpm"
+        size: 99945427
+        sha256pre: "b1af8e648c059a12"
+      "910758782":
+        name: "BedrockOnLinux-3.0.2-x86_64.flatpak"
+        size: 96459536
+        sha256pre: "6c23145a959d3098"
+      "910758783":
+        name: "BedrockOnLinux-3.0.2-SHA256SUMS"
+        size: 608
+        sha256pre: "d6663045ae9dfee0"
+      "910758784":
+        name: "bedrock-on-linux_3.0.2_amd64.deb"
+        size: 72274108
+        sha256pre: "c69f8333e1c81522"
+      "910758786":
+        name: "BedrockOnLinux-3.0.2-x86_64.AppImage.zsync"
+        size: 302805
+        sha256pre: "6161103b0a606bf6"
+      "910758787":
+        name: "BedrockOnLinux-3.0.2-x86_64.AppImage"
+        size: 177039864
+        sha256pre: "f8a3aa134ae9c552"
+      "910758788":
+        name: "bedrock-on-linux-3.0.2.pyz"
+        size: 8605437
+        sha256pre: "cfb95e142538c4d1"

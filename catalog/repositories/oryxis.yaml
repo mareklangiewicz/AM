@@ -4,948 +4,1000 @@ repository: "wilsonglasser/oryxis"
 observation: "apps"
 history_complete: true
 releases:
-  "415509480":
-    tag: "v0.21.0"
-    published_at: "2026-10-17T01:18:26Z"
+  "472965827":
+    tag: "mcp-v0.1.17"
+    published_at: "2026-12-07T22:21:01Z"
     prerelease: false
     assets:
-      "649157997":
+      "847623781":
+        name: "oryxis-mcp-linux-aarch64.size"
+        size: 9
+        sha256pre: "2aaaf4ff3defe18f"
+      "847623782":
+        name: "oryxis-mcp-linux-aarch64.sig"
+        size: 89
+        sha256pre: "e5b6fd13e6c7ba8d"
+      "847623785":
+        name: "oryxis-mcp-linux-aarch64"
+        size: 11277768
+        sha256pre: "445ec13dee3c080c"
+      "847623786":
+        name: "oryxis-mcp-linux-aarch64.sha256"
+        size: 65
+        sha256pre: "d91319e2b98f85d8"
+      "847625827":
+        name: "oryxis-mcp-linux-x86_64.sig"
+        size: 89
+        sha256pre: "05a348dca281d3ea"
+      "847625828":
+        name: "oryxis-mcp-linux-x86_64"
+        size: 13127632
+        sha256pre: "bbe9a7dadd4f5d9b"
+      "847625832":
+        name: "oryxis-mcp-linux-x86_64.sha256"
+        size: 65
+        sha256pre: "2ccb43b332d81161"
+      "847625833":
+        name: "oryxis-mcp-linux-x86_64.size"
+        size: 9
+        sha256pre: "c67e9399a2827d5f"
+      "847629622":
+        name: "oryxis-mcp-macos-aarch64.sha256"
+        size: 65
+        sha256pre: "ebbd64d8868c8d3f"
+      "847629625":
+        name: "oryxis-mcp-macos-aarch64.sig"
+        size: 89
+        sha256pre: "677e478798cfd6eb"
+      "847629626":
+        name: "oryxis-mcp-macos-aarch64.size"
+        size: 9
+        sha256pre: "eadbb92f02e39915"
+      "847629632":
+        name: "oryxis-mcp-macos-aarch64"
+        size: 11360152
+        sha256pre: "c2647802a68016b8"
+      "847634828":
+        name: "oryxis-mcp-windows-aarch64.exe.sig"
+        size: 89
+        sha256pre: "5803dd7d1208a67e"
+      "847634829":
+        name: "oryxis-mcp-windows-aarch64.exe.sha256"
+        size: 65
+        sha256pre: "6ef125783d36b6b7"
+      "847634831":
+        name: "oryxis-mcp-windows-aarch64.exe.size"
+        size: 9
+        sha256pre: "13a00871ece35579"
+      "847634832":
+        name: "oryxis-mcp-windows-aarch64.exe"
+        size: 12554240
+        sha256pre: "e928fb5e676c1a81"
+      "847636101":
+        name: "oryxis-mcp-windows-x86_64.exe.size"
+        size: 9
+        sha256pre: "0b28865f548f45c6"
+      "847636105":
+        name: "oryxis-mcp-windows-x86_64.exe.sha256"
+        size: 65
+        sha256pre: "dd20f3844537a88d"
+      "847636107":
+        name: "oryxis-mcp-windows-x86_64.exe.sig"
+        size: 89
+        sha256pre: "cf6ec6270176dbea"
+      "847636111":
+        name: "oryxis-mcp-windows-x86_64.exe"
+        size: 14268416
+        sha256pre: "81ffb056a7e6e294"
+      "847637857":
+        name: "mcp.json"
+        size: 2300
+        sha256pre: "645e5d96d8bd702e"
+  "473021828":
+    tag: "mcp-v0.1.18"
+    published_at: "2026-12-07T23:26:55Z"
+    prerelease: false
+    assets:
+      "847830403":
+        name: "oryxis-mcp-linux-x86_64.sha256"
+        size: 65
+        sha256pre: "68906fec83993adf"
+      "847830404":
+        name: "oryxis-mcp-linux-x86_64.sig"
+        size: 89
+        sha256pre: "93da84deb9d14a0d"
+      "847830405":
+        name: "oryxis-mcp-linux-x86_64.size"
+        size: 9
+        sha256pre: "3875a16c2707bea5"
+      "847830406":
+        name: "oryxis-mcp-linux-x86_64"
+        size: 13681200
+        sha256pre: "45f1a5bb963b2618"
+      "847831730":
+        name: "oryxis-mcp-linux-aarch64"
+        size: 11703752
+        sha256pre: "6f035308785c0402"
+      "847831731":
+        name: "oryxis-mcp-linux-aarch64.sha256"
+        size: 65
+        sha256pre: "27b5c805558f6069"
+      "847831733":
+        name: "oryxis-mcp-linux-aarch64.size"
+        size: 9
+        sha256pre: "a891677a228ac4fa"
+      "847831734":
+        name: "oryxis-mcp-linux-aarch64.sig"
+        size: 89
+        sha256pre: "f4d6fe1137b1b6ad"
+      "847839426":
+        name: "oryxis-mcp-windows-aarch64.exe.sig"
+        size: 89
+        sha256pre: "2100386e6ac03d7d"
+      "847839427":
+        name: "oryxis-mcp-windows-aarch64.exe.size"
+        size: 9
+        sha256pre: "12b363d520d8df3c"
+      "847839428":
+        name: "oryxis-mcp-windows-aarch64.exe.sha256"
+        size: 65
+        sha256pre: "3ec0b0e1359e8445"
+      "847839430":
+        name: "oryxis-mcp-windows-aarch64.exe"
+        size: 12973056
+        sha256pre: "04fcf9370e17c349"
+      "847839638":
+        name: "oryxis-mcp-windows-x86_64.exe"
+        size: 14810112
+        sha256pre: "58648c2151095c87"
+      "847839639":
+        name: "oryxis-mcp-windows-x86_64.exe.sha256"
+        size: 65
+        sha256pre: "f46c7f5a2bd169b4"
+      "847839640":
+        name: "oryxis-mcp-windows-x86_64.exe.size"
+        size: 9
+        sha256pre: "75efa227c9665ef8"
+      "847839641":
+        name: "oryxis-mcp-windows-x86_64.exe.sig"
+        size: 89
+        sha256pre: "7dc89c5a2214f485"
+      "847866674":
+        name: "oryxis-mcp-macos-aarch64.size"
+        size: 9
+        sha256pre: "46240f172ba108c7"
+      "847866675":
+        name: "oryxis-mcp-macos-aarch64.sha256"
+        size: 65
+        sha256pre: "629678261f732716"
+      "847866676":
+        name: "oryxis-mcp-macos-aarch64"
+        size: 11776344
+        sha256pre: "8f21c0d30eadb89c"
+      "847866677":
+        name: "oryxis-mcp-macos-aarch64.sig"
+        size: 89
+        sha256pre: "9e45ff38f80adc7a"
+      "847868441":
+        name: "mcp.json"
+        size: 2300
+        sha256pre: "0f62cd015daef255"
+  "473258003":
+    tag: "mcp-v0.1.19"
+    published_at: "2026-12-08T05:01:25Z"
+    prerelease: false
+    assets:
+      "848823643":
+        name: "oryxis-mcp-linux-aarch64"
+        size: 11691464
+        sha256pre: "fd6edc4c617ffca7"
+      "848823645":
+        name: "oryxis-mcp-linux-aarch64.size"
+        size: 9
+        sha256pre: "b75ee0f32d6d52fe"
+      "848823646":
+        name: "oryxis-mcp-linux-aarch64.sig"
+        size: 89
+        sha256pre: "782bcec26b29308d"
+      "848823654":
+        name: "oryxis-mcp-linux-aarch64.sha256"
+        size: 65
+        sha256pre: "26e4f2bfd72731f1"
+      "848824835":
+        name: "oryxis-mcp-linux-x86_64.sha256"
+        size: 65
+        sha256pre: "b8b9bbb09e059d2b"
+      "848824837":
+        name: "oryxis-mcp-linux-x86_64.size"
+        size: 9
+        sha256pre: "5cda22df236c177f"
+      "848824838":
+        name: "oryxis-mcp-linux-x86_64.sig"
+        size: 89
+        sha256pre: "a39ebb2ed16f6458"
+      "848824842":
+        name: "oryxis-mcp-linux-x86_64"
+        size: 13686064
+        sha256pre: "33072093f205f7a1"
+      "848827149":
+        name: "oryxis-mcp-macos-aarch64.size"
+        size: 9
+        sha256pre: "2ccb9ad8d9bc6c1d"
+      "848827151":
+        name: "oryxis-mcp-macos-aarch64"
+        size: 11776392
+        sha256pre: "5b1c1ed4a16f25e2"
+      "848827152":
+        name: "oryxis-mcp-macos-aarch64.sha256"
+        size: 65
+        sha256pre: "bd3d3ecf61ada45a"
+      "848827154":
+        name: "oryxis-mcp-macos-aarch64.sig"
+        size: 89
+        sha256pre: "2ef83c16286b89d5"
+      "848836707":
+        name: "oryxis-mcp-windows-x86_64.exe.size"
+        size: 9
+        sha256pre: "d062fbaa1f9d8dee"
+      "848836708":
+        name: "oryxis-mcp-windows-x86_64.exe.sig"
+        size: 89
+        sha256pre: "0a26e82369c053fa"
+      "848836709":
+        name: "oryxis-mcp-windows-x86_64.exe"
+        size: 14811648
+        sha256pre: "92fc41ef1defe031"
+      "848836710":
+        name: "oryxis-mcp-windows-x86_64.exe.sha256"
+        size: 65
+        sha256pre: "ae84fdc5a42161af"
+      "848838758":
+        name: "oryxis-mcp-windows-aarch64.exe.sha256"
+        size: 65
+        sha256pre: "7d615ccf09bf222a"
+      "848838759":
+        name: "oryxis-mcp-windows-aarch64.exe.size"
+        size: 9
+        sha256pre: "2ad75f6b57882c2c"
+      "848838763":
+        name: "oryxis-mcp-windows-aarch64.exe"
+        size: 12975104
+        sha256pre: "03cc714cf9bc0ff2"
+      "848838764":
+        name: "oryxis-mcp-windows-aarch64.exe.sig"
+        size: 89
+        sha256pre: "cde5305e730cb0ef"
+      "848840765":
+        name: "mcp.json"
+        size: 2300
+        sha256pre: "0b85e4311f97c498"
+  "474727586":
+    tag: "mcp-v0.1.20"
+    published_at: "2026-12-09T05:32:51Z"
+    prerelease: false
+    assets:
+      "853897004":
+        name: "oryxis-mcp-linux-aarch64.size"
+        size: 9
+        sha256pre: "e546a8a8aef85df0"
+      "853897005":
+        name: "oryxis-mcp-linux-aarch64.sig"
+        size: 89
+        sha256pre: "362850b6ee2ce007"
+      "853897009":
+        name: "oryxis-mcp-linux-aarch64.sha256"
+        size: 65
+        sha256pre: "2d45e8ae6e6ec86c"
+      "853897010":
+        name: "oryxis-mcp-linux-aarch64"
+        size: 11695560
+        sha256pre: "214daff3c04dc824"
+      "853898794":
+        name: "oryxis-mcp-macos-x86_64.sha256"
+        size: 65
+        sha256pre: "8a31a220f6eea0e8"
+      "853898796":
+        name: "oryxis-mcp-macos-x86_64.sig"
+        size: 89
+        sha256pre: "92331cf783c09113"
+      "853898798":
+        name: "oryxis-mcp-macos-x86_64.size"
+        size: 9
+        sha256pre: "c1c1f8028b3d362e"
+      "853898799":
+        name: "oryxis-mcp-macos-x86_64"
+        size: 13476408
+        sha256pre: "fa9fa253de3baf0d"
+      "853898888":
+        name: "oryxis-mcp-linux-x86_64.size"
+        size: 9
+        sha256pre: "39ad699f9216e45b"
+      "853898891":
+        name: "oryxis-mcp-linux-x86_64.sig"
+        size: 89
+        sha256pre: "736597c53a1af0b4"
+      "853898893":
+        name: "oryxis-mcp-linux-x86_64.sha256"
+        size: 65
+        sha256pre: "75ef3c5b111806e9"
+      "853898895":
+        name: "oryxis-mcp-linux-x86_64"
+        size: 13690160
+        sha256pre: "6ae622875c4a2296"
+      "853901564":
+        name: "oryxis-mcp-macos-aarch64.sig"
+        size: 89
+        sha256pre: "cda7f5ceda73a690"
+      "853901565":
+        name: "oryxis-mcp-macos-aarch64.size"
+        size: 9
+        sha256pre: "00c56b44258077c5"
+      "853901566":
+        name: "oryxis-mcp-macos-aarch64.sha256"
+        size: 65
+        sha256pre: "227ab34b3c146038"
+      "853901567":
+        name: "oryxis-mcp-macos-aarch64"
+        size: 11776424
+        sha256pre: "b99d0ccd82c78740"
+      "853905736":
+        name: "oryxis-mcp-windows-aarch64.exe.sha256"
+        size: 65
+        sha256pre: "75dc07de352fcba4"
+      "853905740":
+        name: "oryxis-mcp-windows-aarch64.exe.size"
+        size: 9
+        sha256pre: "b66941e2bc658e38"
+      "853905745":
+        name: "oryxis-mcp-windows-aarch64.exe"
+        size: 12987904
+        sha256pre: "f8734fcb2806ff5c"
+      "853905747":
+        name: "oryxis-mcp-windows-aarch64.exe.sig"
+        size: 89
+        sha256pre: "7e0654d5a29309df"
+      "853908573":
+        name: "oryxis-mcp-windows-x86_64.exe"
+        size: 14838784
+        sha256pre: "9bcf7273995cb40b"
+      "853908574":
+        name: "oryxis-mcp-windows-x86_64.exe.size"
+        size: 9
+        sha256pre: "d0d00514cb92b6cd"
+      "853908575":
+        name: "oryxis-mcp-windows-x86_64.exe.sha256"
+        size: 65
+        sha256pre: "c9e9492cc3257ad2"
+      "853908578":
+        name: "oryxis-mcp-windows-x86_64.exe.sig"
+        size: 89
+        sha256pre: "5c6de4ada391b233"
+      "853928710":
+        name: "mcp.json"
+        size: 2718
+        sha256pre: "96f0a42129915dc8"
+  "480798271":
+    tag: "mcp-v0.1.21"
+    published_at: "2026-12-13T20:53:30Z"
+    prerelease: false
+    assets:
+      "876357450":
+        name: "oryxis-mcp-linux-aarch64.sig"
+        size: 89
+        sha256pre: "6a79f430ad35517b"
+      "876357456":
+        name: "oryxis-mcp-linux-aarch64.sha256"
+        size: 65
+        sha256pre: "ce72c9243509b843"
+      "876357461":
+        name: "oryxis-mcp-linux-aarch64.size"
+        size: 9
+        sha256pre: "82e29f3ef34ca7e9"
+      "876357462":
+        name: "oryxis-mcp-linux-aarch64"
+        size: 11786520
+        sha256pre: "2e22f52ae74affea"
+      "876358997":
+        name: "oryxis-mcp-macos-x86_64.size"
+        size: 9
+        sha256pre: "b2fb533dbd37a4d4"
+      "876359000":
+        name: "oryxis-mcp-macos-x86_64.sig"
+        size: 89
+        sha256pre: "37a7dd2dc9d876e7"
+      "876359003":
+        name: "oryxis-mcp-macos-x86_64.sha256"
+        size: 65
+        sha256pre: "2e265933f95bbd46"
+      "876359004":
+        name: "oryxis-mcp-macos-x86_64"
+        size: 13563112
+        sha256pre: "adf4c1c0bd547517"
+      "876360403":
+        name: "oryxis-mcp-linux-x86_64.sig"
+        size: 89
+        sha256pre: "2ec8f872e2722e73"
+      "876360407":
+        name: "oryxis-mcp-linux-x86_64.size"
+        size: 9
+        sha256pre: "a32be406a42d4db0"
+      "876360410":
+        name: "oryxis-mcp-linux-x86_64"
+        size: 13770096
+        sha256pre: "fbf73e6824f0d768"
+      "876360417":
+        name: "oryxis-mcp-linux-x86_64.sha256"
+        size: 65
+        sha256pre: "996d0d36c6fdbc57"
+      "876364741":
+        name: "oryxis-mcp-macos-aarch64.sha256"
+        size: 65
+        sha256pre: "c199a1f048407aa5"
+      "876364742":
+        name: "oryxis-mcp-macos-aarch64.size"
+        size: 9
+        sha256pre: "66aa7867d817d6f9"
+      "876364743":
+        name: "oryxis-mcp-macos-aarch64.sig"
+        size: 89
+        sha256pre: "98c772d17135d5de"
+      "876364745":
+        name: "oryxis-mcp-macos-aarch64"
+        size: 11843288
+        sha256pre: "141b05a376cb9a64"
+      "876367254":
+        name: "oryxis-mcp-windows-aarch64.exe.sha256"
+        size: 65
+        sha256pre: "6223eaa88bc9345b"
+      "876367255":
+        name: "oryxis-mcp-windows-aarch64.exe.size"
+        size: 9
+        sha256pre: "6a38ac026774dad5"
+      "876367256":
+        name: "oryxis-mcp-windows-aarch64.exe.sig"
+        size: 89
+        sha256pre: "843e0d5f690acab3"
+      "876367260":
+        name: "oryxis-mcp-windows-aarch64.exe"
+        size: 13044736
+        sha256pre: "4da969c6c4349273"
+      "876372229":
+        name: "oryxis-mcp-windows-x86_64.exe.size"
+        size: 9
+        sha256pre: "720f3dbe42144b21"
+      "876372232":
+        name: "oryxis-mcp-windows-x86_64.exe.sig"
+        size: 89
+        sha256pre: "82d99c6971a4b5b3"
+      "876372234":
+        name: "oryxis-mcp-windows-x86_64.exe"
+        size: 14945792
+        sha256pre: "d43e1ff79441fc8f"
+      "876372235":
+        name: "oryxis-mcp-windows-x86_64.exe.sha256"
+        size: 65
+        sha256pre: "ff8156ed0a63fa70"
+      "876373895":
+        name: "mcp.json"
+        size: 2718
+        sha256pre: "dc0abb08af11b633"
+  "480830236":
+    tag: "v0.24.0"
+    published_at: "2026-12-13T21:37:27Z"
+    prerelease: false
+    assets:
+      "876513994":
         name: "oryxis-linux-x86_64.deb"
-        size: 25618152
-        sha256pre: "17457cce0dc07ae5"
-      "649157998":
-        name: "oryxis-linux-aarch64.tar.gz"
-        size: 37536495
-        sha256pre: "161cdafa5de189bc"
-      "649157999":
-        name: "oryxis-linux-x86_64.AppImage"
-        size: 35703288
-        sha256pre: "705ed416b58cedfa"
-      "649158000":
-        name: "oryxis-linux-aarch64.deb"
-        size: 22754524
-        sha256pre: "4ced10e7f0618004"
-      "649158003":
-        name: "oryxis-setup-aarch64.exe"
-        size: 34820201
-        sha256pre: "22fa76701c94fb5c"
-      "649158004":
-        name: "oryxis-setup-x86_64.exe.sig"
+        size: 30218488
+        sha256pre: "af64935eae77e55f"
+      "876513995":
+        name: "oryxis-macos-x86_64.tar.gz.sig"
         size: 89
-        sha256pre: "c58da32c04ce514e"
-      "649158006":
+        sha256pre: "46f3e77952ff9765"
+      "876513996":
+        name: "oryxis-macos-x86_64.dmg.sig"
+        size: 89
+        sha256pre: "5d4872e31e535378"
+      "876513997":
         name: "oryxis-macos-aarch64.tar.gz"
-        size: 33386543
-        sha256pre: "09fc814119b17261"
-      "649158007":
-        name: "oryxis-user-setup-aarch64.exe"
-        size: 34820399
-        sha256pre: "1f86627253dc0e61"
-      "649158008":
-        name: "oryxis-setup-x86_64.exe"
-        size: 35498488
-        sha256pre: "05d7a4d5e929b18e"
-      "649158010":
-        name: "oryxis-user-setup-aarch64.exe.sig"
-        size: 89
-        sha256pre: "5924fbc1ae1c7d89"
-      "649158011":
-        name: "oryxis-user-setup-x86_64.exe"
-        size: 35498687
-        sha256pre: "9862611ace6cef26"
-      "649158012":
-        name: "oryxis-linux-x86_64.deb.sig"
-        size: 89
-        sha256pre: "5bab5a37f6983a78"
-      "649158013":
-        name: "oryxis-setup-aarch64.exe.sig"
-        size: 89
-        sha256pre: "22fae3218a05b748"
-      "649158014":
-        name: "oryxis-linux-x86_64.tar.gz.sig"
-        size: 89
-        sha256pre: "a405c3a4fa187c39"
-      "649158015":
-        name: "oryxis-linux-aarch64.AppImage.sig"
-        size: 89
-        sha256pre: "a0d81cec978d7c56"
-      "649158016":
-        name: "oryxis-windows-x86_64.zip.sig"
-        size: 89
-        sha256pre: "32a59d7399b0c217"
-      "649158017":
-        name: "oryxis-linux-x86_64.tar.gz"
-        size: 38151232
-        sha256pre: "837eb64585d82bb9"
-      "649158021":
-        name: "oryxis-linux-aarch64.tar.gz.sig"
-        size: 89
-        sha256pre: "b47158fe6aa35593"
-      "649158022":
-        name: "oryxis-linux-aarch64.AppImage"
-        size: 35297800
-        sha256pre: "488688f0cd40a8ff"
-      "649158023":
-        name: "oryxis-windows-x86_64.zip"
-        size: 36594493
-        sha256pre: "b7d0db8eb00bbfa8"
-      "649158024":
-        name: "oryxis-macos-aarch64.dmg.sig"
-        size: 89
-        sha256pre: "2a28f614c8be337d"
-      "649158026":
-        name: "oryxis-linux-aarch64.deb.sig"
-        size: 89
-        sha256pre: "7b59aa972b7daac3"
-      "649158028":
-        name: "oryxis-macos-aarch64.dmg"
-        size: 37618192
-        sha256pre: "4e4f950338355126"
-      "649158031":
-        name: "oryxis-windows-aarch64.zip"
-        size: 35997017
-        sha256pre: "653f3c2e8a1ba7c9"
-      "649158036":
-        name: "oryxis-user-setup-x86_64.exe.sig"
-        size: 89
-        sha256pre: "0797e45ca00346a9"
-      "649158037":
+        size: 39525244
+        sha256pre: "e3bc8f0874cb4f9b"
+      "876513998":
+        name: "oryxis-setup-aarch64.exe"
+        size: 41119016
+        sha256pre: "9cfe509d09766735"
+      "876514000":
         name: "oryxis-windows-aarch64.zip.sig"
         size: 89
-        sha256pre: "efa30eba9a034449"
-      "649158038":
-        name: "oryxis-linux-x86_64.AppImage.sig"
-        size: 89
-        sha256pre: "e94655559fce82bc"
-      "649158039":
-        name: "oryxis-macos-aarch64.tar.gz.sig"
-        size: 89
-        sha256pre: "3e8c32a2cb07d9f7"
-      "649163204":
-        name: "oryxis-offline-linux-aarch64.tar.gz"
-        size: 136260172
-        sha256pre: "d6b979fff568aa17"
-      "649163206":
-        name: "oryxis-offline-linux-x86_64.tar.gz"
-        size: 138079899
-        sha256pre: "2988ac5c466d00a0"
-      "649163207":
-        name: "oryxis-offline-linux-x86_64.tar.gz.sig"
-        size: 89
-        sha256pre: "9bc6c7eb34afa377"
-      "649163210":
-        name: "oryxis-offline-linux-aarch64.tar.gz.sig"
-        size: 89
-        sha256pre: "958b2557f9ae82e3"
-      "649163218":
-        name: "oryxis-offline-macos-aarch64.tar.gz"
-        size: 130480913
-        sha256pre: "07cd845cc723c2d3"
-      "649163232":
-        name: "oryxis-offline-windows-aarch64.zip"
-        size: 131911200
-        sha256pre: "53863a769943a411"
-      "649163234":
-        name: "oryxis-offline-macos-aarch64.tar.gz.sig"
-        size: 89
-        sha256pre: "b84a14740cac174b"
-      "649163250":
-        name: "oryxis-offline-windows-aarch64.zip.sig"
-        size: 89
-        sha256pre: "85767268bfdda7b2"
-      "649163261":
-        name: "oryxis-offline-windows-x86_64.zip"
-        size: 133656034
-        sha256pre: "a521fda916806bb0"
-      "649163389":
-        name: "oryxis-offline-windows-x86_64.zip.sig"
-        size: 89
-        sha256pre: "a407a58c4b402933"
-  "418017610":
-    tag: "mcp-v0.1.13"
-    published_at: "2026-10-20T05:01:08Z"
-    prerelease: false
-    assets:
-      "658316448":
-        name: "oryxis-mcp-linux-aarch64.sha256"
-        size: 65
-        sha256pre: "cb6938f2457ddead"
-      "658316449":
-        name: "oryxis-mcp-linux-aarch64.size"
-        size: 9
-        sha256pre: "ae2016545e98e970"
-      "658316450":
-        name: "oryxis-mcp-linux-aarch64.sig"
-        size: 89
-        sha256pre: "93377d86701fa1f8"
-      "658316454":
-        name: "oryxis-mcp-linux-aarch64"
-        size: 10445872
-        sha256pre: "d223d7d1c8a70848"
-      "658317918":
-        name: "oryxis-mcp-linux-x86_64.sha256"
-        size: 65
-        sha256pre: "c0d88185a60eb131"
-      "658317919":
-        name: "oryxis-mcp-linux-x86_64"
-        size: 12249616
-        sha256pre: "be1ef796e833bfac"
-      "658317920":
-        name: "oryxis-mcp-linux-x86_64.size"
-        size: 9
-        sha256pre: "0de1d8bd7ca81abd"
-      "658317923":
-        name: "oryxis-mcp-linux-x86_64.sig"
-        size: 89
-        sha256pre: "2d165e02b62f5c58"
-      "658319995":
-        name: "oryxis-mcp-windows-x86_64.exe.sig"
-        size: 89
-        sha256pre: "89bc5863d10ee8c6"
-      "658319998":
-        name: "oryxis-mcp-windows-x86_64.exe.sha256"
-        size: 65
-        sha256pre: "9e90ef84e2fe2560"
-      "658319999":
-        name: "oryxis-mcp-windows-x86_64.exe"
-        size: 13025792
-        sha256pre: "f9a2a2a5cc7f69f6"
-      "658320001":
-        name: "oryxis-mcp-windows-x86_64.exe.size"
-        size: 9
-        sha256pre: "2f6b3dc03cf262e6"
-      "658320754":
-        name: "oryxis-mcp-macos-aarch64.sig"
-        size: 89
-        sha256pre: "fb6bc5679c1a70a5"
-      "658320757":
-        name: "oryxis-mcp-macos-aarch64.size"
-        size: 9
-        sha256pre: "54cdbd267abab27c"
-      "658320758":
-        name: "oryxis-mcp-macos-aarch64.sha256"
-        size: 65
-        sha256pre: "13f31f7745b4625a"
-      "658320759":
-        name: "oryxis-mcp-macos-aarch64"
-        size: 10456040
-        sha256pre: "43af1b327a7bd346"
-      "658324207":
-        name: "oryxis-mcp-windows-aarch64.exe.sha256"
-        size: 65
-        sha256pre: "bceeb5d6977ff900"
-      "658324208":
-        name: "oryxis-mcp-windows-aarch64.exe"
-        size: 11418624
-        sha256pre: "5b332e77a8d119de"
-      "658324210":
-        name: "oryxis-mcp-windows-aarch64.exe.size"
-        size: 9
-        sha256pre: "2d536460226a5c23"
-      "658324211":
-        name: "oryxis-mcp-windows-aarch64.exe.sig"
-        size: 89
-        sha256pre: "29f82ad95fac5610"
-      "658325350":
-        name: "mcp.json"
-        size: 2300
-        sha256pre: "0b3e3607198e5d34"
-  "423140728":
-    tag: "mcp-v0.1.14"
-    published_at: "2026-10-25T04:11:17Z"
-    prerelease: false
-    assets:
-      "674056348":
-        name: "oryxis-mcp-linux-aarch64.sig"
-        size: 89
-        sha256pre: "13f22413b12f06ef"
-      "674056349":
-        name: "oryxis-mcp-linux-aarch64.sha256"
-        size: 65
-        sha256pre: "4931b1b31b4ae90a"
-      "674056350":
-        name: "oryxis-mcp-linux-aarch64.size"
-        size: 9
-        sha256pre: "fe5dd74cabead5ce"
-      "674056351":
-        name: "oryxis-mcp-linux-aarch64"
-        size: 10511472
-        sha256pre: "3de53b3b5610e50b"
-      "674057340":
-        name: "oryxis-mcp-linux-x86_64"
-        size: 12371632
-        sha256pre: "05e3af4dc790bc58"
-      "674057341":
-        name: "oryxis-mcp-linux-x86_64.size"
-        size: 9
-        sha256pre: "705fe415fae86c01"
-      "674057342":
-        name: "oryxis-mcp-linux-x86_64.sha256"
-        size: 65
-        sha256pre: "ef0e5efaf2842ea0"
-      "674057343":
-        name: "oryxis-mcp-linux-x86_64.sig"
-        size: 89
-        sha256pre: "229abbd358cde615"
-      "674058219":
-        name: "oryxis-mcp-macos-aarch64.sha256"
-        size: 65
-        sha256pre: "7f29861b6f3bd74a"
-      "674058220":
-        name: "oryxis-mcp-macos-aarch64.sig"
-        size: 89
-        sha256pre: "042d59cb2d6c7a81"
-      "674058221":
-        name: "oryxis-mcp-macos-aarch64.size"
-        size: 9
-        sha256pre: "1e58b2d1242a340e"
-      "674058222":
-        name: "oryxis-mcp-macos-aarch64"
-        size: 10539976
-        sha256pre: "dd4f2fd286436276"
-      "674060694":
-        name: "oryxis-mcp-windows-aarch64.exe.sig"
-        size: 89
-        sha256pre: "db48fdec8fb035e9"
-      "674060696":
-        name: "oryxis-mcp-windows-aarch64.exe.size"
-        size: 9
-        sha256pre: "1c36101cbc3e44ee"
-      "674060699":
-        name: "oryxis-mcp-windows-aarch64.exe.sha256"
-        size: 65
-        sha256pre: "490b6c10635a39cc"
-      "674060707":
-        name: "oryxis-mcp-windows-aarch64.exe"
-        size: 11532288
-        sha256pre: "8fbfd8cfef76d158"
-      "674062059":
-        name: "oryxis-mcp-windows-x86_64.exe.sha256"
-        size: 65
-        sha256pre: "1a65fcd14978b6f2"
-      "674062061":
-        name: "oryxis-mcp-windows-x86_64.exe.sig"
-        size: 89
-        sha256pre: "604662ff8d5887b8"
-      "674062064":
-        name: "oryxis-mcp-windows-x86_64.exe.size"
-        size: 9
-        sha256pre: "c05e97da503a2dcf"
-      "674062066":
-        name: "oryxis-mcp-windows-x86_64.exe"
-        size: 13114368
-        sha256pre: "2895c74a669ed1d2"
-      "674062746":
-        name: "mcp.json"
-        size: 2300
-        sha256pre: "1ff2c3a08f23f201"
-  "423156540":
-    tag: "v0.22.0"
-    published_at: "2026-10-25T04:56:51Z"
-    prerelease: false
-    assets:
-      "674135501":
-        name: "oryxis-windows-aarch64.zip.sig"
-        size: 89
-        sha256pre: "dab1a873cc6b8ae2"
-      "674135502":
-        name: "oryxis-user-setup-x86_64.exe.sig"
-        size: 89
-        sha256pre: "9748fb99bcb3a477"
-      "674135503":
-        name: "oryxis-setup-aarch64.exe.sig"
-        size: 89
-        sha256pre: "b9dc9b8f01298dc7"
-      "674135504":
-        name: "oryxis-setup-x86_64.exe.sig"
-        size: 89
-        sha256pre: "44d82aa028475466"
-      "674135505":
-        name: "oryxis-user-setup-aarch64.exe.sig"
-        size: 89
-        sha256pre: "09c727b215e78254"
-      "674135506":
-        name: "oryxis-windows-x86_64.zip.sig"
-        size: 89
-        sha256pre: "5fd05a0c3869e369"
-      "674135507":
-        name: "oryxis-linux-aarch64.AppImage.sig"
-        size: 89
-        sha256pre: "e1c3def608f13f52"
-      "674135508":
-        name: "oryxis-setup-x86_64.exe"
-        size: 36338598
-        sha256pre: "ac55116e4d167a5b"
-      "674135509":
+        sha256pre: "2349074c4278fe15"
+      "876514001":
+        name: "oryxis-windows-x86_64.zip"
+        size: 43662541
+        sha256pre: "a6564e5088237d99"
+      "876514002":
+        name: "oryxis-linux-x86_64.tar.gz"
+        size: 45139559
+        sha256pre: "a1579dc4fa66f560"
+      "876514003":
         name: "oryxis-linux-aarch64.tar.gz.sig"
         size: 89
-        sha256pre: "fa626384ffb926b2"
-      "674135510":
-        name: "oryxis-linux-x86_64.AppImage.sig"
-        size: 89
-        sha256pre: "424ff041eae65d53"
-      "674135511":
-        name: "oryxis-macos-aarch64.tar.gz"
-        size: 34270201
-        sha256pre: "4a3df28259b62565"
-      "674135512":
-        name: "oryxis-linux-aarch64.deb.sig"
-        size: 89
-        sha256pre: "c70abab614620fe2"
-      "674135513":
-        name: "oryxis-linux-x86_64.AppImage"
-        size: 36538872
-        sha256pre: "fcf7d4d93e550f02"
-      "674135514":
-        name: "oryxis-macos-aarch64.dmg.sig"
-        size: 89
-        sha256pre: "988e2385ff255fff"
-      "674135515":
-        name: "oryxis-linux-aarch64.tar.gz"
-        size: 38429771
-        sha256pre: "1c20fc283009acd5"
-      "674135516":
-        name: "oryxis-windows-aarch64.zip"
-        size: 36868863
-        sha256pre: "1bdaa4e4a0dd9603"
-      "674135517":
-        name: "oryxis-macos-aarch64.tar.gz.sig"
-        size: 89
-        sha256pre: "c3960dc793657830"
-      "674135518":
+        sha256pre: "436b9b127ca51ac9"
+      "876514006":
+        name: "oryxis-macos-aarch64.dmg"
+        size: 44249672
+        sha256pre: "932872cc189194d6"
+      "876514007":
         name: "oryxis-linux-x86_64.deb.sig"
         size: 89
-        sha256pre: "7c2ec1a1e242fc6e"
-      "674135519":
-        name: "oryxis-user-setup-x86_64.exe"
-        size: 36338800
-        sha256pre: "88d9a0b76313b652"
-      "674135520":
-        name: "oryxis-linux-aarch64.deb"
-        size: 23355476
-        sha256pre: "9e4206b511b77e4c"
-      "674135521":
-        name: "oryxis-macos-aarch64.dmg"
-        size: 38566178
-        sha256pre: "27fdbd2f9ae17868"
-      "674135522":
-        name: "oryxis-linux-x86_64.tar.gz"
-        size: 39054329
-        sha256pre: "d205c4207b87c5ed"
-      "674135523":
-        name: "oryxis-windows-x86_64.zip"
-        size: 37484220
-        sha256pre: "831451624cdd5770"
-      "674135524":
-        name: "oryxis-setup-aarch64.exe"
-        size: 35654706
-        sha256pre: "f2b9e596e3874b24"
-      "674135525":
+        sha256pre: "5e4b6107a6d2cead"
+      "876514008":
         name: "oryxis-linux-x86_64.tar.gz.sig"
         size: 89
-        sha256pre: "87c035b700ead403"
-      "674135526":
-        name: "oryxis-linux-x86_64.deb"
-        size: 25911564
-        sha256pre: "8b24f9cca28da56c"
-      "674135528":
-        name: "oryxis-linux-aarch64.AppImage"
-        size: 36100616
-        sha256pre: "6bfecd99bad0631a"
-      "674135530":
-        name: "oryxis-user-setup-aarch64.exe"
-        size: 35654907
-        sha256pre: "e37c52970f2bdc9e"
-      "674140580":
-        name: "oryxis-offline-linux-aarch64.tar.gz"
-        size: 137242779
-        sha256pre: "c3e31697ce37ba4c"
-      "674140581":
-        name: "oryxis-offline-linux-x86_64.tar.gz.sig"
-        size: 89
-        sha256pre: "c228ed19ee4ee27b"
-      "674140584":
-        name: "oryxis-offline-linux-aarch64.tar.gz.sig"
-        size: 89
-        sha256pre: "d3af2af6ac76f16e"
-      "674140586":
-        name: "oryxis-offline-macos-aarch64.tar.gz"
-        size: 131448145
-        sha256pre: "b5189edd81d62ff3"
-      "674140587":
-        name: "oryxis-offline-linux-x86_64.tar.gz"
-        size: 139070201
-        sha256pre: "598f9be1a590cef1"
-      "674140596":
-        name: "oryxis-offline-macos-aarch64.tar.gz.sig"
-        size: 89
-        sha256pre: "fee5ab230c4c3453"
-      "674140599":
-        name: "oryxis-offline-windows-aarch64.zip"
-        size: 132853632
-        sha256pre: "edcab333bc441ce2"
-      "674140608":
-        name: "oryxis-offline-windows-aarch64.zip.sig"
-        size: 89
-        sha256pre: "8ec60db1483ebcf4"
-      "674140619":
-        name: "oryxis-offline-windows-x86_64.zip"
-        size: 134587417
-        sha256pre: "5b7eec8c512ec878"
-      "674140686":
-        name: "oryxis-offline-windows-x86_64.zip.sig"
-        size: 89
-        sha256pre: "741d93c776054d15"
-  "426165769":
-    tag: "mcp-v0.1.15"
-    published_at: "2026-10-28T01:26:06Z"
-    prerelease: false
-    assets:
-      "683436398":
-        name: "oryxis-mcp-linux-aarch64.size"
-        size: 9
-        sha256pre: "3b1510d04f462007"
-      "683436399":
-        name: "oryxis-mcp-linux-aarch64.sig"
-        size: 89
-        sha256pre: "e8666e370b1fbb92"
-      "683436400":
-        name: "oryxis-mcp-linux-aarch64.sha256"
-        size: 65
-        sha256pre: "7d24f83377ff65e3"
-      "683436402":
-        name: "oryxis-mcp-linux-aarch64"
-        size: 11101504
-        sha256pre: "c56566c0062c7e89"
-      "683438051":
-        name: "oryxis-mcp-linux-x86_64.sig"
-        size: 89
-        sha256pre: "df76db4c8b2b73d2"
-      "683438053":
-        name: "oryxis-mcp-linux-x86_64.size"
-        size: 9
-        sha256pre: "fb45df3104d54d79"
-      "683438054":
-        name: "oryxis-mcp-linux-x86_64"
-        size: 12987184
-        sha256pre: "899dc9790d23ca8c"
-      "683438055":
-        name: "oryxis-mcp-linux-x86_64.sha256"
-        size: 65
-        sha256pre: "c51209d3c64c6f36"
-      "683440366":
-        name: "oryxis-mcp-macos-aarch64.sig"
-        size: 89
-        sha256pre: "99883f633eb7492b"
-      "683440367":
-        name: "oryxis-mcp-macos-aarch64.sha256"
-        size: 65
-        sha256pre: "a7fd3ef3f4734737"
-      "683440368":
-        name: "oryxis-mcp-macos-aarch64.size"
-        size: 9
-        sha256pre: "6d4a93aed53e7060"
-      "683440369":
-        name: "oryxis-mcp-macos-aarch64"
-        size: 11143352
-        sha256pre: "1344326819ddd9c4"
-      "683442594":
-        name: "oryxis-mcp-windows-aarch64.exe.sig"
-        size: 89
-        sha256pre: "e44e8e31c9b95bd6"
-      "683442596":
-        name: "oryxis-mcp-windows-aarch64.exe.size"
-        size: 9
-        sha256pre: "5826edb3c6493ad1"
-      "683442597":
-        name: "oryxis-mcp-windows-aarch64.exe"
-        size: 12307456
-        sha256pre: "ce2997669676d77a"
-      "683442599":
-        name: "oryxis-mcp-windows-aarch64.exe.sha256"
-        size: 65
-        sha256pre: "f582381814e9d2ee"
-      "683445882":
-        name: "oryxis-mcp-windows-x86_64.exe.size"
-        size: 9
-        sha256pre: "cbdba6e36b09aeca"
-      "683445883":
-        name: "oryxis-mcp-windows-x86_64.exe.sha256"
-        size: 65
-        sha256pre: "0540c65dc67f9dd0"
-      "683445887":
-        name: "oryxis-mcp-windows-x86_64.exe.sig"
-        size: 89
-        sha256pre: "f82fb81db100dfb2"
-      "683445889":
-        name: "oryxis-mcp-windows-x86_64.exe"
-        size: 13940736
-        sha256pre: "04efc29f72739724"
-      "683446968":
-        name: "mcp.json"
-        size: 2300
-        sha256pre: "7d73435d89110f24"
-  "428675678":
-    tag: "mcp-v0.1.16"
-    published_at: "2026-10-30T05:12:35Z"
-    prerelease: false
-    assets:
-      "691012489":
-        name: "oryxis-mcp-macos-aarch64.sig"
-        size: 89
-        sha256pre: "745af55fe88ffca1"
-      "691012490":
-        name: "oryxis-mcp-macos-aarch64.sha256"
-        size: 65
-        sha256pre: "056d35af83151cf9"
-      "691012492":
-        name: "oryxis-mcp-macos-aarch64.size"
-        size: 9
-        sha256pre: "0a7c407d5df5e8f5"
-      "691012493":
-        name: "oryxis-mcp-macos-aarch64"
-        size: 11210248
-        sha256pre: "224387a3fdcc57b5"
-      "691012536":
-        name: "oryxis-mcp-linux-x86_64.size"
-        size: 9
-        sha256pre: "439148dbcced07c6"
-      "691012537":
-        name: "oryxis-mcp-linux-x86_64.sig"
-        size: 89
-        sha256pre: "948d746f5ad5b057"
-      "691012538":
-        name: "oryxis-mcp-linux-x86_64"
-        size: 12955152
-        sha256pre: "41f75eca5d2599d5"
-      "691012539":
-        name: "oryxis-mcp-linux-x86_64.sha256"
-        size: 65
-        sha256pre: "2bd85b504870a57c"
-      "691013557":
-        name: "oryxis-mcp-linux-aarch64.sha256"
-        size: 65
-        sha256pre: "1e61f00ca88283ef"
-      "691013558":
-        name: "oryxis-mcp-linux-aarch64.size"
-        size: 9
-        sha256pre: "d75c5cc1bc4a445c"
-      "691013560":
-        name: "oryxis-mcp-linux-aarch64.sig"
-        size: 89
-        sha256pre: "bad5218ee9975ae4"
-      "691013561":
-        name: "oryxis-mcp-linux-aarch64"
-        size: 11089256
-        sha256pre: "325ec62e158e9154"
-      "691016959":
-        name: "oryxis-mcp-windows-x86_64.exe.sha256"
-        size: 65
-        sha256pre: "00bfc234622b371f"
-      "691016962":
-        name: "oryxis-mcp-windows-x86_64.exe.sig"
-        size: 89
-        sha256pre: "bf235fc81b006b4c"
-      "691016965":
-        name: "oryxis-mcp-windows-x86_64.exe"
-        size: 13967360
-        sha256pre: "bc7a13f20cc050e7"
-      "691016966":
-        name: "oryxis-mcp-windows-x86_64.exe.size"
-        size: 9
-        sha256pre: "83961129e1d63763"
-      "691021204":
-        name: "oryxis-mcp-windows-aarch64.exe.size"
-        size: 9
-        sha256pre: "ea9cfeb5ddfc33fc"
-      "691021205":
-        name: "oryxis-mcp-windows-aarch64.exe.sha256"
-        size: 65
-        sha256pre: "81f7b2e7e55e8fdc"
-      "691021206":
-        name: "oryxis-mcp-windows-aarch64.exe"
-        size: 12363264
-        sha256pre: "7928331fe0b48a01"
-      "691021207":
-        name: "oryxis-mcp-windows-aarch64.exe.sig"
-        size: 89
-        sha256pre: "c6a72fc83e784b0d"
-      "691022268":
-        name: "mcp.json"
-        size: 2300
-        sha256pre: "f528e38cfc14eab8"
-  "428693601":
-    tag: "v0.23.0"
-    published_at: "2026-10-30T05:47:49Z"
-    prerelease: false
-    assets:
-      "691088833":
-        name: "oryxis-windows-aarch64.zip.sig"
-        size: 89
-        sha256pre: "43d51fb8484780a2"
-      "691088835":
-        name: "oryxis-linux-x86_64.deb"
-        size: 26084300
-        sha256pre: "a70ecd3073a14e37"
-      "691088836":
-        name: "oryxis-windows-x86_64.zip.sig"
-        size: 89
-        sha256pre: "e4f3fdb530522f6a"
-      "691088837":
-        name: "oryxis-macos-aarch64.tar.gz"
-        size: 34421142
-        sha256pre: "fab351353e08c258"
-      "691088838":
-        name: "oryxis-setup-aarch64.exe.sig"
-        size: 89
-        sha256pre: "d7957c186997eea1"
-      "691088839":
-        name: "oryxis-windows-x86_64.zip"
-        size: 37689983
-        sha256pre: "c12851344e78c086"
-      "691088840":
-        name: "oryxis-user-setup-aarch64.exe.sig"
-        size: 89
-        sha256pre: "2203539ad74b6e8b"
-      "691088841":
+        sha256pre: "c793a5ad31b56b70"
+      "876514009":
+        name: "oryxis-macos-x86_64.tar.gz"
+        size: 40043572
+        sha256pre: "8410e0a19d21845f"
+      "876514010":
         name: "oryxis-setup-x86_64.exe.sig"
         size: 89
-        sha256pre: "8cbbe9eadb972f01"
-      "691088842":
-        name: "oryxis-linux-x86_64.tar.gz.sig"
+        sha256pre: "6af7def390d119a2"
+      "876514011":
+        name: "oryxis-windows-x86_64.zip.sig"
         size: 89
-        sha256pre: "9a2dde9ba73ec41a"
-      "691088843":
-        name: "oryxis-linux-x86_64.AppImage"
-        size: 36702712
-        sha256pre: "863fbf6f576d23db"
-      "691088844":
-        name: "oryxis-macos-aarch64.dmg"
-        size: 38909957
-        sha256pre: "b54d2449396b9fa1"
-      "691088845":
+        sha256pre: "3128b73df167440c"
+      "876514012":
+        name: "oryxis-linux-aarch64.AppImage"
+        size: 41417224
+        sha256pre: "be52e096389cd081"
+      "876514013":
         name: "oryxis-macos-aarch64.dmg.sig"
         size: 89
-        sha256pre: "d4096862f28e0f65"
-      "691088846":
-        name: "oryxis-linux-x86_64.tar.gz"
-        size: 39257181
-        sha256pre: "3c6bc08e80d70c8b"
-      "691088847":
-        name: "oryxis-windows-aarch64.zip"
-        size: 37121770
-        sha256pre: "287978909ff3186a"
-      "691088848":
-        name: "oryxis-linux-aarch64.AppImage"
-        size: 36309512
-        sha256pre: "82adbc3d242ed18f"
-      "691088849":
+        sha256pre: "afce963826cc2a61"
+      "876514014":
+        name: "oryxis-user-setup-aarch64.exe.sig"
+        size: 89
+        sha256pre: "10b56fd42060ba52"
+      "876514015":
         name: "oryxis-user-setup-x86_64.exe.sig"
         size: 89
-        sha256pre: "1c5a468de3260236"
-      "691088850":
-        name: "oryxis-linux-aarch64.tar.gz.sig"
-        size: 89
-        sha256pre: "43bf932bed1f2e99"
-      "691088851":
-        name: "oryxis-linux-aarch64.tar.gz"
-        size: 38657056
-        sha256pre: "aca4cf0c4fc0472e"
-      "691088852":
-        name: "oryxis-setup-aarch64.exe"
-        size: 35893767
-        sha256pre: "50969ba280093deb"
-      "691088853":
+        sha256pre: "8cccd9818799007c"
+      "876514016":
         name: "oryxis-setup-x86_64.exe"
-        size: 36540636
-        sha256pre: "c1d95cceadfb01b3"
-      "691088854":
-        name: "oryxis-user-setup-x86_64.exe"
-        size: 36540836
-        sha256pre: "062d89a479dea0af"
-      "691088855":
-        name: "oryxis-linux-x86_64.AppImage.sig"
+        size: 42260144
+        sha256pre: "ebfb0799b035b334"
+      "876514017":
+        name: "oryxis-setup-aarch64.exe.sig"
         size: 89
-        sha256pre: "749c46804ee55c41"
-      "691088856":
-        name: "oryxis-linux-aarch64.AppImage.sig"
-        size: 89
-        sha256pre: "ff2811e9508719d9"
-      "691088857":
-        name: "oryxis-linux-x86_64.deb.sig"
-        size: 89
-        sha256pre: "85256931b70b6951"
-      "691088858":
-        name: "oryxis-user-setup-aarch64.exe"
-        size: 35893968
-        sha256pre: "0966566ba122fa01"
-      "691088859":
+        sha256pre: "c2a3e82141c1c7b4"
+      "876514018":
         name: "oryxis-linux-aarch64.deb"
-        size: 23453320
-        sha256pre: "c6b58fa2f53d4bf3"
-      "691088860":
-        name: "oryxis-macos-aarch64.tar.gz.sig"
-        size: 89
-        sha256pre: "e3be1a573e2c4e22"
-      "691088861":
+        size: 27114052
+        sha256pre: "94ccca5d6a684b92"
+      "876514019":
+        name: "oryxis-macos-x86_64.dmg"
+        size: 46545733
+        sha256pre: "46034feaf6ac60c5"
+      "876514020":
+        name: "oryxis-linux-aarch64.tar.gz"
+        size: 44017736
+        sha256pre: "0b788ca4a4a98c32"
+      "876514021":
         name: "oryxis-linux-aarch64.deb.sig"
         size: 89
-        sha256pre: "20b673a0dbef9e6c"
-      "691093920":
-        name: "oryxis-offline-macos-aarch64.tar.gz"
-        size: 131836941
-        sha256pre: "c5b0b1af69279493"
-      "691093922":
-        name: "oryxis-offline-linux-x86_64.tar.gz"
-        size: 139523005
-        sha256pre: "292ba07582a08ef2"
-      "691093923":
-        name: "oryxis-offline-linux-x86_64.tar.gz.sig"
+        sha256pre: "eb566ea83e0f38b9"
+      "876514022":
+        name: "oryxis-user-setup-aarch64.exe"
+        size: 41119232
+        sha256pre: "621ec952ae302fd5"
+      "876514023":
+        name: "oryxis-linux-x86_64.AppImage"
+        size: 42244600
+        sha256pre: "98ad4c33160f42b8"
+      "876514024":
+        name: "oryxis-macos-aarch64.tar.gz.sig"
         size: 89
-        sha256pre: "519860cd58ab3e3c"
-      "691093924":
+        sha256pre: "84d6209fee403279"
+      "876514025":
+        name: "oryxis-linux-aarch64.AppImage.sig"
+        size: 89
+        sha256pre: "7f5fae4b6ba96ad5"
+      "876514026":
+        name: "oryxis-linux-x86_64.AppImage.sig"
+        size: 89
+        sha256pre: "3d8cb8dc849ba8aa"
+      "876514027":
+        name: "oryxis-windows-aarch64.zip"
+        size: 42610968
+        sha256pre: "22b5fd08f9207569"
+      "876514028":
+        name: "oryxis-user-setup-x86_64.exe"
+        size: 42260352
+        sha256pre: "6c6514370fd8e2d3"
+      "876526406":
+        name: "oryxis-offline-linux-x86_64.tar.gz"
+        size: 145667705
+        sha256pre: "89555353017bdb7a"
+      "876526407":
+        name: "oryxis-offline-linux-aarch64.tar.gz"
+        size: 143320685
+        sha256pre: "51e87c16194cd7cf"
+      "876526408":
+        name: "oryxis-offline-macos-aarch64.tar.gz"
+        size: 137196955
+        sha256pre: "ecb81e6bf9965bb4"
+      "876526409":
         name: "oryxis-offline-linux-aarch64.tar.gz.sig"
         size: 89
-        sha256pre: "57d648ab2b8aae73"
-      "691093925":
-        name: "oryxis-offline-linux-aarch64.tar.gz"
-        size: 137701747
-        sha256pre: "e99fb2839801d116"
-      "691093940":
+        sha256pre: "66bd1ad0cc2e4c70"
+      "876526410":
+        name: "oryxis-offline-linux-x86_64.tar.gz.sig"
+        size: 89
+        sha256pre: "e1f76a4f60aa1c1b"
+      "876526443":
         name: "oryxis-offline-macos-aarch64.tar.gz.sig"
         size: 89
-        sha256pre: "f7de2db85dd5984e"
-      "691093951":
+        sha256pre: "b3facd9f5077d19f"
+      "876526446":
+        name: "oryxis-offline-macos-x86_64.tar.gz"
+        size: 124001699
+        sha256pre: "61dd7dcf18c7d5eb"
+      "876526478":
+        name: "oryxis-offline-macos-x86_64.tar.gz.sig"
+        size: 89
+        sha256pre: "7afc841ec7c0aa77"
+      "876526513":
         name: "oryxis-offline-windows-aarch64.zip"
-        size: 133360853
-        sha256pre: "bd729616b6fba7f9"
-      "691093964":
+        size: 138848257
+        sha256pre: "acd0709c23f44c13"
+      "876526668":
         name: "oryxis-offline-windows-aarch64.zip.sig"
         size: 89
-        sha256pre: "2222a4b4893a8797"
-      "691093981":
+        sha256pre: "ba504e77e22a48c2"
+      "876526702":
         name: "oryxis-offline-windows-x86_64.zip"
-        size: 135086973
-        sha256pre: "40a3bba280c8f5de"
-      "691094107":
+        size: 141105676
+        sha256pre: "bd8b15a5096ede41"
+      "876526717":
         name: "oryxis-offline-windows-x86_64.zip.sig"
         size: 89
-        sha256pre: "0b3feda815ceb31b"
-  "429510727":
+        sha256pre: "7086dfb2199867f5"
+  "482361621":
+    tag: "v0.24.1"
+    published_at: "2026-12-14T22:04:04Z"
+    prerelease: false
+    assets:
+      "881970609":
+        name: "oryxis-setup-x86_64.exe.sig"
+        size: 89
+        sha256pre: "f921b27478801b04"
+      "881970610":
+        name: "oryxis-linux-x86_64.AppImage"
+        size: 41908728
+        sha256pre: "cb49dae105fdadc2"
+      "881970612":
+        name: "oryxis-linux-x86_64.tar.gz"
+        size: 44743542
+        sha256pre: "caff580c039c7685"
+      "881970613":
+        name: "oryxis-macos-x86_64.dmg"
+        size: 46651629
+        sha256pre: "88bfcae1de36fab2"
+      "881970614":
+        name: "oryxis-linux-aarch64.deb"
+        size: 26681680
+        sha256pre: "b205f22b7d19fee5"
+      "881970615":
+        name: "oryxis-linux-x86_64.deb"
+        size: 29909392
+        sha256pre: "c6a5c06e9e667afd"
+      "881970616":
+        name: "oryxis-windows-aarch64.zip.sig"
+        size: 89
+        sha256pre: "06ed2cdf6451eedc"
+      "881970617":
+        name: "oryxis-linux-aarch64.AppImage"
+        size: 41114120
+        sha256pre: "7f3cfd1496b5d1bb"
+      "881970619":
+        name: "oryxis-macos-aarch64.tar.gz"
+        size: 39165674
+        sha256pre: "023a1672257cab37"
+      "881970622":
+        name: "oryxis-macos-x86_64.tar.gz"
+        size: 39999850
+        sha256pre: "8f6e8ea883acd6e7"
+      "881970623":
+        name: "oryxis-user-setup-aarch64.exe.sig"
+        size: 89
+        sha256pre: "5e37b1083d11876e"
+      "881970624":
+        name: "oryxis-linux-aarch64.tar.gz"
+        size: 43673524
+        sha256pre: "b389194cf5679512"
+      "881970625":
+        name: "oryxis-macos-aarch64.dmg"
+        size: 43845168
+        sha256pre: "ce9d680052042573"
+      "881970626":
+        name: "oryxis-macos-aarch64.dmg.sig"
+        size: 89
+        sha256pre: "4d5a29bbde216dfa"
+      "881970627":
+        name: "oryxis-linux-aarch64.deb.sig"
+        size: 89
+        sha256pre: "3f3d56e424f9395d"
+      "881970628":
+        name: "oryxis-macos-x86_64.tar.gz.sig"
+        size: 89
+        sha256pre: "e7af7e28af008b2e"
+      "881970629":
+        name: "oryxis-macos-aarch64.tar.gz.sig"
+        size: 89
+        sha256pre: "e52d0e958c687c9a"
+      "881970631":
+        name: "oryxis-setup-aarch64.exe"
+        size: 40831432
+        sha256pre: "8e68a2b453dfac78"
+      "881970632":
+        name: "oryxis-macos-x86_64.dmg.sig"
+        size: 89
+        sha256pre: "c6553521aeb92735"
+      "881970633":
+        name: "oryxis-linux-x86_64.AppImage.sig"
+        size: 89
+        sha256pre: "d81b8012bfb85857"
+      "881970634":
+        name: "oryxis-linux-x86_64.deb.sig"
+        size: 89
+        sha256pre: "f3df4f56b28446b7"
+      "881970635":
+        name: "oryxis-windows-aarch64.zip"
+        size: 42305987
+        sha256pre: "42fac13ae5b94e53"
+      "881970636":
+        name: "oryxis-user-setup-aarch64.exe"
+        size: 40831648
+        sha256pre: "44a3ff166ff7da99"
+      "881970637":
+        name: "oryxis-user-setup-x86_64.exe"
+        size: 41904640
+        sha256pre: "51d61de0811c95d5"
+      "881970638":
+        name: "oryxis-user-setup-x86_64.exe.sig"
+        size: 89
+        sha256pre: "7ac22b2b20dfdcce"
+      "881970639":
+        name: "oryxis-setup-x86_64.exe"
+        size: 41904424
+        sha256pre: "9ecb675aae1c7a9d"
+      "881970640":
+        name: "oryxis-linux-aarch64.AppImage.sig"
+        size: 89
+        sha256pre: "bc2ad42d650bfa99"
+      "881970641":
+        name: "oryxis-linux-x86_64.tar.gz.sig"
+        size: 89
+        sha256pre: "9994b1314bb85748"
+      "881970642":
+        name: "oryxis-windows-x86_64.zip"
+        size: 43292442
+        sha256pre: "fb87c2208417789c"
+      "881970643":
+        name: "oryxis-windows-x86_64.zip.sig"
+        size: 89
+        sha256pre: "cf901c471f8e3308"
+      "881970645":
+        name: "oryxis-setup-aarch64.exe.sig"
+        size: 89
+        sha256pre: "4496d69f2b60f252"
+      "881970647":
+        name: "oryxis-linux-aarch64.tar.gz.sig"
+        size: 89
+        sha256pre: "2780e4ea78d98a26"
+      "881982044":
+        name: "oryxis-offline-macos-aarch64.tar.gz"
+        size: 136874925
+        sha256pre: "1b77be62a8b5964c"
+      "881982047":
+        name: "oryxis-offline-linux-aarch64.tar.gz.sig"
+        size: 89
+        sha256pre: "9208341a89031334"
+      "881982054":
+        name: "oryxis-offline-linux-x86_64.tar.gz.sig"
+        size: 89
+        sha256pre: "a180172f5f7b9bc2"
+      "881982056":
+        name: "oryxis-offline-linux-x86_64.tar.gz"
+        size: 145309507
+        sha256pre: "79a514a735eda6dc"
+      "881982062":
+        name: "oryxis-offline-linux-aarch64.tar.gz"
+        size: 143009650
+        sha256pre: "69389da8d802951f"
+      "881982103":
+        name: "oryxis-offline-macos-aarch64.tar.gz.sig"
+        size: 89
+        sha256pre: "aa3bfa358488be7c"
+      "881982109":
+        name: "oryxis-offline-macos-x86_64.tar.gz"
+        size: 124000939
+        sha256pre: "c836676c78370fa6"
+      "881982163":
+        name: "oryxis-offline-macos-x86_64.tar.gz.sig"
+        size: 89
+        sha256pre: "58d18c9722e1b6d8"
+      "881982213":
+        name: "oryxis-offline-windows-aarch64.zip"
+        size: 138594201
+        sha256pre: "0f407042376efc13"
+      "881982541":
+        name: "oryxis-offline-windows-aarch64.zip.sig"
+        size: 89
+        sha256pre: "600d94d31cd81ff9"
+      "881982635":
+        name: "oryxis-offline-windows-x86_64.zip"
+        size: 140787426
+        sha256pre: "8691ea2083df7ada"
+      "881982883":
+        name: "oryxis-offline-windows-x86_64.zip.sig"
+        size: 89
+        sha256pre: "02c45deb2b9350f5"
+  "490284117":
     tag: "nightly-latest"
-    title: "Nightly (c8a8416d)"
-    published_at: "2026-10-30T21:34:57Z"
+    title: "Nightly (356e73d2)"
+    published_at: "2026-12-20T18:22:29Z"
     prerelease: true
     assets:
-      "693486528":
+      "911963290":
+        name: "oryxis-nightly-linux-aarch64-debug.tar.xz"
+        size: 54780108
+        sha256pre: "dad4d01c080a6a03"
+      "911963292":
         name: "oryxis-nightly-linux-aarch64-debug.tar.xz.sig"
         size: 89
-        sha256pre: "04a520497b432ba9"
-      "693486529":
-        name: "oryxis-nightly-linux-aarch64-debug.tar.xz"
-        size: 45577632
-        sha256pre: "94edc3d7565433db"
-      "693486530":
-        name: "oryxis-nightly-linux-aarch64.tar.gz"
-        size: 38335320
-        sha256pre: "a6d0171e63d1c603"
-      "693486531":
+        sha256pre: "f95933382c4cd510"
+      "911963296":
+        name: "oryxis-nightly-linux-aarch64.deb"
+        size: 27663556
+        sha256pre: "c1953a496afbb04c"
+      "911963297":
+        name: "oryxis-nightly-linux-aarch64.bin"
+        size: 103408208
+        sha256pre: "09207629d8e9e3ae"
+      "911963298":
         name: "oryxis-nightly-linux-aarch64.bin.sig"
         size: 89
-        sha256pre: "dbaa23ce0b5dfcbc"
-      "693486532":
-        name: "oryxis-nightly-linux-aarch64.bin"
-        size: 88026752
-        sha256pre: "ee490ceef03e1cef"
-      "693486552":
+        sha256pre: "b3e40fe7905d05b7"
+      "911963336":
+        name: "oryxis-nightly-linux-aarch64.deb.sig"
+        size: 89
+        sha256pre: "ab5609b37bb3dfc5"
+      "911963340":
+        name: "oryxis-nightly-linux-aarch64.tar.gz"
+        size: 44499197
+        sha256pre: "366d98124d914f0a"
+      "911963369":
         name: "oryxis-nightly-linux-aarch64.tar.gz.sig"
         size: 89
-        sha256pre: "23efd126d8da6cc7"
-      "693486556":
+        sha256pre: "b233af35a68f1e9b"
+      "911963413":
         name: "oryxis-nightly-linux-x86_64-debug.tar.xz"
-        size: 45539340
-        sha256pre: "5a85684410798a12"
-      "693486570":
+        size: 55263904
+        sha256pre: "843d46e0465196a3"
+      "911963459":
         name: "oryxis-nightly-linux-x86_64-debug.tar.xz.sig"
         size: 89
-        sha256pre: "673207ca0878e723"
-      "693486618":
+        sha256pre: "aac8f5ff946583e4"
+      "911963472":
         name: "oryxis-nightly-linux-x86_64.bin"
-        size: 95181656
-        sha256pre: "0374dbee71a4ca83"
-      "693486634":
+        size: 112752312
+        sha256pre: "7cc5ed9380761332"
+      "911963487":
         name: "oryxis-nightly-linux-x86_64.bin.sig"
         size: 89
-        sha256pre: "75d9e2fef925d39f"
-      "693486660":
+        sha256pre: "1db0c339a2e2c440"
+      "911963541":
+        name: "oryxis-nightly-linux-x86_64.deb"
+        size: 30121952
+        sha256pre: "1c37c59f5763d63c"
+      "911963544":
+        name: "oryxis-nightly-linux-x86_64.deb.sig"
+        size: 89
+        sha256pre: "a782bdcb865cab09"
+      "911963556":
         name: "oryxis-nightly-linux-x86_64.tar.gz"
-        size: 38903325
-        sha256pre: "d9319ee24c97a5eb"
-      "693486663":
+        size: 45468630
+        sha256pre: "20a3ba44ba7bea72"
+      "911963558":
         name: "oryxis-nightly-linux-x86_64.tar.gz.sig"
         size: 89
-        sha256pre: "4e1a6bc4b89ff714"
-      "693486669":
+        sha256pre: "d279d6a666ca63ff"
+      "911963592":
         name: "oryxis-nightly-macos-aarch64.bin"
-        size: 77533200
-        sha256pre: "0538230f394c2a99"
-      "693486676":
+        size: 91864480
+        sha256pre: "bc14744b039d98d3"
+      "911963609":
         name: "oryxis-nightly-macos-aarch64.bin.sig"
         size: 89
-        sha256pre: "f6b847116bbc8273"
-      "693486690":
+        sha256pre: "1f690342d19cd977"
+      "911963649":
         name: "oryxis-nightly-macos-aarch64.dmg"
-        size: 38553309
-        sha256pre: "76cff8a36494001c"
-      "693486700":
+        size: 44516120
+        sha256pre: "5f7f40d73a07c4bf"
+      "911963667":
         name: "oryxis-nightly-macos-aarch64.dmg.sig"
         size: 89
-        sha256pre: "e55d56774b492d29"
-      "693486715":
+        sha256pre: "e7728a609443c67d"
+      "911963695":
+        name: "oryxis-nightly-macos-aarch64.tar.gz"
+        size: 39782351
+        sha256pre: "cfa89432755a7790"
+      "911963713":
         name: "oryxis-nightly-macos-aarch64.tar.gz.sig"
         size: 89
-        sha256pre: "c253330136cf2ad9"
-      "693486716":
-        name: "oryxis-nightly-macos-aarch64.tar.gz"
-        size: 34133706
-        sha256pre: "5743e1a995049f2e"
-      "693486736":
+        sha256pre: "c839417c5579c4e1"
+      "911963738":
+        name: "oryxis-nightly-macos-x86_64.bin"
+        size: 96218136
+        sha256pre: "24717753d2b91836"
+      "911963751":
+        name: "oryxis-nightly-macos-x86_64.bin.sig"
+        size: 89
+        sha256pre: "19b3256e1048b7ef"
+      "911963772":
+        name: "oryxis-nightly-macos-x86_64.dmg"
+        size: 47111908
+        sha256pre: "3ebd042823ee5cca"
+      "911963788":
+        name: "oryxis-nightly-macos-x86_64.dmg.sig"
+        size: 89
+        sha256pre: "081efc1a3ed80aa4"
+      "911963790":
+        name: "oryxis-nightly-macos-x86_64.tar.gz"
+        size: 40571161
+        sha256pre: "fd55c0e8c163a016"
+      "911963808":
+        name: "oryxis-nightly-macos-x86_64.tar.gz.sig"
+        size: 89
+        sha256pre: "37d07a8781a72e21"
+      "911963836":
         name: "oryxis-nightly-windows-aarch64.exe"
-        size: 83642880
-        sha256pre: "fa87c9ba0d22d964"
-      "693486745":
+        size: 98963968
+        sha256pre: "c41e19d5a0e939be"
+      "911963857":
         name: "oryxis-nightly-windows-aarch64.exe.sig"
         size: 89
-        sha256pre: "dc434d8cf104037b"
-      "693486758":
+        sha256pre: "535a1a09ce1fecab"
+      "911963902":
         name: "oryxis-nightly-windows-aarch64.zip"
-        size: 36773390
-        sha256pre: "62a4f3768e02707e"
-      "693486766":
-        name: "oryxis-nightly-windows-x86_64-pdb.zip"
-        size: 79415213
-        sha256pre: "a3e4e8a464a76e0d"
-      "693486768":
+        size: 42895962
+        sha256pre: "a5a8ed95fec8e2fa"
+      "911963903":
         name: "oryxis-nightly-windows-aarch64.zip.sig"
         size: 89
-        sha256pre: "9b31e73eb0f9307d"
-      "693486774":
+        sha256pre: "bc22a107a79a5957"
+      "911963929":
+        name: "oryxis-nightly-windows-x86_64-pdb.zip"
+        size: 99551465
+        sha256pre: "e30dcb24d36f3474"
+      "911963945":
         name: "oryxis-nightly-windows-x86_64-pdb.zip.sig"
         size: 89
-        sha256pre: "ca61dea974cbd8fb"
-      "693486787":
+        sha256pre: "23513ddacd0656f9"
+      "911963968":
+        name: "oryxis-nightly-windows-x86_64.exe"
+        size: 111734272
+        sha256pre: "366a148c83977c67"
+      "911964007":
         name: "oryxis-nightly-windows-x86_64.exe.sig"
         size: 89
-        sha256pre: "54b4e9a4e0f634a1"
-      "693486788":
-        name: "oryxis-nightly-windows-x86_64.exe"
-        size: 93894656
-        sha256pre: "17aa0ba79b50b669"
-      "693486795":
+        sha256pre: "f0beec4d34caa6f3"
+      "911964053":
         name: "oryxis-nightly-windows-x86_64.zip"
-        size: 37294312
-        sha256pre: "7dba6c3c36869965"
-      "693486798":
+        size: 43905170
+        sha256pre: "8892580a82488ee1"
+      "911964057":
         name: "oryxis-nightly-windows-x86_64.zip.sig"
         size: 89
-        sha256pre: "89eb9b6701ff3fd4"
+        sha256pre: "77225d866e9df50e"

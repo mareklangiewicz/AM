@@ -4,455 +4,523 @@ repository: "Cloudgeni-ai/opengeni"
 observation: "apps"
 history_complete: false
 releases:
-  "468413910":
-    tag: "opengeni-release-head-133c18375f253a8cc7875f43c8752d0a7a4009ea"
-    title: "Retained OpenGeni release head 133c18375f253a8cc7875f43c8752d0a7a4009ea"
-    published_at: "2026-12-03T22:04:10Z"
-    prerelease: true
-    assets: {}
-  "468471666":
-    tag: "opengeni-candidate-2316456b2007d12aa56ccc6835f42c0bc162ce1a"
-    title: "Opengeni release candidate 0.23.25 (2316456b2007)"
-    published_at: "2026-12-03T23:09:55Z"
+  "481692060":
+    tag: "desktop-v0.1.40"
+    title: "Opengeni desktop 0.1.40"
+    published_at: "2026-12-14T13:31:43Z"
     prerelease: false
     assets:
-      "829492020":
-        name: "opengeni-0.23.25.tgz"
-        size: 250742
-        sha256pre: "2f84b69d22c05d7d"
-      "829492021":
-        name: "release-candidate.json"
-        size: 5140
-        sha256pre: "a99c06a4bcdee585"
-      "829492023":
-        name: "release-chart.sha256"
-        size: 103
-        sha256pre: "c9dd16417e397b38"
-      "829492024":
-        name: "release-candidate.sha256"
-        size: 98
-        sha256pre: "90d65b13bc0fb35c"
-  "468958150":
-    tag: "opengeni-artifact-runtime-fe605678e6ffbca1d27fe78e6d5b094ebc5a3d06"
-    title: "Opengeni native artifact runtime fe605678e6ffbca1d27fe78e6d5b094ebc5a3d06"
-    published_at: "2026-12-04T09:49:35Z"
-    prerelease: true
-    assets:
-      "831495572":
-        name: "artifact-runtime-provenance.json"
-        size: 3147
-        sha256pre: "f9c942c46b6911ef"
-      "831495614":
-        name: "artifact-runtime-target-fe605678e6ffbca1d27fe78e6d5b094ebc5a3d06-darwin-x64.zip"
-        size: 1488333
-        sha256pre: "f48a262b8e5af583"
-      "831495653":
-        name: "artifact-runtime-target-fe605678e6ffbca1d27fe78e6d5b094ebc5a3d06-darwin-arm64.zip"
-        size: 1339538
-        sha256pre: "2f5e80fcb63dca7d"
-      "831495695":
-        name: "artifact-runtime-target-fe605678e6ffbca1d27fe78e6d5b094ebc5a3d06-linux-x64-gnu.zip"
-        size: 1550160
-        sha256pre: "d1d456a0589b0117"
-      "831495718":
-        name: "artifact-runtime-target-fe605678e6ffbca1d27fe78e6d5b094ebc5a3d06-linux-arm64-gnu.zip"
-        size: 1463591
-        sha256pre: "ebeee7367c125478"
-      "831495752":
-        name: "artifact-runtime-target-fe605678e6ffbca1d27fe78e6d5b094ebc5a3d06-linux-x64-musl.zip"
-        size: 1562102
-        sha256pre: "18c42aaaf0f09d48"
-      "831495813":
-        name: "artifact-runtime-target-fe605678e6ffbca1d27fe78e6d5b094ebc5a3d06-linux-arm64-musl.zip"
-        size: 1461788
-        sha256pre: "3d7c339437d2c362"
-      "831495860":
-        name: "artifact-runtime-target-fe605678e6ffbca1d27fe78e6d5b094ebc5a3d06-win32-x64-msvc.zip"
-        size: 1310320
-        sha256pre: "5b6d9b348044a879"
-  "469714591":
-    tag: "opengeni-artifact-runtime-3b5a4e9ffc1be3fb9aa59d266d136ec31a8b4992"
-    title: "Opengeni native artifact runtime 3b5a4e9ffc1be3fb9aa59d266d136ec31a8b4992"
-    published_at: "2026-12-04T21:04:05Z"
-    prerelease: true
-    assets:
-      "833957229":
-        name: "artifact-runtime-provenance.json"
-        size: 3147
-        sha256pre: "4241ea54e58caa51"
-      "833957280":
-        name: "artifact-runtime-target-3b5a4e9ffc1be3fb9aa59d266d136ec31a8b4992-darwin-x64.zip"
-        size: 1488333
-        sha256pre: "f396b638cde6a016"
-      "833957323":
-        name: "artifact-runtime-target-3b5a4e9ffc1be3fb9aa59d266d136ec31a8b4992-darwin-arm64.zip"
-        size: 1339538
-        sha256pre: "f957459db7d6fc00"
-      "833957345":
-        name: "artifact-runtime-target-3b5a4e9ffc1be3fb9aa59d266d136ec31a8b4992-linux-x64-gnu.zip"
-        size: 1550160
-        sha256pre: "027026c53dcc31a1"
-      "833957387":
-        name: "artifact-runtime-target-3b5a4e9ffc1be3fb9aa59d266d136ec31a8b4992-linux-arm64-gnu.zip"
-        size: 1463591
-        sha256pre: "5aea0bb325103e37"
-      "833957454":
-        name: "artifact-runtime-target-3b5a4e9ffc1be3fb9aa59d266d136ec31a8b4992-linux-x64-musl.zip"
-        size: 1562102
-        sha256pre: "98eefa175d2a99f5"
-      "833957502":
-        name: "artifact-runtime-target-3b5a4e9ffc1be3fb9aa59d266d136ec31a8b4992-linux-arm64-musl.zip"
-        size: 1461788
-        sha256pre: "6b82d48feb3e7a5d"
-      "833957527":
-        name: "artifact-runtime-target-3b5a4e9ffc1be3fb9aa59d266d136ec31a8b4992-win32-x64-msvc.zip"
-        size: 1310323
-        sha256pre: "aa1411efb326611c"
-  "470183292":
-    tag: "opengeni-artifact-runtime-1ecb386af1935d605e1047d5229071ba42b9cfd8"
-    title: "Opengeni native artifact runtime 1ecb386af1935d605e1047d5229071ba42b9cfd8"
-    published_at: "2026-12-05T09:21:35Z"
-    prerelease: true
-    assets:
-      "836046478":
-        name: "artifact-runtime-provenance.json"
-        size: 3147
-        sha256pre: "7d712125433b4d82"
-      "836046509":
-        name: "artifact-runtime-target-1ecb386af1935d605e1047d5229071ba42b9cfd8-darwin-x64.zip"
-        size: 1488333
-        sha256pre: "ed3ee68ba1808283"
-      "836046531":
-        name: "artifact-runtime-target-1ecb386af1935d605e1047d5229071ba42b9cfd8-darwin-arm64.zip"
-        size: 1339538
-        sha256pre: "1261b993771cb66f"
-      "836046541":
-        name: "artifact-runtime-target-1ecb386af1935d605e1047d5229071ba42b9cfd8-linux-x64-gnu.zip"
-        size: 1550160
-        sha256pre: "f9980c859df1c789"
-      "836046570":
-        name: "artifact-runtime-target-1ecb386af1935d605e1047d5229071ba42b9cfd8-linux-arm64-gnu.zip"
-        size: 1463591
-        sha256pre: "023d1ab7900ef61d"
-      "836046593":
-        name: "artifact-runtime-target-1ecb386af1935d605e1047d5229071ba42b9cfd8-linux-x64-musl.zip"
-        size: 1562102
-        sha256pre: "c439275db1d86914"
-      "836046628":
-        name: "artifact-runtime-target-1ecb386af1935d605e1047d5229071ba42b9cfd8-linux-arm64-musl.zip"
-        size: 1461788
-        sha256pre: "7b679458299b1e18"
-      "836046655":
-        name: "artifact-runtime-target-1ecb386af1935d605e1047d5229071ba42b9cfd8-win32-x64-msvc.zip"
-        size: 1310323
-        sha256pre: "8f43c808793b8086"
-  "470361330":
-    tag: "opengeni-artifact-runtime-e3a3ed30d31fdcf92483546eaeab347e69a1fe57"
-    title: "Opengeni native artifact runtime e3a3ed30d31fdcf92483546eaeab347e69a1fe57"
-    published_at: "2026-12-05T13:49:56Z"
-    prerelease: true
-    assets:
-      "836870034":
-        name: "artifact-runtime-provenance.json"
-        size: 3147
-        sha256pre: "7715688b8ac5e5e7"
-      "836870056":
-        name: "artifact-runtime-target-e3a3ed30d31fdcf92483546eaeab347e69a1fe57-darwin-x64.zip"
-        size: 1488333
-        sha256pre: "105890e816ed0606"
-      "836870080":
-        name: "artifact-runtime-target-e3a3ed30d31fdcf92483546eaeab347e69a1fe57-darwin-arm64.zip"
-        size: 1339538
-        sha256pre: "8fdb6a32425507df"
-      "836870113":
-        name: "artifact-runtime-target-e3a3ed30d31fdcf92483546eaeab347e69a1fe57-linux-x64-gnu.zip"
-        size: 1550160
-        sha256pre: "15dc831e6efc3ff9"
-      "836870153":
-        name: "artifact-runtime-target-e3a3ed30d31fdcf92483546eaeab347e69a1fe57-linux-arm64-gnu.zip"
-        size: 1463591
-        sha256pre: "f8c267935d099a33"
-      "836870199":
-        name: "artifact-runtime-target-e3a3ed30d31fdcf92483546eaeab347e69a1fe57-linux-x64-musl.zip"
-        size: 1562102
-        sha256pre: "31b33d966bf011bd"
-      "836870219":
-        name: "artifact-runtime-target-e3a3ed30d31fdcf92483546eaeab347e69a1fe57-linux-arm64-musl.zip"
-        size: 1461788
-        sha256pre: "06f347f34877477d"
-      "836870249":
-        name: "artifact-runtime-target-e3a3ed30d31fdcf92483546eaeab347e69a1fe57-win32-x64-msvc.zip"
-        size: 1310320
-        sha256pre: "42690fac8a3d1356"
-  "470484588":
-    tag: "opengeni-artifact-runtime-18a354ee4a5ac9846e4329666d374c13af8c2297"
-    title: "Opengeni native artifact runtime 18a354ee4a5ac9846e4329666d374c13af8c2297"
-    published_at: "2026-12-05T16:46:45Z"
-    prerelease: true
-    assets:
-      "837433778":
-        name: "artifact-runtime-provenance.json"
-        size: 3147
-        sha256pre: "916919e621b71b4f"
-      "837433819":
-        name: "artifact-runtime-target-18a354ee4a5ac9846e4329666d374c13af8c2297-darwin-x64.zip"
-        size: 1488333
-        sha256pre: "19d1501ecad55516"
-      "837433875":
-        name: "artifact-runtime-target-18a354ee4a5ac9846e4329666d374c13af8c2297-darwin-arm64.zip"
-        size: 1339538
-        sha256pre: "b6f5d8b05fa26369"
-      "837433928":
-        name: "artifact-runtime-target-18a354ee4a5ac9846e4329666d374c13af8c2297-linux-x64-gnu.zip"
-        size: 1550160
-        sha256pre: "6f6d1129f7f4d8f2"
-      "837433968":
-        name: "artifact-runtime-target-18a354ee4a5ac9846e4329666d374c13af8c2297-linux-arm64-gnu.zip"
-        size: 1463591
-        sha256pre: "ed5243aab8c09018"
-      "837434008":
-        name: "artifact-runtime-target-18a354ee4a5ac9846e4329666d374c13af8c2297-linux-x64-musl.zip"
-        size: 1562102
-        sha256pre: "20ddeae8153e652e"
-      "837434148":
-        name: "artifact-runtime-target-18a354ee4a5ac9846e4329666d374c13af8c2297-linux-arm64-musl.zip"
-        size: 1461788
-        sha256pre: "d76e7ff1e21baf67"
-      "837434187":
-        name: "artifact-runtime-target-18a354ee4a5ac9846e4329666d374c13af8c2297-win32-x64-msvc.zip"
-        size: 1310320
-        sha256pre: "d1cf5ed47a3828d7"
-  "470516886":
-    tag: "agent-v0.1.173"
-    title: "opengeni-agent v0.1.173"
-    published_at: "2026-12-05T17:35:41Z"
+      "879838027":
+        name: "Opengeni-0.1.40-linux-arm64.deb"
+        size: 94772904
+        sha256pre: "f77e3ead4e95137e"
+      "879838029":
+        name: "Opengeni-0.1.40-linux-x86_64.AppImage"
+        size: 125696193
+        sha256pre: "c4059d9746472cf7"
+      "879838031":
+        name: "Opengeni-0.1.40-linux-amd64.deb"
+        size: 99710216
+        sha256pre: "a7184f15febe5a21"
+      "879838032":
+        name: "Opengeni-0.1.40-linux-aarch64.rpm"
+        size: 84648901
+        sha256pre: "e5b021cc864d1e7c"
+      "879838035":
+        name: "Opengeni-0.1.40-linux-arm64.AppImage"
+        size: 126877146
+        sha256pre: "e8e9db6500652f33"
+      "879838366":
+        name: "Opengeni-0.1.40-linux-x86_64.rpm"
+        size: 89038281
+        sha256pre: "1cbc346e76b8bc84"
+      "879838382":
+        name: "Opengeni-0.1.40-mac.dmg"
+        size: 230067482
+        sha256pre: "b9fe1df9571d43ce"
+      "879838480":
+        name: "Opengeni-0.1.40-mac.zip"
+        size: 229477035
+        sha256pre: "d190f4127be088ed"
+      "879838522":
+        name: "Opengeni-0.1.40-mac.zip.blockmap"
+        size: 242044
+        sha256pre: "e651513d64e05aef"
+      "879838565":
+        name: "Opengeni-0.1.40-windows-arm64.exe"
+        size: 105571551
+        sha256pre: "c96134e89d50935c"
+      "879838588":
+        name: "Opengeni-0.1.40-windows-arm64.exe.blockmap"
+        size: 111078
+        sha256pre: "a5b8f4a4846b58db"
+      "879838639":
+        name: "Opengeni-0.1.40-windows-x64.exe"
+        size: 111617966
+        sha256pre: "f4149e14990bc664"
+      "879838731":
+        name: "Opengeni-0.1.40-windows-x64.exe.blockmap"
+        size: 118028
+        sha256pre: "dbc4fab00ec4a24f"
+      "879838767":
+        name: "Opengeni-0.1.40-windows.exe"
+        size: 216663324
+        sha256pre: "365c6624322223db"
+      "879839014":
+        name: "Opengeni-0.1.40-windows.exe.blockmap"
+        size: 223951
+        sha256pre: "b2b3156197ea809a"
+      "879839051":
+        name: "SHA256SUMS"
+        size: 2092
+        sha256pre: "a4e962f20adeff81"
+      "879839075":
+        name: "latest-linux-arm64.yml"
+        size: 719
+        sha256pre: "7e79681a1bb0ffba"
+      "879839096":
+        name: "latest-linux.yml"
+        size: 720
+        sha256pre: "ecaf47b605250e13"
+      "879839115":
+        name: "latest-mac.yml"
+        size: 344
+        sha256pre: "45e19f71760fbdfa"
+      "879839134":
+        name: "latest.yml"
+        size: 678
+        sha256pre: "2c67fb04e0cdd65d"
+      "879839180":
+        name: "opengeni-audio-capture-linux-arm64"
+        size: 384440
+        sha256pre: "fdfc4e428725009a"
+      "879839190":
+        name: "opengeni-audio-capture-linux-x64"
+        size: 416392
+        sha256pre: "7c4e4194321ec691"
+      "879839197":
+        name: "opengeni-audio-capture-mac-arm64"
+        size: 392400
+        sha256pre: "ef6b36d08668a7a4"
+      "879839255":
+        name: "opengeni-audio-capture-mac-x64"
+        size: 393528
+        sha256pre: "2cf6e68213f58165"
+      "879839257":
+        name: "opengeni-audio-capture-win-arm64.exe"
+        size: 322560
+        sha256pre: "fb54fdf79dff85fc"
+      "879839270":
+        name: "opengeni-audio-capture-win-x64.exe"
+        size: 329728
+        sha256pre: "1c2046c520a10d67"
+  "489364480":
+    tag: "agent-v0.1.178"
+    title: "opengeni-agent v0.1.178"
+    published_at: "2026-12-19T19:05:35Z"
     prerelease: false
     assets:
-      "837591101":
-        name: "opengeni-computer-native-x86_64-unknown-linux-musl.minisig"
-        size: 345
-        sha256pre: "76cc1cb392efa27c"
-      "837591105":
-        name: "opengeni-computer-native-aarch64-unknown-linux-musl.sha256"
+      "907317126":
+        name: "opengeni-computer-native-x86_64-unknown-linux-musl"
+        size: 6883584
+        sha256pre: "4b34eb68e300c030"
+      "907317127":
+        name: "opengeni-computer-native-x86_64-unknown-linux-musl.sha256"
+        size: 117
+        sha256pre: "c21d8620c8bf46e2"
+      "907317128":
+        name: "opengeni-computer-native-x86_64-pc-windows-msvc.exe.minisig"
+        size: 346
+        sha256pre: "c1e65a1743e77415"
+      "907317129":
+        name: "opengeni-computer-native-x86_64-pc-windows-msvc.exe.sha256"
         size: 118
-        sha256pre: "89ba2e7ec92c19d3"
-      "837591106":
+        sha256pre: "0b4f66a305631741"
+      "907317130":
         name: "opengeni-computer-native-x86_64-pc-windows-msvc.exe"
         size: 1001472
-        sha256pre: "4136081b7ab6ddf7"
-      "837591107":
+        sha256pre: "5907af134d330efb"
+      "907317132":
+        name: "opengeni-computer-native-universal-apple-darwin.minisig"
+        size: 342
+        sha256pre: "26eb5f4f5e733447"
+      "907317133":
+        name: "opengeni-browserd-x86_64-pc-windows-msvc.exe.minisig"
+        size: 339
+        sha256pre: "a9b550da7dc1c3cd"
+      "907317134":
         name: "opengeni-computer-native-universal-apple-darwin.sha256"
         size: 114
-        sha256pre: "6d8fb2757d0e9133"
-      "837591108":
-        name: "opengeni-computer-native-aarch64-pc-windows-msvc.exe.sha256"
-        size: 119
-        sha256pre: "85c3b604587a0891"
-      "837591110":
-        name: "opengeni-computer-native-aarch64-pc-windows-msvc.exe"
-        size: 913408
-        sha256pre: "abe56a44d0869e9d"
-      "837591111":
-        name: "opengeni-browserd-aarch64-unknown-linux-musl.minisig"
-        size: 339
-        sha256pre: "800c2ab781440add"
-      "837591112":
-        name: "opengeni-computer-native-universal-apple-darwin"
-        size: 4122736
-        sha256pre: "b5d378ecd2eef707"
-      "837591113":
-        name: "opengeni-browserd-x86_64-unknown-linux-musl.sha256"
-        size: 110
-        sha256pre: "041116d7bdaa2eda"
-      "837591114":
+        sha256pre: "3fd8c7f59664a8bc"
+      "907317135":
+        name: "opengeni-computer-native-x86_64-unknown-linux-musl.minisig"
+        size: 345
+        sha256pre: "5c3753713aa4825f"
+      "907317136":
+        name: "opengeni-browserd-x86_64-unknown-linux-musl.minisig"
+        size: 338
+        sha256pre: "18441e326d6f8266"
+      "907317137":
         name: "opengeni-computer-native-aarch64-unknown-linux-musl.minisig"
         size: 346
-        sha256pre: "513f65ebab6c8074"
-      "837591115":
+        sha256pre: "494d52c881d3e8b6"
+      "907317138":
+        name: "opengeni-computer-native-universal-apple-darwin"
+        size: 4122752
+        sha256pre: "607765536ae29142"
+      "907317139":
+        name: "opengeni-computer-native-aarch64-pc-windows-msvc.exe.sha256"
+        size: 119
+        sha256pre: "32779f8cb8149c43"
+      "907317140":
         name: "opengeni-browserd-aarch64-unknown-linux-musl.sha256"
         size: 111
-        sha256pre: "2df2e70add855e61"
-      "837591116":
+        sha256pre: "651f1e8978c8cc7b"
+      "907317141":
+        name: "opengeni-computer-native-aarch64-pc-windows-msvc.exe.minisig"
+        size: 347
+        sha256pre: "2ee3aaf8eaf4e1a2"
+      "907317142":
+        name: "opengeni-browserd-aarch64-unknown-linux-musl"
+        size: 112511992
+        sha256pre: "836de1e50f70a4bd"
+      "907317144":
+        name: "opengeni-browserd-x86_64-unknown-linux-musl.sha256"
+        size: 110
+        sha256pre: "fe017837f90be20f"
+      "907317145":
+        name: "opengeni-browserd-aarch64-unknown-linux-musl.minisig"
+        size: 339
+        sha256pre: "3e2f426e1228b087"
+      "907317146":
         name: "opengeni-browserd-x86_64-pc-windows-msvc.exe.sha256"
         size: 111
-        sha256pre: "4c93322e99ee3119"
-      "837591117":
+        sha256pre: "bbdee68af9d06a64"
+      "907317147":
         name: "opengeni-browserd-universal-apple-darwin.minisig"
         size: 335
-        sha256pre: "fa05260fb4eef358"
-      "837591119":
+        sha256pre: "3b2b49aa16d9dcf9"
+      "907317148":
         name: "opengeni-browserd-x86_64-pc-windows-msvc.exe"
-        size: 118570496
-        sha256pre: "17ddcc5fe75d497d"
-      "837591120":
-        name: "opengeni-agent-x86_64-unknown-linux-musl.minisig"
-        size: 335
-        sha256pre: "43395a946f23c8d0"
-      "837591123":
-        name: "opengeni-browserd-aarch64-pc-windows-msvc.exe.minisig"
-        size: 340
-        sha256pre: "d7792df7cd7ae472"
-      "837591126":
-        name: "opengeni-agent-aarch64-unknown-linux-musl.sha256"
-        size: 108
-        sha256pre: "20592d5d753132e5"
-      "837591127":
-        name: "opengeni-agent-aarch64-unknown-linux-musl.minisig"
-        size: 336
-        sha256pre: "e6e0f3dcd2b90eb4"
-      "837591128":
-        name: "opengeni-agent-x86_64-pc-windows-msvc.exe.minisig"
-        size: 336
-        sha256pre: "68e14236f675fdb9"
-      "837591129":
-        name: "opengeni-browserd-aarch64-pc-windows-msvc.exe"
-        size: 103479296
-        sha256pre: "9097ae4eb3a39590"
-      "837591131":
-        name: "opengeni-browserd-universal-apple-darwin"
-        size: 193376288
-        sha256pre: "270969e0909c018b"
-      "837591132":
-        name: "opengeni-agent-x86_64-pc-windows-msvc.exe.sha256"
-        size: 108
-        sha256pre: "8950478131fc02a9"
-      "837591133":
-        name: "opengeni-agent-universal-apple-darwin.minisig"
-        size: 332
-        sha256pre: "4d67488a096f2a4f"
-      "837591135":
-        name: "opengeni-agent-x86_64-pc-windows-msvc.exe"
-        size: 200755712
-        sha256pre: "bd1f59c8361e86ef"
-      "837591138":
+        size: 118602240
+        sha256pre: "729aab7c5d6a5c74"
+      "907317149":
+        name: "opengeni-browserd-universal-apple-darwin.sha256"
+        size: 107
+        sha256pre: "ad5fe3efecf3257b"
+      "907317150":
+        name: "opengeni-computer-native-aarch64-unknown-linux-musl.sha256"
+        size: 118
+        sha256pre: "f2b1901eede1d7a0"
+      "907317151":
+        name: "opengeni-computer-native-aarch64-unknown-linux-musl"
+        size: 6239472
+        sha256pre: "ac1a0e4777db50de"
+      "907317153":
+        name: "opengeni-browserd-x86_64-unknown-linux-musl"
+        size: 112470192
+        sha256pre: "ad3c828260904f1b"
+      "907317154":
         name: "opengeni-browserd-aarch64-pc-windows-msvc.exe.sha256"
         size: 112
-        sha256pre: "1e3632b542fed365"
-      "837591139":
-        name: "OpenGeni-Agent.app.zip.sha256"
-        size: 89
-        sha256pre: "1dccba0c0dcef7d6"
-      "837591140":
-        name: "manifest.json.minisig"
-        size: 313
-        sha256pre: "f33f34dd484da6e0"
-      "837591141":
+        sha256pre: "7d01245468511137"
+      "907317155":
+        name: "opengeni-agent-x86_64-pc-windows-msvc.exe"
+        size: 201382400
+        sha256pre: "989e340ec32fd3f2"
+      "907317156":
+        name: "opengeni-agent-x86_64-unknown-linux-musl.sha256"
+        size: 107
+        sha256pre: "11adf03901f37124"
+      "907317157":
+        name: "opengeni-agent-x86_64-pc-windows-msvc.exe.minisig"
+        size: 336
+        sha256pre: "91c38024d8ea0483"
+      "907317158":
+        name: "opengeni-browserd-universal-apple-darwin"
+        size: 193441888
+        sha256pre: "506ec72a2cd286aa"
+      "907317159":
         name: "opengeni-agent-universal-apple-darwin"
-        size: 330787776
-        sha256pre: "2ccbdfe29a4407c7"
-      "837591142":
-        name: "OpenGeni-Agent.app.zip.minisig"
-        size: 317
-        sha256pre: "6bad563da9569810"
-      "837591143":
-        name: "opengeni-agent-aarch64-pc-windows-msvc.exe.sha256"
-        size: 109
-        sha256pre: "8605e135ba6dda06"
-      "837591145":
-        name: "opengeni-agent-aarch64-pc-windows-msvc.exe"
-        size: 174177792
-        sha256pre: "5eac34875a1dda6a"
-      "837591146":
+        size: 331650304
+        sha256pre: "9eeb715a61027c12"
+      "907317160":
+        name: "opengeni-agent-aarch64-unknown-linux-musl"
+        size: 197999880
+        sha256pre: "d5e4ff489b453a86"
+      "907317161":
+        name: "opengeni-agent-x86_64-unknown-linux-musl.minisig"
+        size: 335
+        sha256pre: "be371848d992610f"
+      "907317162":
+        name: "opengeni-browserd-aarch64-pc-windows-msvc.exe.minisig"
+        size: 340
+        sha256pre: "75e3dc2e2c84be64"
+      "907317163":
+        name: "opengeni-browserd-aarch64-pc-windows-msvc.exe"
+        size: 103511040
+        sha256pre: "a620826c15f2af12"
+      "907317164":
+        name: "SHA256SUMS"
+        size: 1762
+        sha256pre: "995a8e41a047f86b"
+      "907317165":
+        name: "opengeni-computer-native-aarch64-pc-windows-msvc.exe"
+        size: 913408
+        sha256pre: "3e1db709ec7c06d7"
+      "907317166":
         name: "install.sh"
         size: 59135
         sha256pre: "723a381052e2ae5a"
-      "837591147":
-        name: "opengeni-agent-aarch64-unknown-linux-musl"
-        size: 197175336
-        sha256pre: "49f4bf30afbd119f"
-      "837591150":
-        name: "opengeni-agent-universal-apple-darwin.sha256"
-        size: 104
-        sha256pre: "8409fc2cdb638544"
-      "837591153":
-        name: "uninstall.sh"
-        size: 3910
-        sha256pre: "833758de4247463e"
-      "837591157":
-        name: "opengeni-agent-minisign.pub"
-        size: 114
-        sha256pre: "7b8055ce212f8a45"
-      "837591158":
-        name: "opengeni-computer-native-x86_64-pc-windows-msvc.exe.sha256"
-        size: 118
-        sha256pre: "19493c77226880a3"
-      "837591159":
-        name: "SHA256SUMS"
-        size: 1762
-        sha256pre: "6614c2893e3520db"
-      "837591162":
-        name: "opengeni-browserd-x86_64-unknown-linux-musl"
-        size: 112437424
-        sha256pre: "7ea2af58e6c404d2"
-      "837591163":
-        name: "opengeni-computer-native-aarch64-pc-windows-msvc.exe.minisig"
-        size: 347
-        sha256pre: "89f0c3d2abe506b7"
-      "837591165":
-        name: "opengeni-browserd-x86_64-unknown-linux-musl.minisig"
-        size: 338
-        sha256pre: "34fe837fe66277bc"
-      "837591166":
-        name: "opengeni-computer-native-aarch64-unknown-linux-musl"
-        size: 6238064
-        sha256pre: "88378090888ba888"
-      "837591167":
-        name: "opengeni-browserd-universal-apple-darwin.sha256"
-        size: 107
-        sha256pre: "fcbb74a17c53f408"
-      "837591168":
-        name: "opengeni-browserd-x86_64-pc-windows-msvc.exe.minisig"
-        size: 339
-        sha256pre: "57fe136e5b807362"
-      "837591169":
-        name: "opengeni-computer-native-x86_64-pc-windows-msvc.exe.minisig"
-        size: 346
-        sha256pre: "7825cf5285558136"
-      "837591170":
-        name: "opengeni-computer-native-universal-apple-darwin.minisig"
-        size: 342
-        sha256pre: "d63425782f722104"
-      "837591172":
-        name: "opengeni-agent-x86_64-unknown-linux-musl"
-        size: 208652416
-        sha256pre: "b0ecaf80ed0d2bdf"
-      "837591173":
-        name: "opengeni-computer-native-x86_64-unknown-linux-musl"
-        size: 6880512
-        sha256pre: "092b1e200c4e8819"
-      "837591175":
-        name: "opengeni-computer-native-x86_64-unknown-linux-musl.sha256"
-        size: 117
-        sha256pre: "1f0e92a8daf44e44"
-      "837591176":
-        name: "opengeni-agent-x86_64-unknown-linux-musl.sha256"
-        size: 107
-        sha256pre: "167581d69922c454"
-      "837591178":
-        name: "opengeni-browserd-aarch64-unknown-linux-musl"
-        size: 112511992
-        sha256pre: "025a6cca1a6a7609"
-      "837591180":
-        name: "opengeni-agent-aarch64-pc-windows-msvc.exe.minisig"
-        size: 337
-        sha256pre: "9c4e3e7fa0b2cf86"
-      "837591181":
+      "907317168":
         name: "SHA256SUMS.minisig"
         size: 310
-        sha256pre: "fc85a67a92b381ba"
-      "837591182":
-        name: "manifest.json"
-        size: 2582
-        sha256pre: "00a70f6de93b517d"
-      "837591183":
+        sha256pre: "6269da3ee9e0ae1d"
+      "907317169":
+        name: "opengeni-agent-universal-apple-darwin.sha256"
+        size: 104
+        sha256pre: "3bacc75a963bcaed"
+      "907317170":
+        name: "opengeni-agent-aarch64-unknown-linux-musl.minisig"
+        size: 336
+        sha256pre: "f745437440944f56"
+      "907317171":
         name: "install.ps1"
         size: 33652
         sha256pre: "23322a1df1011b7f"
-      "837591185":
+      "907317172":
+        name: "uninstall.sh"
+        size: 3910
+        sha256pre: "833758de4247463e"
+      "907317173":
+        name: "opengeni-agent-x86_64-unknown-linux-musl"
+        size: 209602544
+        sha256pre: "991f5da96e90eaa7"
+      "907317174":
+        name: "opengeni-agent-x86_64-pc-windows-msvc.exe.sha256"
+        size: 108
+        sha256pre: "4a966a43a5d5351b"
+      "907317175":
+        name: "OpenGeni-Agent.app.zip.sha256"
+        size: 89
+        sha256pre: "eb118d7241f8582e"
+      "907317176":
+        name: "opengeni-agent-aarch64-pc-windows-msvc.exe"
+        size: 174699008
+        sha256pre: "1d444c3958d949fe"
+      "907317177":
+        name: "opengeni-agent-universal-apple-darwin.minisig"
+        size: 332
+        sha256pre: "f9f93302998d683d"
+      "907317178":
+        name: "manifest.json.minisig"
+        size: 313
+        sha256pre: "e21e40e15d32ddf8"
+      "907317180":
+        name: "opengeni-agent-aarch64-unknown-linux-musl.sha256"
+        size: 108
+        sha256pre: "545efe4f0129acef"
+      "907317181":
+        name: "OpenGeni-Agent.app.zip.minisig"
+        size: 317
+        sha256pre: "3541f726bfaf53c7"
+      "907317182":
+        name: "opengeni-agent-aarch64-pc-windows-msvc.exe.sha256"
+        size: 109
+        sha256pre: "6030014e9d614a24"
+      "907317183":
+        name: "manifest.json"
+        size: 2582
+        sha256pre: "c585fd64d6abb16d"
+      "907317185":
+        name: "opengeni-agent-aarch64-pc-windows-msvc.exe.minisig"
+        size: 337
+        sha256pre: "781cb36f7c113891"
+      "907317186":
+        name: "opengeni-agent-minisign.pub"
+        size: 114
+        sha256pre: "7b8055ce212f8a45"
+      "907317188":
         name: "OpenGeni-Agent.app.zip"
-        size: 232325634
-        sha256pre: "82eda06116f8a31e"
-      "837591188":
+        size: 232754938
+        sha256pre: "2351f8d86e089fd1"
+      "907317193":
         name: "OpenGeni-Agent.icns"
         size: 143600
         sha256pre: "1741a452fb548638"
+  "490172595":
+    tag: "opengeni-release-head-d241dc8d35d591355ae92885f17d8b7e671415ee"
+    title: "Retained OpenGeni release head d241dc8d35d591355ae92885f17d8b7e671415ee"
+    published_at: "2026-12-20T16:01:17Z"
+    prerelease: true
+    assets: {}
+  "490238023":
+    tag: "opengeni-artifact-runtime-d8f839081f98881c853dcd70233fe7dfa2364b2a"
+    title: "Opengeni native artifact runtime d8f839081f98881c853dcd70233fe7dfa2364b2a"
+    published_at: "2026-12-20T17:22:40Z"
+    prerelease: true
+    assets:
+      "911735488":
+        name: "artifact-runtime-provenance.json"
+        size: 3147
+        sha256pre: "844c03b023b03532"
+      "911735543":
+        name: "artifact-runtime-target-d8f839081f98881c853dcd70233fe7dfa2364b2a-darwin-x64.zip"
+        size: 1488333
+        sha256pre: "0e38e78fa34f0131"
+      "911735624":
+        name: "artifact-runtime-target-d8f839081f98881c853dcd70233fe7dfa2364b2a-darwin-arm64.zip"
+        size: 1339538
+        sha256pre: "cbf0d62991bf86da"
+      "911735686":
+        name: "artifact-runtime-target-d8f839081f98881c853dcd70233fe7dfa2364b2a-linux-x64-gnu.zip"
+        size: 1550160
+        sha256pre: "6b46d273ebeb1b88"
+      "911735762":
+        name: "artifact-runtime-target-d8f839081f98881c853dcd70233fe7dfa2364b2a-linux-arm64-gnu.zip"
+        size: 1463591
+        sha256pre: "e6522480c93c82e3"
+      "911735834":
+        name: "artifact-runtime-target-d8f839081f98881c853dcd70233fe7dfa2364b2a-linux-x64-musl.zip"
+        size: 1562102
+        sha256pre: "9c6d3eb6033774d6"
+      "911735886":
+        name: "artifact-runtime-target-d8f839081f98881c853dcd70233fe7dfa2364b2a-linux-arm64-musl.zip"
+        size: 1461788
+        sha256pre: "48dc1bf131db63a2"
+      "911735954":
+        name: "artifact-runtime-target-d8f839081f98881c853dcd70233fe7dfa2364b2a-win32-x64-msvc.zip"
+        size: 1310323
+        sha256pre: "27fc755ef9ffd14e"
+  "490257476":
+    tag: "opengeni-artifact-runtime-cbfd23671bc38e475909847397fe488b0f41c1ca"
+    title: "Opengeni native artifact runtime cbfd23671bc38e475909847397fe488b0f41c1ca"
+    published_at: "2026-12-20T17:47:45Z"
+    prerelease: true
+    assets:
+      "911833524":
+        name: "artifact-runtime-provenance.json"
+        size: 3147
+        sha256pre: "a52ca03b0b977bec"
+      "911833573":
+        name: "artifact-runtime-target-cbfd23671bc38e475909847397fe488b0f41c1ca-darwin-x64.zip"
+        size: 1488333
+        sha256pre: "e092d7f4bfeb0d3e"
+      "911833642":
+        name: "artifact-runtime-target-cbfd23671bc38e475909847397fe488b0f41c1ca-darwin-arm64.zip"
+        size: 1339538
+        sha256pre: "660bf57ca9d502cd"
+      "911833748":
+        name: "artifact-runtime-target-cbfd23671bc38e475909847397fe488b0f41c1ca-linux-x64-gnu.zip"
+        size: 1550160
+        sha256pre: "065b9654a41f50fb"
+      "911833865":
+        name: "artifact-runtime-target-cbfd23671bc38e475909847397fe488b0f41c1ca-linux-arm64-gnu.zip"
+        size: 1463591
+        sha256pre: "e3e49f40b223a1f5"
+      "911833992":
+        name: "artifact-runtime-target-cbfd23671bc38e475909847397fe488b0f41c1ca-linux-x64-musl.zip"
+        size: 1562102
+        sha256pre: "cb84ea2941460c5d"
+      "911834077":
+        name: "artifact-runtime-target-cbfd23671bc38e475909847397fe488b0f41c1ca-linux-arm64-musl.zip"
+        size: 1461788
+        sha256pre: "f3c33a24bd8ac976"
+      "911834166":
+        name: "artifact-runtime-target-cbfd23671bc38e475909847397fe488b0f41c1ca-win32-x64-msvc.zip"
+        size: 1310321
+        sha256pre: "62facc7ebf623d37"
+  "490270862":
+    tag: "opengeni-release-head-37ce9c837bd6b6892996ff408db87cbe6e7b7bcd"
+    title: "Retained OpenGeni release head 37ce9c837bd6b6892996ff408db87cbe6e7b7bcd"
+    published_at: "2026-12-20T18:05:19Z"
+    prerelease: true
+    assets: {}
+  "490270913":
+    tag: "opengeni-release-head-d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653"
+    title: "Retained OpenGeni release head d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653"
+    published_at: "2026-12-20T18:05:23Z"
+    prerelease: true
+    assets: {}
+  "490280139":
+    tag: "opengeni-artifact-runtime-adace2c3ed68de098091d65e7b76f92b329e5e15"
+    title: "Opengeni native artifact runtime adace2c3ed68de098091d65e7b76f92b329e5e15"
+    published_at: "2026-12-20T18:17:10Z"
+    prerelease: true
+    assets:
+      "911942649":
+        name: "artifact-runtime-provenance.json"
+        size: 3147
+        sha256pre: "0d589f68227047e0"
+      "911942715":
+        name: "artifact-runtime-target-adace2c3ed68de098091d65e7b76f92b329e5e15-darwin-x64.zip"
+        size: 1488333
+        sha256pre: "9f1eb0a3aebc0917"
+      "911942801":
+        name: "artifact-runtime-target-adace2c3ed68de098091d65e7b76f92b329e5e15-darwin-arm64.zip"
+        size: 1339538
+        sha256pre: "da2714a7c3709723"
+      "911942942":
+        name: "artifact-runtime-target-adace2c3ed68de098091d65e7b76f92b329e5e15-linux-x64-gnu.zip"
+        size: 1550160
+        sha256pre: "9a1d53a1638a1e07"
+      "911943030":
+        name: "artifact-runtime-target-adace2c3ed68de098091d65e7b76f92b329e5e15-linux-arm64-gnu.zip"
+        size: 1463591
+        sha256pre: "526db311fff107a5"
+      "911943132":
+        name: "artifact-runtime-target-adace2c3ed68de098091d65e7b76f92b329e5e15-linux-x64-musl.zip"
+        size: 1562102
+        sha256pre: "0f72cb07b781cf91"
+      "911943226":
+        name: "artifact-runtime-target-adace2c3ed68de098091d65e7b76f92b329e5e15-linux-arm64-musl.zip"
+        size: 1461788
+        sha256pre: "b4efe0d507539214"
+      "911943324":
+        name: "artifact-runtime-target-adace2c3ed68de098091d65e7b76f92b329e5e15-win32-x64-msvc.zip"
+        size: 1310321
+        sha256pre: "65759d6eb670932d"
+  "490298458":
+    tag: "opengeni-artifact-runtime-d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653"
+    title: "Opengeni native artifact runtime d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653"
+    published_at: "2026-12-20T18:41:10Z"
+    prerelease: true
+    assets:
+      "912034617":
+        name: "artifact-runtime-provenance.json"
+        size: 3147
+        sha256pre: "7845361efb7fa7f5"
+      "912034655":
+        name: "artifact-runtime-target-d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653-darwin-x64.zip"
+        size: 1488333
+        sha256pre: "66668d1961b0a7cc"
+      "912034708":
+        name: "artifact-runtime-target-d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653-darwin-arm64.zip"
+        size: 1339538
+        sha256pre: "0ad6314eb704bfaa"
+      "912034784":
+        name: "artifact-runtime-target-d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653-linux-x64-gnu.zip"
+        size: 1550160
+        sha256pre: "ebff12e5541b37c0"
+      "912034834":
+        name: "artifact-runtime-target-d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653-linux-arm64-gnu.zip"
+        size: 1463591
+        sha256pre: "8dfeb321a06401a3"
+      "912034935":
+        name: "artifact-runtime-target-d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653-linux-x64-musl.zip"
+        size: 1562102
+        sha256pre: "eb7baaa5a88da5de"
+      "912034991":
+        name: "artifact-runtime-target-d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653-linux-arm64-musl.zip"
+        size: 1461788
+        sha256pre: "7e0b99400ab551fb"
+      "912035047":
+        name: "artifact-runtime-target-d3d9cf8c62d43f81d4c3c5ee8ec4a27b09a5e653-win32-x64-msvc.zip"
+        size: 1310322
+        sha256pre: "d8d5ef2dc1fbe5e9"
+  "490311329":
+    tag: "opengeni-release-head-bb1375ddb0ac1b25201e682e5528a90e35e2d65a"
+    title: "Retained OpenGeni release head bb1375ddb0ac1b25201e682e5528a90e35e2d65a"
+    published_at: "2026-12-20T18:58:13Z"
+    prerelease: true
+    assets: {}

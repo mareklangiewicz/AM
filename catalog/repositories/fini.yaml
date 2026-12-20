@@ -4,1323 +4,1667 @@ repository: "VRuzhentsov/fini"
 observation: "apps"
 history_complete: true
 releases:
-  "395364807":
-    tag: "v0.3.13"
-    published_at: "2026-09-24T05:39:43Z"
-    prerelease: false
-    assets:
-      "585244173":
-        name: "fini-v0.3.13-android.aab"
-        size: 10439065
-        sha256pre: "68f606c761301936"
-      "585244174":
-        name: "fini-v0.3.13-android.apk"
-        size: 26359601
-        sha256pre: "182770363d78f50e"
-      "585244177":
-        name: "fini-v0.3.13-android.apk.cosign.sig"
-        size: 96
-        sha256pre: "e5dbc5125e929227"
-      "585244178":
-        name: "fini-v0.3.13-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
-        size: 8452284
-        sha256pre: "df553ca7add6f533"
-      "585244182":
-        name: "fini-v0.3.13-android.aab.cosign.sig"
-        size: 96
-        sha256pre: "7a1e28bfea1835d6"
-      "585244189":
-        name: "fini-v0.3.13-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
-        size: 96
-        sha256pre: "287878434b5ffc8c"
-      "585244190":
-        name: "fini-v0.3.13-linux-arm64.AppImage"
-        size: 84068872
-        sha256pre: "4566437ca78c93c8"
-      "585244201":
-        name: "fini-v0.3.13-linux-arm64.AppImage.cosign.sig"
-        size: 96
-        sha256pre: "646c731eabfffa68"
-      "585244204":
-        name: "fini-v0.3.13-linux-arm64.deb"
-        size: 11936676
-        sha256pre: "e4809b7bed349f99"
-      "585244206":
-        name: "fini-v0.3.13-linux-arm64.AppImage.sig"
-        size: 420
-        sha256pre: "b618f0ea9302cce6"
-      "585244216":
-        name: "fini-v0.3.13-linux-arm64.deb.cosign.sig"
-        size: 96
-        sha256pre: "41665b56558ca113"
-      "585244218":
-        name: "fini-v0.3.13-linux-arm64.deb.sig"
-        size: 408
-        sha256pre: "98c51c108e744623"
-      "585244223":
-        name: "fini-v0.3.13-linux-arm64.rpm"
-        size: 11935964
-        sha256pre: "c3cfc3729c78b27f"
-      "585244236":
-        name: "fini-v0.3.13-linux-arm64.rpm.cosign.sig"
-        size: 96
-        sha256pre: "1bca3c2f46ec5fc7"
-      "585244237":
-        name: "fini-v0.3.13-linux-arm64.rpm.sig"
-        size: 416
-        sha256pre: "2546559640c3b5a3"
-      "585244244":
-        name: "fini-v0.3.13-linux-x64.AppImage"
-        size: 85453304
-        sha256pre: "58f80589344bf691"
-      "585244249":
-        name: "fini-v0.3.13-linux-x64.AppImage.sig"
-        size: 416
-        sha256pre: "877ae612585aa387"
-      "585244252":
-        name: "fini-v0.3.13-linux-x64.AppImage.cosign.sig"
-        size: 96
-        sha256pre: "b19dbb7662f47dd2"
-      "585244253":
-        name: "fini-v0.3.13-linux-x64.deb"
-        size: 11453688
-        sha256pre: "a094fc8c62b0de5b"
-      "585244258":
-        name: "fini-v0.3.13-linux-x64.deb.cosign.sig"
-        size: 96
-        sha256pre: "af354672f0283ec7"
-      "585244268":
-        name: "fini-v0.3.13-linux-x64.deb.sig"
-        size: 408
-        sha256pre: "d5963365d0b09242"
-      "585244273":
-        name: "fini-v0.3.13-linux-x64.rpm"
-        size: 11454065
-        sha256pre: "03df5aa2db45959a"
-      "585244278":
-        name: "fini-v0.3.13-linux-x64.rpm.cosign.sig"
-        size: 96
-        sha256pre: "c4345425cfecbab5"
-      "585244280":
-        name: "fini-v0.3.13-linux-x64.rpm.sig"
-        size: 412
-        sha256pre: "610a2e802d7afa38"
-      "585244286":
-        name: "fini-v0.3.13-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
-        size: 8419835
-        sha256pre: "9903ccff489274e7"
-      "585244290":
-        name: "fini-v0.3.13-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
-        size: 96
-        sha256pre: "beb033a20dfef8bd"
-      "585244298":
-        name: "fini-v0.3.13-windows-aarch64-pc-windows-msvc-cli.zip"
-        size: 5088724
-        sha256pre: "e010598982cf47ee"
-      "585244299":
-        name: "fini-v0.3.13-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
-        size: 96
-        sha256pre: "c9312c2fab866570"
-      "585244302":
-        name: "fini-v0.3.13-windows-arm64-setup.exe"
-        size: 3671891
-        sha256pre: "15ab0c7a06da124d"
-      "585244307":
-        name: "fini-v0.3.13-windows-arm64-setup.exe.cosign.sig"
-        size: 96
-        sha256pre: "30ce1fda0f84ec08"
-      "585244311":
-        name: "fini-v0.3.13-windows-arm64-setup.exe.sig"
-        size: 416
-        sha256pre: "4cda593ecaee9ff8"
-      "585244314":
-        name: "fini-v0.3.13-windows-x64-setup.exe"
-        size: 4120324
-        sha256pre: "fd5541414ba25f03"
-      "585244315":
-        name: "fini-v0.3.13-windows-x64-setup.exe.sig"
-        size: 416
-        sha256pre: "1c3e0c674a7ae4aa"
-      "585244317":
-        name: "fini-v0.3.13-windows-x64-setup.exe.cosign.sig"
-        size: 96
-        sha256pre: "fa3454d077307c62"
-      "585244319":
-        name: "fini-v0.3.13-windows-x86_64-pc-windows-msvc-cli.zip"
-        size: 5498141
-        sha256pre: "69e61bb1200fc256"
-      "585244321":
-        name: "fini-v0.3.13-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
-        size: 96
-        sha256pre: "ce595b867e13d49e"
-      "585244325":
-        name: "latest-cli.json"
-        size: 799
-        sha256pre: "8ced6b9c09f278f0"
-      "585244328":
-        name: "latest-cli.json.cosign.sig"
-        size: 96
-        sha256pre: "1ce2cef4530c5075"
-      "585244335":
-        name: "latest.json"
-        size: 7111
-        sha256pre: "af298d59814b7d18"
-      "585244336":
-        name: "latest.json.cosign.sig"
-        size: 96
-        sha256pre: "27d6519fb6b2a03d"
   "400617247":
     tag: "v0.3.14"
+    url: "https://github.com/fini-sh/fini/releases/tag/v0.3.14"
     published_at: "2026-10-01T03:09:09Z"
     prerelease: false
+    source_zip_url: "https://api.github.com/repos/fini-sh/fini/zipball/v0.3.14"
+    source_tar_url: "https://api.github.com/repos/fini-sh/fini/tarball/v0.3.14"
     assets:
       "602319579":
         name: "fini-v0.3.14-android.aab"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-android.aab"
         size: 10488447
         sha256pre: "57c3c8f0bccd4023"
       "602319581":
         name: "fini-v0.3.14-android.aab.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-android.aab.cosign.sig"
         size: 96
         sha256pre: "01b8ed32e0fe7647"
       "602319582":
         name: "fini-v0.3.14-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
         size: 8488663
         sha256pre: "9e7b9b9b76c4940a"
       "602319583":
         name: "fini-v0.3.14-android.apk.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-android.apk.cosign.sig"
         size: 96
         sha256pre: "b3444547d0ae675b"
       "602319585":
         name: "fini-v0.3.14-android.apk"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-android.apk"
         size: 26642225
         sha256pre: "7590ca0794171bce"
       "602319603":
         name: "fini-v0.3.14-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "900f5ad601b42b05"
       "602319604":
         name: "fini-v0.3.14-linux-arm64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-arm64.AppImage"
         size: 84158984
         sha256pre: "1e6fc20b3fd0f1c7"
       "602319623":
         name: "fini-v0.3.14-linux-arm64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-arm64.AppImage.sig"
         size: 420
         sha256pre: "dccd770941ebf6dc"
       "602319624":
         name: "fini-v0.3.14-linux-arm64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-arm64.deb"
         size: 12012612
         sha256pre: "814746e9346dcc1d"
       "602319625":
         name: "fini-v0.3.14-linux-arm64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-arm64.AppImage.cosign.sig"
         size: 96
         sha256pre: "fa3aa79636efce17"
       "602319650":
         name: "fini-v0.3.14-linux-arm64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-arm64.deb.cosign.sig"
         size: 96
         sha256pre: "7d81eab9b69b80bb"
       "602319651":
         name: "fini-v0.3.14-linux-arm64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-arm64.deb.sig"
         size: 408
         sha256pre: "ecfaabcba2ad78b1"
       "602319656":
         name: "fini-v0.3.14-linux-arm64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-arm64.rpm"
         size: 12010778
         sha256pre: "3ecce40c26a94d28"
       "602319657":
         name: "fini-v0.3.14-linux-arm64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-arm64.rpm.cosign.sig"
         size: 96
         sha256pre: "051219e29d6db658"
       "602319658":
         name: "fini-v0.3.14-linux-arm64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-arm64.rpm.sig"
         size: 416
         sha256pre: "2d70e46c968b6fe5"
       "602319660":
         name: "fini-v0.3.14-linux-x64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x64.AppImage"
         size: 85535224
         sha256pre: "fec0bdcb196d0e16"
       "602319667":
         name: "fini-v0.3.14-linux-x64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x64.AppImage.cosign.sig"
         size: 96
         sha256pre: "44e2bb6c6c85c305"
       "602319669":
         name: "fini-v0.3.14-linux-x64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x64.AppImage.sig"
         size: 416
         sha256pre: "3c379a190b6223cb"
       "602319674":
         name: "fini-v0.3.14-linux-x64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x64.deb"
         size: 11551210
         sha256pre: "7663c92f4ca5e0b8"
       "602319677":
         name: "fini-v0.3.14-linux-x64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x64.deb.sig"
         size: 408
         sha256pre: "21072bd9eafe46db"
       "602319679":
         name: "fini-v0.3.14-linux-x64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x64.deb.cosign.sig"
         size: 96
         sha256pre: "b6f6a95208e032ea"
       "602319681":
         name: "fini-v0.3.14-linux-x64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x64.rpm"
         size: 11553880
         sha256pre: "9e5c85a80b6747fa"
       "602319683":
         name: "fini-v0.3.14-linux-x64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x64.rpm.cosign.sig"
         size: 96
         sha256pre: "7269e3e740b93239"
       "602319688":
         name: "fini-v0.3.14-linux-x64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x64.rpm.sig"
         size: 412
         sha256pre: "ea2d0d367ff8034c"
       "602319698":
         name: "fini-v0.3.14-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
         size: 8450510
         sha256pre: "7ca6b003dfd4247d"
       "602319699":
         name: "fini-v0.3.14-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "7d0e49acc759d336"
       "602319700":
         name: "fini-v0.3.14-windows-aarch64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-aarch64-pc-windows-msvc-cli.zip"
         size: 5019173
         sha256pre: "ba80cc1f72f9b65d"
       "602319704":
         name: "fini-v0.3.14-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "38613529e17f2c7e"
       "602319705":
         name: "fini-v0.3.14-windows-arm64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-arm64-setup.exe"
         size: 3671161
         sha256pre: "d8e4dbdc5d89a881"
       "602319711":
         name: "fini-v0.3.14-windows-arm64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-arm64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "ab722f544dfc7e4f"
       "602319713":
         name: "fini-v0.3.14-windows-arm64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-arm64-setup.exe.sig"
         size: 416
         sha256pre: "8d6e9f1139a5afd3"
       "602319714":
         name: "fini-v0.3.14-windows-x64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-x64-setup.exe"
         size: 4123841
         sha256pre: "32aa2155e7a70933"
       "602319717":
         name: "fini-v0.3.14-windows-x64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-x64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "151b664c3cf956b7"
       "602319719":
         name: "fini-v0.3.14-windows-x64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-x64-setup.exe.sig"
         size: 416
         sha256pre: "0057f0f6bd16764c"
       "602319720":
         name: "fini-v0.3.14-windows-x86_64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-x86_64-pc-windows-msvc-cli.zip"
         size: 5417657
         sha256pre: "c15c38090a04f268"
       "602319726":
         name: "fini-v0.3.14-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/fini-v0.3.14-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "7a9f0d9187d98acc"
       "602319730":
         name: "latest-cli.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/latest-cli.json"
         size: 799
         sha256pre: "88e9453c024dcbc0"
       "602319732":
         name: "latest-cli.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/latest-cli.json.cosign.sig"
         size: 96
         sha256pre: "c6b3b4232d44cff7"
       "602319737":
         name: "latest.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/latest.json"
         size: 7111
         sha256pre: "b25ed5cc23f1b2b1"
       "602319740":
         name: "latest.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.14/latest.json.cosign.sig"
         size: 96
         sha256pre: "78faa44aa6257923"
   "404973273":
     tag: "v0.3.15"
+    url: "https://github.com/fini-sh/fini/releases/tag/v0.3.15"
     published_at: "2026-10-06T17:19:33Z"
     prerelease: false
+    source_zip_url: "https://api.github.com/repos/fini-sh/fini/zipball/v0.3.15"
+    source_tar_url: "https://api.github.com/repos/fini-sh/fini/tarball/v0.3.15"
     assets:
       "616157720":
         name: "fini-v0.3.15-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
         size: 13222789
         sha256pre: "437c3dfaa0922bf7"
       "616157723":
         name: "fini-v0.3.15-android.apk"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-android.apk"
         size: 42813233
         sha256pre: "8f595f60c4a6adf6"
       "616157725":
         name: "fini-v0.3.15-android.aab"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-android.aab"
         size: 15503241
         sha256pre: "cfa2eeef434bde19"
       "616157726":
         name: "fini-v0.3.15-android.apk.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-android.apk.cosign.sig"
         size: 96
         sha256pre: "90e87112a0fa2169"
       "616157727":
         name: "fini-v0.3.15-android.aab.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-android.aab.cosign.sig"
         size: 96
         sha256pre: "d49cf9c69d6ddbf5"
       "616157739":
         name: "fini-v0.3.15-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "65efb8a766dcdae0"
       "616157740":
         name: "fini-v0.3.15-linux-arm64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-arm64.AppImage"
         size: 88152584
         sha256pre: "40d5b43b37f294d6"
       "616157752":
         name: "fini-v0.3.15-linux-arm64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-arm64.AppImage.cosign.sig"
         size: 96
         sha256pre: "0dc0958a3a8b5771"
       "616157762":
         name: "fini-v0.3.15-linux-arm64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-arm64.AppImage.sig"
         size: 420
         sha256pre: "eabb8d2e909b160f"
       "616157773":
         name: "fini-v0.3.15-linux-arm64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-arm64.deb"
         size: 16623220
         sha256pre: "16bd2f8fabe9cb8a"
       "616157777":
         name: "fini-v0.3.15-linux-arm64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-arm64.deb.cosign.sig"
         size: 96
         sha256pre: "af61f2734f77c55c"
       "616157780":
         name: "fini-v0.3.15-linux-arm64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-arm64.deb.sig"
         size: 408
         sha256pre: "10ed176b61551569"
       "616157784":
         name: "fini-v0.3.15-linux-arm64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-arm64.rpm"
         size: 16621773
         sha256pre: "0bd79102e74f36d4"
       "616157789":
         name: "fini-v0.3.15-linux-arm64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-arm64.rpm.cosign.sig"
         size: 96
         sha256pre: "e211b728820b4d9c"
       "616157795":
         name: "fini-v0.3.15-linux-arm64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-arm64.rpm.sig"
         size: 416
         sha256pre: "e840eb7cee7bff8c"
       "616157812":
         name: "fini-v0.3.15-linux-x64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x64.AppImage"
         size: 89336312
         sha256pre: "2142e6dacda2db76"
       "616157822":
         name: "fini-v0.3.15-linux-x64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x64.AppImage.cosign.sig"
         size: 96
         sha256pre: "8db4081df902f573"
       "616157823":
         name: "fini-v0.3.15-linux-x64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x64.deb"
         size: 15910506
         sha256pre: "51f16f4974112f16"
       "616157824":
         name: "fini-v0.3.15-linux-x64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x64.AppImage.sig"
         size: 416
         sha256pre: "9fd21c7855613faa"
       "616157846":
         name: "fini-v0.3.15-linux-x64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x64.deb.cosign.sig"
         size: 96
         sha256pre: "a5eca86a74746a48"
       "616157847":
         name: "fini-v0.3.15-linux-x64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x64.deb.sig"
         size: 408
         sha256pre: "c0e89cee118b4f3b"
       "616157855":
         name: "fini-v0.3.15-linux-x64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x64.rpm"
         size: 15907045
         sha256pre: "0cbfdcf87b26a34d"
       "616157864":
         name: "fini-v0.3.15-linux-x64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x64.rpm.cosign.sig"
         size: 96
         sha256pre: "bb4a52016c04d88b"
       "616157868":
         name: "fini-v0.3.15-linux-x64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x64.rpm.sig"
         size: 412
         sha256pre: "bbf3b43373e5b8a0"
       "616157874":
         name: "fini-v0.3.15-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
         size: 13071665
         sha256pre: "5babd4ef30fb6bae"
       "616157877":
         name: "fini-v0.3.15-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "157a1022d7d84d59"
       "616157879":
         name: "fini-v0.3.15-windows-aarch64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-aarch64-pc-windows-msvc-cli.zip"
         size: 7742496
         sha256pre: "606fef90c084a751"
       "616157892":
         name: "fini-v0.3.15-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "f5e2f5834dae8a3d"
       "616157899":
         name: "fini-v0.3.15-windows-arm64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-arm64-setup.exe"
         size: 5125197
         sha256pre: "804fa44b1b9dff1e"
       "616157913":
         name: "fini-v0.3.15-windows-arm64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-arm64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "a992547df9c8ef31"
       "616157916":
         name: "fini-v0.3.15-windows-arm64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-arm64-setup.exe.sig"
         size: 416
         sha256pre: "ecbc3caa69ca973d"
       "616157925":
         name: "fini-v0.3.15-windows-x64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-x64-setup.exe"
         size: 5801933
         sha256pre: "d8ea7d28f46fa300"
       "616157933":
         name: "fini-v0.3.15-windows-x64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-x64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "bc0f544e0a7a0d90"
       "616157934":
         name: "fini-v0.3.15-windows-x64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-x64-setup.exe.sig"
         size: 416
         sha256pre: "340b90a3633a6ae4"
       "616157935":
         name: "fini-v0.3.15-windows-x86_64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-x86_64-pc-windows-msvc-cli.zip"
         size: 8183198
         sha256pre: "ca6e7ee04ab665de"
       "616157946":
         name: "fini-v0.3.15-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/fini-v0.3.15-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "20d9153d921ee674"
       "616157948":
         name: "latest-cli.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/latest-cli.json"
         size: 799
         sha256pre: "2cd820144cb0db6c"
       "616157963":
         name: "latest-cli.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/latest-cli.json.cosign.sig"
         size: 96
         sha256pre: "4b5805769e1c8991"
       "616157975":
         name: "latest.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/latest.json"
         size: 7111
         sha256pre: "7b224af5cf72cdea"
       "616157977":
         name: "latest.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.15/latest.json.cosign.sig"
         size: 96
         sha256pre: "c03174616643b989"
   "410156165":
     tag: "v0.3.16"
+    url: "https://github.com/fini-sh/fini/releases/tag/v0.3.16"
     published_at: "2026-10-12T04:19:08Z"
     prerelease: false
+    source_zip_url: "https://api.github.com/repos/fini-sh/fini/zipball/v0.3.16"
+    source_tar_url: "https://api.github.com/repos/fini-sh/fini/tarball/v0.3.16"
     assets:
       "632639022":
         name: "fini-v0.3.16-android.aab"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-android.aab"
         size: 15563827
         sha256pre: "51f8dab6606d6863"
       "632639024":
         name: "fini-v0.3.16-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
         size: 13243195
         sha256pre: "b1c1650487796987"
       "632639027":
         name: "fini-v0.3.16-android.apk.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-android.apk.cosign.sig"
         size: 96
         sha256pre: "c7f45152bd25cdc8"
       "632639032":
         name: "fini-v0.3.16-android.aab.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-android.aab.cosign.sig"
         size: 96
         sha256pre: "fd56045aac024eff"
       "632639035":
         name: "fini-v0.3.16-android.apk"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-android.apk"
         size: 43095857
         sha256pre: "c80b8438a40320a6"
       "632639046":
         name: "fini-v0.3.16-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "b42669ccebbf5591"
       "632639055":
         name: "fini-v0.3.16-linux-arm64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-arm64.AppImage"
         size: 88136200
         sha256pre: "4cd111db5d77a914"
       "632639073":
         name: "fini-v0.3.16-linux-arm64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-arm64.AppImage.cosign.sig"
         size: 96
         sha256pre: "cd4a50bdd309053e"
       "632639079":
         name: "fini-v0.3.16-linux-arm64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-arm64.deb"
         size: 16593282
         sha256pre: "9ac4476e58fce3b5"
       "632639080":
         name: "fini-v0.3.16-linux-arm64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-arm64.AppImage.sig"
         size: 420
         sha256pre: "e7ec79eebc7fa4ba"
       "632639091":
         name: "fini-v0.3.16-linux-arm64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-arm64.deb.cosign.sig"
         size: 96
         sha256pre: "55da5d868041677c"
       "632639098":
         name: "fini-v0.3.16-linux-arm64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-arm64.deb.sig"
         size: 408
         sha256pre: "a07a707549bbeef8"
       "632639107":
         name: "fini-v0.3.16-linux-arm64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-arm64.rpm"
         size: 16590722
         sha256pre: "7752711f69ebe5d9"
       "632639113":
         name: "fini-v0.3.16-linux-arm64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-arm64.rpm.cosign.sig"
         size: 96
         sha256pre: "71c1d920c615aa9a"
       "632639119":
         name: "fini-v0.3.16-linux-x64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x64.AppImage"
         size: 89500152
         sha256pre: "70a9a10be3d600b3"
       "632639120":
         name: "fini-v0.3.16-linux-arm64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-arm64.rpm.sig"
         size: 416
         sha256pre: "d8bfba71b0b37cec"
       "632639143":
         name: "fini-v0.3.16-linux-x64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x64.AppImage.cosign.sig"
         size: 96
         sha256pre: "fec7be01db3a831e"
       "632639147":
         name: "fini-v0.3.16-linux-x64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x64.AppImage.sig"
         size: 416
         sha256pre: "3a9378cc31301836"
       "632639167":
         name: "fini-v0.3.16-linux-x64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x64.deb"
         size: 16069370
         sha256pre: "f1e2552065f91991"
       "632639169":
         name: "fini-v0.3.16-linux-x64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x64.deb.cosign.sig"
         size: 96
         sha256pre: "079e84ad397628f7"
       "632639176":
         name: "fini-v0.3.16-linux-x64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x64.deb.sig"
         size: 408
         sha256pre: "8831dbbe2eee545d"
       "632639187":
         name: "fini-v0.3.16-linux-x64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x64.rpm"
         size: 16069602
         sha256pre: "820495dbdc366f94"
       "632639201":
         name: "fini-v0.3.16-linux-x64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x64.rpm.cosign.sig"
         size: 96
         sha256pre: "89520e910935faf2"
       "632639223":
         name: "fini-v0.3.16-linux-x64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x64.rpm.sig"
         size: 412
         sha256pre: "6fb0f0ca683f6d55"
       "632639227":
         name: "fini-v0.3.16-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
         size: 13094786
         sha256pre: "cbbd13ab6199e4e8"
       "632639239":
         name: "fini-v0.3.16-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "09fa201d838202da"
       "632639246":
         name: "fini-v0.3.16-windows-aarch64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-aarch64-pc-windows-msvc-cli.zip"
         size: 7752250
         sha256pre: "1a0954b4c5cc094c"
       "632639250":
         name: "fini-v0.3.16-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "19a41f213d5802db"
       "632639263":
         name: "fini-v0.3.16-windows-arm64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-arm64-setup.exe"
         size: 5133497
         sha256pre: "06806a47445b00c2"
       "632639267":
         name: "fini-v0.3.16-windows-arm64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-arm64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "e240cd6f5cc3c65e"
       "632639271":
         name: "fini-v0.3.16-windows-arm64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-arm64-setup.exe.sig"
         size: 416
         sha256pre: "2a37f511e0606c94"
       "632639274":
         name: "fini-v0.3.16-windows-x64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-x64-setup.exe"
         size: 5806521
         sha256pre: "30e49bf6389b5686"
       "632639282":
         name: "fini-v0.3.16-windows-x86_64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-x86_64-pc-windows-msvc-cli.zip"
         size: 8184279
         sha256pre: "8787e9e538fa73cf"
       "632639283":
         name: "fini-v0.3.16-windows-x64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-x64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "d9d4b0823337e8cc"
       "632639285":
         name: "fini-v0.3.16-windows-x64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-x64-setup.exe.sig"
         size: 416
         sha256pre: "d1aa44618828e117"
       "632639288":
         name: "fini-v0.3.16-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/fini-v0.3.16-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "380f67df590bde95"
       "632639291":
         name: "latest-cli.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/latest-cli.json"
         size: 799
         sha256pre: "ae5789e063af1f51"
       "632639292":
         name: "latest-cli.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/latest-cli.json.cosign.sig"
         size: 96
         sha256pre: "4e4cccfdc4661a14"
       "632639297":
         name: "latest.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/latest.json"
         size: 7111
         sha256pre: "d98c7d1896f328e5"
       "632639299":
         name: "latest.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.16/latest.json.cosign.sig"
         size: 96
         sha256pre: "419cadeda0b23f6f"
   "428441160":
     tag: "v0.3.17"
+    url: "https://github.com/fini-sh/fini/releases/tag/v0.3.17"
     published_at: "2026-10-29T22:04:07Z"
     prerelease: false
+    source_zip_url: "https://api.github.com/repos/fini-sh/fini/zipball/v0.3.17"
+    source_tar_url: "https://api.github.com/repos/fini-sh/fini/tarball/v0.3.17"
     assets:
       "690045347":
         name: "fini-v0.3.17-android.aab"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-android.aab"
         size: 15939880
         sha256pre: "dbb762f1ee86c285"
       "690045348":
         name: "fini-v0.3.17-android.aab.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-android.aab.cosign.sig"
         size: 96
         sha256pre: "757cd0ee395bee63"
       "690045349":
         name: "fini-v0.3.17-android.apk.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-android.apk.cosign.sig"
         size: 96
         sha256pre: "c6d8811b05aa86cb"
       "690045350":
         name: "fini-v0.3.17-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
         size: 13881804
         sha256pre: "55bf1beb5e14a82e"
       "690045354":
         name: "fini-v0.3.17-android.apk"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-android.apk"
         size: 44644145
         sha256pre: "78f0e8ae54fc587a"
       "690045390":
         name: "fini-v0.3.17-linux-arm64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-arm64.AppImage"
         size: 88566280
         sha256pre: "5dba5bd381a4abfe"
       "690045391":
         name: "fini-v0.3.17-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "9274f42f0fa9df1b"
       "690045418":
         name: "fini-v0.3.17-linux-arm64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-arm64.AppImage.cosign.sig"
         size: 96
         sha256pre: "9819a83e4a3b2746"
       "690045423":
         name: "fini-v0.3.17-linux-arm64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-arm64.AppImage.sig"
         size: 420
         sha256pre: "38f433a3fc12aeb1"
       "690045443":
         name: "fini-v0.3.17-linux-arm64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-arm64.deb"
         size: 17104874
         sha256pre: "5a4b4c2f8e3ffb1b"
       "690045457":
         name: "fini-v0.3.17-linux-arm64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-arm64.deb.cosign.sig"
         size: 96
         sha256pre: "d94385c5a392a3d2"
       "690045459":
         name: "fini-v0.3.17-linux-arm64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-arm64.deb.sig"
         size: 408
         sha256pre: "06178d0bc73da11d"
       "690045486":
         name: "fini-v0.3.17-linux-arm64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-arm64.rpm"
         size: 17108532
         sha256pre: "f6952bdb59b6e93f"
       "690045493":
         name: "fini-v0.3.17-linux-arm64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-arm64.rpm.cosign.sig"
         size: 96
         sha256pre: "afee2b8b6eb5f787"
       "690045502":
         name: "fini-v0.3.17-linux-arm64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-arm64.rpm.sig"
         size: 416
         sha256pre: "9e9f66a7b8f6c8e0"
       "690045514":
         name: "fini-v0.3.17-linux-x64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x64.AppImage.cosign.sig"
         size: 96
         sha256pre: "1e5c54b02e10c108"
       "690045516":
         name: "fini-v0.3.17-linux-x64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x64.AppImage"
         size: 93788664
         sha256pre: "fc0082a6c14bae85"
       "690045534":
         name: "fini-v0.3.17-linux-x64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x64.deb"
         size: 16499670
         sha256pre: "a4d538f712565033"
       "690045536":
         name: "fini-v0.3.17-linux-x64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x64.AppImage.sig"
         size: 416
         sha256pre: "e636ecf6e23c1c66"
       "690045567":
         name: "fini-v0.3.17-linux-x64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x64.deb.cosign.sig"
         size: 96
         sha256pre: "1f54ea92ba9dc654"
       "690045585":
         name: "fini-v0.3.17-linux-x64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x64.deb.sig"
         size: 408
         sha256pre: "4d63fc7763af0393"
       "690045603":
         name: "fini-v0.3.17-linux-x64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x64.rpm"
         size: 16498084
         sha256pre: "5b68459e8e2ef207"
       "690045623":
         name: "fini-v0.3.17-linux-x64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x64.rpm.cosign.sig"
         size: 96
         sha256pre: "6523f42f05473f1f"
       "690045632":
         name: "fini-v0.3.17-linux-x64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x64.rpm.sig"
         size: 412
         sha256pre: "75468c9bb29cbdbb"
       "690045658":
         name: "fini-v0.3.17-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
         size: 13937295
         sha256pre: "54cfef3dce92af08"
       "690045675":
         name: "fini-v0.3.17-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "682fce5263d2a4c6"
       "690045678":
         name: "fini-v0.3.17-windows-aarch64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-aarch64-pc-windows-msvc-cli.zip"
         size: 7958156
         sha256pre: "4e2173fdbcd50dbd"
       "690045687":
         name: "fini-v0.3.17-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "447bd68dadbdaf66"
       "690045704":
         name: "fini-v0.3.17-windows-arm64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-arm64-setup.exe"
         size: 5200346
         sha256pre: "049b489763bc07b0"
       "690045719":
         name: "fini-v0.3.17-windows-arm64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-arm64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "6a1e248c3993fe45"
       "690045723":
         name: "fini-v0.3.17-windows-arm64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-arm64-setup.exe.sig"
         size: 416
         sha256pre: "adb58ba4e0d27938"
       "690045738":
         name: "fini-v0.3.17-windows-x64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-x64-setup.exe"
         size: 5888915
         sha256pre: "a58aef4833cf7754"
       "690045744":
         name: "fini-v0.3.17-windows-x64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-x64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "f94c0c3f5f0b6d1d"
       "690045749":
         name: "fini-v0.3.17-windows-x64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-x64-setup.exe.sig"
         size: 416
         sha256pre: "5be1a05995dd710d"
       "690045784":
         name: "fini-v0.3.17-windows-x86_64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-x86_64-pc-windows-msvc-cli.zip"
         size: 8420309
         sha256pre: "b2d681967643786e"
       "690045791":
         name: "latest-cli.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/latest-cli.json"
         size: 799
         sha256pre: "9aa4cba1410c1dbd"
       "690045792":
         name: "fini-v0.3.17-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/fini-v0.3.17-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "75c4adda5e0336df"
       "690045809":
         name: "latest-cli.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/latest-cli.json.cosign.sig"
         size: 96
         sha256pre: "3fce0febd90eeb0f"
       "690045822":
         name: "latest.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/latest.json"
         size: 7111
         sha256pre: "99cb6ae2572fba27"
       "690045826":
         name: "latest.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.17/latest.json.cosign.sig"
         size: 96
         sha256pre: "7443b2b2962c0d41"
   "437365376":
     tag: "v0.3.19"
+    url: "https://github.com/fini-sh/fini/releases/tag/v0.3.19"
     published_at: "2026-11-07T05:41:00Z"
     prerelease: false
+    source_zip_url: "https://api.github.com/repos/fini-sh/fini/zipball/v0.3.19"
+    source_tar_url: "https://api.github.com/repos/fini-sh/fini/tarball/v0.3.19"
     assets:
       "719749581":
         name: "fini-v0.3.19-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-aarch64-unknown-linux-gnu-cli.tar.gz"
         size: 14082882
         sha256pre: "98345aadfb3a6307"
       "719749585":
         name: "fini-v0.3.19-android.apk.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-android.apk.cosign.sig"
         size: 96
         sha256pre: "4e85aec92edd139c"
       "719749586":
         name: "fini-v0.3.19-android.aab"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-android.aab"
         size: 16092493
         sha256pre: "be9d5fc512da8815"
       "719749587":
         name: "fini-v0.3.19-android.aab.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-android.aab.cosign.sig"
         size: 96
         sha256pre: "46868a1e5f5af4ca"
       "719749588":
         name: "fini-v0.3.19-android.apk"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-android.apk"
         size: 45029169
         sha256pre: "c886facc79a8070f"
       "719749605":
         name: "fini-v0.3.19-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-aarch64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "d5576e89477a9314"
       "719749607":
         name: "fini-v0.3.19-linux-arm64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-arm64.AppImage"
         size: 88640008
         sha256pre: "902d997c6204af98"
       "719749623":
         name: "fini-v0.3.19-linux-arm64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-arm64.AppImage.cosign.sig"
         size: 96
         sha256pre: "cceda95ee06390fa"
       "719749627":
         name: "fini-v0.3.19-linux-arm64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-arm64.AppImage.sig"
         size: 420
         sha256pre: "7604cd850162f398"
       "719749628":
         name: "fini-v0.3.19-linux-arm64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-arm64.deb"
         size: 17170862
         sha256pre: "623bda80d9c32c92"
       "719749642":
         name: "fini-v0.3.19-linux-arm64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-arm64.deb.cosign.sig"
         size: 96
         sha256pre: "b7252a60a35e0354"
       "719749644":
         name: "fini-v0.3.19-linux-arm64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-arm64.deb.sig"
         size: 408
         sha256pre: "321b3df34fa82c8c"
       "719749647":
         name: "fini-v0.3.19-linux-arm64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-arm64.rpm"
         size: 17173143
         sha256pre: "5d85e97978bd86ab"
       "719749657":
         name: "fini-v0.3.19-linux-arm64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-arm64.rpm.cosign.sig"
         size: 96
         sha256pre: "05b90d6b20a98435"
       "719749661":
         name: "fini-v0.3.19-linux-arm64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-arm64.rpm.sig"
         size: 416
         sha256pre: "7cfb22dfd9eb0d5d"
       "719749662":
         name: "fini-v0.3.19-linux-x64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x64.AppImage"
         size: 94018040
         sha256pre: "09794337c11e911c"
       "719749679":
         name: "fini-v0.3.19-linux-x64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x64.AppImage.cosign.sig"
         size: 96
         sha256pre: "7de8597659e49e28"
       "719749684":
         name: "fini-v0.3.19-linux-x64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x64.AppImage.sig"
         size: 416
         sha256pre: "df26896e4954a7e1"
       "719749688":
         name: "fini-v0.3.19-linux-x64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x64.deb"
         size: 16756250
         sha256pre: "2d58cddc34705592"
       "719749694":
         name: "fini-v0.3.19-linux-x64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x64.deb.cosign.sig"
         size: 96
         sha256pre: "1ccc6a3607a8c8c9"
       "719749698":
         name: "fini-v0.3.19-linux-x64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x64.deb.sig"
         size: 408
         sha256pre: "4b58be665857afa9"
       "719749707":
         name: "fini-v0.3.19-linux-x64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x64.rpm"
         size: 16757620
         sha256pre: "21f128014b6fdc5d"
       "719749714":
         name: "fini-v0.3.19-linux-x64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x64.rpm.sig"
         size: 412
         sha256pre: "2b8a0da2082c34cc"
       "719749716":
         name: "fini-v0.3.19-linux-x64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x64.rpm.cosign.sig"
         size: 96
         sha256pre: "2d323d43dc16970d"
       "719749731":
         name: "fini-v0.3.19-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
         size: 14114408
         sha256pre: "0db7d192c1ca7f72"
       "719749736":
         name: "fini-v0.3.19-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "88870db504f04128"
       "719749756":
         name: "fini-v0.3.19-windows-aarch64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-aarch64-pc-windows-msvc-cli.zip"
         size: 8085879
         sha256pre: "ed7507d64e2f2be2"
       "719749762":
         name: "fini-v0.3.19-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "46e81b95c323a760"
       "719749763":
         name: "fini-v0.3.19-windows-arm64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-arm64-setup.exe"
         size: 5266372
         sha256pre: "0867f09aa5922f67"
       "719749771":
         name: "fini-v0.3.19-windows-arm64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-arm64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "f29633b9649a9744"
       "719749778":
         name: "fini-v0.3.19-windows-arm64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-arm64-setup.exe.sig"
         size: 416
         sha256pre: "edcc5b4011aa7dd8"
       "719749794":
         name: "fini-v0.3.19-windows-x64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-x64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "58693934a6ac6eec"
       "719749795":
         name: "fini-v0.3.19-windows-x64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-x64-setup.exe"
         size: 5972861
         sha256pre: "e2be9b0abeecfe6a"
       "719749806":
         name: "fini-v0.3.19-windows-x64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-x64-setup.exe.sig"
         size: 416
         sha256pre: "3063b0acd894ceca"
       "719749809":
         name: "fini-v0.3.19-windows-x86_64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-x86_64-pc-windows-msvc-cli.zip"
         size: 8550654
         sha256pre: "5f5c70da4ad5d65d"
       "719749815":
         name: "fini-v0.3.19-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/fini-v0.3.19-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "16a9325f0f56dd2d"
       "719749816":
         name: "latest-cli.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/latest-cli.json"
         size: 799
         sha256pre: "ba181e6be2b3684c"
       "719749821":
         name: "latest-cli.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/latest-cli.json.cosign.sig"
         size: 96
         sha256pre: "67bba2607f0579a0"
       "719749827":
         name: "latest.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/latest.json"
         size: 7111
         sha256pre: "e50133a6dddf519e"
       "719749828":
         name: "latest.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.19/latest.json.cosign.sig"
         size: 96
         sha256pre: "0663b0830f94b50e"
   "454902810":
     tag: "v0.3.20"
+    url: "https://github.com/fini-sh/fini/releases/tag/v0.3.20"
     published_at: "2026-11-23T01:54:06Z"
     prerelease: false
+    source_zip_url: "https://api.github.com/repos/fini-sh/fini/zipball/v0.3.20"
+    source_tar_url: "https://api.github.com/repos/fini-sh/fini/tarball/v0.3.20"
     assets:
       "781147647":
         name: "fini-v0.3.20-android.aab"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-android.aab"
         size: 16937197
         sha256pre: "e9d883ce9074d10a"
       "781147650":
         name: "fini-v0.3.20-linux-arm64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-arm64.AppImage"
         size: 106199560
         sha256pre: "c0f432735fa572c1"
       "781147652":
         name: "fini-v0.3.20-android.aab.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-android.aab.cosign.sig"
         size: 96
         sha256pre: "4d2bc1e43a083c37"
       "781147653":
         name: "fini-v0.3.20-android.apk"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-android.apk"
         size: 43427633
         sha256pre: "09226d82f0f410d3"
       "781147654":
         name: "fini-v0.3.20-android.apk.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-android.apk.cosign.sig"
         size: 96
         sha256pre: "e688794618358fec"
       "781147660":
         name: "fini-v0.3.20-linux-arm64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-arm64.AppImage.cosign.sig"
         size: 96
         sha256pre: "680f5808fefe0a14"
       "781147662":
         name: "fini-v0.3.20-linux-arm64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-arm64.AppImage.sig"
         size: 420
         sha256pre: "87839601183de380"
       "781147676":
         name: "fini-v0.3.20-linux-arm64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-arm64.deb"
         size: 17803586
         sha256pre: "487b5e546fe5b80b"
       "781147679":
         name: "fini-v0.3.20-linux-arm64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-arm64.deb.cosign.sig"
         size: 96
         sha256pre: "52f61e69c84f9404"
       "781147702":
         name: "fini-v0.3.20-linux-arm64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-arm64.deb.sig"
         size: 408
         sha256pre: "c88511ceadbe339b"
       "781147710":
         name: "fini-v0.3.20-linux-arm64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-arm64.rpm"
         size: 17804166
         sha256pre: "f07eedc606903e3d"
       "781147747":
         name: "fini-v0.3.20-linux-arm64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-arm64.rpm.cosign.sig"
         size: 96
         sha256pre: "0df500eb82d2dab0"
       "781147750":
         name: "fini-v0.3.20-linux-arm64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-arm64.rpm.sig"
         size: 416
         sha256pre: "057664ed9fe77e09"
       "781147757":
         name: "fini-v0.3.20-linux-x64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x64.AppImage"
         size: 110438904
         sha256pre: "54f29c5768fee464"
       "781147766":
         name: "fini-v0.3.20-linux-x64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x64.AppImage.cosign.sig"
         size: 96
         sha256pre: "b910f5149cea03a9"
       "781147768":
         name: "fini-v0.3.20-linux-x64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x64.AppImage.sig"
         size: 416
         sha256pre: "c8470cc0844a37d0"
       "781147781":
         name: "fini-v0.3.20-linux-x64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x64.deb"
         size: 17823168
         sha256pre: "a06dee0e06d4700f"
       "781147793":
         name: "fini-v0.3.20-linux-x64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x64.deb.cosign.sig"
         size: 96
         sha256pre: "b1b3a6a7aa6526e3"
       "781147796":
         name: "fini-v0.3.20-linux-x64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x64.deb.sig"
         size: 408
         sha256pre: "4d3784eebc20ac7f"
       "781147823":
         name: "fini-v0.3.20-linux-x64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x64.rpm"
         size: 17822307
         sha256pre: "08b1a7eca6b4e88b"
       "781147837":
         name: "fini-v0.3.20-linux-x64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x64.rpm.cosign.sig"
         size: 96
         sha256pre: "6cb169e6dd36eb92"
       "781147850":
         name: "fini-v0.3.20-linux-x64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x64.rpm.sig"
         size: 412
         sha256pre: "3ef11da588726fa6"
       "781147853":
         name: "fini-v0.3.20-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
         size: 12730456
         sha256pre: "a32f680345f07a2d"
       "781147859":
         name: "fini-v0.3.20-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "a457e8d172983f24"
       "781147874":
         name: "fini-v0.3.20-linux-x86_64-unknown-linux-musl-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x86_64-unknown-linux-musl-cli.tar.gz"
         size: 12730456
         sha256pre: "4bf88f8c5cad029a"
       "781147879":
         name: "fini-v0.3.20-linux-x86_64-unknown-linux-musl-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-linux-x86_64-unknown-linux-musl-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "e4c9a000c044bf8d"
       "781147894":
         name: "fini-v0.3.20-windows-aarch64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-aarch64-pc-windows-msvc-cli.zip"
         size: 7998471
         sha256pre: "43037bef5c001b26"
       "781147900":
         name: "fini-v0.3.20-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "9fbe8649ee05c4d1"
       "781147901":
         name: "fini-v0.3.20-windows-arm64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-arm64-setup.exe"
         size: 6882305
         sha256pre: "29f8b99b901c4585"
       "781147913":
         name: "fini-v0.3.20-windows-arm64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-arm64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "1b421895261106b4"
       "781147919":
         name: "fini-v0.3.20-windows-arm64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-arm64-setup.exe.sig"
         size: 416
         sha256pre: "9bf5b84b68058275"
       "781147944":
         name: "fini-v0.3.20-windows-x64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-x64-setup.exe"
         size: 7951028
         sha256pre: "d048c3783e51b5ef"
       "781147952":
         name: "fini-v0.3.20-windows-x64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-x64-setup.exe.sig"
         size: 416
         sha256pre: "432d39648a885ee3"
       "781147953":
         name: "fini-v0.3.20-windows-x64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-x64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "08e714d123f36c3e"
       "781147954":
         name: "fini-v0.3.20-windows-x86_64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-x86_64-pc-windows-msvc-cli.zip"
         size: 8458311
         sha256pre: "d6b755924b4314c4"
       "781147966":
         name: "fini-v0.3.20-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/fini-v0.3.20-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "cc6a24bfea0ea733"
       "781147971":
         name: "latest-cli.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/latest-cli.json.cosign.sig"
         size: 96
         sha256pre: "992ec9fedb9ec533"
       "781147972":
         name: "latest-cli.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/latest-cli.json"
         size: 633
         sha256pre: "0c0c90d09f29bb1a"
       "781147987":
         name: "latest.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/latest.json"
         size: 7111
         sha256pre: "c029d84c2c222392"
       "781147989":
         name: "latest.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.20/latest.json.cosign.sig"
         size: 96
         sha256pre: "9db6b851e0b06cb4"
   "456292209":
     tag: "v0.3.21"
+    url: "https://github.com/fini-sh/fini/releases/tag/v0.3.21"
     published_at: "2026-11-24T04:04:22Z"
     prerelease: false
+    source_zip_url: "https://api.github.com/repos/fini-sh/fini/zipball/v0.3.21"
+    source_tar_url: "https://api.github.com/repos/fini-sh/fini/tarball/v0.3.21"
     assets:
       "785624864":
         name: "fini-v0.3.21-android.aab.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-android.aab.cosign.sig"
         size: 96
         sha256pre: "c6f939ec27551f05"
       "785624866":
         name: "fini-v0.3.21-android.aab"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-android.aab"
         size: 16939993
         sha256pre: "f916bca6c5c9d00c"
       "785624868":
         name: "fini-v0.3.21-linux-arm64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-arm64.AppImage"
         size: 106215944
         sha256pre: "7393ed8898e4e5f9"
       "785624870":
         name: "fini-v0.3.21-android.apk"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-android.apk"
         size: 43362097
         sha256pre: "252b72dd0dc871c6"
       "785624873":
         name: "fini-v0.3.21-android.apk.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-android.apk.cosign.sig"
         size: 96
         sha256pre: "462702769e1831db"
       "785624892":
         name: "fini-v0.3.21-linux-arm64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-arm64.AppImage.cosign.sig"
         size: 96
         sha256pre: "da2bd417a2eaae1f"
       "785624901":
         name: "fini-v0.3.21-linux-arm64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-arm64.AppImage.sig"
         size: 420
         sha256pre: "99c7fbb2be6ccf18"
       "785624914":
         name: "fini-v0.3.21-linux-arm64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-arm64.deb"
         size: 17824838
         sha256pre: "5839258e9358c395"
       "785624921":
         name: "fini-v0.3.21-linux-arm64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-arm64.deb.cosign.sig"
         size: 96
         sha256pre: "18537417371aa5af"
       "785624929":
         name: "fini-v0.3.21-linux-arm64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-arm64.deb.sig"
         size: 408
         sha256pre: "36a62f3c9939a47b"
       "785624948":
         name: "fini-v0.3.21-linux-arm64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-arm64.rpm"
         size: 17823986
         sha256pre: "081c741c734daf9b"
       "785624955":
         name: "fini-v0.3.21-linux-arm64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-arm64.rpm.cosign.sig"
         size: 96
         sha256pre: "501e40940df98a41"
       "785624974":
         name: "fini-v0.3.21-linux-arm64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-arm64.rpm.sig"
         size: 416
         sha256pre: "37f402faa5d1a963"
       "785624990":
         name: "fini-v0.3.21-linux-x64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x64.AppImage"
         size: 110479864
         sha256pre: "0d5df3d54ef31222"
       "785624998":
         name: "fini-v0.3.21-linux-x64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x64.AppImage.cosign.sig"
         size: 96
         sha256pre: "00762f1bfb8b50ca"
       "785625003":
         name: "fini-v0.3.21-linux-x64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x64.AppImage.sig"
         size: 416
         sha256pre: "caf20346caf6849e"
       "785625009":
         name: "fini-v0.3.21-linux-x64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x64.deb"
         size: 17810664
         sha256pre: "aafc5f98a7804b4a"
       "785625024":
         name: "fini-v0.3.21-linux-x64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x64.deb.cosign.sig"
         size: 96
         sha256pre: "7d9a84edb18eabc5"
       "785625042":
         name: "fini-v0.3.21-linux-x64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x64.deb.sig"
         size: 408
         sha256pre: "4e49f412f41981c8"
       "785625072":
         name: "fini-v0.3.21-linux-x64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x64.rpm"
         size: 17810537
         sha256pre: "843ac4a0e800d60f"
       "785625081":
         name: "fini-v0.3.21-linux-x64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x64.rpm.cosign.sig"
         size: 96
         sha256pre: "f5e753cf230237e8"
       "785625090":
         name: "fini-v0.3.21-linux-x64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x64.rpm.sig"
         size: 412
         sha256pre: "7d313ff7b636a26a"
       "785625117":
         name: "fini-v0.3.21-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
         size: 12705167
         sha256pre: "8c6dd1a856259ba9"
       "785625123":
         name: "fini-v0.3.21-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "197b2d5a09038e86"
       "785625125":
         name: "fini-v0.3.21-linux-x86_64-unknown-linux-musl-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x86_64-unknown-linux-musl-cli.tar.gz"
         size: 12705167
         sha256pre: "04adea11216a4893"
       "785625132":
         name: "fini-v0.3.21-linux-x86_64-unknown-linux-musl-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-linux-x86_64-unknown-linux-musl-cli.tar.gz.cosign.sig"
         size: 96
         sha256pre: "ef3137e4d3407b1a"
       "785625154":
         name: "fini-v0.3.21-windows-aarch64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-aarch64-pc-windows-msvc-cli.zip"
         size: 8019275
         sha256pre: "bdff2e02fd595f96"
       "785625164":
         name: "fini-v0.3.21-windows-arm64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-arm64-setup.exe"
         size: 6915446
         sha256pre: "fcdc38c5b7924ed6"
       "785625165":
         name: "fini-v0.3.21-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "4eb6c835a41d67fc"
       "785625190":
         name: "fini-v0.3.21-windows-arm64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-arm64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "4ae8a142edf841fa"
       "785625205":
         name: "fini-v0.3.21-windows-arm64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-arm64-setup.exe.sig"
         size: 416
         sha256pre: "adca367705ce6e2a"
       "785625215":
         name: "fini-v0.3.21-windows-x64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-x64-setup.exe"
         size: 7964829
         sha256pre: "28e8581e0d4bf515"
       "785625226":
         name: "fini-v0.3.21-windows-x86_64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-x86_64-pc-windows-msvc-cli.zip"
         size: 8474981
         sha256pre: "8100ae9abfc5c2ff"
       "785625230":
         name: "fini-v0.3.21-windows-x64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-x64-setup.exe.cosign.sig"
         size: 96
         sha256pre: "fb15184884272f72"
       "785625233":
         name: "fini-v0.3.21-windows-x64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-x64-setup.exe.sig"
         size: 416
         sha256pre: "10b48a4cf20cfd78"
       "785625238":
         name: "fini-v0.3.21-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/fini-v0.3.21-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
         size: 96
         sha256pre: "6e0a8fd9147a735d"
       "785625252":
         name: "latest-cli.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/latest-cli.json"
         size: 633
         sha256pre: "0d64d4288cf4087c"
       "785625255":
         name: "latest-cli.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/latest-cli.json.cosign.sig"
         size: 96
         sha256pre: "7a44f43bd7c8b646"
       "785625261":
         name: "latest.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/latest.json"
         size: 7111
         sha256pre: "8b6c8da3bc214f63"
       "785625273":
         name: "latest.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.3.21/latest.json.cosign.sig"
         size: 96
         sha256pre: "b9b1318e71b3b941"
+  "476134151":
+    tag: "v0.4.1"
+    url: "https://github.com/fini-sh/fini/releases/tag/v0.4.1"
+    published_at: "2026-12-10T03:32:51Z"
+    prerelease: false
+    source_zip_url: "https://api.github.com/repos/fini-sh/fini/zipball/v0.4.1"
+    source_tar_url: "https://api.github.com/repos/fini-sh/fini/tarball/v0.4.1"
+    assets:
+      "858491707":
+        name: "fini-v0.4.1-linux-arm64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-arm64.AppImage"
+        size: 108452360
+        sha256pre: "3a3d5e31a8600290"
+      "858491708":
+        name: "fini-v0.4.1-android.aab.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-android.aab.cosign.sig"
+        size: 96
+        sha256pre: "cf769cc430894202"
+      "858491709":
+        name: "fini-v0.4.1-android.apk"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-android.apk"
+        size: 49604401
+        sha256pre: "3d066968cc0a3c28"
+      "858491710":
+        name: "fini-v0.4.1-android.aab"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-android.aab"
+        size: 19505964
+        sha256pre: "fa595763bab9fad7"
+      "858491711":
+        name: "fini-v0.4.1-android.apk.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-android.apk.cosign.sig"
+        size: 92
+        sha256pre: "2139adc14aff3a59"
+      "858491739":
+        name: "fini-v0.4.1-linux-arm64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-arm64.AppImage.cosign.sig"
+        size: 96
+        sha256pre: "046c42615db5f453"
+      "858491740":
+        name: "fini-v0.4.1-linux-arm64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-arm64.AppImage.sig"
+        size: 416
+        sha256pre: "e14310a2110bc6a8"
+      "858491771":
+        name: "fini-v0.4.1-linux-arm64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-arm64.deb"
+        size: 20372988
+        sha256pre: "62ab344e785571a6"
+      "858491785":
+        name: "fini-v0.4.1-linux-arm64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-arm64.deb.sig"
+        size: 408
+        sha256pre: "c6818b6dd4e7d84c"
+      "858491786":
+        name: "fini-v0.4.1-linux-arm64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-arm64.deb.cosign.sig"
+        size: 96
+        sha256pre: "752730cb22ea4a10"
+      "858491808":
+        name: "fini-v0.4.1-linux-arm64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-arm64.rpm"
+        size: 20370561
+        sha256pre: "e62c00b2affb8e8d"
+      "858491821":
+        name: "fini-v0.4.1-linux-arm64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-arm64.rpm.cosign.sig"
+        size: 96
+        sha256pre: "234d357cc3cc42b4"
+      "858491822":
+        name: "fini-v0.4.1-linux-arm64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-arm64.rpm.sig"
+        size: 412
+        sha256pre: "3b0c4be34c2e206f"
+      "858491850":
+        name: "fini-v0.4.1-linux-x64.AppImage"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x64.AppImage"
+        size: 112835064
+        sha256pre: "181bfa6960a1757f"
+      "858491861":
+        name: "fini-v0.4.1-linux-x64.AppImage.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x64.AppImage.cosign.sig"
+        size: 96
+        sha256pre: "07208ae11b8a7ee9"
+      "858491862":
+        name: "fini-v0.4.1-linux-x64.AppImage.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x64.AppImage.sig"
+        size: 416
+        sha256pre: "3590d865e7e44baa"
+      "858491875":
+        name: "fini-v0.4.1-linux-x64.deb"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x64.deb"
+        size: 20477190
+        sha256pre: "b0c0d954127e8cfb"
+      "858491892":
+        name: "fini-v0.4.1-linux-x64.deb.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x64.deb.cosign.sig"
+        size: 96
+        sha256pre: "cdeea326a39b3ded"
+      "858491899":
+        name: "fini-v0.4.1-linux-x64.deb.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x64.deb.sig"
+        size: 408
+        sha256pre: "58f17441b1256afd"
+      "858491900":
+        name: "fini-v0.4.1-linux-x64.rpm"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x64.rpm"
+        size: 20476091
+        sha256pre: "27854ca7970d6e10"
+      "858491918":
+        name: "fini-v0.4.1-linux-x64.rpm.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x64.rpm.cosign.sig"
+        size: 96
+        sha256pre: "4f53e8622e37d6e0"
+      "858491922":
+        name: "fini-v0.4.1-linux-x64.rpm.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x64.rpm.sig"
+        size: 412
+        sha256pre: "cf1a3e1b65891ccb"
+      "858491962":
+        name: "fini-v0.4.1-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x86_64-unknown-linux-gnu-cli.tar.gz"
+        size: 9488401
+        sha256pre: "eaa8b036c1182bb6"
+      "858491964":
+        name: "fini-v0.4.1-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x86_64-unknown-linux-gnu-cli.tar.gz.cosign.sig"
+        size: 96
+        sha256pre: "1261b2a8f360e8b0"
+      "858491968":
+        name: "fini-v0.4.1-linux-x86_64-unknown-linux-musl-cli.tar.gz"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x86_64-unknown-linux-musl-cli.tar.gz"
+        size: 9488401
+        sha256pre: "b1c261f265da2451"
+      "858491979":
+        name: "fini-v0.4.1-linux-x86_64-unknown-linux-musl-cli.tar.gz.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-linux-x86_64-unknown-linux-musl-cli.tar.gz.cosign.sig"
+        size: 96
+        sha256pre: "cea1251f48f6d59c"
+      "858491997":
+        name: "fini-v0.4.1-windows-aarch64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-aarch64-pc-windows-msvc-cli.zip"
+        size: 6757374
+        sha256pre: "e01f10020d6091c8"
+      "858492009":
+        name: "fini-v0.4.1-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-aarch64-pc-windows-msvc-cli.zip.cosign.sig"
+        size: 96
+        sha256pre: "b232f0ac2d8a38cf"
+      "858492017":
+        name: "fini-v0.4.1-windows-arm64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-arm64-setup.exe"
+        size: 8316960
+        sha256pre: "5c28c43900aeb2ed"
+      "858492028":
+        name: "fini-v0.4.1-windows-arm64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-arm64-setup.exe.cosign.sig"
+        size: 96
+        sha256pre: "132522a97be9e1cc"
+      "858492038":
+        name: "fini-v0.4.1-windows-arm64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-arm64-setup.exe.sig"
+        size: 416
+        sha256pre: "e3cae112387ccaba"
+      "858492042":
+        name: "fini-v0.4.1-windows-x64-setup.exe"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-x64-setup.exe"
+        size: 9620593
+        sha256pre: "b30f309e5cba97b7"
+      "858492064":
+        name: "fini-v0.4.1-windows-x64-setup.exe.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-x64-setup.exe.cosign.sig"
+        size: 96
+        sha256pre: "c1e74d7817e046b3"
+      "858492069":
+        name: "fini-v0.4.1-windows-x86_64-pc-windows-msvc-cli.zip"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-x86_64-pc-windows-msvc-cli.zip"
+        size: 7319340
+        sha256pre: "eb75030b2ec57965"
+      "858492071":
+        name: "fini-v0.4.1-windows-x64-setup.exe.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-x64-setup.exe.sig"
+        size: 412
+        sha256pre: "c1e9e2e2d9664d4c"
+      "858492081":
+        name: "fini-v0.4.1-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/fini-v0.4.1-windows-x86_64-pc-windows-msvc-cli.zip.cosign.sig"
+        size: 96
+        sha256pre: "f02f2ce87b9c7477"
+      "858492087":
+        name: "latest-cli.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/latest-cli.json"
+        size: 625
+        sha256pre: "9c2c191cc4d31c0c"
+      "858492100":
+        name: "latest-cli.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/latest-cli.json.cosign.sig"
+        size: 96
+        sha256pre: "9a538baad60df64a"
+      "858492109":
+        name: "latest.json.cosign.sig"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/latest.json.cosign.sig"
+        size: 96
+        sha256pre: "4dafdd157fd391d1"
+      "858492110":
+        name: "latest.json"
+        url: "https://github.com/fini-sh/fini/releases/download/v0.4.1/latest.json"
+        size: 7065
+        sha256pre: "5f5b7db095d40399"

@@ -4,30 +4,6 @@ repository: "muse-sequencer/muse"
 observation: "apps"
 history_complete: true
 releases:
-  "41947678":
-    tag: "4.0.0"
-    title: "MusE 4.0"
-    published_at: "2021-04-24T17:39:48Z"
-    prerelease: false
-    assets:
-      "35753857":
-        name: "muse-4.0.tar.gz"
-        size: 11813101
-      "35754637":
-        name: "MusE-4.0.0-x86_64.AppImage"
-        size: 44979392
-  "64610536":
-    tag: "4.1.0"
-    title: "MusE 4.1"
-    published_at: "2022-04-17T19:13:00Z"
-    prerelease: false
-    assets:
-      "62846026":
-        name: "MusE-4.1.0-x86_64.AppImage"
-        size: 48268480
-      "62846180":
-        name: "muse-4.1.tar.gz"
-        size: 11854563
   "120678427":
     tag: "4.2.0"
     title: "MusE 4.2"
@@ -80,23 +56,43 @@ releases:
         name: "MusE-4.3.1-x86_64.AppImage"
         size: 62298616
         sha256pre: "73a562bdc26f75b2"
-  "470032862":
-    tag: "compatibility"
-    title: "Current master, compatible with older HW/distros (AppImage)"
-    published_at: "2026-12-05T04:56:07Z"
-    prerelease: true
+  "471805638":
+    tag: "5.0.0"
+    title: "MusE 5.0.0"
+    published_at: "2026-12-07T04:20:05Z"
+    prerelease: false
     assets:
-      "835312751":
-        name: "MusE-compatibility-x86_64.AppImage"
-        size: 71277048
-        sha256pre: "7d91f64ed0408d85"
-  "470033022":
+      "843835822":
+        name: "muse-5.0.tar.gz"
+        size: 11964908
+        sha256pre: "42ffe40c48a42e6d"
+  "485978259":
     tag: "latest"
     title: "Current master (AppImage)"
-    published_at: "2026-12-05T04:56:29Z"
+    published_at: "2026-12-17T07:22:08Z"
     prerelease: true
     assets:
-      "835313635":
+      "894568131":
         name: "MusE-master-x86_64.AppImage"
-        size: 62298616
-        sha256pre: "e0534ddcabffeb1a"
+        size: 62302712
+        sha256pre: "b65fc572cdd08f75"
+  "485980324":
+    tag: "compatibility"
+    title: "Current master, compatible with older HW/distros (AppImage)"
+    published_at: "2026-12-17T07:24:17Z"
+    prerelease: true
+    assets:
+      "894576843":
+        name: "MusE-compatibility-x86_64.AppImage"
+        size: 71277048
+        sha256pre: "69862575842c7f2f"
+  "485982912":
+    tag: "muse5_latest"
+    title: "Current qt6 branch (AppImage)"
+    published_at: "2026-12-17T07:26:59Z"
+    prerelease: true
+    assets:
+      "894587215":
+        name: "MusE-latest_5-x86_64.AppImage"
+        size: 62347768
+        sha256pre: "5f1b600db2c7b113"

@@ -2,416 +2,8 @@ $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1169425049
 repository: "Colorado-Mesh/mesh-client"
 observation: "apps"
-history_complete: true
+history_complete: false
 releases:
-  "450733768":
-    tag: "v6.9.0"
-    title: "6.9.0"
-    published_at: "2026-11-19T01:21:46Z"
-    prerelease: false
-    assets:
-      "765650299":
-        name: "latest.yml"
-        size: 475
-        sha256pre: "0fbbec00a1867ab7"
-      "765650334":
-        name: "Mesh-client-Setup-6.9.0-arm64.exe"
-        size: 185980942
-        sha256pre: "8b603bdaef2fbefa"
-      "765650582":
-        name: "Mesh-client-Setup-6.9.0.exe"
-        size: 189298831
-        sha256pre: "876c050ddf10164a"
-      "765656156":
-        name: "latest-linux-arm64.yml"
-        size: 704
-        sha256pre: "3f3073442cd1804f"
-      "765656206":
-        name: "latest-linux.yml"
-        size: 691
-        sha256pre: "9797400e7927d13e"
-      "765656237":
-        name: "mesh-client_6.9.0_amd64.deb"
-        size: 129737032
-        sha256pre: "baff86c668662b6b"
-      "765656501":
-        name: "mesh-client_6.9.0_arm64.deb"
-        size: 123816280
-        sha256pre: "20e75396cd4a4310"
-      "765656660":
-        name: "Mesh-client-6.9.0-arm64.AppImage"
-        size: 167765527
-        sha256pre: "c728af62a17033b2"
-      "765656868":
-        name: "mesh-client-6.9.0.aarch64.rpm"
-        size: 108154526
-        sha256pre: "0fe8ba026b3ffaf9"
-      "765657014":
-        name: "Mesh-client-6.9.0.AppImage"
-        size: 166215576
-        sha256pre: "4781001937e798f8"
-      "765657017":
-        name: "mesh-client-flatpak-attestation.sigstore.json"
-        size: 10926
-        sha256pre: "b44be979bbcf5128"
-      "765657060":
-        name: "org.coloradomesh.MeshClient.flatpak-aarch64.flatpak"
-        size: 191756896
-        sha256pre: "fe38f6d70dbfc7cf"
-      "765657263":
-        name: "mesh-client-6.9.0.x86_64.rpm"
-        size: 113759950
-        sha256pre: "5b3ce995b314a804"
-      "765657314":
-        name: "org.coloradomesh.MeshClient.flatpak-x86_64.flatpak"
-        size: 199440088
-        sha256pre: "ac4cf46407574bb2"
-      "765684103":
-        name: "00-READ-ME-BEFORE-EXTRACTING-macOS-ZIP.txt"
-        size: 1261
-        sha256pre: "6f1b23f6f4ae6aa1"
-      "765684125":
-        name: "latest-mac.yml"
-        size: 819
-        sha256pre: "ec3f2dc281c4b624"
-      "765684147":
-        name: "Mesh-client-6.9.0-arm64-mac.zip"
-        size: 163012761
-        sha256pre: "ba9b088fff5f2faa"
-      "765684383":
-        name: "Mesh-client-6.9.0-arm64-mac.zip.blockmap"
-        size: 173353
-        sha256pre: "f4b8f765b8f01f1a"
-      "765684413":
-        name: "Mesh-client-6.9.0-arm64.dmg"
-        size: 169491239
-        sha256pre: "989bfcaad2536be4"
-      "765684703":
-        name: "Mesh-client-6.9.0-arm64.dmg.blockmap"
-        size: 178645
-        sha256pre: "a173f7bab507fc8a"
-      "765684721":
-        name: "Mesh-client-6.9.0-mac.zip"
-        size: 171454037
-        sha256pre: "cf2f9350b820cc09"
-      "765684986":
-        name: "Mesh-client-6.9.0-mac.zip.blockmap"
-        size: 180861
-        sha256pre: "222eaf2672ecabff"
-      "765685046":
-        name: "Mesh-client-6.9.0.dmg"
-        size: 177979792
-        sha256pre: "59016455f43535e0"
-      "765685324":
-        name: "Mesh-client-6.9.0.dmg.blockmap"
-        size: 188650
-        sha256pre: "d2825badd49398ea"
-  "452049645":
-    tag: "v6.10.0"
-    title: "6.10.0"
-    published_at: "2026-11-20T00:07:41Z"
-    prerelease: false
-    assets:
-      "769680067":
-        name: "latest.yml"
-        size: 479
-        sha256pre: "b0dbf79df8129c76"
-      "769680136":
-        name: "Mesh-client-Setup-6.10.0-arm64.exe"
-        size: 185995778
-        sha256pre: "80debecf895d60da"
-      "769680469":
-        name: "Mesh-client-Setup-6.10.0.exe"
-        size: 189311817
-        sha256pre: "edbdc93613a4a7a9"
-      "769683305":
-        name: "mesh-client-flatpak-attestation.sigstore.json"
-        size: 11240
-        sha256pre: "ee8e5b3d6fff79e1"
-      "769683350":
-        name: "org.coloradomesh.MeshClient.flatpak-aarch64.flatpak"
-        size: 191363296
-        sha256pre: "7b409fc508cd676c"
-      "769683711":
-        name: "org.coloradomesh.MeshClient.flatpak-x86_64.flatpak"
-        size: 199514168
-        sha256pre: "6e5a43b4cb46b7b7"
-      "769686149":
-        name: "latest-linux-arm64.yml"
-        size: 709
-        sha256pre: "049b981154cc8d5b"
-      "769686180":
-        name: "latest-linux.yml"
-        size: 696
-        sha256pre: "b281cbf7fc990f21"
-      "769686206":
-        name: "mesh-client_6.10.0_amd64.deb"
-        size: 128372908
-        sha256pre: "27c65aeefcb55802"
-      "769686428":
-        name: "mesh-client_6.10.0_arm64.deb"
-        size: 122142624
-        sha256pre: "59ee75ab8fa8c1a8"
-      "769686630":
-        name: "Mesh-client-6.10.0-arm64.AppImage"
-        size: 164739065
-        sha256pre: "44172063412a92c9"
-      "769686899":
-        name: "mesh-client-6.10.0.aarch64.rpm"
-        size: 106947839
-        sha256pre: "34edb0ff53b3caaf"
-      "769687086":
-        name: "Mesh-client-6.10.0.AppImage"
-        size: 164193711
-        sha256pre: "6c1c13ff7f01d133"
-      "769687324":
-        name: "mesh-client-6.10.0.x86_64.rpm"
-        size: 112529359
-        sha256pre: "1b831fe97152603a"
-      "769723285":
-        name: "00-READ-ME-BEFORE-EXTRACTING-macOS-ZIP.txt"
-        size: 1261
-        sha256pre: "6f1b23f6f4ae6aa1"
-      "769723352":
-        name: "latest-mac.yml"
-        size: 825
-        sha256pre: "cde524b09572df72"
-      "769723383":
-        name: "Mesh-client-6.10.0-arm64-mac.zip"
-        size: 163026935
-        sha256pre: "27b4a6a201ff3987"
-      "769723766":
-        name: "Mesh-client-6.10.0-arm64-mac.zip.blockmap"
-        size: 171036
-        sha256pre: "8c630ca1da60b8a4"
-      "769723815":
-        name: "Mesh-client-6.10.0-arm64.dmg"
-        size: 169519270
-        sha256pre: "37882c9f2bb8bc5b"
-      "769724081":
-        name: "Mesh-client-6.10.0-arm64.dmg.blockmap"
-        size: 178426
-        sha256pre: "3f33fb6ce977c9f3"
-      "769724119":
-        name: "Mesh-client-6.10.0-mac.zip"
-        size: 171470522
-        sha256pre: "fa29d05f47cc1f56"
-      "769724343":
-        name: "Mesh-client-6.10.0-mac.zip.blockmap"
-        size: 179589
-        sha256pre: "43c0fcaafd157d1e"
-      "769724385":
-        name: "Mesh-client-6.10.0.dmg"
-        size: 177976515
-        sha256pre: "33264e51abce409a"
-      "769724707":
-        name: "Mesh-client-6.10.0.dmg.blockmap"
-        size: 188396
-        sha256pre: "559e118fb9761d89"
-  "456320184":
-    tag: "v6.11.0"
-    title: "6.11.0"
-    published_at: "2026-11-24T12:16:31Z"
-    prerelease: false
-    assets:
-      "785774944":
-        name: "mesh-client-flatpak-attestation.sigstore.json"
-        size: 10911
-        sha256pre: "2edd9be55fe88a5d"
-      "785774966":
-        name: "org.coloradomesh.MeshClient.flatpak-aarch64.flatpak"
-        size: 191428800
-        sha256pre: "91def6f6197ef1c3"
-      "785775236":
-        name: "org.coloradomesh.MeshClient.flatpak-x86_64.flatpak"
-        size: 199691176
-        sha256pre: "6fafa7254da2134d"
-      "785806010":
-        name: "latest.yml"
-        size: 479
-        sha256pre: "ab8d9bc712c63a52"
-      "785806041":
-        name: "Mesh-client-Setup-6.11.0-arm64.exe"
-        size: 185600126
-        sha256pre: "c02b95ac18f84cbf"
-      "785806311":
-        name: "Mesh-client-Setup-6.11.0.exe"
-        size: 188867872
-        sha256pre: "8b4ba61b714afae6"
-      "785807063":
-        name: "latest-linux-arm64.yml"
-        size: 709
-        sha256pre: "9152fb3f344d8a2a"
-      "785807102":
-        name: "latest-linux.yml"
-        size: 696
-        sha256pre: "305131edc080d06b"
-      "785807133":
-        name: "mesh-client_6.11.0_amd64.deb"
-        size: 128179508
-        sha256pre: "4533b6b98128a76c"
-      "785807316":
-        name: "mesh-client_6.11.0_arm64.deb"
-        size: 121500716
-        sha256pre: "5d04546d50f5249d"
-      "785807525":
-        name: "Mesh-client-6.11.0-arm64.AppImage"
-        size: 164408009
-        sha256pre: "4e8e5250d64742f0"
-      "785807740":
-        name: "mesh-client-6.11.0.aarch64.rpm"
-        size: 106790583
-        sha256pre: "2426e7d95f55e2fb"
-      "785807968":
-        name: "Mesh-client-6.11.0.AppImage"
-        size: 163890947
-        sha256pre: "0e3017900e6f0cc9"
-      "785808328":
-        name: "mesh-client-6.11.0.x86_64.rpm"
-        size: 112455851
-        sha256pre: "e8d506e1aac635a6"
-      "785837306":
-        name: "00-READ-ME-BEFORE-EXTRACTING-macOS-ZIP.txt"
-        size: 1261
-        sha256pre: "6f1b23f6f4ae6aa1"
-      "785837333":
-        name: "latest-mac.yml"
-        size: 825
-        sha256pre: "e75a43042dfd41fb"
-      "785837361":
-        name: "Mesh-client-6.11.0-arm64-mac.zip"
-        size: 162616967
-        sha256pre: "3ca12bce51757146"
-      "785837642":
-        name: "Mesh-client-6.11.0-arm64-mac.zip.blockmap"
-        size: 170070
-        sha256pre: "edc2243ac21bad19"
-      "785837697":
-        name: "Mesh-client-6.11.0-arm64.dmg"
-        size: 169102142
-        sha256pre: "9649285ab9384212"
-      "785838270":
-        name: "Mesh-client-6.11.0-arm64.dmg.blockmap"
-        size: 177913
-        sha256pre: "fd7137700bcd018b"
-      "785838313":
-        name: "Mesh-client-6.11.0-mac.zip"
-        size: 171025250
-        sha256pre: "350f94f0cbe468ea"
-      "785838731":
-        name: "Mesh-client-6.11.0-mac.zip.blockmap"
-        size: 180301
-        sha256pre: "09bef3ba682f161c"
-      "785838760":
-        name: "Mesh-client-6.11.0.dmg"
-        size: 177544716
-        sha256pre: "f8aa31c9d84b7b27"
-      "785839134":
-        name: "Mesh-client-6.11.0.dmg.blockmap"
-        size: 187444
-        sha256pre: "269b3503606f8a7a"
-  "457570462":
-    tag: "v6.11.1"
-    title: "6.11.1"
-    published_at: "2026-11-25T03:21:26Z"
-    prerelease: false
-    assets:
-      "789744428":
-        name: "mesh-client-flatpak-attestation.sigstore.json"
-        size: 10774
-        sha256pre: "c4799335ddadda01"
-      "789744460":
-        name: "org.coloradomesh.MeshClient.flatpak-aarch64.flatpak"
-        size: 191335344
-        sha256pre: "115f361de51b6c3f"
-      "789744832":
-        name: "org.coloradomesh.MeshClient.flatpak-x86_64.flatpak"
-        size: 199701016
-        sha256pre: "2b0e67faa005ead4"
-      "789750191":
-        name: "latest.yml"
-        size: 479
-        sha256pre: "9f760224975c5a02"
-      "789750222":
-        name: "Mesh-client-Setup-6.11.1-arm64.exe"
-        size: 185602993
-        sha256pre: "81af930d04ef25af"
-      "789750500":
-        name: "Mesh-client-Setup-6.11.1.exe"
-        size: 188870732
-        sha256pre: "c600c32c2f573627"
-      "789755301":
-        name: "latest-linux-arm64.yml"
-        size: 709
-        sha256pre: "07fc614cf8b0c5c2"
-      "789755348":
-        name: "latest-linux.yml"
-        size: 696
-        sha256pre: "3d7664c6a932b13f"
-      "789755378":
-        name: "mesh-client_6.11.1_amd64.deb"
-        size: 128187016
-        sha256pre: "861a988bb9e58eca"
-      "789755642":
-        name: "mesh-client_6.11.1_arm64.deb"
-        size: 121506440
-        sha256pre: "8e2e8279afbb9de2"
-      "789755896":
-        name: "Mesh-client-6.11.1-arm64.AppImage"
-        size: 164411086
-        sha256pre: "359347214d51e8df"
-      "789756284":
-        name: "mesh-client-6.11.1.aarch64.rpm"
-        size: 106793195
-        sha256pre: "41a2995e8ff70a44"
-      "789756531":
-        name: "Mesh-client-6.11.1.AppImage"
-        size: 163894023
-        sha256pre: "4f27408020c9741a"
-      "789756836":
-        name: "mesh-client-6.11.1.x86_64.rpm"
-        size: 112457499
-        sha256pre: "c40227683874d7da"
-      "789837917":
-        name: "00-READ-ME-BEFORE-EXTRACTING-macOS-ZIP.txt"
-        size: 1261
-        sha256pre: "6f1b23f6f4ae6aa1"
-      "789837935":
-        name: "latest-mac.yml"
-        size: 825
-        sha256pre: "2136eaaa6beefadb"
-      "789837965":
-        name: "Mesh-client-6.11.1-arm64-mac.zip"
-        size: 162619958
-        sha256pre: "59282f38387ebe95"
-      "789838374":
-        name: "Mesh-client-6.11.1-arm64-mac.zip.blockmap"
-        size: 169100
-        sha256pre: "659217cac8f0810c"
-      "789838400":
-        name: "Mesh-client-6.11.1-arm64.dmg"
-        size: 169101875
-        sha256pre: "bf778c6af5dbede8"
-      "789838641":
-        name: "Mesh-client-6.11.1-arm64.dmg.blockmap"
-        size: 177409
-        sha256pre: "9c7b0b9c0869a9c7"
-      "789838661":
-        name: "Mesh-client-6.11.1-mac.zip"
-        size: 171028283
-        sha256pre: "745e80016e46e91e"
-      "789839251":
-        name: "Mesh-client-6.11.1-mac.zip.blockmap"
-        size: 179823
-        sha256pre: "24116aa9f63a713e"
-      "789839275":
-        name: "Mesh-client-6.11.1.dmg"
-        size: 177533126
-        sha256pre: "d72b2cb9d3b7a00b"
-      "789839654":
-        name: "Mesh-client-6.11.1.dmg.blockmap"
-        size: 186795
-        sha256pre: "5bdeb79f668ce875"
   "460005423":
     tag: "v6.12.0"
     title: "6.12.0"
@@ -820,3 +412,411 @@ releases:
         name: "Mesh-client-6.15.0.dmg.blockmap"
         size: 190954
         sha256pre: "7e99e1ea032463c9"
+  "477016220":
+    tag: "v6.16.0"
+    title: "6.16.0"
+    published_at: "2026-12-10T20:16:12Z"
+    prerelease: false
+    assets:
+      "861427587":
+        name: "mesh-client-flatpak-attestation.sigstore.json"
+        size: 10915
+        sha256pre: "002fb854ed2a6485"
+      "861427646":
+        name: "org.coloradomesh.MeshClient.flatpak-aarch64.flatpak"
+        size: 267551216
+        sha256pre: "7082e0e591a723ca"
+      "861428659":
+        name: "org.coloradomesh.MeshClient.flatpak-x86_64.flatpak"
+        size: 282373832
+        sha256pre: "6fad920643a96a48"
+      "861612524":
+        name: "latest.yml"
+        size: 479
+        sha256pre: "c6b3c3ad9618ab7f"
+      "861612608":
+        name: "Mesh-client-Setup-6.16.0-arm64.exe"
+        size: 186271566
+        sha256pre: "45fbe615f42ef7f5"
+      "861613043":
+        name: "Mesh-client-Setup-6.16.0.exe"
+        size: 189729955
+        sha256pre: "29738bbf2aee3a5f"
+      "861624046":
+        name: "latest-linux-arm64.yml"
+        size: 709
+        sha256pre: "775a6e5be72db0ed"
+      "861624106":
+        name: "latest-linux.yml"
+        size: 696
+        sha256pre: "7474a7ee555ec263"
+      "861624163":
+        name: "mesh-client_6.16.0_amd64.deb"
+        size: 128891420
+        sha256pre: "f40fbe6840a2a2e5"
+      "861624605":
+        name: "mesh-client_6.16.0_arm64.deb"
+        size: 122446028
+        sha256pre: "b3c0f36b6e20e9f9"
+      "861625030":
+        name: "Mesh-client-6.16.0-arm64.AppImage"
+        size: 165042557
+        sha256pre: "6472973b32d590e7"
+      "861625465":
+        name: "mesh-client-6.16.0.aarch64.rpm"
+        size: 107143672
+        sha256pre: "4b0ca5907877f3e3"
+      "861626065":
+        name: "Mesh-client-6.16.0.AppImage"
+        size: 164758996
+        sha256pre: "d8e362245ae962b4"
+      "861626610":
+        name: "mesh-client-6.16.0.x86_64.rpm"
+        size: 113052132
+        sha256pre: "607bbf154837716f"
+      "861694817":
+        name: "00-READ-ME-BEFORE-EXTRACTING-macOS-ZIP.txt"
+        size: 1261
+        sha256pre: "6f1b23f6f4ae6aa1"
+      "861694889":
+        name: "latest-mac.yml"
+        size: 825
+        sha256pre: "05349a453bb9f049"
+      "861694949":
+        name: "Mesh-client-6.16.0-arm64-mac.zip"
+        size: 163336178
+        sha256pre: "3848f981754ba358"
+      "861695580":
+        name: "Mesh-client-6.16.0-arm64-mac.zip.blockmap"
+        size: 171391
+        sha256pre: "ee8c79222bb653b6"
+      "861695659":
+        name: "Mesh-client-6.16.0-arm64.dmg"
+        size: 169838918
+        sha256pre: "a6ae63ca282517ad"
+      "861696114":
+        name: "Mesh-client-6.16.0-arm64.dmg.blockmap"
+        size: 178848
+        sha256pre: "84bbe847252f82a2"
+      "861696173":
+        name: "Mesh-client-6.16.0-mac.zip"
+        size: 171860415
+        sha256pre: "e6b666bcdc36ebe9"
+      "861696779":
+        name: "Mesh-client-6.16.0-mac.zip.blockmap"
+        size: 180445
+        sha256pre: "fcb19ea98f4d83a0"
+      "861696838":
+        name: "Mesh-client-6.16.0.dmg"
+        size: 178429255
+        sha256pre: "6ff088216fb156ea"
+      "861697173":
+        name: "Mesh-client-6.16.0.dmg.blockmap"
+        size: 189236
+        sha256pre: "c1db791567aec6aa"
+  "480920502":
+    tag: "v6.17.0"
+    title: "6.17.0"
+    published_at: "2026-12-14T00:45:32Z"
+    prerelease: false
+    assets:
+      "876993270":
+        name: "latest.yml"
+        size: 479
+        sha256pre: "255a00828b1f3639"
+      "876993308":
+        name: "Mesh-client-Setup-6.17.0-arm64.exe"
+        size: 186822284
+        sha256pre: "7d1bb1666d6b10da"
+      "876993508":
+        name: "Mesh-client-Setup-6.17.0.exe"
+        size: 190323246
+        sha256pre: "bc7ac959aba0fbbc"
+      "876993833":
+        name: "latest-linux-arm64.yml"
+        size: 709
+        sha256pre: "83751a97b2df614f"
+      "876993868":
+        name: "latest-linux.yml"
+        size: 696
+        sha256pre: "dd7178dd6f49c899"
+      "876993906":
+        name: "mesh-client_6.17.0_amd64.deb"
+        size: 129349060
+        sha256pre: "e214e04d0205df74"
+      "876994246":
+        name: "mesh-client_6.17.0_arm64.deb"
+        size: 122876668
+        sha256pre: "67f2f6559b25e478"
+      "876994503":
+        name: "Mesh-client-6.17.0-arm64.AppImage"
+        size: 165632370
+        sha256pre: "4ed8f3fffd47a469"
+      "876994744":
+        name: "mesh-client-flatpak-attestation.sigstore.json"
+        size: 10670
+        sha256pre: "7b85563b136bad50"
+      "876994787":
+        name: "org.coloradomesh.MeshClient.flatpak-aarch64.flatpak"
+        size: 268892928
+        sha256pre: "1c2ce4b04fe46943"
+      "876995015":
+        name: "mesh-client-6.17.0.aarch64.rpm"
+        size: 107447804
+        sha256pre: "bda8d5e5dd258061"
+      "876995242":
+        name: "Mesh-client-6.17.0.AppImage"
+        size: 165315933
+        sha256pre: "ff2d79d6f392c146"
+      "876995367":
+        name: "org.coloradomesh.MeshClient.flatpak-x86_64.flatpak"
+        size: 283421392
+        sha256pre: "22f444231ef491b0"
+      "876995765":
+        name: "mesh-client-6.17.0.x86_64.rpm"
+        size: 113434444
+        sha256pre: "93785ae9655207f1"
+      "877041279":
+        name: "00-READ-ME-BEFORE-EXTRACTING-macOS-ZIP.txt"
+        size: 1261
+        sha256pre: "6f1b23f6f4ae6aa1"
+      "877041309":
+        name: "latest-mac.yml"
+        size: 825
+        sha256pre: "5823a6572be9cf85"
+      "877041338":
+        name: "Mesh-client-6.17.0-arm64-mac.zip"
+        size: 163773619
+        sha256pre: "cc9ee6b211e845c9"
+      "877041902":
+        name: "Mesh-client-6.17.0-arm64-mac.zip.blockmap"
+        size: 173911
+        sha256pre: "4725f62e5acff484"
+      "877041928":
+        name: "Mesh-client-6.17.0-arm64.dmg"
+        size: 170307785
+        sha256pre: "2dc0bc256459e63e"
+      "877042218":
+        name: "Mesh-client-6.17.0-arm64.dmg.blockmap"
+        size: 178612
+        sha256pre: "76c6e6804c57b57d"
+      "877042238":
+        name: "Mesh-client-6.17.0-mac.zip"
+        size: 172336952
+        sha256pre: "978413445d5e01af"
+      "877042692":
+        name: "Mesh-client-6.17.0-mac.zip.blockmap"
+        size: 181654
+        sha256pre: "c42dea19bac433e4"
+      "877042734":
+        name: "Mesh-client-6.17.0.dmg"
+        size: 178924754
+        sha256pre: "0e6c2e071dc20e68"
+      "877043142":
+        name: "Mesh-client-6.17.0.dmg.blockmap"
+        size: 187849
+        sha256pre: "5aafbb727d74080c"
+  "482662645":
+    tag: "v6.17.1"
+    title: "6.17.1"
+    published_at: "2026-12-15T04:53:56Z"
+    prerelease: false
+    assets:
+      "883265522":
+        name: "mesh-client-flatpak-attestation.sigstore.json"
+        size: 10670
+        sha256pre: "796e5819f4587251"
+      "883265566":
+        name: "org.coloradomesh.MeshClient.flatpak-aarch64.flatpak"
+        size: 268690776
+        sha256pre: "d7d971622f418384"
+      "883265988":
+        name: "org.coloradomesh.MeshClient.flatpak-x86_64.flatpak"
+        size: 283321920
+        sha256pre: "fcd265f6f25a8278"
+      "883266429":
+        name: "latest.yml"
+        size: 479
+        sha256pre: "b1e69bfdbd66d260"
+      "883266467":
+        name: "Mesh-client-Setup-6.17.1-arm64.exe"
+        size: 186846079
+        sha256pre: "fbc4b7f5fe22a2e9"
+      "883266551":
+        name: "latest-linux-arm64.yml"
+        size: 709
+        sha256pre: "5ffa3118582e508c"
+      "883266588":
+        name: "latest-linux.yml"
+        size: 696
+        sha256pre: "6a89f574e481b399"
+      "883266612":
+        name: "mesh-client_6.17.1_amd64.deb"
+        size: 129337532
+        sha256pre: "68697d3bf3e4c021"
+      "883266840":
+        name: "Mesh-client-Setup-6.17.1.exe"
+        size: 190346953
+        sha256pre: "132f24b2a965d8ac"
+      "883266887":
+        name: "mesh-client_6.17.1_arm64.deb"
+        size: 122855844
+        sha256pre: "c670c8f9e301e319"
+      "883267092":
+        name: "Mesh-client-6.17.1-arm64.AppImage"
+        size: 165661870
+        sha256pre: "1ace2dfe22866892"
+      "883267507":
+        name: "mesh-client-6.17.1.aarch64.rpm"
+        size: 107447404
+        sha256pre: "103751c73be6d419"
+      "883267759":
+        name: "Mesh-client-6.17.1.AppImage"
+        size: 165345403
+        sha256pre: "948ab5a182ef0278"
+      "883268095":
+        name: "mesh-client-6.17.1.x86_64.rpm"
+        size: 113424872
+        sha256pre: "c5c98e4294cd0395"
+      "883332116":
+        name: "00-READ-ME-BEFORE-EXTRACTING-macOS-ZIP.txt"
+        size: 1261
+        sha256pre: "6f1b23f6f4ae6aa1"
+      "883332153":
+        name: "latest-mac.yml"
+        size: 825
+        sha256pre: "39e8b83682221c9f"
+      "883332193":
+        name: "Mesh-client-6.17.1-arm64-mac.zip"
+        size: 163797051
+        sha256pre: "9d9f8d4f0224fc4c"
+      "883332472":
+        name: "Mesh-client-6.17.1-arm64-mac.zip.blockmap"
+        size: 174268
+        sha256pre: "a97518d86981687a"
+      "883332529":
+        name: "Mesh-client-6.17.1-arm64.dmg"
+        size: 170317756
+        sha256pre: "30b1a667e5bcb985"
+      "883333325":
+        name: "Mesh-client-6.17.1-arm64.dmg.blockmap"
+        size: 178691
+        sha256pre: "6276f4c7ad33ed15"
+      "883333378":
+        name: "Mesh-client-6.17.1-mac.zip"
+        size: 172360358
+        sha256pre: "3b071c7b5983e408"
+      "883333863":
+        name: "Mesh-client-6.17.1-mac.zip.blockmap"
+        size: 181893
+        sha256pre: "600df497b524ea1b"
+      "883333908":
+        name: "Mesh-client-6.17.1.dmg"
+        size: 178959407
+        sha256pre: "8a1ab8cdbd82f9c7"
+      "883334405":
+        name: "Mesh-client-6.17.1.dmg.blockmap"
+        size: 187806
+        sha256pre: "c40f10667b2d2cd5"
+  "484153776":
+    tag: "v6.17.2"
+    title: "6.17.2"
+    published_at: "2026-12-16T02:51:40Z"
+    prerelease: false
+    assets:
+      "888235759":
+        name: "mesh-client-flatpak-attestation.sigstore.json"
+        size: 10717
+        sha256pre: "033a44782bccb537"
+      "888235818":
+        name: "org.coloradomesh.MeshClient.flatpak-aarch64.flatpak"
+        size: 268338944
+        sha256pre: "a4a8760ef0c00043"
+      "888236451":
+        name: "org.coloradomesh.MeshClient.flatpak-x86_64.flatpak"
+        size: 283429512
+        sha256pre: "efbf80b00797dfc8"
+      "888247746":
+        name: "latest.yml"
+        size: 479
+        sha256pre: "44d6e2923a47937c"
+      "888247793":
+        name: "Mesh-client-Setup-6.17.2-arm64.exe"
+        size: 186852418
+        sha256pre: "29c1ac1c7bf4f18f"
+      "888248176":
+        name: "Mesh-client-Setup-6.17.2.exe"
+        size: 190353367
+        sha256pre: "1b7308abe4d9a35c"
+      "888250414":
+        name: "latest-linux-arm64.yml"
+        size: 709
+        sha256pre: "e8f64ead620e6ce9"
+      "888250457":
+        name: "latest-linux.yml"
+        size: 696
+        sha256pre: "a762c66b2ac3a3d2"
+      "888250498":
+        name: "mesh-client_6.17.2_amd64.deb"
+        size: 129374324
+        sha256pre: "82238a2cafa59a87"
+      "888250918":
+        name: "mesh-client_6.17.2_arm64.deb"
+        size: 122891604
+        sha256pre: "83a31186179143c7"
+      "888251403":
+        name: "Mesh-client-6.17.2-arm64.AppImage"
+        size: 165673887
+        sha256pre: "67a85c3143419487"
+      "888252072":
+        name: "mesh-client-6.17.2.aarch64.rpm"
+        size: 107461236
+        sha256pre: "df41e6e539e0116d"
+      "888252510":
+        name: "Mesh-client-6.17.2.AppImage"
+        size: 165357465
+        sha256pre: "04280146eed2cdb3"
+      "888252983":
+        name: "mesh-client-6.17.2.x86_64.rpm"
+        size: 113450520
+        sha256pre: "baa383421a2d3571"
+      "888310291":
+        name: "00-READ-ME-BEFORE-EXTRACTING-macOS-ZIP.txt"
+        size: 1261
+        sha256pre: "6f1b23f6f4ae6aa1"
+      "888310344":
+        name: "latest-mac.yml"
+        size: 825
+        sha256pre: "0bb1c5081b59515b"
+      "888310384":
+        name: "Mesh-client-6.17.2-arm64-mac.zip"
+        size: 163803320
+        sha256pre: "abcc8e75105d7337"
+      "888310768":
+        name: "Mesh-client-6.17.2-arm64-mac.zip.blockmap"
+        size: 173914
+        sha256pre: "af30462f60e3fb64"
+      "888310818":
+        name: "Mesh-client-6.17.2-arm64.dmg"
+        size: 170333402
+        sha256pre: "d74c5c68451eb672"
+      "888311132":
+        name: "Mesh-client-6.17.2-arm64.dmg.blockmap"
+        size: 180102
+        sha256pre: "6978dde9ea4996d9"
+      "888311221":
+        name: "Mesh-client-6.17.2-mac.zip"
+        size: 172366624
+        sha256pre: "a4839f21e104d4cb"
+      "888311819":
+        name: "Mesh-client-6.17.2-mac.zip.blockmap"
+        size: 181618
+        sha256pre: "4fbd1667bcb911b4"
+      "888311864":
+        name: "Mesh-client-6.17.2.dmg"
+        size: 178944782
+        sha256pre: "aed3b26121f092cc"
+      "888312290":
+        name: "Mesh-client-6.17.2.dmg.blockmap"
+        size: 188947
+        sha256pre: "4fbc93b62bbcf467"
