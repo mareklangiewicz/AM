@@ -120,7 +120,9 @@ function app_source( p,path,name,entry,seen) {
     if(has(entry,"sha256")) {
         seen=has(entry,"observed_at") ? value(entry,"observed_at") : value("","observed_at")
         emit(value(entry,"sha256") "\n" seen "\n")
-    }
+    } else if(has("","observed_at")) emit("\n\n")
+    # Keep the catalog clock separate from this repository's last observation.
+    if(has("","observed_at")) emit(value("","observed_at") "\n")
 }
 function repository_rules( collected,failed,p,r,f,name,tags,branches,position,positions,files) {
     collected=has("","observed_at") || has("","observation"); failed=has("","failed_at")

@@ -177,6 +177,26 @@ pathlib.Path(sys.argv[sys.argv.index('-O')+1]).write_text("#!/bin/sh\\napp=${0##
         self.assertEqual(r.stderr.count(b'warning: obsidian catalog data last seen 15 days ago'),1,r.stderr)
         self.assertEqual(r.stderr.count(b'warning: nvim catalog data last seen 15 days ago'),1,r.stderr)
 
+    def test_batch_warns_once_only_after_36_hours_without_a_catalog_refresh(self):
+        self.install()
+        self.install('x86_64/nvim')
+        files = fixture_catalog.tree(self.apps, self.repositories)
+        files['catalog/apps.yaml'] = documents.encode('apps', {
+            'observed_at': NOW, 'observations': {},
+            'apps': {app: dict(repository=f'repositories/source-{rid}.yaml', x86_64='declaration')
+                     for app, rid in self.apps.items()},
+        })
+        self.repo = fixture_catalog.bare(self.path/'catalog-clock.git')
+        fixture_catalog.publish(self.repo, files)
+        for clock, warnings in [('2026-10-29T03:18:00Z', 0), ('2026-10-29T03:18:01Z', 1)]:
+            self.clock = clock
+            result = self.manager(['-u', 'obsidian', 'nvim'], source=SOURCE)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn(b'obsidian: unchanged', result.stdout)
+            self.assertIn(b'nvim: unchanged', result.stdout)
+            self.assertEqual(len(self.calls()), 3)
+            self.assertEqual(result.stderr.count(b'warning: release catalog'), warnings, result.stderr)
+
     def test_shared_clock_controls_staleness_only_for_matching_repository_bytes(self):
         repository_id = self.apps['obsidian']
         name = f'source-{repository_id}'

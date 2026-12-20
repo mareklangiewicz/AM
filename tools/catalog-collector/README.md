@@ -95,7 +95,10 @@ it any more (`retire_sources.py` did, and went with the v3 tools).
 `catalog-tables.am` and `catalog-yaml-policy.am`) reads
 `https://raw.githubusercontent.com/<repo>/main-marek/catalog/…` once per file
 per command, validates it, and hands the policy the facts it selects from.
-Data older than 14 days warns and still selects (ticket 23). The installed
+When the shared clock in `apps.yaml` is over 36 hours old, the host warns once
+per command that updates may be missing. This uses the existing catalog read.
+Selected data older than 14 days still warns separately per app (ticket 23).
+Neither warning blocks selection. The installed
 runtime uses shell, awk, curl and `sha256sum` for the shared clock.
 
 ## Tests and shipping

@@ -164,7 +164,19 @@ awk -f "$here/catalog-yaml-policy.am" "$scratch/facts" > "$scratch/result" || ex
 check_clock
 # Recheck the same selected facts at the final clock before output.
 export AM_YAML_NOW
-AM_YAML_WARNING=$scratch/warning awk -f "$here/catalog-yaml-policy.am" "$scratch/facts" > "$scratch/result" || exit 1
+# Older catalogs have no shared clock. Check it once per command when present.
+catalog_seen=''
+if [ ! -e "$cache/checked-catalog-clock" ]; then
+    catalog_seen=$(printf '%s\n' "$source_info" | sed -n '4p')
+fi
+AM_YAML_CATALOG_OBSERVED_AT=$catalog_seen AM_YAML_WARNING=$scratch/warning \
+    awk -f "$here/catalog-yaml-policy.am" "$scratch/facts" > "$scratch/result" || exit 1
+if [ -n "$catalog_seen" ]; then
+    : > "$cache/checked-catalog-clock"
+    if [ -s "$scratch/warning.catalog" ]; then
+        printf 'AM YAML catalog: warning: release catalog last refreshed at %s (over 36 hours ago). Updates may be missing.\n' "$catalog_seen" >&2
+    fi
+fi
 # Once per app per command: the cache is the command session's when there is one.
 if [ -s "$scratch/warning" ] && [ ! -e "$cache/warned-$app" ]; then
     : > "$cache/warned-$app"

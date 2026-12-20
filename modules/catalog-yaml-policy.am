@@ -64910,6 +64910,9 @@ BEGIN {
 END {
     if(failed) exit 3
     if(check_only) exit 0
+    catalog_seen=ENVIRON["AM_YAML_CATALOG_OBSERVED_AT"]
+    if(ENVIRON["AM_YAML_WARNING"]!="" && timestamp(catalog_seen) && seconds(ENVIRON["AM_YAML_NOW"])-seconds(catalog_seen)>36*3600)
+        print catalog_seen > (ENVIRON["AM_YAML_WARNING"] ".catalog")
     if(ENVIRON["AM_YAML_LIST_URLS"]=="1") { for(url in listed_urls) print url;exit 0 }
     if(!chosen) refuse("no_matching_asset")
     age=seconds(ENVIRON["AM_YAML_NOW"])-seconds(best_observed)
