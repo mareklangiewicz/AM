@@ -2,759 +2,685 @@ $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 896665961
 repository: "orinks-games/Freight-Fate"
 observation: "apps"
-history_complete: true
+history_complete: false
 releases:
-  "454028671":
-    tag: "v1.9.7"
-    title: "Freight Fate 1.9.7"
-    published_at: "2026-11-21T22:29:48Z"
+  "481139994":
+    tag: "alpha-20261214045824"
+    title: "Freight Fate Alpha 2026-12-14"
+    published_at: "2026-12-14T05:14:38Z"
+    prerelease: true
+    assets:
+      "877945228":
+        name: "FreightFate-alpha-20261214045824-linux-x64.tar.gz"
+        size: 121962529
+        sha256pre: "3ed3fa64940d2bc5"
+      "877945229":
+        name: "FreightFate-alpha-20261214045824-linux-arm64.tar.gz"
+        size: 120779171
+        sha256pre: "47be610a1fe4a5f6"
+      "877945232":
+        name: "FreightFate-alpha-20261214045824-macos-arm64.index.json"
+        size: 5317
+        sha256pre: "3cf0192123d12fc5"
+      "877945233":
+        name: "FreightFate-alpha-20261214045824-linux-aarch64.AppImage"
+        size: 120539656
+        sha256pre: "13ad1f8a7b83de6c"
+      "877945240":
+        name: "FreightFate-alpha-20261214045824-linux-x86_64.AppImage"
+        size: 121629176
+        sha256pre: "40b01a7dccf7c91b"
+      "877945285":
+        name: "FreightFate-alpha-20261214045824-macos-arm64.zip"
+        size: 119703674
+        sha256pre: "4fd371c9827f604a"
+      "877945535":
+        name: "FreightFate-alpha-20261214045824-translation-kit.zip"
+        size: 7023151
+        sha256pre: "337052695d8c322f"
+      "877945553":
+        name: "FreightFate-alpha-20261214045824-windows-portable.index.json"
+        size: 5351
+        sha256pre: "2470e722b8b88633"
+      "877945559":
+        name: "FreightFate-alpha-20261214045824-windows-portable.zip"
+        size: 121908915
+        sha256pre: "3a4220a0712055bb"
+      "877945588":
+        name: "checksums.txt"
+        size: 831
+        sha256pre: "e275997ba4a2ce90"
+      "877945592":
+        name: "update-alpha-linux-arm64-appimage.json"
+        size: 2374
+        sha256pre: "10ed6041e451fee6"
+      "877945596":
+        name: "update-alpha-linux-arm64.json"
+        size: 2361
+        sha256pre: "85d4f92ac64cbbbc"
+      "877945619":
+        name: "update-alpha-linux-x64-appimage.json"
+        size: 2371
+        sha256pre: "2b3e040de856f44d"
+      "877945621":
+        name: "update-alpha-linux-x64.json"
+        size: 2357
+        sha256pre: "3b70473573e59f3f"
+      "877945625":
+        name: "update-alpha-macos-arm64.json"
+        size: 2533
+        sha256pre: "e2ed06a3703970b7"
+      "877945637":
+        name: "update-alpha-windows-x64.json"
+        size: 2543
+        sha256pre: "015403894d65da51"
+  "484160600":
+    tag: "alpha-20261216015956"
+    title: "Freight Fate Alpha 2026-12-16"
+    published_at: "2026-12-16T02:13:39Z"
+    prerelease: true
+    assets:
+      "888206124":
+        name: "FreightFate-alpha-20261216015956-linux-arm64.tar.gz"
+        size: 121606950
+        sha256pre: "0277036f34f03246"
+      "888206126":
+        name: "FreightFate-alpha-20261216015956-linux-x86_64.AppImage"
+        size: 122464760
+        sha256pre: "67af2acb73dbe058"
+      "888206127":
+        name: "FreightFate-alpha-20261216015956-linux-x64.tar.gz"
+        size: 122766595
+        sha256pre: "c672262db0ca7743"
+      "888206128":
+        name: "FreightFate-alpha-20261216015956-linux-aarch64.AppImage"
+        size: 121346568
+        sha256pre: "fe1c1a865910858f"
+      "888206131":
+        name: "FreightFate-alpha-20261216015956-macos-arm64.index.json"
+        size: 5317
+        sha256pre: "6c3f72812e1842ab"
+      "888206180":
+        name: "FreightFate-alpha-20261216015956-macos-arm64.zip"
+        size: 120524586
+        sha256pre: "372a50b3eeaa0e97"
+      "888206535":
+        name: "FreightFate-alpha-20261216015956-translation-kit.zip"
+        size: 7028921
+        sha256pre: "2f11dc9c0a705eba"
+      "888206543":
+        name: "FreightFate-alpha-20261216015956-windows-portable.index.json"
+        size: 5351
+        sha256pre: "449c32d6300bada6"
+      "888206549":
+        name: "FreightFate-alpha-20261216015956-windows-portable.zip"
+        size: 122723590
+        sha256pre: "4076b1eb43b81c8c"
+      "888206553":
+        name: "checksums.txt"
+        size: 831
+        sha256pre: "c09e9446ea2655b8"
+      "888206557":
+        name: "update-alpha-linux-arm64-appimage.json"
+        size: 2082
+        sha256pre: "81ea65bd85495d4d"
+      "888206580":
+        name: "update-alpha-linux-arm64.json"
+        size: 2069
+        sha256pre: "7706302bf2637d05"
+      "888206583":
+        name: "update-alpha-linux-x64-appimage.json"
+        size: 2079
+        sha256pre: "34e2bb984141ac5a"
+      "888206599":
+        name: "update-alpha-linux-x64.json"
+        size: 2065
+        sha256pre: "79b5e5f6b05217ca"
+      "888206616":
+        name: "update-alpha-macos-arm64.json"
+        size: 2241
+        sha256pre: "bc01ce427036f34d"
+      "888206622":
+        name: "update-alpha-windows-x64.json"
+        size: 2251
+        sha256pre: "71a7937df3c361cf"
+  "484211733":
+    tag: "v1.9.8"
+    title: "Freight Fate 1.9.8"
+    published_at: "2026-12-16T03:21:54Z"
     prerelease: false
     assets:
-      "777066240":
-        name: "FreightFate-v1.9.7-linux-x64.tar.gz"
-        size: 540665030
-        sha256pre: "f3dc697852453513"
-      "777066241":
-        name: "FreightFate-v1.9.7-linux-aarch64.AppImage"
-        size: 539609608
-        sha256pre: "a749ce55a396af28"
-      "777066242":
-        name: "FreightFate-v1.9.7-macos-arm64.index.json"
+      "888419225":
+        name: "FreightFate-v1.9.8-linux-aarch64.AppImage"
+        size: 540547592
+        sha256pre: "2d8a0a979f104928"
+      "888419226":
+        name: "FreightFate-v1.9.8-linux-x86_64.AppImage"
+        size: 541682168
+        sha256pre: "6bebef3d428544e8"
+      "888419227":
+        name: "FreightFate-v1.9.8-linux-arm64.tar.gz"
+        size: 540498201
+        sha256pre: "0572b4e421bd8801"
+      "888419230":
+        name: "FreightFate-v1.9.8-macos-arm64.index.json"
         size: 5547
-        sha256pre: "147ef59910dcd827"
-      "777066243":
-        name: "FreightFate-v1.9.7-linux-arm64.tar.gz"
-        size: 539496154
-        sha256pre: "149907ccc93f5d49"
-      "777066244":
-        name: "FreightFate-v1.9.7-linux-x86_64.AppImage"
-        size: 540682744
-        sha256pre: "b426d91b40549930"
-      "777066266":
-        name: "FreightFate-v1.9.7-macos-arm64.zip"
-        size: 538555298
-        sha256pre: "7affe10001cbbe1a"
-      "777066751":
-        name: "FreightFate-v1.9.7-translation-kit.zip"
-        size: 5886390
-        sha256pre: "27c7cbeb7640dda2"
-      "777066773":
-        name: "FreightFate-v1.9.7-windows-portable.index.json"
-        size: 5558
-        sha256pre: "d4fa80b304ac9db3"
-      "777066775":
-        name: "FreightFate-v1.9.7-windows-portable.zip"
-        size: 540557957
-        sha256pre: "6bf690d8a0c01ecb"
-      "777066782":
-        name: "checksums.txt"
-        size: 1049
-        sha256pre: "9a1517149dd152bd"
-      "777066784":
-        name: "update-stable-linux-arm64-appimage.json"
-        size: 9180
-        sha256pre: "9c8ac144e927c008"
-      "777066799":
-        name: "update-stable-linux-arm64.json"
-        size: 9167
-        sha256pre: "fb8d1f70f3080133"
-      "777066802":
-        name: "update-stable-linux-x64-appimage.json"
-        size: 9177
-        sha256pre: "a716d762993b01d5"
-      "777066804":
-        name: "update-stable-linux-x64.json"
-        size: 9163
-        sha256pre: "8c2280879bedb39d"
-      "777066805":
-        name: "update-stable-macos-arm64.json"
-        size: 9325
-        sha256pre: "74f218e4c24063eb"
-      "777066813":
-        name: "update-stable-windows-x64.json"
-        size: 9335
-        sha256pre: "d56137db16da0261"
-      "777066817":
-        name: "FreightFate-v1.9.7-macos.zip"
-        size: 538555298
-        sha256pre: "7affe10001cbbe1a"
-  "462495864":
-    tag: "1.9-tester-20261129"
-    title: "Freight Fate Beta 2026-11-29"
-    published_at: "2026-11-29T16:36:17Z"
-    prerelease: true
-    assets:
-      "809072266":
-        name: "FreightFate-1.9-tester-20261129-linux-x86_64.AppImage"
-        size: 541641208
-        sha256pre: "691ce8c9a7b74e21"
-      "809072270":
-        name: "FreightFate-1.9-tester-20261129-linux-aarch64.AppImage"
-        size: 540510728
-        sha256pre: "76b20260cf555e03"
-      "809072273":
-        name: "FreightFate-1.9-tester-20261129-linux-x64.tar.gz"
-        size: 541646745
-        sha256pre: "38bd12bb0a2f068c"
-      "809072275":
-        name: "FreightFate-1.9-tester-20261129-linux-arm64.tar.gz"
-        size: 540441623
-        sha256pre: "88a060ef1e5386f1"
-      "809072276":
-        name: "FreightFate-1.9-tester-20261129-macos-arm64.index.json"
-        size: 5547
-        sha256pre: "de3c0c41343cb1ec"
-      "809072299":
-        name: "FreightFate-1.9-tester-20261129-macos-arm64.zip"
-        size: 539528090
-        sha256pre: "12e8194a8dc40a22"
-      "809073184":
-        name: "FreightFate-1.9-tester-20261129-translation-kit.zip"
+        sha256pre: "db548d56cf8f2b0b"
+      "888419231":
+        name: "FreightFate-v1.9.8-linux-x64.tar.gz"
+        size: 541678825
+        sha256pre: "dc7fc5ffa1f38836"
+      "888419253":
+        name: "FreightFate-v1.9.8-macos-arm64.zip"
+        size: 539560334
+        sha256pre: "f1b81fd98a459321"
+      "888420295":
+        name: "FreightFate-v1.9.8-translation-kit.zip"
         size: 6023695
         sha256pre: "d7d80b3bef988c88"
-      "809073212":
-        name: "FreightFate-1.9-tester-20261129-windows-portable.index.json"
+      "888420318":
+        name: "FreightFate-v1.9.8-windows-portable.index.json"
         size: 5558
-        sha256pre: "f6c9dac3ed8e624b"
-      "809073227":
-        name: "FreightFate-1.9-tester-20261129-windows-portable.zip"
-        size: 541538300
-        sha256pre: "bd04fbe13a7c32e8"
-      "809073336":
+        sha256pre: "bd900225c36627b1"
+      "888420358":
+        name: "FreightFate-v1.9.8-windows-portable.zip"
+        size: 541560055
+        sha256pre: "7be1c1df1102550f"
+      "888420370":
         name: "checksums.txt"
-        size: 824
-        sha256pre: "9db17b18746715e0"
-      "809073347":
-        name: "update-beta-linux-arm64-appimage.json"
-        size: 1238
-        sha256pre: "5db5dd04cab338eb"
-      "809073373":
-        name: "update-beta-linux-arm64.json"
-        size: 1225
-        sha256pre: "3abe263e613fc5c1"
-      "809073399":
-        name: "update-beta-linux-x64-appimage.json"
-        size: 1235
-        sha256pre: "bdb11f1d47cb7ca6"
-      "809073418":
-        name: "update-beta-linux-x64.json"
-        size: 1221
-        sha256pre: "651e7ceea2913684"
-      "809073451":
-        name: "update-beta-macos-arm64.json"
-        size: 1396
-        sha256pre: "6e1e0c685a169fb3"
-      "809073477":
-        name: "update-beta-windows-x64.json"
-        size: 1406
-        sha256pre: "2f684ae0ca47288a"
-      "809073499":
-        name: "update-dev-linux-arm64-appimage.json"
-        size: 1237
-        sha256pre: "8f75e3f775abdbd9"
-      "809073516":
-        name: "update-dev-linux-arm64.json"
-        size: 1224
-        sha256pre: "93163cfa20b2c876"
-      "809073536":
-        name: "update-dev-linux-x64-appimage.json"
-        size: 1234
-        sha256pre: "393df2c0f5947c83"
-      "809073544":
-        name: "update-dev-linux-x64.json"
-        size: 1220
-        sha256pre: "7ff2a45b5c3142c9"
-      "809073549":
-        name: "update-dev-macos-arm64.json"
-        size: 1395
-        sha256pre: "6ad9c325aacdeb0a"
-      "809073560":
-        name: "update-dev-windows-x64.json"
-        size: 1405
-        sha256pre: "abec149ebb7996ef"
-  "464303355":
-    tag: "1.9-tester-20261201"
-    title: "Freight Fate Beta 2026-12-01"
-    published_at: "2026-12-01T05:01:12Z"
+        size: 1049
+        sha256pre: "ed5fc48757c5e306"
+      "888420399":
+        name: "update-stable-linux-arm64-appimage.json"
+        size: 6164
+        sha256pre: "e30b36b2f66f3d70"
+      "888420443":
+        name: "update-stable-linux-arm64.json"
+        size: 6151
+        sha256pre: "9da0a1a6e6e25d87"
+      "888420486":
+        name: "update-stable-linux-x64-appimage.json"
+        size: 6161
+        sha256pre: "5e33eaae33796d33"
+      "888420522":
+        name: "update-stable-linux-x64.json"
+        size: 6147
+        sha256pre: "639ccd5585f68925"
+      "888420560":
+        name: "update-stable-macos-arm64.json"
+        size: 6309
+        sha256pre: "c50672876c53467d"
+      "888420600":
+        name: "update-stable-windows-x64.json"
+        size: 6319
+        sha256pre: "59fce36669425c47"
+      "888420612":
+        name: "FreightFate-v1.9.8-macos.zip"
+        size: 539560334
+        sha256pre: "f1b81fd98a459321"
+  "486584852":
+    tag: "alpha-20261217144357"
+    title: "Freight Fate Alpha 2026-12-17"
+    published_at: "2026-12-17T15:23:21Z"
     prerelease: true
     assets:
-      "815855810":
-        name: "FreightFate-1.9-tester-20261201-linux-arm64.tar.gz"
-        size: 540452687
-        sha256pre: "307908a3bf4c5378"
-      "815855811":
-        name: "FreightFate-1.9-tester-20261201-linux-x64.tar.gz"
-        size: 541661887
-        sha256pre: "3dd8744043c22968"
-      "815855822":
-        name: "FreightFate-1.9-tester-20261201-macos-arm64.index.json"
-        size: 5547
-        sha256pre: "0a0a3de2009ca797"
-      "815855825":
-        name: "FreightFate-1.9-tester-20261201-linux-x86_64.AppImage"
-        size: 541678072
-        sha256pre: "9d6c6be72c6f072f"
-      "815855834":
-        name: "FreightFate-1.9-tester-20261201-linux-aarch64.AppImage"
-        size: 540539400
-        sha256pre: "af41ab70f0ebe9c0"
-      "815855859":
-        name: "FreightFate-1.9-tester-20261201-macos-arm64.zip"
-        size: 539532097
-        sha256pre: "6125bfd53987ccef"
-      "815857087":
-        name: "FreightFate-1.9-tester-20261201-translation-kit.zip"
-        size: 6023904
-        sha256pre: "e61b4497119a8518"
-      "815857110":
-        name: "FreightFate-1.9-tester-20261201-windows-portable.index.json"
-        size: 5558
-        sha256pre: "c0f449046e086aab"
-      "815857165":
-        name: "FreightFate-1.9-tester-20261201-windows-portable.zip"
-        size: 541531551
-        sha256pre: "b8e9689a9f52a777"
-      "815857450":
-        name: "checksums.txt"
-        size: 824
-        sha256pre: "7bfb17a189ef3a80"
-      "815857495":
-        name: "update-beta-linux-arm64-appimage.json"
-        size: 1815
-        sha256pre: "b96a5a1cf4832172"
-      "815857499":
-        name: "update-beta-linux-arm64.json"
-        size: 1802
-        sha256pre: "ae711276de3bfc1f"
-      "815857529":
-        name: "update-beta-linux-x64-appimage.json"
-        size: 1812
-        sha256pre: "f9dd04cbac6a3891"
-      "815857537":
-        name: "update-beta-linux-x64.json"
-        size: 1798
-        sha256pre: "40447837942a44b2"
-      "815857548":
-        name: "update-beta-macos-arm64.json"
-        size: 1973
-        sha256pre: "d0490a490d1ff1df"
-      "815857560":
-        name: "update-beta-windows-x64.json"
-        size: 1983
-        sha256pre: "a06db88649a0a2d0"
-      "815857561":
-        name: "update-dev-linux-arm64-appimage.json"
-        size: 1814
-        sha256pre: "c69c4c2b1aa9ca3a"
-      "815857568":
-        name: "update-dev-linux-x64-appimage.json"
-        size: 1811
-        sha256pre: "dc1216ebfed38f0a"
-      "815857570":
-        name: "update-dev-linux-arm64.json"
-        size: 1801
-        sha256pre: "c9dd4ba0812f5b72"
-      "815857579":
-        name: "update-dev-linux-x64.json"
-        size: 1797
-        sha256pre: "b4dcda2391b49975"
-      "815857580":
-        name: "update-dev-macos-arm64.json"
-        size: 1972
-        sha256pre: "13ff89c6e00a0f2d"
-      "815857592":
-        name: "update-dev-windows-x64.json"
-        size: 1982
-        sha256pre: "61e28d5bfa84851c"
-  "465611695":
-    tag: "alpha-20261201232148"
-    title: "Freight Fate Alpha 2026-12-01"
-    published_at: "2026-12-01T23:41:34Z"
-    prerelease: true
-    assets:
-      "819752118":
-        name: "FreightFate-alpha-20261201232148-linux-arm64.tar.gz"
-        size: 113938380
-        sha256pre: "7dbd2f9caf7435af"
-      "819752119":
-        name: "FreightFate-alpha-20261201232148-macos-arm64.index.json"
+      "896433557":
+        name: "FreightFate-alpha-20261217144357-linux-x64.tar.gz"
+        size: 122815381
+        sha256pre: "0277d89d3003e2d9"
+      "896433560":
+        name: "FreightFate-alpha-20261217144357-linux-aarch64.AppImage"
+        size: 121416200
+        sha256pre: "23a7dab879f9c28f"
+      "896433561":
+        name: "FreightFate-alpha-20261217144357-android-arm64.apk"
+        size: 168977764
+        sha256pre: "96f0f4f25e541646"
+      "896433562":
+        name: "FreightFate-alpha-20261217144357-linux-x86_64.AppImage"
+        size: 122530296
+        sha256pre: "d3f15d64dfe398b2"
+      "896433565":
+        name: "FreightFate-alpha-20261217144357-linux-arm64.tar.gz"
+        size: 121671400
+        sha256pre: "e1cf036383c65a25"
+      "896434433":
+        name: "FreightFate-alpha-20261217144357-macos-arm64.index.json"
         size: 5317
-        sha256pre: "62ce1b1ce6ca7f00"
-      "819752121":
-        name: "FreightFate-alpha-20261201232148-linux-x64.tar.gz"
-        size: 115049983
-        sha256pre: "11bf303b4a31c52c"
-      "819752129":
-        name: "FreightFate-alpha-20261201232148-linux-x86_64.AppImage"
-        size: 114842104
-        sha256pre: "f487ac341f053606"
-      "819752131":
-        name: "FreightFate-alpha-20261201232148-linux-aarch64.AppImage"
-        size: 113781256
-        sha256pre: "a5f5bab057141331"
-      "819752147":
-        name: "FreightFate-alpha-20261201232148-macos-arm64.zip"
-        size: 112869678
-        sha256pre: "57ab88317ca5e88f"
-      "819752451":
-        name: "FreightFate-alpha-20261201232148-translation-kit.zip"
-        size: 6628965
-        sha256pre: "3e6b5820d5ec170d"
-      "819752491":
-        name: "FreightFate-alpha-20261201232148-windows-portable.index.json"
+        sha256pre: "feb2bb073c4dd0e3"
+      "896434484":
+        name: "FreightFate-alpha-20261217144357-macos-arm64.zip"
+        size: 120591977
+        sha256pre: "6fbfbbb7feca96d4"
+      "896434507":
+        name: "FreightFate-alpha-20261217144357-translation-kit.zip"
+        size: 7058167
+        sha256pre: "730fa5b31d58a93f"
+      "896434586":
+        name: "FreightFate-alpha-20261217144357-windows-portable.index.json"
         size: 5351
-        sha256pre: "0f7ca8c426017bb8"
-      "819752502":
-        name: "FreightFate-alpha-20261201232148-windows-portable.zip"
-        size: 114993568
-        sha256pre: "5aebfa160882f1e1"
-      "819752536":
+        sha256pre: "183ee5e1717c9086"
+      "896434652":
+        name: "FreightFate-alpha-20261217144357-windows-portable.zip"
+        size: 122801473
+        sha256pre: "b2b5f8d7f22d8d61"
+      "896434784":
         name: "checksums.txt"
-        size: 831
-        sha256pre: "c174876d9e348d9a"
-      "819752541":
+        size: 948
+        sha256pre: "c1e36d8ed2ee82c0"
+      "896434851":
         name: "update-alpha-linux-arm64-appimage.json"
-        size: 5636
-        sha256pre: "1d5689344a3d0b92"
-      "819752544":
+        size: 1942
+        sha256pre: "306ae29e99f9b060"
+      "896434901":
         name: "update-alpha-linux-arm64.json"
-        size: 5623
-        sha256pre: "f53d46ad8988a000"
-      "819752565":
-        name: "update-alpha-linux-x64.json"
-        size: 5619
-        sha256pre: "f03918a10e0e8c6f"
-      "819752574":
-        name: "update-alpha-macos-arm64.json"
-        size: 5795
-        sha256pre: "5790b47a2d2287ce"
-      "819752578":
+        size: 1929
+        sha256pre: "1869987bd118f4e5"
+      "896434961":
         name: "update-alpha-linux-x64-appimage.json"
-        size: 5633
-        sha256pre: "962e34fddfac31e2"
-      "819752594":
+        size: 1939
+        sha256pre: "ed0512198c66c12b"
+      "896434974":
+        name: "update-alpha-linux-x64.json"
+        size: 1925
+        sha256pre: "0526400027ebe240"
+      "896435005":
+        name: "update-alpha-macos-arm64.json"
+        size: 2101
+        sha256pre: "4448d2410006c1df"
+      "896435017":
         name: "update-alpha-windows-x64.json"
-        size: 5805
-        sha256pre: "e2190844e31358d0"
-  "467330882":
-    tag: "1.9-tester-20261203"
-    title: "Freight Fate Beta 2026-12-03"
-    published_at: "2026-12-03T06:18:22Z"
+        size: 2111
+        sha256pre: "b92c9f4d66f368a7"
+  "486600123":
+    tag: "1.9-tester-20261217"
+    title: "Freight Fate Beta 2026-12-17"
+    published_at: "2026-12-17T15:36:25Z"
     prerelease: true
     assets:
-      "825835730":
-        name: "FreightFate-1.9-tester-20261203-linux-aarch64.AppImage"
-        size: 540539400
-        sha256pre: "23668d80ad018e87"
-      "825835731":
-        name: "FreightFate-1.9-tester-20261203-macos-arm64.index.json"
+      "896481374":
+        name: "FreightFate-1.9-tester-20261217-linux-x64.tar.gz"
+        size: 542821854
+        sha256pre: "a243045460d2a7de"
+      "896481380":
+        name: "FreightFate-1.9-tester-20261217-android-arm64.apk"
+        size: 470369636
+        sha256pre: "021e3c1072143ca6"
+      "896481382":
+        name: "FreightFate-1.9-tester-20261217-linux-aarch64.AppImage"
+        size: 541710856
+        sha256pre: "c1a0fc739f2294fe"
+      "896481385":
+        name: "FreightFate-1.9-tester-20261217-linux-x86_64.AppImage"
+        size: 542788088
+        sha256pre: "7646b7b17fd53a2e"
+      "896481386":
+        name: "FreightFate-1.9-tester-20261217-linux-arm64.tar.gz"
+        size: 541648365
+        sha256pre: "70a1f6da40986671"
+      "896484862":
+        name: "FreightFate-1.9-tester-20261217-macos-arm64.index.json"
         size: 5547
-        sha256pre: "71293a7196c82109"
-      "825835732":
-        name: "FreightFate-1.9-tester-20261203-linux-arm64.tar.gz"
-        size: 540464414
-        sha256pre: "d4982b192c80c811"
-      "825835733":
-        name: "FreightFate-1.9-tester-20261203-linux-x64.tar.gz"
-        size: 541663257
-        sha256pre: "e93fbfff6c9ee9d2"
-      "825835736":
-        name: "FreightFate-1.9-tester-20261203-linux-x86_64.AppImage"
-        size: 541657592
-        sha256pre: "a6401c819ac0664e"
-      "825835760":
-        name: "FreightFate-1.9-tester-20261203-macos-arm64.zip"
-        size: 539530907
-        sha256pre: "65bbb7f8c09ea681"
-      "825836772":
-        name: "FreightFate-1.9-tester-20261203-translation-kit.zip"
-        size: 6027080
-        sha256pre: "b8afa5e3bd34675d"
-      "825836855":
-        name: "FreightFate-1.9-tester-20261203-windows-portable.index.json"
+        sha256pre: "fa0c8fe2f976271e"
+      "896484925":
+        name: "FreightFate-1.9-tester-20261217-macos-arm64.zip"
+        size: 540700344
+        sha256pre: "d16e61209ff8eced"
+      "896485049":
+        name: "FreightFate-1.9-tester-20261217-translation-kit.zip"
+        size: 6121794
+        sha256pre: "5185567f0d7d48ee"
+      "896485136":
+        name: "FreightFate-1.9-tester-20261217-windows-portable.index.json"
         size: 5558
-        sha256pre: "44e1e6c9979af0c3"
-      "825836880":
-        name: "FreightFate-1.9-tester-20261203-windows-portable.zip"
-        size: 541547115
-        sha256pre: "15b4d78782e57a55"
-      "825836891":
+        sha256pre: "51634ac1b4dbad13"
+      "896485180":
+        name: "FreightFate-1.9-tester-20261217-windows-portable.zip"
+        size: 542707642
+        sha256pre: "6afca344d4bd9163"
+      "896485213":
         name: "checksums.txt"
-        size: 824
-        sha256pre: "8c844a9055650cc7"
-      "825836896":
+        size: 940
+        sha256pre: "ba15c8af05e8c11c"
+      "896485273":
         name: "update-beta-linux-arm64-appimage.json"
-        size: 992
-        sha256pre: "317f0fd34f7db252"
-      "825836913":
+        size: 1142
+        sha256pre: "e5e99a0177ab14a1"
+      "896485329":
         name: "update-beta-linux-arm64.json"
+        size: 1129
+        sha256pre: "757bf39756f9cb0f"
+      "896485384":
+        name: "update-beta-linux-x64-appimage.json"
+        size: 1139
+        sha256pre: "bd39c6aa44179dd8"
+      "896485435":
+        name: "update-beta-linux-x64.json"
+        size: 1125
+        sha256pre: "6da86820d676c1e8"
+      "896485492":
+        name: "update-beta-macos-arm64.json"
+        size: 1300
+        sha256pre: "814152c556cbe51f"
+      "896485512":
+        name: "update-beta-windows-x64.json"
+        size: 1310
+        sha256pre: "811d0801710bf42b"
+      "896485547":
+        name: "update-dev-linux-arm64-appimage.json"
+        size: 1141
+        sha256pre: "374e6b93a50a5e86"
+      "896485567":
+        name: "update-dev-linux-arm64.json"
+        size: 1128
+        sha256pre: "f4cdd9d6147cc495"
+      "896485609":
+        name: "update-dev-linux-x64-appimage.json"
+        size: 1138
+        sha256pre: "4d3f357da043e12f"
+      "896485630":
+        name: "update-dev-linux-x64.json"
+        size: 1124
+        sha256pre: "3c7d53e88c72d281"
+      "896485663":
+        name: "update-dev-macos-arm64.json"
+        size: 1299
+        sha256pre: "c9737ee78a67291d"
+      "896485689":
+        name: "update-dev-windows-x64.json"
+        size: 1309
+        sha256pre: "30823b51a4527907"
+  "487288846":
+    tag: "2.0-tester-20261218"
+    title: "Freight Fate Beta 2026-12-18"
+    published_at: "2026-12-18T02:04:30Z"
+    prerelease: true
+    assets:
+      "898888639":
+        name: "FreightFate-2.0-tester-20261218-android-arm64.apk"
+        size: 165537124
+        sha256pre: "9d40cb5a1635adc1"
+      "898888640":
+        name: "FreightFate-2.0-tester-20261218-linux-x86_64.AppImage"
+        size: 118245880
+        sha256pre: "feda4cab80bedf28"
+      "898888642":
+        name: "FreightFate-2.0-tester-20261218-linux-aarch64.AppImage"
+        size: 117144072
+        sha256pre: "1c53640d08db8d35"
+      "898888644":
+        name: "FreightFate-2.0-tester-20261218-linux-x64.tar.gz"
+        size: 118592480
+        sha256pre: "9e71fa79def1a926"
+      "898888645":
+        name: "FreightFate-2.0-tester-20261218-linux-arm64.tar.gz"
+        size: 117406483
+        sha256pre: "2da002d05b91be98"
+      "898888921":
+        name: "FreightFate-2.0-tester-20261218-macos-arm64.index.json"
+        size: 5317
+        sha256pre: "ecff14329252e823"
+      "898888935":
+        name: "FreightFate-2.0-tester-20261218-macos-arm64.zip"
+        size: 116316611
+        sha256pre: "3c2269099911d11c"
+      "898888956":
+        name: "FreightFate-2.0-tester-20261218-translation-kit.zip"
+        size: 7177820
+        sha256pre: "2a99a8104190acc5"
+      "898888962":
+        name: "FreightFate-2.0-tester-20261218-windows-portable.index.json"
+        size: 5351
+        sha256pre: "06823282509a2d8e"
+      "898889021":
+        name: "FreightFate-2.0-tester-20261218-windows-portable.zip"
+        size: 118498194
+        sha256pre: "edb40892f78640a8"
+      "898889043":
+        name: "checksums.txt"
+        size: 940
+        sha256pre: "a2805c42160029ab"
+      "898889048":
+        name: "update-beta-linux-arm64-appimage.json"
+        size: 38153
+        sha256pre: "f08d872078ea21a2"
+      "898889085":
+        name: "update-beta-linux-arm64.json"
+        size: 38140
+        sha256pre: "f01b97374b015d66"
+      "898889092":
+        name: "update-beta-linux-x64-appimage.json"
+        size: 38150
+        sha256pre: "4d52f1ab847be1e3"
+      "898889106":
+        name: "update-beta-linux-x64.json"
+        size: 38136
+        sha256pre: "54bf74a58f1cb276"
+      "898889125":
+        name: "update-beta-macos-arm64.json"
+        size: 38311
+        sha256pre: "dabd0435db66afba"
+      "898889135":
+        name: "update-beta-windows-x64.json"
+        size: 38321
+        sha256pre: "96a8d3e71b1f9ad7"
+      "898889143":
+        name: "update-dev-linux-arm64-appimage.json"
+        size: 38152
+        sha256pre: "0e00afd3246a2a1a"
+      "898889152":
+        name: "update-dev-linux-arm64.json"
+        size: 38139
+        sha256pre: "bfe654985176fe6e"
+      "898889185":
+        name: "update-dev-linux-x64-appimage.json"
+        size: 38149
+        sha256pre: "bc9f49259055f461"
+      "898889198":
+        name: "update-dev-linux-x64.json"
+        size: 38135
+        sha256pre: "4146cd08835dcd73"
+      "898889204":
+        name: "update-dev-macos-arm64.json"
+        size: 38310
+        sha256pre: "4d357fdf16378107"
+      "898889218":
+        name: "update-dev-windows-x64.json"
+        size: 38320
+        sha256pre: "66c071108eca78f5"
+  "489209780":
+    tag: "2.0-tester-20261219"
+    title: "Freight Fate Beta 2026-12-19"
+    published_at: "2026-12-19T15:39:55Z"
+    prerelease: true
+    assets:
+      "906564124":
+        name: "FreightFate-2.0-tester-20261219-linux-x64.tar.gz"
+        size: 118599226
+        sha256pre: "2dec5fb861e53c14"
+      "906564125":
+        name: "FreightFate-2.0-tester-20261219-linux-arm64.tar.gz"
+        size: 117402341
+        sha256pre: "222220f39e338190"
+      "906564126":
+        name: "FreightFate-2.0-tester-20261219-linux-x86_64.AppImage"
+        size: 118270456
+        sha256pre: "f6fdf294a70f9df6"
+      "906564127":
+        name: "FreightFate-2.0-tester-20261219-android-arm64.apk"
+        size: 165553508
+        sha256pre: "e5244391dfe7e1f4"
+      "906564130":
+        name: "FreightFate-2.0-tester-20261219-linux-aarch64.AppImage"
+        size: 117148168
+        sha256pre: "9f14c1a6f3e5c1f5"
+      "906564376":
+        name: "FreightFate-2.0-tester-20261219-macos-arm64.index.json"
+        size: 5317
+        sha256pre: "90129b44acf9774e"
+      "906564396":
+        name: "FreightFate-2.0-tester-20261219-macos-arm64.zip"
+        size: 116331637
+        sha256pre: "d242a3df28635510"
+      "906564399":
+        name: "FreightFate-2.0-tester-20261219-translation-kit.zip"
+        size: 7179662
+        sha256pre: "e8e90dc14affe515"
+      "906564423":
+        name: "FreightFate-2.0-tester-20261219-windows-portable.index.json"
+        size: 5351
+        sha256pre: "ed3a8e16646c744d"
+      "906564462":
+        name: "FreightFate-2.0-tester-20261219-windows-portable.zip"
+        size: 118495061
+        sha256pre: "71148f47ee93e2a4"
+      "906564519":
+        name: "checksums.txt"
+        size: 940
+        sha256pre: "0aa223bae2fd0dea"
+      "906564553":
+        name: "update-beta-linux-arm64-appimage.json"
+        size: 982
+        sha256pre: "2fe2d86b9820fffb"
+      "906564565":
+        name: "update-beta-linux-arm64.json"
+        size: 969
+        sha256pre: "5ccb9243f12060e7"
+      "906564570":
+        name: "update-beta-linux-x64-appimage.json"
         size: 979
-        sha256pre: "5656db12c1a5ac23"
-      "825836925":
-        name: "update-beta-linux-x64-appimage.json"
-        size: 989
-        sha256pre: "b776ecca53f829d9"
-      "825836941":
+        sha256pre: "eb07f5a1957f72a7"
+      "906564602":
         name: "update-beta-linux-x64.json"
-        size: 975
-        sha256pre: "919dab5cfdf2a2cc"
-      "825836957":
+        size: 965
+        sha256pre: "0a485a907d02f5b8"
+      "906564618":
         name: "update-beta-macos-arm64.json"
+        size: 1140
+        sha256pre: "6be1d4384d7c8e7f"
+      "906564630":
+        name: "update-beta-windows-x64.json"
         size: 1150
-        sha256pre: "a1a2d81142cf8b1f"
-      "825836965":
-        name: "update-beta-windows-x64.json"
-        size: 1160
-        sha256pre: "59e315595e1d535f"
-      "825836970":
+        sha256pre: "1e3fc94c752a135f"
+      "906564643":
         name: "update-dev-linux-arm64-appimage.json"
-        size: 991
-        sha256pre: "7fbcbc9fe807201c"
-      "825836974":
+        size: 981
+        sha256pre: "eac93e56d31f95c1"
+      "906564660":
         name: "update-dev-linux-arm64.json"
+        size: 968
+        sha256pre: "d58fc08a2187dcef"
+      "906564665":
+        name: "update-dev-linux-x64-appimage.json"
         size: 978
-        sha256pre: "64e9374006c29c3b"
-      "825836989":
-        name: "update-dev-linux-x64-appimage.json"
-        size: 988
-        sha256pre: "ea2d7f91ec2ee111"
-      "825836999":
+        sha256pre: "ef9814bb54ddf381"
+      "906564689":
         name: "update-dev-linux-x64.json"
-        size: 974
-        sha256pre: "48417308b4790d13"
-      "825837002":
+        size: 964
+        sha256pre: "ca8803cf82d99d4c"
+      "906564702":
         name: "update-dev-macos-arm64.json"
+        size: 1139
+        sha256pre: "f1ef3a9a0aa0e0fa"
+      "906564704":
+        name: "update-dev-windows-x64.json"
         size: 1149
-        sha256pre: "e168034f8209f5f5"
-      "825837019":
-        name: "update-dev-windows-x64.json"
-        size: 1159
-        sha256pre: "1dd908e7719df95f"
-  "468559023":
-    tag: "alpha-20261204005710"
-    title: "Freight Fate Alpha 2026-12-04"
-    published_at: "2026-12-04T01:21:18Z"
+        sha256pre: "a1b64eeffdd1887e"
+  "490160924":
+    tag: "2.0-tester-20261220"
+    title: "Freight Fate Beta 2026-12-20"
+    published_at: "2026-12-20T15:47:26Z"
     prerelease: true
     assets:
-      "829877964":
-        name: "FreightFate-alpha-20261204005710-linux-x86_64.AppImage"
-        size: 115755512
-        sha256pre: "8b7a3231a2850b72"
-      "829877967":
-        name: "FreightFate-alpha-20261204005710-linux-aarch64.AppImage"
-        size: 114649608
-        sha256pre: "9846b135215fb647"
-      "829877968":
-        name: "FreightFate-alpha-20261204005710-linux-x64.tar.gz"
-        size: 115985860
-        sha256pre: "aaaf638b60f41b9c"
-      "829877969":
-        name: "FreightFate-alpha-20261204005710-macos-arm64.index.json"
+      "911350216":
+        name: "FreightFate-2.0-tester-20261220-linux-x86_64.AppImage"
+        size: 118270456
+        sha256pre: "2dda9be068b48622"
+      "911350217":
+        name: "FreightFate-2.0-tester-20261220-linux-arm64.tar.gz"
+        size: 117406833
+        sha256pre: "27e96424140e9c27"
+      "911350218":
+        name: "FreightFate-2.0-tester-20261220-linux-x64.tar.gz"
+        size: 118599270
+        sha256pre: "4efa73b5e1021eb2"
+      "911350220":
+        name: "FreightFate-2.0-tester-20261220-linux-aarch64.AppImage"
+        size: 117119496
+        sha256pre: "4063c1f823c7ef0f"
+      "911350221":
+        name: "FreightFate-2.0-tester-20261220-android-arm64.apk"
+        size: 166749540
+        sha256pre: "e86455ac52187570"
+      "911350550":
+        name: "FreightFate-2.0-tester-20261220-macos-arm64.index.json"
         size: 5317
-        sha256pre: "dfaef0e5167b4495"
-      "829877970":
-        name: "FreightFate-alpha-20261204005710-linux-arm64.tar.gz"
-        size: 114817374
-        sha256pre: "d275992000c7b255"
-      "829878001":
-        name: "FreightFate-alpha-20261204005710-macos-arm64.zip"
-        size: 113763692
-        sha256pre: "a7d976482c13c004"
-      "829878295":
-        name: "FreightFate-alpha-20261204005710-translation-kit.zip"
-        size: 6641304
-        sha256pre: "7a409415a802d7f5"
-      "829878352":
-        name: "FreightFate-alpha-20261204005710-windows-portable.index.json"
+        sha256pre: "59025fd8e08c5d6d"
+      "911350553":
+        name: "FreightFate-2.0-tester-20261220-macos-arm64.zip"
+        size: 116331493
+        sha256pre: "27e22a7d1a0c15af"
+      "911350598":
+        name: "FreightFate-2.0-tester-20261220-translation-kit.zip"
+        size: 7179662
+        sha256pre: "e8e90dc14affe515"
+      "911350612":
+        name: "FreightFate-2.0-tester-20261220-windows-portable.index.json"
         size: 5351
-        sha256pre: "1d7dd67af9e0f15f"
-      "829878396":
-        name: "FreightFate-alpha-20261204005710-windows-portable.zip"
-        size: 115908651
-        sha256pre: "4224bba9c5aaf0b7"
-      "829878493":
+        sha256pre: "e36ae10e1c9f424c"
+      "911350624":
+        name: "FreightFate-2.0-tester-20261220-windows-portable.zip"
+        size: 118495098
+        sha256pre: "15a9b87c336a7db3"
+      "911350683":
         name: "checksums.txt"
-        size: 831
-        sha256pre: "62b0c108b5f4b579"
-      "829878499":
-        name: "update-alpha-linux-arm64-appimage.json"
-        size: 2026
-        sha256pre: "6a4e9a37eed0ca0c"
-      "829878502":
-        name: "update-alpha-linux-arm64.json"
-        size: 2013
-        sha256pre: "e17f3f6c6def2e6b"
-      "829878519":
-        name: "update-alpha-linux-x64-appimage.json"
-        size: 2023
-        sha256pre: "639cddc9fd4c3d59"
-      "829878525":
-        name: "update-alpha-linux-x64.json"
-        size: 2009
-        sha256pre: "f64b137100f98ebd"
-      "829878528":
-        name: "update-alpha-macos-arm64.json"
-        size: 2185
-        sha256pre: "a40212291c8dc42c"
-      "829878543":
-        name: "update-alpha-windows-x64.json"
-        size: 2195
-        sha256pre: "88fdc84bf294ffc8"
-  "468744475":
-    tag: "1.9-tester-20261204"
-    title: "Freight Fate Beta 2026-12-04"
-    published_at: "2026-12-04T05:49:56Z"
-    prerelease: true
-    assets:
-      "830696984":
-        name: "FreightFate-1.9-tester-20261204-linux-x86_64.AppImage"
-        size: 541796856
-        sha256pre: "58c6a5ea3070eb5b"
-      "830696985":
-        name: "FreightFate-1.9-tester-20261204-macos-arm64.index.json"
-        size: 5547
-        sha256pre: "a5fde83fb241d5cb"
-      "830696989":
-        name: "FreightFate-1.9-tester-20261204-linux-x64.tar.gz"
-        size: 541806432
-        sha256pre: "da1c7178cfd1ba3e"
-      "830696990":
-        name: "FreightFate-1.9-tester-20261204-linux-arm64.tar.gz"
-        size: 540608341
-        sha256pre: "862ea69adc49f526"
-      "830696991":
-        name: "FreightFate-1.9-tester-20261204-linux-aarch64.AppImage"
-        size: 540686856
-        sha256pre: "e1d0e74237f2457b"
-      "830697030":
-        name: "FreightFate-1.9-tester-20261204-macos-arm64.zip"
-        size: 539673498
-        sha256pre: "68d5efed9021742c"
-      "830698205":
-        name: "FreightFate-1.9-tester-20261204-translation-kit.zip"
-        size: 6106898
-        sha256pre: "ebc4f4990109a01d"
-      "830698251":
-        name: "FreightFate-1.9-tester-20261204-windows-portable.index.json"
-        size: 5558
-        sha256pre: "5dbb85b1cbd73ad4"
-      "830698280":
-        name: "FreightFate-1.9-tester-20261204-windows-portable.zip"
-        size: 541691050
-        sha256pre: "32943150213dd86e"
-      "830698649":
-        name: "checksums.txt"
-        size: 824
-        sha256pre: "304756379ec6b769"
-      "830698673":
+        size: 940
+        sha256pre: "6706020298160c3c"
+      "911350705":
         name: "update-beta-linux-arm64-appimage.json"
-        size: 1597
-        sha256pre: "f2c400928c69a511"
-      "830698679":
+        size: 843
+        sha256pre: "63a26438f8986530"
+      "911350768":
         name: "update-beta-linux-arm64.json"
-        size: 1584
-        sha256pre: "6f2491e77e6ea735"
-      "830698702":
+        size: 830
+        sha256pre: "39a9541c6a927057"
+      "911350771":
         name: "update-beta-linux-x64-appimage.json"
-        size: 1594
-        sha256pre: "659eb1e744da6242"
-      "830698704":
+        size: 840
+        sha256pre: "1c7e2a741a736e98"
+      "911350776":
         name: "update-beta-linux-x64.json"
-        size: 1580
-        sha256pre: "e376b43ef3b2474e"
-      "830698705":
+        size: 826
+        sha256pre: "ca4bd0cdda67e6ba"
+      "911350827":
         name: "update-beta-macos-arm64.json"
-        size: 1755
-        sha256pre: "d676a215b5148dda"
-      "830698735":
+        size: 1001
+        sha256pre: "a3531749f0faeb16"
+      "911350831":
         name: "update-dev-linux-arm64-appimage.json"
-        size: 1596
-        sha256pre: "f3811b06bb37d8a7"
-      "830698739":
+        size: 842
+        sha256pre: "acb4ea7967d00f98"
+      "911350833":
         name: "update-beta-windows-x64.json"
-        size: 1765
-        sha256pre: "39f4ce764c75dabe"
-      "830698745":
+        size: 1011
+        sha256pre: "9a164fc545c12664"
+      "911350880":
         name: "update-dev-linux-arm64.json"
-        size: 1583
-        sha256pre: "5dd0d1406b91f4c2"
-      "830698753":
-        name: "update-dev-linux-x64-appimage.json"
-        size: 1593
-        sha256pre: "d28a99c6b9094147"
-      "830698763":
+        size: 829
+        sha256pre: "473fa186f3d04d38"
+      "911350884":
         name: "update-dev-linux-x64.json"
-        size: 1579
-        sha256pre: "b090c2042b7f3b50"
-      "830698768":
-        name: "update-dev-macos-arm64.json"
-        size: 1754
-        sha256pre: "0cf041d43352ea79"
-      "830698769":
-        name: "update-dev-windows-x64.json"
-        size: 1764
-        sha256pre: "a939b55b92255828"
-  "469914866":
-    tag: "alpha-20261205010240"
-    title: "Freight Fate Alpha 2026-12-05"
-    published_at: "2026-12-05T01:20:21Z"
-    prerelease: true
-    assets:
-      "834728240":
-        name: "FreightFate-alpha-20261205010240-linux-x64.tar.gz"
-        size: 116664068
-        sha256pre: "dff52ca74e5a3228"
-      "834728241":
-        name: "FreightFate-alpha-20261205010240-linux-aarch64.AppImage"
-        size: 115329544
-        sha256pre: "1f469c4fc9f4da3d"
-      "834728242":
-        name: "FreightFate-alpha-20261205010240-linux-arm64.tar.gz"
-        size: 115499361
-        sha256pre: "7d53824541de0e71"
-      "834728243":
-        name: "FreightFate-alpha-20261205010240-linux-x86_64.AppImage"
-        size: 116427256
-        sha256pre: "b6cde728e65afa81"
-      "834728244":
-        name: "FreightFate-alpha-20261205010240-macos-arm64.index.json"
-        size: 5317
-        sha256pre: "f10cd0bdbb53100f"
-      "834728271":
-        name: "FreightFate-alpha-20261205010240-macos-arm64.zip"
-        size: 114446016
-        sha256pre: "f5d1f83117c16f35"
-      "834728548":
-        name: "FreightFate-alpha-20261205010240-translation-kit.zip"
-        size: 6645619
-        sha256pre: "e503c0fc4b4710fa"
-      "834728555":
-        name: "FreightFate-alpha-20261205010240-windows-portable.index.json"
-        size: 5351
-        sha256pre: "57a45cd6c3afc595"
-      "834728560":
-        name: "FreightFate-alpha-20261205010240-windows-portable.zip"
-        size: 116605177
-        sha256pre: "7f1cf2143cd0b9b8"
-      "834728586":
-        name: "checksums.txt"
-        size: 831
-        sha256pre: "026028fabf5b0591"
-      "834728600":
-        name: "update-alpha-linux-arm64-appimage.json"
-        size: 1273
-        sha256pre: "02853a15d2c9034d"
-      "834728606":
-        name: "update-alpha-linux-arm64.json"
-        size: 1260
-        sha256pre: "fdfdc936781d6c12"
-      "834728609":
-        name: "update-alpha-linux-x64-appimage.json"
-        size: 1270
-        sha256pre: "95f0b41f4a38d979"
-      "834728633":
-        name: "update-alpha-linux-x64.json"
-        size: 1256
-        sha256pre: "d939e9664c43f81e"
-      "834728636":
-        name: "update-alpha-windows-x64.json"
-        size: 1442
-        sha256pre: "49ebf84d11669407"
-      "834728637":
-        name: "update-alpha-macos-arm64.json"
-        size: 1432
-        sha256pre: "970bd80c1864dd25"
-  "471368597":
-    tag: "1.9-tester-20261206"
-    title: "Freight Fate Beta 2026-12-06"
-    published_at: "2026-12-06T17:01:31Z"
-    prerelease: true
-    assets:
-      "841778718":
-        name: "FreightFate-1.9-tester-20261206-linux-arm64.tar.gz"
-        size: 540606563
-        sha256pre: "e9e375eaf4361ccb"
-      "841778722":
-        name: "FreightFate-1.9-tester-20261206-macos-arm64.index.json"
-        size: 5547
-        sha256pre: "05816bc756572d40"
-      "841778728":
-        name: "FreightFate-1.9-tester-20261206-linux-x86_64.AppImage"
-        size: 541800952
-        sha256pre: "7659e0f4dd67a46c"
-      "841778729":
-        name: "FreightFate-1.9-tester-20261206-linux-x64.tar.gz"
-        size: 541814088
-        sha256pre: "d5690aedbc4412e7"
-      "841778732":
-        name: "FreightFate-1.9-tester-20261206-linux-aarch64.AppImage"
-        size: 540666376
-        sha256pre: "ee600cd4f2a8ff1d"
-      "841778753":
-        name: "FreightFate-1.9-tester-20261206-macos-arm64.zip"
-        size: 539697470
-        sha256pre: "10c1d06f3c5314b6"
-      "841780257":
-        name: "FreightFate-1.9-tester-20261206-translation-kit.zip"
-        size: 6109898
-        sha256pre: "8890f1655c458825"
-      "841780326":
-        name: "FreightFate-1.9-tester-20261206-windows-portable.index.json"
-        size: 5558
-        sha256pre: "bdefe019115c8c2b"
-      "841780366":
-        name: "FreightFate-1.9-tester-20261206-windows-portable.zip"
-        size: 541702714
-        sha256pre: "6dd5830a5a161bd0"
-      "841781709":
-        name: "checksums.txt"
-        size: 824
-        sha256pre: "696bcfb1a24dcd5d"
-      "841781719":
-        name: "update-beta-linux-arm64-appimage.json"
-        size: 788
-        sha256pre: "09093eea4953d00f"
-      "841781757":
-        name: "update-beta-linux-arm64.json"
-        size: 775
-        sha256pre: "bed9970bcd7f23ab"
-      "841781763":
-        name: "update-beta-linux-x64-appimage.json"
-        size: 785
-        sha256pre: "5165d8932bb99aff"
-      "841781801":
-        name: "update-beta-macos-arm64.json"
-        size: 946
-        sha256pre: "ab8a4d610b6a26bf"
-      "841781804":
-        name: "update-beta-linux-x64.json"
-        size: 771
-        sha256pre: "be923f79a24fd2ec"
-      "841781806":
-        name: "update-beta-windows-x64.json"
-        size: 956
-        sha256pre: "851360042c5d3eef"
-      "841781839":
-        name: "update-dev-linux-arm64.json"
-        size: 774
-        sha256pre: "fad9a4f3405f74d6"
-      "841781841":
-        name: "update-dev-linux-arm64-appimage.json"
-        size: 787
-        sha256pre: "ab87731b512b591f"
-      "841781842":
+        size: 825
+        sha256pre: "d9f26df80ba2711b"
+      "911350887":
         name: "update-dev-linux-x64-appimage.json"
-        size: 784
-        sha256pre: "20fa00775e5be60d"
-      "841781883":
-        name: "update-dev-windows-x64.json"
-        size: 955
-        sha256pre: "6edc71b76663bd61"
-      "841781890":
-        name: "update-dev-linux-x64.json"
-        size: 770
-        sha256pre: "13943ed6ea4d457c"
-      "841781891":
+        size: 839
+        sha256pre: "001ce5689b4adad2"
+      "911350897":
         name: "update-dev-macos-arm64.json"
-        size: 945
-        sha256pre: "f5bfcd1a4debf440"
+        size: 1000
+        sha256pre: "7efc035aa82789d7"
+      "911350943":
+        name: "update-dev-windows-x64.json"
+        size: 1010
+        sha256pre: "f5837040a0413dbd"

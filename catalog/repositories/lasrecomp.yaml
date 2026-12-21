@@ -4,257 +4,112 @@ repository: "peiikai/LASRecomp"
 observation: "apps"
 history_complete: true
 releases:
-  "428189819":
-    tag: "beta_5.4"
-    title: "Beta 5.4"
-    published_at: "2026-10-29T17:34:40Z"
-    prerelease: false
-    assets:
-      "689353989":
-        name: "LAS.Recomp-beta_5.4-windows.zip"
-        size: 98872297
-        sha256pre: "e1e268a886cf626d"
-      "689353991":
-        name: "LAS.Recomp-beta_5.4-macOS.dmg"
-        size: 105963930
-        sha256pre: "13e0bd0117469e9d"
-      "689353992":
-        name: "LAS.Recomp-beta_5.4-linux-x86_64.AppImage"
-        size: 112249336
-        sha256pre: "508becbee91f1609"
-      "689353994":
-        name: "LAS.Recomp-beta_5.4-linux-aarch64.AppImage"
-        size: 105630216
-        sha256pre: "fcc52fe1b7d50b6a"
-  "429570563":
-    tag: "experimental"
-    title: "Experimental builds (moved to nightly)"
-    published_at: "2026-10-30T23:06:00Z"
+  "480897434":
+    tag: "test-1016-launch"
+    published_at: "2026-12-13T23:10:52Z"
     prerelease: true
     assets:
-      "750433936":
-        name: "LAS.Recomp-experimental-202611150812-7e5f667-windows-arm64.zip"
-        size: 93168035
-        sha256pre: "cfcf3707f5f0ddd1"
-      "750433940":
-        name: "LAS.Recomp-experimental-202611150812-7e5f667-linux-aarch64.AppImage"
-        size: 106744328
-        sha256pre: "296fb197d3742e58"
-  "445842883":
-    tag: "beta_6"
-    title: "Beta 6"
-    published_at: "2026-11-15T06:35:20Z"
-    prerelease: false
-    assets:
-      "749993734":
-        name: "LAS.Recomp-v0.6.0-iOS.laskit"
-        size: 241914673
-        sha256pre: "68574bc6352de3e9"
-      "749993735":
-        name: "LAS.Recomp-v0.6.0-macOS.dmg"
-        size: 106846753
-        sha256pre: "4cb2b44762bf3cb2"
-      "749993736":
-        name: "LAS.Recomp-v0.6.0-linux-x86_64.AppImage"
-        size: 113400312
-        sha256pre: "81173617643f3a72"
-      "749993737":
-        name: "LAS.Recomp-v0.6.0-android.apk"
-        size: 90550916
-        sha256pre: "045f1a4b66f6f821"
-      "749993738":
-        name: "LAS.Recomp-v0.6.0-linux-aarch64.AppImage"
-        size: 106748424
-        sha256pre: "b4da734b0daf8d1a"
-      "749993849":
-        name: "LAS.Recomp-v0.6.0-windows.zip"
-        size: 100812197
-        sha256pre: "e8dc71a8671e969b"
-  "445903459":
-    tag: "nightly"
-    title: "Nightly builds"
-    published_at: "2026-11-15T08:12:05Z"
+      "876828418":
+        name: "LAS.Recomp-test-1016-launch-android.apk"
+        size: 90790705
+        sha256pre: "e1acce095f9ff0c3"
+  "482682275":
+    tag: "test-1014-skip"
+    published_at: "2026-12-15T04:35:35Z"
     prerelease: true
     assets:
-      "836460637":
-        name: "ReAwakening-nightly-202612051137-b6280a0-linux-aarch64.AppImage"
-        size: 74951176
-        sha256pre: "5c6f12ccb23251c5"
-      "836460843":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-linux-aarch64.AppImage"
-        size: 74951176
-        sha256pre: "5c6f12ccb23251c5"
-      "836461117":
-        name: "update-linux-aarch64.txt"
-        size: 363
-        sha256pre: "3699218625f72c93"
-      "836461302":
-        name: "ReAwakening-nightly-202612051137-b6280a0-linux-aarch64.tar.gz"
-        size: 83351543
-        sha256pre: "5755f4b2b4ac0b92"
-      "836461543":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-linux-aarch64.tar.gz"
-        size: 83351543
-        sha256pre: "5755f4b2b4ac0b92"
-      "836462286":
-        name: "ReAwakening-nightly-202612051137-b6280a0-macOS.dmg"
-        size: 79532404
-        sha256pre: "d1bf7b68143bdad3"
-      "836462439":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-macOS.dmg"
-        size: 79532404
-        sha256pre: "d1bf7b68143bdad3"
-      "836462622":
-        name: "appcast-macOS.xml"
-        size: 41615
-        sha256pre: "b31446ea44e16ca8"
-      "836463160":
-        name: "ReAwakening-nightly-202612051137-b6280a0-android.apk"
-        size: 80041889
-        sha256pre: "72557a4df7faa728"
-      "836463335":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-android.apk"
-        size: 80041889
-        sha256pre: "72557a4df7faa728"
-      "836464568":
-        name: "ReAwakening-nightly-202612051137-b6280a0-linux-x86_64.AppImage"
-        size: 79030776
-        sha256pre: "b8e71afec944da93"
-      "836464813":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-linux-x86_64.AppImage"
-        size: 79030776
-        sha256pre: "b8e71afec944da93"
-      "836465014":
-        name: "update-linux-x86_64.txt"
-        size: 361
-        sha256pre: "5cdec7eca83f0be6"
-      "836465174":
-        name: "ReAwakening-nightly-202612051137-b6280a0-linux-x86_64.tar.gz"
-        size: 87133901
-        sha256pre: "9e209fec1975dfcb"
-      "836465333":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-linux-x86_64.tar.gz"
-        size: 87133901
-        sha256pre: "9e209fec1975dfcb"
-      "836468696":
-        name: "ReAwakening-nightly-202612051137-b6280a0-windows-x64.zip"
-        size: 80485855
-        sha256pre: "d4d1631cc336de50"
-      "836468848":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-windows-x64.zip"
-        size: 80485855
-        sha256pre: "d4d1631cc336de50"
-      "836469051":
-        name: "update-windows.txt"
-        size: 34711
-        sha256pre: "e4dfc993e3042976"
-      "836469180":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-windows.zip"
-        size: 80485855
-        sha256pre: "d4d1631cc336de50"
-      "836470621":
-        name: "ReAwakening-nightly-202612051137-b6280a0-windows-arm64.zip"
-        size: 72693954
-        sha256pre: "5cf954ab236afbea"
-      "836470788":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-windows-arm64.zip"
-        size: 72693954
-        sha256pre: "5cf954ab236afbea"
-      "836470950":
-        name: "update-windows-arm64.txt"
-        size: 34617
-        sha256pre: "0e76d52bc664eccd"
-      "836471477":
-        name: "ReAwakening-nightly-202612051137-b6280a0-iOS.laskit"
-        size: 230869048
-        sha256pre: "a2cd293b0cd45f78"
-      "836472192":
-        name: "LAS.Recomp-nightly-202612051137-b6280a0-iOS.laskit"
-        size: 230869048
-        sha256pre: "a2cd293b0cd45f78"
-  "447548058":
-    tag: "test-779-contours"
-    published_at: "2026-11-16T20:53:41Z"
+      "883289577":
+        name: "LAS.Recomp-test-1014-skip-windows.zip"
+        size: 101098530
+        sha256pre: "53fcba7285361435"
+      "883293124":
+        name: "test-1014-switches-4.zip"
+        size: 1418
+        sha256pre: "c2b1a83f4b83c5d4"
+  "483512141":
+    tag: "test-1017-fps-choice"
+    published_at: "2026-12-15T16:11:42Z"
     prerelease: true
     assets:
-      "756265648":
-        name: "LAS.Recomp-test-779-contours-windows-arm64.zip"
-        size: 93183944
-        sha256pre: "743b615fae2b57aa"
-      "756265651":
-        name: "LAS.Recomp-test-779-contours-linux-aarch64.AppImage"
-        size: 106764808
-        sha256pre: "c81afe6b8d90d638"
-      "756265664":
-        name: "LAS.Recomp-test-779-contours-windows.zip"
-        size: 100830409
-        sha256pre: "f42dd6f39f892f74"
-  "455029604":
-    tag: "v0.6.1"
-    title: "Beta 6.1"
-    published_at: "2026-11-23T07:40:13Z"
-    prerelease: false
-    assets:
-      "781692813":
-        name: "LAS.Recomp-v0.6.1-linux-aarch64.AppImage"
-        size: 74910216
-        sha256pre: "c09a32bbcd89120f"
-      "781692814":
-        name: "LAS.Recomp-v0.6.1-linux-x86_64.AppImage"
-        size: 113637880
-        sha256pre: "481e17650da7a72c"
-      "781692816":
-        name: "LAS.Recomp-v0.6.1-iOS.laskit"
-        size: 241929491
-        sha256pre: "b7bad7a34308183a"
-      "781692818":
-        name: "LAS.Recomp-v0.6.1-macOS.dmg"
-        size: 107301380
-        sha256pre: "b79183e299a2f4ed"
-      "781692819":
-        name: "LAS.Recomp-v0.6.1-android.apk"
-        size: 90783901
-        sha256pre: "c5be4b35b5fa4680"
-      "781692969":
-        name: "LAS.Recomp-v0.6.1-windows.zip"
-        size: 101052526
-        sha256pre: "6ca08b02b6330a77"
-  "465238439":
-    tag: "test-812-texreads"
-    published_at: "2026-12-01T18:44:21Z"
+      "885963037":
+        name: "ReAwakening-test-1017-fps-choice-linux-x86_64.AppImage"
+        size: 79768056
+        sha256pre: "642f992da27c7ed1"
+      "885963042":
+        name: "ReAwakening-test-1017-fps-choice-linux-x86_64.tar.gz"
+        size: 87952061
+        sha256pre: "79e44515526c364d"
+  "485295940":
+    tag: "test-1014-vsopt"
+    published_at: "2026-12-16T18:52:45Z"
     prerelease: true
     assets:
-      "818735530":
-        name: "LAS.Recomp-test-812-texreads-windows.zip"
-        size: 101059667
-        sha256pre: "8f8bdf0912609cb0"
-  "465883055":
-    tag: "v0.6.2"
-    title: "Beta 6.2"
-    published_at: "2026-12-02T06:07:41Z"
+      "891935706":
+        name: "LAS.Recomp-test-1014-vsopt-windows.zip"
+        size: 101104741
+        sha256pre: "de7273e2f92e6759"
+      "891940286":
+        name: "test-1014-switches-5.zip"
+        size: 1480
+        sha256pre: "3c7a6f9db04f9664"
+  "485557876":
+    tag: "test-1014-depthlayout"
+    published_at: "2026-12-16T22:40:45Z"
+    prerelease: true
+    assets:
+      "892808790":
+        name: "LAS.Recomp-test-1014-depthlayout-windows.zip"
+        size: 101106520
+        sha256pre: "d54f323eabdee67e"
+      "892812316":
+        name: "test-1014-switches-6.zip"
+        size: 1056
+        sha256pre: "9777098bf841297e"
+  "488308148":
+    tag: "test-1071-reclaim"
+    published_at: "2026-12-18T18:27:21Z"
+    prerelease: true
+    assets:
+      "902440342":
+        name: "LAS.Recomp-test-1071-reclaim-linux-aarch64.AppImage"
+        size: 107002376
+        sha256pre: "5c04491eb161c865"
+  "488577740":
+    tag: "v0.6.4"
+    title: "Beta 6.4"
+    published_at: "2026-12-18T23:15:32Z"
     prerelease: false
     assets:
-      "820871939":
-        name: "LAS.Recomp-v0.6.2-linux-x86_64.AppImage"
-        size: 113633784
-        sha256pre: "8069ab985a9aa8b4"
-      "820871940":
-        name: "LAS.Recomp-v0.6.2-linux-aarch64.AppImage"
-        size: 74934792
-        sha256pre: "6aa732d68f01b945"
-      "820871941":
-        name: "LAS.Recomp-v0.6.2-macOS.dmg"
-        size: 107311403
-        sha256pre: "f7764a1647b1b29f"
-      "820871943":
-        name: "LAS.Recomp-v0.6.2-android.apk"
-        size: 90788569
-        sha256pre: "d4c1aca7e3912bb4"
-      "820871950":
-        name: "LAS.Recomp-v0.6.2-iOS.laskit"
-        size: 241933658
-        sha256pre: "7960db54840fcda0"
-      "820872111":
-        name: "LAS.Recomp-v0.6.2-windows.zip"
-        size: 101056662
-        sha256pre: "df82e761edd28573"
+      "903443273":
+        name: "LAS.Recomp-v0.6.4-linux-aarch64.AppImage"
+        size: 75069960
+        sha256pre: "e2fb0f8774999f65"
+      "903443275":
+        name: "LAS.Recomp-v0.6.4-android.apk"
+        size: 90794797
+        sha256pre: "9bd852b8256266d9"
+      "903443277":
+        name: "LAS.Recomp-v0.6.4-linux-x86_64.AppImage"
+        size: 113646072
+        sha256pre: "d847c2cbcf173fb0"
+      "903443278":
+        name: "LAS.Recomp-v0.6.4-macOS.dmg"
+        size: 107313602
+        sha256pre: "21de2d0d90d83ed2"
+      "903443279":
+        name: "LAS.Recomp-v0.6.4-iOS.laskit"
+        size: 241939958
+        sha256pre: "0342b25489ade20a"
+      "903443464":
+        name: "LAS.Recomp-v0.6.4-windows.zip"
+        size: 101107652
+        sha256pre: "0c068101ba04e2ac"
+  "489290804":
+    tag: "test-1079-switches"
+    published_at: "2026-12-19T17:24:32Z"
+    prerelease: true
+    assets:
+      "906949151":
+        name: "test-1079-switches-1.zip"
+        size: 1474
+        sha256pre: "b0725238fc964d32"

@@ -4,1219 +4,1451 @@ repository: "storytold/effectcraft"
 observation: "apps"
 history_complete: true
 releases:
-  "442335992":
-    tag: "v0.24.1"
-    title: "EffectCraft v0.24.1"
-    published_at: "2026-11-12T00:23:40Z"
-    prerelease: false
-    assets:
-      "737403829":
-        name: "effectcraft-0.24.1-linux-aarch64.AppImage"
-        size: 70253064
-        sha256pre: "89898fa346ee5c59"
-      "737403830":
-        name: "effectcraft-0.24.1-freebsd-aarch64.tar.gz"
-        size: 78295637
-        sha256pre: "809028ee00659a7c"
-      "737403831":
-        name: "SHA256SUMS.txt.asc"
-        size: 228
-        sha256pre: "88caf8324ecc4023"
-      "737403832":
-        name: "effectcraft-0.24.1-freebsd-x86_64.tar.gz"
-        size: 81121593
-        sha256pre: "00abb1ee7bbdff5f"
-      "737403833":
-        name: "SHA256SUMS.txt"
-        size: 5170
-        sha256pre: "d732696ce893151f"
-      "737403858":
-        name: "effectcraft-0.24.1-linux-aarch64.AppImage.asc"
-        size: 228
-        sha256pre: "f409716c89ecba32"
-      "737403860":
-        name: "effectcraft-0.24.1-linux-aarch64.AppImage.zsync"
-        size: 240381
-        sha256pre: "53f82cadd3566446"
-      "737403878":
-        name: "effectcraft-0.24.1-linux-aarch64.deb"
-        size: 79750278
-        sha256pre: "03182aab1c234a14"
-      "737403879":
-        name: "effectcraft-0.24.1-linux-aarch64.AppImage.zsync.asc"
-        size: 228
-        sha256pre: "80aa3e482e1a0616"
-      "737403906":
-        name: "effectcraft-0.24.1-linux-aarch64.deb.asc"
-        size: 228
-        sha256pre: "0f52372730837d6c"
-      "737403929":
-        name: "effectcraft-0.24.1-linux-aarch64.flatpak"
-        size: 46539896
-        sha256pre: "0b3bd18d12a3b5c1"
-      "737403974":
-        name: "effectcraft-0.24.1-linux-aarch64.flatpak.asc"
-        size: 228
-        sha256pre: "0664e33674044f86"
-      "737403984":
-        name: "effectcraft-0.24.1-linux-aarch64.oci-manifest.json"
-        size: 493
-        sha256pre: "705021bf0c267843"
-      "737403995":
-        name: "effectcraft-0.24.1-linux-aarch64.oci.sig"
-        size: 389
-        sha256pre: "81fa3e8a98622614"
-      "737403999":
-        name: "effectcraft-0.24.1-linux-aarch64.pkg.tar.zst"
-        size: 53744247
-        sha256pre: "8e5059f2f51e750c"
-      "737404013":
-        name: "effectcraft-0.24.1-linux-aarch64.pkg.tar.zst.sig"
-        size: 119
-        sha256pre: "53d10e5ce3363460"
-      "737404018":
-        name: "effectcraft-0.24.1-linux-aarch64.rpm"
-        size: 78934353
-        sha256pre: "f6817270c4d62f8a"
-      "737404022":
-        name: "effectcraft-0.24.1-linux-aarch64.rpm.asc"
-        size: 228
-        sha256pre: "7ee80a6f1d8d043c"
-      "737404033":
-        name: "effectcraft-0.24.1-linux-aarch64.tar.gz"
-        size: 76125337
-        sha256pre: "ad10c44506568176"
-      "737404052":
-        name: "effectcraft-0.24.1-linux-aarch64.tar.gz.asc"
-        size: 228
-        sha256pre: "971e0cbd4f6eb253"
-      "737404054":
-        name: "effectcraft-0.24.1-linux-riscv64.deb"
-        size: 81054826
-        sha256pre: "1a8c0594fa25cb8a"
-      "737404074":
-        name: "effectcraft-0.24.1-linux-riscv64.deb.asc"
-        size: 228
-        sha256pre: "af767defc06e950b"
-      "737404092":
-        name: "effectcraft-0.24.1-linux-riscv64.rpm"
-        size: 80841249
-        sha256pre: "f6a376a39c93f0c4"
-      "737404120":
-        name: "effectcraft-0.24.1-linux-riscv64.rpm.asc"
-        size: 228
-        sha256pre: "e5de5ccddb20b567"
-      "737404144":
-        name: "effectcraft-0.24.1-linux-riscv64.tar.gz"
-        size: 79369851
-        sha256pre: "d52910d8a4fa67fc"
-      "737404179":
-        name: "effectcraft-0.24.1-linux-riscv64.tar.gz.asc"
-        size: 228
-        sha256pre: "c06391025fa43cfb"
-      "737404188":
-        name: "effectcraft-0.24.1-linux-x86_64.AppImage"
-        size: 75471352
-        sha256pre: "9f8a16cf74147c9e"
-      "737404199":
-        name: "effectcraft-0.24.1-linux-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "5a38848564a034ce"
-      "737404201":
-        name: "effectcraft-0.24.1-linux-x86_64.AppImage.zsync"
-        size: 258215
-        sha256pre: "7cf44a6dbf496714"
-      "737404223":
-        name: "effectcraft-0.24.1-linux-x86_64.deb"
-        size: 83726180
-        sha256pre: "731f1e37aa872c35"
-      "737404227":
-        name: "effectcraft-0.24.1-linux-x86_64.AppImage.zsync.asc"
-        size: 228
-        sha256pre: "99e3d0aa78c12278"
-      "737404235":
-        name: "effectcraft-0.24.1-linux-x86_64.deb.asc"
-        size: 228
-        sha256pre: "b8029fb7bfc06f46"
-      "737404248":
-        name: "effectcraft-0.24.1-linux-x86_64.flatpak"
-        size: 52884688
-        sha256pre: "a2f7d1fe089a3e58"
-      "737404250":
-        name: "effectcraft-0.24.1-linux-x86_64.flatpak.asc"
-        size: 228
-        sha256pre: "fdedf69329e8ca37"
-      "737404263":
-        name: "effectcraft-0.24.1-linux-x86_64.oci-manifest.json"
-        size: 493
-        sha256pre: "6c061033c704961d"
-      "737404272":
-        name: "effectcraft-0.24.1-linux-x86_64.oci.sig"
-        size: 389
-        sha256pre: "ccc01c73d24db05d"
-      "737404276":
-        name: "effectcraft-0.24.1-linux-x86_64.pkg.tar.zst"
-        size: 57154304
-        sha256pre: "438cec8945425933"
-      "737404294":
-        name: "effectcraft-0.24.1-linux-x86_64.pkg.tar.zst.sig"
-        size: 119
-        sha256pre: "0be70169e717ea55"
-      "737404307":
-        name: "effectcraft-0.24.1-linux-x86_64.rpm"
-        size: 83183975
-        sha256pre: "d89272d3d4e90c10"
-      "737404325":
-        name: "effectcraft-0.24.1-linux-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "32eef1db99513aa4"
-      "737404345":
-        name: "effectcraft-0.24.1-linux-x86_64.tar.gz"
-        size: 81826579
-        sha256pre: "5ce0393690144227"
-      "737404349":
-        name: "effectcraft-0.24.1-macos-universal.dmg"
-        size: 82579624
-        sha256pre: "22d0111d1daaa714"
-      "737404350":
-        name: "effectcraft-0.24.1-linux-x86_64.tar.gz.asc"
-        size: 228
-        sha256pre: "d49f31773351709b"
-      "737404369":
-        name: "effectcraft-0.24.1-windows-arm64-portable.zip"
-        size: 78234941
-        sha256pre: "b4eadf1d19f55cf6"
-      "737404397":
-        name: "effectcraft-0.24.1-windows-arm64.msi"
-        size: 57184256
-        sha256pre: "5e05fba4c194c006"
-      "737404464":
-        name: "effectcraft-0.24.1-windows-x64-portable.zip"
-        size: 85071674
-        sha256pre: "707bb7480783904e"
-      "737404507":
-        name: "effectcraft-0.24.1-windows-x64.msi"
-        size: 64159744
-        sha256pre: "4bda68bafb4325f9"
-      "737404509":
-        name: "effectcraft-cli-0.24.1-macos-universal.zip"
-        size: 77299801
-        sha256pre: "2781eda194372ad4"
-      "737404529":
-        name: "effectcraft-web-0.24.1.zip"
-        size: 22524556
-        sha256pre: "8adc985f345d7320"
-      "737404537":
-        name: "release-signing-key.asc"
-        size: 803
-        sha256pre: "8e6925a173d6a713"
-  "455995673":
-    tag: "v0.25.1"
-    title: "EffectCraft v0.25.1"
-    published_at: "2026-11-23T21:25:21Z"
-    prerelease: false
-    assets:
-      "784533971":
-        name: "effectcraft-0.25.1-freebsd-aarch64.tar.gz"
-        size: 86482061
-        sha256pre: "70db3cd6538f95fd"
-      "784533972":
-        name: "effectcraft-0.25.1-freebsd-x86_64.tar.gz"
-        size: 89068438
-        sha256pre: "acf6556d1c442959"
-      "784533973":
-        name: "SHA256SUMS.txt.asc"
-        size: 228
-        sha256pre: "453a80d130d4a57b"
-      "784533974":
-        name: "SHA256SUMS.txt"
-        size: 5170
-        sha256pre: "44408fe39e396ce3"
-      "784533978":
-        name: "effectcraft-0.25.1-linux-aarch64.AppImage"
-        size: 76823048
-        sha256pre: "7ac2fb9ef37a91c7"
-      "784534011":
-        name: "effectcraft-0.25.1-linux-aarch64.AppImage.asc"
-        size: 228
-        sha256pre: "f733f9faca7b1ade"
-      "784534012":
-        name: "effectcraft-0.25.1-linux-aarch64.AppImage.zsync"
-        size: 262837
-        sha256pre: "152c98d25c2d9376"
-      "784534042":
-        name: "effectcraft-0.25.1-linux-aarch64.deb"
-        size: 87390440
-        sha256pre: "b00f252832557db9"
-      "784534043":
-        name: "effectcraft-0.25.1-linux-aarch64.AppImage.zsync.asc"
-        size: 228
-        sha256pre: "6b35f4c2f8856fc2"
-      "784534145":
-        name: "effectcraft-0.25.1-linux-aarch64.deb.asc"
-        size: 228
-        sha256pre: "fc09a8a7eee0063e"
-      "784534173":
-        name: "effectcraft-0.25.1-linux-aarch64.flatpak"
-        size: 50734552
-        sha256pre: "99d76498763c020d"
-      "784534198":
-        name: "effectcraft-0.25.1-linux-aarch64.flatpak.asc"
-        size: 228
-        sha256pre: "3196560657c4b651"
-      "784534238":
-        name: "effectcraft-0.25.1-linux-aarch64.oci-manifest.json"
-        size: 493
-        sha256pre: "335a205f69e8a2f8"
-      "784534239":
-        name: "effectcraft-0.25.1-linux-aarch64.oci.sig"
-        size: 378
-        sha256pre: "a4e69af8a865b9ba"
-      "784534265":
-        name: "effectcraft-0.25.1-linux-aarch64.pkg.tar.zst"
-        size: 58658108
-        sha256pre: "39098ebf5d1dbfc6"
-      "784534276":
-        name: "effectcraft-0.25.1-linux-aarch64.pkg.tar.zst.sig"
-        size: 119
-        sha256pre: "59ae8fd50bafb46c"
-      "784534292":
-        name: "effectcraft-0.25.1-linux-aarch64.rpm"
-        size: 86484164
-        sha256pre: "73e55b7f039f317a"
-      "784534309":
-        name: "effectcraft-0.25.1-linux-aarch64.rpm.asc"
-        size: 228
-        sha256pre: "7153dbcf9145fcdb"
-      "784534327":
-        name: "effectcraft-0.25.1-linux-aarch64.tar.gz"
-        size: 83370747
-        sha256pre: "a4a96c8db77030ab"
-      "784534358":
-        name: "effectcraft-0.25.1-linux-aarch64.tar.gz.asc"
-        size: 228
-        sha256pre: "b0db67a4b88240a6"
-      "784534383":
-        name: "effectcraft-0.25.1-linux-riscv64.deb"
-        size: 88922174
-        sha256pre: "ea1a5dcc005c3ad7"
-      "784534419":
-        name: "effectcraft-0.25.1-linux-riscv64.deb.asc"
-        size: 228
-        sha256pre: "3378274778291243"
-      "784534436":
-        name: "effectcraft-0.25.1-linux-riscv64.rpm"
-        size: 88678252
-        sha256pre: "1ad9b06e56c4d613"
-      "784534445":
-        name: "effectcraft-0.25.1-linux-riscv64.rpm.asc"
-        size: 228
-        sha256pre: "0acdcb8113d65d17"
-      "784534463":
-        name: "effectcraft-0.25.1-linux-riscv64.tar.gz"
-        size: 87079586
-        sha256pre: "6eef3b2f8ea049bf"
-      "784534531":
-        name: "effectcraft-0.25.1-linux-riscv64.tar.gz.asc"
-        size: 228
-        sha256pre: "08f039eef82cd31a"
-      "784534561":
-        name: "effectcraft-0.25.1-linux-x86_64.AppImage"
-        size: 82725368
-        sha256pre: "7da14f5ca82027e2"
-      "784534586":
-        name: "effectcraft-0.25.1-linux-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "600bbbc48c15ee12"
-      "784534603":
-        name: "effectcraft-0.25.1-linux-x86_64.AppImage.zsync"
-        size: 283009
-        sha256pre: "d10548e888854e1b"
-      "784534615":
-        name: "effectcraft-0.25.1-linux-x86_64.AppImage.zsync.asc"
-        size: 228
-        sha256pre: "e6b0053d11cbb7c7"
-      "784534627":
-        name: "effectcraft-0.25.1-linux-x86_64.deb"
-        size: 91868438
-        sha256pre: "78a52997f898fee7"
-      "784534635":
-        name: "effectcraft-0.25.1-linux-x86_64.deb.asc"
-        size: 228
-        sha256pre: "7eb56261c1481891"
-      "784534657":
-        name: "effectcraft-0.25.1-linux-x86_64.flatpak"
-        size: 57751056
-        sha256pre: "a24687f39865c7ac"
-      "784534697":
-        name: "effectcraft-0.25.1-linux-x86_64.flatpak.asc"
-        size: 228
-        sha256pre: "0e179754263c7f74"
-      "784534719":
-        name: "effectcraft-0.25.1-linux-x86_64.oci-manifest.json"
-        size: 493
-        sha256pre: "7c2523b06c7a8f62"
-      "784534745":
-        name: "effectcraft-0.25.1-linux-x86_64.oci.sig"
-        size: 382
-        sha256pre: "a2d8234dae7bcf12"
-      "784534752":
-        name: "effectcraft-0.25.1-linux-x86_64.pkg.tar.zst"
-        size: 62461265
-        sha256pre: "3ad504e2ed230c50"
-      "784534765":
-        name: "effectcraft-0.25.1-linux-x86_64.pkg.tar.zst.sig"
-        size: 119
-        sha256pre: "c110fb4ebfce8143"
-      "784534772":
-        name: "effectcraft-0.25.1-linux-x86_64.rpm"
-        size: 91248253
-        sha256pre: "d327b106797ba801"
-      "784534785":
-        name: "effectcraft-0.25.1-linux-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "bdc086f819cf8f0e"
-      "784534806":
-        name: "effectcraft-0.25.1-linux-x86_64.tar.gz"
-        size: 89799368
-        sha256pre: "6f29ff7e0359909f"
-      "784534848":
-        name: "effectcraft-0.25.1-linux-x86_64.tar.gz.asc"
-        size: 228
-        sha256pre: "b8da910b15d59096"
-      "784534881":
-        name: "effectcraft-0.25.1-macos-universal.dmg"
-        size: 90485479
-        sha256pre: "c54579332a66d8b0"
-      "784534896":
-        name: "effectcraft-0.25.1-windows-arm64-portable.zip"
-        size: 86275175
-        sha256pre: "4fa072e036cde63c"
-      "784534914":
-        name: "effectcraft-0.25.1-windows-arm64.msi"
-        size: 62664704
-        sha256pre: "337502d399b6a11c"
-      "784534933":
-        name: "effectcraft-0.25.1-windows-x64-portable.zip"
-        size: 93964264
-        sha256pre: "5bd2918c107962d7"
-      "784534960":
-        name: "effectcraft-0.25.1-windows-x64.msi"
-        size: 70451200
-        sha256pre: "6dc25ea097797077"
-      "784535023":
-        name: "effectcraft-cli-0.25.1-macos-universal.zip"
-        size: 85214080
-        sha256pre: "f498e407a82f6ba0"
-      "784535054":
-        name: "effectcraft-web-0.25.1.zip"
-        size: 24827875
-        sha256pre: "0c11cb4f720d71a0"
-      "784535066":
-        name: "release-signing-key.asc"
-        size: 803
-        sha256pre: "8e6925a173d6a713"
-  "461765176":
-    tag: "v0.25.1-nightly.20261128.46170506392.1.g3137db1ed785"
-    title: "effectcraft Nightly v0.25.1-nightly.20261128.46170506392.1.g3137db1ed785"
-    published_at: "2026-11-28T18:24:00Z"
+  "479123430":
+    tag: "v0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69"
+    title: "effectcraft Nightly v0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69"
+    published_at: "2026-12-12T03:28:21Z"
     prerelease: true
     assets:
-      "805548777":
+      "868406291":
         name: "NIGHTLY.json"
-        size: 2546
-        sha256pre: "47658b3b91a157ea"
-      "805548801":
+        size: 16709
+        sha256pre: "182017c420191301"
+      "868406325":
         name: "SHA256SUMS.txt"
-        size: 717
-        sha256pre: "183123fb8bdcc792"
-      "805548820":
-        name: "effectcraft-0.25.1-nightly.20261128.46170506392.1.g3137db1ed785-linux-x86_64-nightly.tar.gz"
-        size: 55098326
-        sha256pre: "af7c0e1a7785fdc2"
-      "805548905":
-        name: "effectcraft-0.25.1-nightly.20261128.46170506392.1.g3137db1ed785-linux-x86_64-nightly.tar.gz.asc"
+        size: 6303
+        sha256pre: "7d8b334a121331cf"
+      "868406362":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-freebsd-aarch64.pkg"
+        size: 43076071
+        sha256pre: "a81890226d95a413"
+      "868406518":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-freebsd-aarch64.pkg.asc"
         size: 228
-        sha256pre: "a2fc24f84e00555d"
-      "805548935":
-        name: "effectcraft-0.25.1-nightly.20261128.46170506392.1.g3137db1ed785-macos-aarch64-nightly.zip"
-        size: 47917780
-        sha256pre: "3dacc2e5d573c58c"
-      "805548989":
-        name: "effectcraft-0.25.1-nightly.20261128.46170506392.1.g3137db1ed785-windows-x86_64-nightly.zip"
-        size: 51348691
-        sha256pre: "fdad98cd6c130c4b"
-  "462061218":
-    tag: "v0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee"
-    title: "effectcraft Nightly v0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee"
-    published_at: "2026-11-29T04:09:34Z"
-    prerelease: true
-    assets:
-      "807042788":
-        name: "NIGHTLY.json"
-        size: 12647
-        sha256pre: "90a8fa4fd0c2b096"
-      "807042818":
-        name: "SHA256SUMS.txt"
-        size: 5071
-        sha256pre: "dbff1ad8f57d9e37"
-      "807042862":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.AppImage"
-        size: 86403592
-        sha256pre: "cd51a708af8b5a0e"
-      "807042977":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.AppImage.asc"
+        sha256pre: "8c8b9f20ba8144d2"
+      "868406557":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-freebsd-aarch64.tar.gz"
+        size: 61197318
+        sha256pre: "40b625d73a28145c"
+      "868406732":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-freebsd-aarch64.tar.gz.asc"
         size: 228
-        sha256pre: "097f14685dacb54e"
-      "807043005":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.AppImage.zsync"
-        size: 295673
-        sha256pre: "9d012fec10236763"
-      "807043045":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.AppImage.zsync.asc"
+        sha256pre: "312dbab20557e12f"
+      "868406772":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-freebsd-x86_64.pkg"
+        size: 45020230
+        sha256pre: "ddba9fc888986d2c"
+      "868406903":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-freebsd-x86_64.pkg.asc"
         size: 228
-        sha256pre: "db8f82a0859c13cb"
-      "807043067":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.deb"
-        size: 98644928
-        sha256pre: "4d1c868f93a71003"
-      "807043256":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.deb.asc"
+        sha256pre: "85455c2f23d192a7"
+      "868406941":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-freebsd-x86_64.tar.gz"
+        size: 63845917
+        sha256pre: "d2b82fd0510d209d"
+      "868407035":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-freebsd-x86_64.tar.gz.asc"
         size: 228
-        sha256pre: "ca718597115fbc4a"
-      "807043285":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.flatpak"
-        size: 57059240
-        sha256pre: "c365abb776a6aa7a"
-      "807043384":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.flatpak.asc"
+        sha256pre: "8fc751e0d586eecb"
+      "868407060":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.AppImage"
+        size: 90032648
+        sha256pre: "e44ecdd0f50dbd6e"
+      "868407240":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.AppImage.asc"
         size: 228
-        sha256pre: "86b63446a098f946"
-      "807043419":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.oci-manifest.json"
+        sha256pre: "4fd811394760d491"
+      "868407291":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.AppImage.zsync"
+        size: 308077
+        sha256pre: "bb8231de644d1890"
+      "868407332":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "ae7bcc3c90e9310f"
+      "868407374":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.deb"
+        size: 102983714
+        sha256pre: "73213c2300648a5b"
+      "868407602":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.deb.asc"
+        size: 228
+        sha256pre: "22d541d51b05d1cf"
+      "868407655":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.flatpak"
+        size: 59076536
+        sha256pre: "99f1bdf43b8b01c2"
+      "868407843":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.flatpak.asc"
+        size: 228
+        sha256pre: "4941444b8af8962d"
+      "868407890":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.oci-manifest.json"
         size: 493
-        sha256pre: "ae66296bcb0989fa"
-      "807043449":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.oci.sig"
-        size: 385
-        sha256pre: "857c10b675bf4be3"
-      "807043492":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.pkg.tar.zst"
-        size: 66350163
-        sha256pre: "c580b99d1c5849a5"
-      "807043597":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.pkg.tar.zst.sig"
-        size: 119
-        sha256pre: "8b9239aab05fa615"
-      "807043626":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.rpm"
-        size: 97594328
-        sha256pre: "8888a27601916f76"
-      "807043785":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-aarch64.rpm.asc"
-        size: 228
-        sha256pre: "9ca75af51272f1f2"
-      "807043809":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64-nightly.tar.gz"
-        size: 55100094
-        sha256pre: "35b0de0be39ddffd"
-      "807043953":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64-nightly.tar.gz.asc"
-        size: 228
-        sha256pre: "522040fc658ab1d5"
-      "807043982":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.AppImage"
-        size: 92854776
-        sha256pre: "392686583b35b63b"
-      "807044136":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "33fc4cdeb1f6c8bd"
-      "807044157":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.AppImage.zsync"
-        size: 317721
-        sha256pre: "dbb3564b06ac2fc0"
-      "807044191":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.AppImage.zsync.asc"
-        size: 228
-        sha256pre: "6b40404f378d05df"
-      "807044230":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.deb"
-        size: 103545432
-        sha256pre: "86eb0481238fd958"
-      "807044426":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.deb.asc"
-        size: 228
-        sha256pre: "773588fa4ea56a0a"
-      "807044459":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.flatpak"
-        size: 65190392
-        sha256pre: "10e3c6e038855610"
-      "807044732":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.flatpak.asc"
-        size: 228
-        sha256pre: "851a207a5ba8e44b"
-      "807044788":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.oci-manifest.json"
-        size: 494
-        sha256pre: "2efb3f72bf39480d"
-      "807044833":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.oci.sig"
+        sha256pre: "5cdcb480b072a000"
+      "868407924":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.oci.sig"
         size: 390
-        sha256pre: "7a6f00b8d13492e9"
-      "807044866":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.pkg.tar.zst"
-        size: 70852264
-        sha256pre: "c78f21421a57da50"
-      "807044998":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.pkg.tar.zst.sig"
+        sha256pre: "5d6fbfe6bf2cfb07"
+      "868407976":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.pkg.tar.zst"
+        size: 68748004
+        sha256pre: "957f0fb0eef44e8c"
+      "868408123":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.pkg.tar.zst.sig"
         size: 119
-        sha256pre: "4a3ce4c67b44f068"
-      "807045019":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.rpm"
-        size: 102838751
-        sha256pre: "e7f32dc3b2fc0216"
-      "807045121":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-linux-x86_64.rpm.asc"
+        sha256pre: "d7e8a1dcd830e220"
+      "868408225":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.rpm"
+        size: 101874464
+        sha256pre: "521e793688d03c80"
+      "868408436":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-aarch64.rpm.asc"
         size: 228
-        sha256pre: "05a129ade8080e02"
-      "807045151":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-macos-aarch64-nightly.zip"
-        size: 47920444
-        sha256pre: "ef7ebe7c29f7f1d0"
-      "807045232":
-        name: "effectcraft-0.25.1-nightly.20261129.46218454685.1.g98ea1248ceee-windows-x86_64-nightly.zip"
-        size: 51353324
-        sha256pre: "05f38d8b8b6e164d"
-  "462219279":
-    tag: "v0.26.0"
-    title: "EffectCraft v0.26.0"
-    published_at: "2026-11-29T09:09:26Z"
-    prerelease: false
-    assets:
-      "807772524":
-        name: "effectcraft-0.26.0-freebsd-aarch64.tar.gz"
-        size: 98657027
-        sha256pre: "81e6aa48fa604fcc"
-      "807772525":
-        name: "SHA256SUMS.txt"
-        size: 5170
-        sha256pre: "4dde5f22e489c323"
-      "807772526":
-        name: "effectcraft-0.26.0-linux-aarch64.AppImage"
-        size: 86702600
-        sha256pre: "a48eaf0d46ac5dff"
-      "807772527":
-        name: "effectcraft-0.26.0-freebsd-x86_64.tar.gz"
-        size: 107111239
-        sha256pre: "512e22c8d443b824"
-      "807772528":
-        name: "SHA256SUMS.txt.asc"
+        sha256pre: "7c8a05a2085db803"
+      "868408476":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64-nightly.tar.gz"
+        size: 57539391
+        sha256pre: "2adb027bd4f7619e"
+      "868408616":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64-nightly.tar.gz.asc"
         size: 228
-        sha256pre: "640b93da5d6afd2d"
-      "807772545":
-        name: "effectcraft-0.26.0-linux-aarch64.AppImage.asc"
+        sha256pre: "b7b157154488828d"
+      "868408646":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.AppImage"
+        size: 96758264
+        sha256pre: "ae32f93c64c4aa3d"
+      "868408884":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.AppImage.asc"
         size: 228
-        sha256pre: "a4018545cf836102"
-      "807772546":
-        name: "effectcraft-0.26.0-linux-aarch64.AppImage.zsync"
-        size: 296605
-        sha256pre: "7cdbab7fa5ead1b6"
-      "807772568":
-        name: "effectcraft-0.26.0-linux-aarch64.AppImage.zsync.asc"
+        sha256pre: "9b677fea36e10b78"
+      "868408928":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.AppImage.zsync"
+        size: 331063
+        sha256pre: "cba7b43ee79f7df3"
+      "868408987":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.AppImage.zsync.asc"
         size: 228
-        sha256pre: "9e6cce75c6990f9c"
-      "807772570":
-        name: "effectcraft-0.26.0-linux-aarch64.deb"
-        size: 98942644
-        sha256pre: "7f4701cc1e2528d0"
-      "807772589":
-        name: "effectcraft-0.26.0-linux-aarch64.deb.asc"
+        sha256pre: "04c1def608fc77fb"
+      "868409027":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.deb"
+        size: 108129190
+        sha256pre: "9e37a760580a07e2"
+      "868409302":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.deb.asc"
         size: 228
-        sha256pre: "f31945b835f73a1a"
-      "807772612":
-        name: "effectcraft-0.26.0-linux-aarch64.flatpak"
-        size: 57429152
-        sha256pre: "ff328706e780f8ed"
-      "807772626":
-        name: "effectcraft-0.26.0-linux-aarch64.flatpak.asc"
+        sha256pre: "ea57fd25883ffc80"
+      "868409375":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.flatpak"
+        size: 67461440
+        sha256pre: "8c8a85f7636c757b"
+      "868409637":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.flatpak.asc"
         size: 228
-        sha256pre: "7500d87d2f325dbd"
-      "807772647":
-        name: "effectcraft-0.26.0-linux-aarch64.oci-manifest.json"
-        size: 493
-        sha256pre: "020d61203297a32d"
-      "807772652":
-        name: "effectcraft-0.26.0-linux-aarch64.oci.sig"
-        size: 383
-        sha256pre: "fe76531d6ce1f7c8"
-      "807772669":
-        name: "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst"
-        size: 66312404
-        sha256pre: "199afd9fa5004c29"
-      "807772689":
-        name: "effectcraft-0.26.0-linux-aarch64.rpm"
-        size: 97904861
-        sha256pre: "490d1eea9a38b57f"
-      "807772690":
-        name: "effectcraft-0.26.0-linux-aarch64.pkg.tar.zst.sig"
-        size: 119
-        sha256pre: "8c19d3ee6dc67c2b"
-      "807772713":
-        name: "effectcraft-0.26.0-linux-aarch64.tar.gz"
-        size: 94370583
-        sha256pre: "4a91cf28ab393173"
-      "807772717":
-        name: "effectcraft-0.26.0-linux-aarch64.rpm.asc"
-        size: 228
-        sha256pre: "2fcc5462dcf2f307"
-      "807772728":
-        name: "effectcraft-0.26.0-linux-aarch64.tar.gz.asc"
-        size: 228
-        sha256pre: "8e1f2c6c5e33f95d"
-      "807772747":
-        name: "effectcraft-0.26.0-linux-riscv64.deb"
-        size: 101053488
-        sha256pre: "5f38a5f01aaacfd6"
-      "807772752":
-        name: "effectcraft-0.26.0-linux-riscv64.deb.asc"
-        size: 228
-        sha256pre: "06abd6a4ea46d530"
-      "807772773":
-        name: "effectcraft-0.26.0-linux-riscv64.rpm"
-        size: 100742167
-        sha256pre: "15e4bfa2e42e506b"
-      "807772784":
-        name: "effectcraft-0.26.0-linux-riscv64.rpm.asc"
-        size: 228
-        sha256pre: "0e2b54f381f26c49"
-      "807772801":
-        name: "effectcraft-0.26.0-linux-riscv64.tar.gz"
-        size: 98903157
-        sha256pre: "95816a73901e664c"
-      "807772824":
-        name: "effectcraft-0.26.0-linux-riscv64.tar.gz.asc"
-        size: 228
-        sha256pre: "1454499c4c7a3ded"
-      "807772838":
-        name: "effectcraft-0.26.0-linux-x86_64.AppImage"
-        size: 93252088
-        sha256pre: "34bb3aa28e07ad91"
-      "807772844":
-        name: "effectcraft-0.26.0-linux-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "3adabb3ae07ae69b"
-      "807772866":
-        name: "effectcraft-0.26.0-linux-x86_64.AppImage.zsync"
-        size: 318989
-        sha256pre: "3572adedcab0f7c7"
-      "807772883":
-        name: "effectcraft-0.26.0-linux-x86_64.AppImage.zsync.asc"
-        size: 228
-        sha256pre: "2ebbe38e0ff886f1"
-      "807772896":
-        name: "effectcraft-0.26.0-linux-x86_64.deb"
-        size: 103839392
-        sha256pre: "b14ea7e47d32d744"
-      "807772906":
-        name: "effectcraft-0.26.0-linux-x86_64.deb.asc"
-        size: 228
-        sha256pre: "b9b9f28b0b5bc7fb"
-      "807772920":
-        name: "effectcraft-0.26.0-linux-x86_64.flatpak"
-        size: 65533328
-        sha256pre: "90649e992b064cb5"
-      "807772934":
-        name: "effectcraft-0.26.0-linux-x86_64.flatpak.asc"
-        size: 228
-        sha256pre: "a7549a8264acabad"
-      "807772950":
-        name: "effectcraft-0.26.0-linux-x86_64.oci-manifest.json"
+        sha256pre: "8298f655a98380b4"
+      "868409684":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.oci-manifest.json"
         size: 494
-        sha256pre: "35100ce922ba8b06"
-      "807772965":
-        name: "effectcraft-0.26.0-linux-x86_64.oci.sig"
-        size: 386
-        sha256pre: "da8e9cae34e9f25e"
-      "807772992":
-        name: "effectcraft-0.26.0-linux-x86_64.pkg.tar.zst"
-        size: 70795333
-        sha256pre: "0bfd3f72e4a58f61"
-      "807773004":
-        name: "effectcraft-0.26.0-linux-x86_64.pkg.tar.zst.sig"
-        size: 119
-        sha256pre: "7d4a18f6d633369f"
-      "807773011":
-        name: "effectcraft-0.26.0-linux-x86_64.rpm"
-        size: 103113023
-        sha256pre: "17b2ecc9e6ee434b"
-      "807773042":
-        name: "effectcraft-0.26.0-linux-x86_64.rpm.asc"
-        size: 228
-        sha256pre: "5f61dd90238fe04f"
-      "807773058":
-        name: "effectcraft-0.26.0-linux-x86_64.tar.gz"
-        size: 101442529
-        sha256pre: "d176035efd5abb0a"
-      "807773082":
-        name: "effectcraft-0.26.0-linux-x86_64.tar.gz.asc"
-        size: 228
-        sha256pre: "ea6009b058f82bec"
-      "807773103":
-        name: "effectcraft-0.26.0-macos-universal.dmg"
-        size: 102578691
-        sha256pre: "0e522f524168be05"
-      "807773108":
-        name: "effectcraft-0.26.0-windows-arm64-portable.zip"
-        size: 97664199
-        sha256pre: "16518d05ecd741c5"
-      "807773129":
-        name: "effectcraft-0.26.0-windows-arm64.msi"
-        size: 70799360
-        sha256pre: "e7556c55d88d97a7"
-      "807773190":
-        name: "effectcraft-0.26.0-windows-x64-portable.zip"
-        size: 105762067
-        sha256pre: "f644a1b66f91051e"
-      "807773230":
-        name: "effectcraft-0.26.0-windows-x64.msi"
-        size: 79441920
-        sha256pre: "719f99df02797020"
-      "807773235":
-        name: "effectcraft-cli-0.26.0-macos-universal.zip"
-        size: 97277056
-        sha256pre: "07bab56824ada380"
-      "807773271":
-        name: "effectcraft-web-0.26.0.zip"
-        size: 28492575
-        sha256pre: "90a61a506926a33e"
-      "807773281":
-        name: "release-signing-key.asc"
-        size: 803
-        sha256pre: "8e6925a173d6a713"
-  "462863078":
-    tag: "v0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86"
-    title: "effectcraft Nightly v0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86"
-    published_at: "2026-11-30T02:59:32Z"
-    prerelease: true
-    assets:
-      "810851719":
-        name: "NIGHTLY.json"
-        size: 12647
-        sha256pre: "6695f53b07018aec"
-      "810851772":
-        name: "SHA256SUMS.txt"
-        size: 5071
-        sha256pre: "8c49ad06797ed702"
-      "810851803":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.AppImage"
-        size: 86440456
-        sha256pre: "180d153307894d07"
-      "810851979":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.AppImage.asc"
-        size: 228
-        sha256pre: "e30fe7147148f7ce"
-      "810852016":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.AppImage.zsync"
-        size: 295799
-        sha256pre: "d6855b4a762260f5"
-      "810852045":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.AppImage.zsync.asc"
-        size: 228
-        sha256pre: "1b3e09960652a45c"
-      "810852078":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.deb"
-        size: 98651064
-        sha256pre: "6809a5bac92de1aa"
-      "810852212":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.deb.asc"
-        size: 228
-        sha256pre: "6efdb51762890ae1"
-      "810852232":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.flatpak"
-        size: 57056344
-        sha256pre: "580226ab4a41d06d"
-      "810852436":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.flatpak.asc"
-        size: 228
-        sha256pre: "a7c7c514a8ba4c5f"
-      "810852483":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.oci-manifest.json"
-        size: 493
-        sha256pre: "ffa3d98483c9a0a4"
-      "810852522":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.oci.sig"
-        size: 386
-        sha256pre: "f979ca9a7855e963"
-      "810852577":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.pkg.tar.zst"
-        size: 66348745
-        sha256pre: "3fe8121d23374212"
-      "810852783":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.pkg.tar.zst.sig"
-        size: 119
-        sha256pre: "6bc9c965f9daa34d"
-      "810852826":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.rpm"
-        size: 97614844
-        sha256pre: "0778390c4f38bfea"
-      "810853175":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-aarch64.rpm.asc"
-        size: 228
-        sha256pre: "62c2c779696944d5"
-      "810853224":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64-nightly.tar.gz"
-        size: 55105547
-        sha256pre: "5e7275266f3403ed"
-      "810853352":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64-nightly.tar.gz.asc"
-        size: 228
-        sha256pre: "87201805faf2cbfe"
-      "810853422":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.AppImage"
-        size: 92920312
-        sha256pre: "332b3dcfe0814af0"
-      "810853586":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "e862348b143d064f"
-      "810853617":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.AppImage.zsync"
-        size: 317945
-        sha256pre: "5a9b245f34572c3c"
-      "810853641":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.AppImage.zsync.asc"
-        size: 228
-        sha256pre: "c3e743d07a636ea7"
-      "810853689":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.deb"
-        size: 103553714
-        sha256pre: "781b509de0fa623d"
-      "810853885":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.deb.asc"
-        size: 228
-        sha256pre: "9b63e19a5fa7ccf3"
-      "810853919":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.flatpak"
-        size: 65186048
-        sha256pre: "0535463fd814cc16"
-      "810854098":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.flatpak.asc"
-        size: 228
-        sha256pre: "1001e4fd228dbd82"
-      "810854131":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.oci-manifest.json"
-        size: 494
-        sha256pre: "74bcdbcd4536a987"
-      "810854168":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.oci.sig"
+        sha256pre: "680246a60a7e9ae8"
+      "868409748":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.oci.sig"
         size: 387
-        sha256pre: "d970fdbee24969a2"
-      "810854203":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.pkg.tar.zst"
-        size: 70837043
-        sha256pre: "3446acd346787543"
-      "810854356":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.pkg.tar.zst.sig"
+        sha256pre: "73ec77e6f89887e2"
+      "868409798":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.pkg.tar.zst"
+        size: 73377979
+        sha256pre: "eb8b963ae73dd014"
+      "868409983":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.pkg.tar.zst.sig"
         size: 119
-        sha256pre: "7150cb46e3938051"
-      "810854402":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.rpm"
-        size: 102841474
-        sha256pre: "2afdb47fc9b98a46"
-      "810854593":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-linux-x86_64.rpm.asc"
+        sha256pre: "3448066f67af62d9"
+      "868410021":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.rpm"
+        size: 107383701
+        sha256pre: "95697ac3532bb879"
+      "868410242":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-linux-x86_64.rpm.asc"
         size: 228
-        sha256pre: "d15a3a3d9e4abdd1"
-      "810854642":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-macos-aarch64-nightly.zip"
-        size: 47931336
-        sha256pre: "f946bea3aeff9462"
-      "810854745":
-        name: "effectcraft-0.26.0-nightly.20261130.46338349682.1.g3e98b2377c86-windows-x86_64-nightly.zip"
-        size: 51361130
-        sha256pre: "7ef00b7583426701"
-  "468629443":
-    tag: "v0.26.0-nightly.20261204.47248409534.1.ged525612b7e0"
-    title: "effectcraft Nightly v0.26.0-nightly.20261204.47248409534.1.ged525612b7e0"
-    published_at: "2026-12-04T02:59:56Z"
+        sha256pre: "a1892201d9de2910"
+      "868410285":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-macos-aarch64-nightly.zip"
+        size: 50176303
+        sha256pre: "8633bd115091ed3f"
+      "868410447":
+        name: "effectcraft-0.26.0-nightly.20261212.48916655831.1.gc365cc90aa69-windows-x86_64-nightly.zip"
+        size: 53560655
+        sha256pre: "bcfaee3b2e3d08c0"
+  "480055531":
+    tag: "v0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de"
+    title: "effectcraft Nightly v0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de"
+    published_at: "2026-12-13T03:28:53Z"
     prerelease: true
     assets:
-      "830184083":
+      "872859016":
         name: "NIGHTLY.json"
-        size: 12647
-        sha256pre: "30760d065d889373"
-      "830184116":
+        size: 16709
+        sha256pre: "43b2b8af1955f525"
+      "872859050":
         name: "SHA256SUMS.txt"
-        size: 5071
-        sha256pre: "f7a2b106775a1e74"
-      "830184157":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.AppImage"
-        size: 86702600
-        sha256pre: "9a31ae314cfe5509"
-      "830184334":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.AppImage.asc"
+        size: 6303
+        sha256pre: "1c519fc3a1b722db"
+      "872859088":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-freebsd-aarch64.pkg"
+        size: 43120533
+        sha256pre: "d17e0f3ff4d2a4df"
+      "872859207":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-freebsd-aarch64.pkg.asc"
         size: 228
-        sha256pre: "24dd25f18fe68864"
-      "830184370":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.AppImage.zsync"
-        size: 296695
-        sha256pre: "223ca6c51c4a5a3d"
-      "830184403":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.AppImage.zsync.asc"
+        sha256pre: "252aa0d8b01446c6"
+      "872859255":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-freebsd-aarch64.tar.gz"
+        size: 61238142
+        sha256pre: "86a3c23944e6aa9e"
+      "872859438":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-freebsd-aarch64.tar.gz.asc"
         size: 228
-        sha256pre: "f2bb20be707f1f81"
-      "830184458":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.deb"
-        size: 98964714
-        sha256pre: "6158e6b56ab68ff2"
-      "830184730":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.deb.asc"
+        sha256pre: "4dbc6686ca02c322"
+      "872859476":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-freebsd-x86_64.pkg"
+        size: 44933876
+        sha256pre: "db43bae1e3157eb9"
+      "872859597":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-freebsd-x86_64.pkg.asc"
         size: 228
-        sha256pre: "0c02ce332ce701c6"
-      "830184771":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.flatpak"
-        size: 57260488
-        sha256pre: "29073e6c9143a55e"
-      "830184896":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.flatpak.asc"
+        sha256pre: "154b316f215a6bee"
+      "872859648":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-freebsd-x86_64.tar.gz"
+        size: 63862891
+        sha256pre: "136fe3d185ea647f"
+      "872859801":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-freebsd-x86_64.tar.gz.asc"
         size: 228
-        sha256pre: "5f925807474da49f"
-      "830184921":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.oci-manifest.json"
+        sha256pre: "ed199aa627e5a228"
+      "872859860":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.AppImage"
+        size: 90069512
+        sha256pre: "223201dd33a6b9d7"
+      "872860037":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.AppImage.asc"
+        size: 228
+        sha256pre: "18ac4e1ab25202c2"
+      "872860058":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.AppImage.zsync"
+        size: 308203
+        sha256pre: "dd461c2f8ab18b42"
+      "872860104":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "8d25a54d77fa0f7b"
+      "872860168":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.deb"
+        size: 103036236
+        sha256pre: "a40c7c4f6b51651c"
+      "872860357":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.deb.asc"
+        size: 228
+        sha256pre: "691b42d070950a23"
+      "872860402":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.flatpak"
+        size: 59122424
+        sha256pre: "b6c13e1eb173bf73"
+      "872860534":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.flatpak.asc"
+        size: 228
+        sha256pre: "fc3d92f8c6a18f46"
+      "872860578":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.oci-manifest.json"
         size: 493
-        sha256pre: "a5828b0d2b8fac0f"
-      "830184961":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.oci.sig"
-        size: 380
-        sha256pre: "4cd3a5897539be42"
-      "830184991":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.pkg.tar.zst"
-        size: 66582174
-        sha256pre: "3609b56e4be1fda9"
-      "830185211":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.pkg.tar.zst.sig"
-        size: 119
-        sha256pre: "8f5ff8fa0cefb9d4"
-      "830185245":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.rpm"
-        size: 97914506
-        sha256pre: "5695fa803c22dd44"
-      "830185436":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-aarch64.rpm.asc"
-        size: 228
-        sha256pre: "aeac7c8834724bbd"
-      "830185477":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64-nightly.tar.gz"
-        size: 55272617
-        sha256pre: "fd86b54af2ed3b96"
-      "830185601":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64-nightly.tar.gz.asc"
-        size: 228
-        sha256pre: "9e2fe7e2530097db"
-      "830185638":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.AppImage"
-        size: 93231608
-        sha256pre: "385bb581e6dd22f8"
-      "830185777":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.AppImage.asc"
-        size: 228
-        sha256pre: "e41bc49eb7aa0fb2"
-      "830185811":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.AppImage.zsync"
-        size: 319009
-        sha256pre: "be54e32865be5eea"
-      "830185854":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.AppImage.zsync.asc"
-        size: 228
-        sha256pre: "9594ac02e29d0b08"
-      "830185910":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.deb"
-        size: 103904656
-        sha256pre: "d569190972711341"
-      "830186299":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.deb.asc"
-        size: 228
-        sha256pre: "1d169af7adf430c4"
-      "830186354":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.flatpak"
-        size: 65412928
-        sha256pre: "07e43d7d10196f4b"
-      "830186498":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.flatpak.asc"
-        size: 228
-        sha256pre: "3c83ad302c9ae517"
-      "830186543":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.oci-manifest.json"
-        size: 494
-        sha256pre: "5207862fe674e435"
-      "830186586":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.oci.sig"
+        sha256pre: "82c64f422e232f2a"
+      "872860601":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.oci.sig"
         size: 390
-        sha256pre: "f1611b726dc172c2"
-      "830186635":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.pkg.tar.zst"
-        size: 71097009
-        sha256pre: "0e223b7bab91552b"
-      "830186808":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.pkg.tar.zst.sig"
+        sha256pre: "6ac2083e00782476"
+      "872860643":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.pkg.tar.zst"
+        size: 68784406
+        sha256pre: "e1f6b70226df11bc"
+      "872860771":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.pkg.tar.zst.sig"
         size: 119
-        sha256pre: "e4973fb41350473f"
-      "830186875":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.rpm"
-        size: 103178419
-        sha256pre: "cdd085919665da21"
-      "830187234":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-linux-x86_64.rpm.asc"
+        sha256pre: "f821683b21f9035d"
+      "872860809":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.rpm"
+        size: 101917623
+        sha256pre: "4448606d63fe5fee"
+      "872860983":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-aarch64.rpm.asc"
         size: 228
-        sha256pre: "d299889829ffd26c"
-      "830187296":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-macos-aarch64-nightly.zip"
-        size: 48083359
-        sha256pre: "43ef36a719fd5ce6"
-      "830187457":
-        name: "effectcraft-0.26.0-nightly.20261204.47248409534.1.ged525612b7e0-windows-x86_64-nightly.zip"
-        size: 51547492
-        sha256pre: "114b1016d283bc86"
-  "469962705":
-    tag: "v0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787"
-    title: "effectcraft Nightly v0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787"
-    published_at: "2026-12-05T02:47:07Z"
+        sha256pre: "cf1a189fa6dbc57b"
+      "872861022":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64-nightly.tar.gz"
+        size: 57572545
+        sha256pre: "1bc85172aa212646"
+      "872861140":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64-nightly.tar.gz.asc"
+        size: 228
+        sha256pre: "f0020965fecde6cd"
+      "872861180":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.AppImage"
+        size: 96905720
+        sha256pre: "7c8ee036cca1d23b"
+      "872861392":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "00f5216c54e801aa"
+      "872861433":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.AppImage.zsync"
+        size: 331567
+        sha256pre: "8d5a24c574763b4b"
+      "872861502":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "58fbe5bb64afb5b1"
+      "872861549":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.deb"
+        size: 108190052
+        sha256pre: "8609172793f21793"
+      "872861697":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.deb.asc"
+        size: 228
+        sha256pre: "edb56086e02143ef"
+      "872861750":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.flatpak"
+        size: 67502352
+        sha256pre: "fc0401c50a0c367b"
+      "872861910":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.flatpak.asc"
+        size: 228
+        sha256pre: "e4943a88496b1a41"
+      "872861953":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.oci-manifest.json"
+        size: 494
+        sha256pre: "e460a111d98491f5"
+      "872861980":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.oci.sig"
+        size: 387
+        sha256pre: "c9b0bd0c39720861"
+      "872862007":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.pkg.tar.zst"
+        size: 73357889
+        sha256pre: "9f7046d9a2b092b1"
+      "872862166":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "e868338919d7d7df"
+      "872862203":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.rpm"
+        size: 107440313
+        sha256pre: "2524324cc5e8118d"
+      "872862309":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-linux-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "00f4ab7a4ba27625"
+      "872862344":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-macos-aarch64-nightly.zip"
+        size: 50204361
+        sha256pre: "94a980d135d73523"
+      "872862466":
+        name: "effectcraft-0.26.0-nightly.20261213.49054223337.1.gf57b7a20a1de-windows-x86_64-nightly.zip"
+        size: 53599050
+        sha256pre: "e01654ec9a3fc17b"
+  "481067354":
+    tag: "v0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf"
+    title: "effectcraft Nightly v0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf"
+    published_at: "2026-12-14T03:30:16Z"
     prerelease: true
     assets:
-      "834961657":
+      "877621832":
         name: "NIGHTLY.json"
-        size: 12647
-        sha256pre: "c3c916e32bb7a8be"
-      "834961677":
+        size: 16709
+        sha256pre: "e825f90aa761a17c"
+      "877621871":
         name: "SHA256SUMS.txt"
-        size: 5071
-        sha256pre: "e640f8a55736c148"
-      "834961701":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.AppImage"
-        size: 86845960
-        sha256pre: "4e43996b22bb8cef"
-      "834961833":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.AppImage.asc"
+        size: 6303
+        sha256pre: "a0ed317050efeea8"
+      "877621917":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-freebsd-aarch64.pkg"
+        size: 43183923
+        sha256pre: "e93a7dc47bfe3437"
+      "877622017":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-freebsd-aarch64.pkg.asc"
         size: 228
-        sha256pre: "18e92139ae3d3230"
-      "834961858":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.AppImage.zsync"
-        size: 297185
-        sha256pre: "1ba4609e693bfe08"
-      "834961893":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.AppImage.zsync.asc"
+        sha256pre: "0da68b26f372d06e"
+      "877622050":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-freebsd-aarch64.tar.gz"
+        size: 61297539
+        sha256pre: "a246449d49e1a981"
+      "877622267":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-freebsd-aarch64.tar.gz.asc"
         size: 228
-        sha256pre: "d3ae5783f8980cb4"
-      "834961936":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.deb"
-        size: 99235060
-        sha256pre: "5386f8ee69ceda53"
-      "834962134":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.deb.asc"
+        sha256pre: "e7feb8950ccfc0c2"
+      "877622325":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-freebsd-x86_64.pkg"
+        size: 45035610
+        sha256pre: "db1596d1749407b5"
+      "877622639":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-freebsd-x86_64.pkg.asc"
         size: 228
-        sha256pre: "e71e1b38074d8da5"
-      "834962148":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.flatpak"
-        size: 57433560
-        sha256pre: "5fd32c5c487547bb"
-      "834962243":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.flatpak.asc"
+        sha256pre: "ce0b38bdcf85734d"
+      "877622687":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-freebsd-x86_64.tar.gz"
+        size: 63915170
+        sha256pre: "4042db6873561996"
+      "877622905":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-freebsd-x86_64.tar.gz.asc"
         size: 228
-        sha256pre: "dfba866aa0f82e54"
-      "834962274":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.oci-manifest.json"
+        sha256pre: "06fe482814c4a616"
+      "877622947":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.AppImage"
+        size: 90118664
+        sha256pre: "13d3471275f1fd62"
+      "877623137":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.AppImage.asc"
+        size: 228
+        sha256pre: "9c857a82b6248d0e"
+      "877623172":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.AppImage.zsync"
+        size: 308371
+        sha256pre: "d317b215dd8787dd"
+      "877623210":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "83c80603437456ab"
+      "877623257":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.deb"
+        size: 103093174
+        sha256pre: "79d8381c58065ffa"
+      "877623504":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.deb.asc"
+        size: 228
+        sha256pre: "5ca6dcc681a98b8f"
+      "877623556":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.flatpak"
+        size: 59162296
+        sha256pre: "11c990b5bf7bdf25"
+      "877623716":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.flatpak.asc"
+        size: 228
+        sha256pre: "84e7ce7ba8d1e268"
+      "877623740":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.oci-manifest.json"
         size: 493
-        sha256pre: "a0a92730f68705fb"
-      "834962320":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.oci.sig"
-        size: 386
-        sha256pre: "5e85aa9c83bdfca1"
-      "834962369":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.pkg.tar.zst"
-        size: 66782448
-        sha256pre: "fec3388ca9abdf1d"
-      "834962504":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.pkg.tar.zst.sig"
+        sha256pre: "5b9759759f6b17c5"
+      "877623767":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.oci.sig"
+        size: 388
+        sha256pre: "7a6d33a470c04f26"
+      "877623815":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.pkg.tar.zst"
+        size: 68827608
+        sha256pre: "15dae4d57ab71f77"
+      "877623959":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.pkg.tar.zst.sig"
         size: 119
-        sha256pre: "61f9083d6b90f497"
-      "834962531":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.rpm"
-        size: 98181460
-        sha256pre: "fa987194e0fb5218"
-      "834962695":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-aarch64.rpm.asc"
+        sha256pre: "9e888427d9777a84"
+      "877623996":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.rpm"
+        size: 101979363
+        sha256pre: "cc841a22e6f3eca6"
+      "877624132":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-aarch64.rpm.asc"
         size: 228
-        sha256pre: "ef194d7c6d19b156"
-      "834962726":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64-nightly.tar.gz"
-        size: 55427948
-        sha256pre: "7ff0ea00475219b0"
-      "834962823":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64-nightly.tar.gz.asc"
+        sha256pre: "0084746d81bff89a"
+      "877624166":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64-nightly.tar.gz"
+        size: 57601877
+        sha256pre: "d3e9ad02bd293cec"
+      "877624316":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64-nightly.tar.gz.asc"
         size: 228
-        sha256pre: "a0d84c0720ffcd15"
-      "834962867":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.AppImage"
-        size: 93477368
-        sha256pre: "3165754c9e41b0cb"
-      "834963051":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.AppImage.asc"
+        sha256pre: "d934d7c435530672"
+      "877624348":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.AppImage"
+        size: 96897528
+        sha256pre: "e7d183bfd346210b"
+      "877624537":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.AppImage.asc"
         size: 228
-        sha256pre: "6ca6d1b74b261105"
-      "834963090":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.AppImage.zsync"
-        size: 319849
-        sha256pre: "b20816eafbc6702f"
-      "834963131":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.AppImage.zsync.asc"
+        sha256pre: "290dcb33cd195fa2"
+      "877624578":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.AppImage.zsync"
+        size: 331539
+        sha256pre: "baae198587c73bf5"
+      "877624615":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.AppImage.zsync.asc"
         size: 228
-        sha256pre: "9b0a85a5383e6749"
-      "834963179":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.deb"
-        size: 104197758
-        sha256pre: "f1b3ca39ec9e764a"
-      "834963380":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.deb.asc"
+        sha256pre: "21047688fd71d573"
+      "877624680":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.deb"
+        size: 108247798
+        sha256pre: "b82abb6021046cfa"
+      "877624866":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.deb.asc"
         size: 228
-        sha256pre: "31d3532dca458ed9"
-      "834963417":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.flatpak"
-        size: 65614664
-        sha256pre: "10e317ba061e8b86"
-      "834963602":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.flatpak.asc"
+        sha256pre: "9b7bf17fa562eca6"
+      "877624891":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.flatpak"
+        size: 67533952
+        sha256pre: "bc4cd6966b10966d"
+      "877625054":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.flatpak.asc"
         size: 228
-        sha256pre: "11ca0e9461b199a8"
-      "834963641":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.oci-manifest.json"
+        sha256pre: "63cdb8bbe364c700"
+      "877625088":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.oci-manifest.json"
         size: 494
-        sha256pre: "09487e06b8ee04b9"
-      "834963681":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.oci.sig"
-        size: 385
-        sha256pre: "25b607b7a6118361"
-      "834963719":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.pkg.tar.zst"
-        size: 71306694
-        sha256pre: "0fed6101f03ef57c"
-      "834963836":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.pkg.tar.zst.sig"
+        sha256pre: "047145ff2a330781"
+      "877625133":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.oci.sig"
+        size: 384
+        sha256pre: "58ecf517fc07724a"
+      "877625217":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.pkg.tar.zst"
+        size: 73406038
+        sha256pre: "8f80c69587643ead"
+      "877625345":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.pkg.tar.zst.sig"
         size: 119
-        sha256pre: "096f34582efb3f58"
-      "834963879":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.rpm"
-        size: 103469612
-        sha256pre: "d11767b797d1c762"
-      "834964023":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-linux-x86_64.rpm.asc"
+        sha256pre: "ec5dfc2febf8c50e"
+      "877625377":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.rpm"
+        size: 107499179
+        sha256pre: "3f2a18138cabbdad"
+      "877625628":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-linux-x86_64.rpm.asc"
         size: 228
-        sha256pre: "1bef90edb27d29f4"
-      "834964058":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-macos-aarch64-nightly.zip"
-        size: 48224774
-        sha256pre: "6ea3c3c24434a4ae"
-      "834964184":
-        name: "effectcraft-0.26.0-nightly.20261205.47465011455.1.gcacf3ebba787-windows-x86_64-nightly.zip"
-        size: 51709636
-        sha256pre: "ccecb1b2b520f0cb"
+        sha256pre: "ffb39259d9f5f1f0"
+      "877625683":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-macos-aarch64-nightly.zip"
+        size: 50222505
+        sha256pre: "3d619d3fb66d34bf"
+      "877625811":
+        name: "effectcraft-0.26.0-nightly.20261214.49195643019.1.g2fed98c30dcf-windows-x86_64-nightly.zip"
+        size: 53626702
+        sha256pre: "701ac820e74ce4d3"
+  "482636105":
+    tag: "v0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af"
+    title: "effectcraft Nightly v0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af"
+    published_at: "2026-12-15T03:34:25Z"
+    prerelease: true
+    assets:
+      "883087415":
+        name: "NIGHTLY.json"
+        size: 16709
+        sha256pre: "48bc5dfab9ce6edf"
+      "883087456":
+        name: "SHA256SUMS.txt"
+        size: 6303
+        sha256pre: "892680883dcb6b7e"
+      "883087518":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-freebsd-aarch64.pkg"
+        size: 43184529
+        sha256pre: "b6e9f5c524733a14"
+      "883087700":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-freebsd-aarch64.pkg.asc"
+        size: 228
+        sha256pre: "5391d859cecb14b4"
+      "883087755":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-freebsd-aarch64.tar.gz"
+        size: 61297034
+        sha256pre: "470ac5558f249a5c"
+      "883087944":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-freebsd-aarch64.tar.gz.asc"
+        size: 228
+        sha256pre: "3213a9654dcbf310"
+      "883087994":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-freebsd-x86_64.pkg"
+        size: 45040798
+        sha256pre: "b3fa33f89a4dbc1e"
+      "883088139":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-freebsd-x86_64.pkg.asc"
+        size: 228
+        sha256pre: "d08cb9bf1ce59898"
+      "883088180":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-freebsd-x86_64.tar.gz"
+        size: 63914945
+        sha256pre: "efd4565526fb8d7e"
+      "883088387":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-freebsd-x86_64.tar.gz.asc"
+        size: 228
+        sha256pre: "2b2afe80583fd139"
+      "883088460":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.AppImage"
+        size: 90118664
+        sha256pre: "2792fe8ae17289d7"
+      "883088645":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.AppImage.asc"
+        size: 228
+        sha256pre: "12c9de987e3dc90b"
+      "883088685":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.AppImage.zsync"
+        size: 308371
+        sha256pre: "313c2f189fb2092d"
+      "883088750":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "a73e6a883faab558"
+      "883088774":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.deb"
+        size: 103093174
+        sha256pre: "a04a5186b80eab72"
+      "883089044":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.deb.asc"
+        size: 228
+        sha256pre: "51dd268f37616fa7"
+      "883089067":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.flatpak"
+        size: 59161696
+        sha256pre: "3e2dfce77fc87026"
+      "883089217":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.flatpak.asc"
+        size: 228
+        sha256pre: "b5f4b93e3fca4d3e"
+      "883089247":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.oci-manifest.json"
+        size: 493
+        sha256pre: "d7927c502a4dbf8c"
+      "883089276":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.oci.sig"
+        size: 390
+        sha256pre: "aeff27ad73f4bb31"
+      "883089334":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.pkg.tar.zst"
+        size: 68827725
+        sha256pre: "51f1437a4de7435e"
+      "883089563":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "82e63a8c88e395e0"
+      "883089663":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.rpm"
+        size: 101979363
+        sha256pre: "6dd802ce7b379a85"
+      "883089913":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-aarch64.rpm.asc"
+        size: 228
+        sha256pre: "187fd10db7691596"
+      "883089955":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64-nightly.tar.gz"
+        size: 57601835
+        sha256pre: "17a48d956d317c4c"
+      "883090163":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64-nightly.tar.gz.asc"
+        size: 228
+        sha256pre: "aee4eab8f0c6d71b"
+      "883090202":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.AppImage"
+        size: 96897528
+        sha256pre: "8e5af7aefd8a77ee"
+      "883090413":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "76c8c4902725b591"
+      "883090443":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.AppImage.zsync"
+        size: 331539
+        sha256pre: "a4aeb8308c93c8f4"
+      "883090489":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "c4d53d590c7e1346"
+      "883090550":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.deb"
+        size: 108247844
+        sha256pre: "cf82f793de53f793"
+      "883090957":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.deb.asc"
+        size: 228
+        sha256pre: "c0b5410c79aea1b3"
+      "883091038":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.flatpak"
+        size: 67540160
+        sha256pre: "8b46088d69d48f5b"
+      "883091250":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.flatpak.asc"
+        size: 228
+        sha256pre: "006eb42b1d7d7d96"
+      "883091291":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.oci-manifest.json"
+        size: 494
+        sha256pre: "e59275ef55f83c8b"
+      "883091345":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.oci.sig"
+        size: 389
+        sha256pre: "c25956301c2a9c46"
+      "883091417":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.pkg.tar.zst"
+        size: 73406295
+        sha256pre: "527cd6ca93fbacef"
+      "883091618":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "82aafdfd656a5acb"
+      "883091684":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.rpm"
+        size: 107499179
+        sha256pre: "081513e44ec24249"
+      "883091984":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-linux-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "486369857ede868c"
+      "883092035":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-macos-aarch64-nightly.zip"
+        size: 50222496
+        sha256pre: "12daa1aa6518283e"
+      "883092245":
+        name: "effectcraft-0.26.0-nightly.20261215.49443333728.1.g212e73e0a0af-windows-x86_64-nightly.zip"
+        size: 53626698
+        sha256pre: "82ec2ad1ee531af9"
+  "484219414":
+    tag: "v0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf"
+    title: "effectcraft Nightly v0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf"
+    published_at: "2026-12-16T03:30:58Z"
+    prerelease: true
+    assets:
+      "888452045":
+        name: "NIGHTLY.json"
+        size: 16709
+        sha256pre: "7ee77904b634b48f"
+      "888452094":
+        name: "SHA256SUMS.txt"
+        size: 6303
+        sha256pre: "24b3eb25e115af73"
+      "888452153":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-freebsd-aarch64.pkg"
+        size: 44706931
+        sha256pre: "c52f9df47071488a"
+      "888452322":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-freebsd-aarch64.pkg.asc"
+        size: 228
+        sha256pre: "82f52ecbfc5443cd"
+      "888452372":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-freebsd-aarch64.tar.gz"
+        size: 63224479
+        sha256pre: "e89e0a1d2e3f85ea"
+      "888452583":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-freebsd-aarch64.tar.gz.asc"
+        size: 228
+        sha256pre: "5fa26e90073d9edb"
+      "888452630":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-freebsd-x86_64.pkg"
+        size: 46624845
+        sha256pre: "8fc5a2c79934c582"
+      "888452745":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-freebsd-x86_64.pkg.asc"
+        size: 228
+        sha256pre: "0195e14ac59f20f9"
+      "888452792":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-freebsd-x86_64.tar.gz"
+        size: 65842554
+        sha256pre: "94d44d1ef13c9e6a"
+      "888452969":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-freebsd-x86_64.tar.gz.asc"
+        size: 228
+        sha256pre: "9a06757e70485ae8"
+      "888453021":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.AppImage"
+        size: 92641800
+        sha256pre: "115f51afc864b33e"
+      "888453242":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.AppImage.asc"
+        size: 228
+        sha256pre: "c3c7ee4a4043ebeb"
+      "888453299":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.AppImage.zsync"
+        size: 316995
+        sha256pre: "d4ffd161e7cbe9ce"
+      "888453348":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "0bd85e54fd93c0e6"
+      "888453392":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.deb"
+        size: 105621664
+        sha256pre: "610b0b14a328f587"
+      "888454051":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.deb.asc"
+        size: 228
+        sha256pre: "aa9bf17a00188d1c"
+      "888454082":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.flatpak"
+        size: 60514408
+        sha256pre: "896ebbfe5f5dea72"
+      "888454276":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.flatpak.asc"
+        size: 228
+        sha256pre: "fc56775073030e4f"
+      "888454326":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.oci-manifest.json"
+        size: 494
+        sha256pre: "d6c94b3a6ff24d71"
+      "888454368":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.oci.sig"
+        size: 379
+        sha256pre: "294c8cd3153c8de4"
+      "888454419":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.pkg.tar.zst"
+        size: 70547642
+        sha256pre: "e6d6b453a78ba9e5"
+      "888454610":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "ef791006be5e88cb"
+      "888454669":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.rpm"
+        size: 104496346
+        sha256pre: "3471277f0e4acc13"
+      "888454957":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-aarch64.rpm.asc"
+        size: 228
+        sha256pre: "bd80cb3437e2eba1"
+      "888454998":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64-nightly.tar.gz"
+        size: 58954804
+        sha256pre: "7b370d46f7614e8e"
+      "888455196":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64-nightly.tar.gz.asc"
+        size: 228
+        sha256pre: "ebd920678b3c43c0"
+      "888455253":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.AppImage"
+        size: 99396088
+        sha256pre: "b2750e3eefc3b832"
+      "888455451":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "e6845c2a26241ed2"
+      "888455493":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.AppImage.zsync"
+        size: 340079
+        sha256pre: "a59b616d99b84904"
+      "888455535":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "fde9a726199306a3"
+      "888455582":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.deb"
+        size: 110662050
+        sha256pre: "e09cd8ab55e62893"
+      "888455777":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.deb.asc"
+        size: 228
+        sha256pre: "93ae2ada80f6d2b1"
+      "888455837":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.flatpak"
+        size: 68930536
+        sha256pre: "8039419bbc7bd2e3"
+      "888455983":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.flatpak.asc"
+        size: 228
+        sha256pre: "c1293439edbcb86a"
+      "888456050":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.oci-manifest.json"
+        size: 494
+        sha256pre: "5e9ad2c8ceeb184f"
+      "888456089":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.oci.sig"
+        size: 381
+        sha256pre: "1670da560aa3482a"
+      "888456165":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.pkg.tar.zst"
+        size: 75000203
+        sha256pre: "bca24269b93a6516"
+      "888456639":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "42870f43efb4d64f"
+      "888456720":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.rpm"
+        size: 109900936
+        sha256pre: "0bb6286180adeb0e"
+      "888457153":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-linux-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "903e6dc01017fc18"
+      "888457212":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-macos-aarch64-nightly.zip"
+        size: 51508470
+        sha256pre: "d5e7186a938d6d16"
+      "888457419":
+        name: "effectcraft-0.26.0-nightly.20261216.49697810287.1.g40a9e70bf3cf-windows-x86_64-nightly.zip"
+        size: 54860593
+        sha256pre: "9c0a4b1eb13a10ad"
+  "485825122":
+    tag: "v0.26.0-nightly.20261217.49955712304.1.g4f9764be527c"
+    title: "effectcraft Nightly v0.26.0-nightly.20261217.49955712304.1.g4f9764be527c"
+    published_at: "2026-12-17T04:14:43Z"
+    prerelease: true
+    assets:
+      "893925205":
+        name: "NIGHTLY.json"
+        size: 16709
+        sha256pre: "b9d3498b74c9eb30"
+      "893925272":
+        name: "SHA256SUMS.txt"
+        size: 6303
+        sha256pre: "1389182637c772df"
+      "893925320":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-freebsd-aarch64.pkg"
+        size: 44841573
+        sha256pre: "ad059e107eed2ca2"
+      "893925507":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-freebsd-aarch64.pkg.asc"
+        size: 228
+        sha256pre: "4a9fc00b684c2bda"
+      "893925570":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-freebsd-aarch64.tar.gz"
+        size: 63407626
+        sha256pre: "a9393f7c180f426a"
+      "893925738":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-freebsd-aarch64.tar.gz.asc"
+        size: 228
+        sha256pre: "daecc0d8d1c8c193"
+      "893925779":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-freebsd-x86_64.pkg"
+        size: 46734689
+        sha256pre: "ea7d47023550c206"
+      "893925940":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-freebsd-x86_64.pkg.asc"
+        size: 228
+        sha256pre: "b01fde0170e6f64f"
+      "893925988":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-freebsd-x86_64.tar.gz"
+        size: 66052398
+        sha256pre: "d1f4ecfecec68c0b"
+      "893926206":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-freebsd-x86_64.tar.gz.asc"
+        size: 228
+        sha256pre: "139e5340eb79a9db"
+      "893926249":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.AppImage"
+        size: 93239816
+        sha256pre: "d940cbede1ae8cbc"
+      "893926628":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.AppImage.asc"
+        size: 228
+        sha256pre: "5f21d9e15c905b7f"
+      "893926670":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.AppImage.zsync"
+        size: 319039
+        sha256pre: "824d5a8c49e7c94d"
+      "893926742":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "91e69eb644540530"
+      "893926808":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.deb"
+        size: 106242124
+        sha256pre: "4105c3d18c36ac6f"
+      "893927175":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.deb.asc"
+        size: 228
+        sha256pre: "42e41e90541bc0fd"
+      "893927228":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.flatpak"
+        size: 60886096
+        sha256pre: "01d989317a40eb8d"
+      "893927415":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.flatpak.asc"
+        size: 228
+        sha256pre: "6ec81ddf37222970"
+      "893927467":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.oci-manifest.json"
+        size: 494
+        sha256pre: "f16f2650fc9ce474"
+      "893927529":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.oci.sig"
+        size: 390
+        sha256pre: "8dcb778719f8e934"
+      "893927598":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.pkg.tar.zst"
+        size: 70999815
+        sha256pre: "a966eee6c91dc66b"
+      "893927838":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "40cba44afbd6f3e2"
+      "893927981":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.rpm"
+        size: 105097341
+        sha256pre: "bac8bc8cf46a9898"
+      "893928300":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-aarch64.rpm.asc"
+        size: 228
+        sha256pre: "f4b495fa34857d15"
+      "893928361":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64-nightly.tar.gz"
+        size: 59275832
+        sha256pre: "3f48769854ff83d1"
+      "893928569":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64-nightly.tar.gz.asc"
+        size: 228
+        sha256pre: "5fa79568c574baaa"
+      "893928615":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.AppImage"
+        size: 99994104
+        sha256pre: "e3fab795ef03fdc3"
+      "893928870":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "fff9490cf038b4ec"
+      "893928923":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.AppImage.zsync"
+        size: 342123
+        sha256pre: "e80af0b4d6e63296"
+      "893928970":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "988f84924ed20207"
+      "893929020":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.deb"
+        size: 111328384
+        sha256pre: "357429909cf759c8"
+      "893929396":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.deb.asc"
+        size: 228
+        sha256pre: "f72d7f04637c7315"
+      "893929448":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.flatpak"
+        size: 69393808
+        sha256pre: "0002151a34ae6a44"
+      "893929678":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.flatpak.asc"
+        size: 228
+        sha256pre: "c6d343b7dc994b3f"
+      "893929719":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.oci-manifest.json"
+        size: 494
+        sha256pre: "fc35105550c5109e"
+      "893929763":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.oci.sig"
+        size: 384
+        sha256pre: "2d3c5744407dc0bb"
+      "893929811":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.pkg.tar.zst"
+        size: 75516558
+        sha256pre: "4534e6a29688f94f"
+      "893929982":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "24ca825dc6b9842f"
+      "893930051":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.rpm"
+        size: 110543561
+        sha256pre: "07d9ade442670cc1"
+      "893930249":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-linux-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "53904939293e9935"
+      "893930283":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-macos-aarch64-nightly.zip"
+        size: 51798324
+        sha256pre: "aa82496dfd5c6573"
+      "893930430":
+        name: "effectcraft-0.26.0-nightly.20261217.49955712304.1.g4f9764be527c-windows-x86_64-nightly.zip"
+        size: 55200300
+        sha256pre: "22d6db18fecdb2c6"
+  "487355300":
+    tag: "v0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea"
+    title: "effectcraft Nightly v0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea"
+    published_at: "2026-12-18T03:36:48Z"
+    prerelease: true
+    assets:
+      "899165755":
+        name: "NIGHTLY.json"
+        size: 16710
+        sha256pre: "82f80cec836f3667"
+      "899165814":
+        name: "SHA256SUMS.txt"
+        size: 6303
+        sha256pre: "e66f1146601296ee"
+      "899165889":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-freebsd-aarch64.pkg"
+        size: 44922031
+        sha256pre: "2bd31451fdf7e717"
+      "899166067":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-freebsd-aarch64.pkg.asc"
+        size: 228
+        sha256pre: "10e092fe3c87d445"
+      "899166122":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-freebsd-aarch64.tar.gz"
+        size: 63520937
+        sha256pre: "f416086f9ae28fb4"
+      "899166343":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-freebsd-aarch64.tar.gz.asc"
+        size: 228
+        sha256pre: "eae55d4c035818dd"
+      "899166389":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-freebsd-x86_64.pkg"
+        size: 46814399
+        sha256pre: "a30d9a983bb25972"
+      "899166489":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-freebsd-x86_64.pkg.asc"
+        size: 228
+        sha256pre: "d9f155944d7675a3"
+      "899166532":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-freebsd-x86_64.tar.gz"
+        size: 66149862
+        sha256pre: "bddcd5786229c66a"
+      "899166676":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-freebsd-x86_64.tar.gz.asc"
+        size: 228
+        sha256pre: "f251f640d754b109"
+      "899166744":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.AppImage"
+        size: 93280776
+        sha256pre: "b2830e607332a302"
+      "899166939":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.AppImage.asc"
+        size: 228
+        sha256pre: "858366a5818b5a25"
+      "899166982":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.AppImage.zsync"
+        size: 319179
+        sha256pre: "40e4c2623e5d4ec8"
+      "899167033":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "18a5ad50629dc2c2"
+      "899167081":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.deb"
+        size: 106294698
+        sha256pre: "923b45208a222b8a"
+      "899167334":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.deb.asc"
+        size: 228
+        sha256pre: "ed17a891ad410fff"
+      "899167401":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.flatpak"
+        size: 60912208
+        sha256pre: "a420a80f8ee9b10c"
+      "899167627":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.flatpak.asc"
+        size: 228
+        sha256pre: "f357fadf612041aa"
+      "899167682":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.oci-manifest.json"
+        size: 494
+        sha256pre: "8e7b966d4c365a1c"
+      "899167756":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.oci.sig"
+        size: 390
+        sha256pre: "955eeafc6145164a"
+      "899167798":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.pkg.tar.zst"
+        size: 71033149
+        sha256pre: "db3b2327550fdba9"
+      "899167988":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "ea9acd1cb21c2839"
+      "899168031":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.rpm"
+        size: 105160541
+        sha256pre: "40ce778d08071720"
+      "899168259":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-aarch64.rpm.asc"
+        size: 228
+        sha256pre: "811839e6114f9fa2"
+      "899168330":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64-nightly.tar.gz"
+        size: 59297408
+        sha256pre: "f1a68c13fda7f351"
+      "899168538":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64-nightly.tar.gz.asc"
+        size: 228
+        sha256pre: "ca43198e05423be6"
+      "899168597":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.AppImage"
+        size: 100051448
+        sha256pre: "bf3a8756fc3c133c"
+      "899168811":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "da6f428e928682e4"
+      "899168850":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.AppImage.zsync"
+        size: 171331
+        sha256pre: "ff72414bcdf99812"
+      "899168905":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "eb2253a4ca5d5a2c"
+      "899169016":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.deb"
+        size: 111375276
+        sha256pre: "6d5754d65f377b81"
+      "899169390":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.deb.asc"
+        size: 228
+        sha256pre: "b354c9c57f2dcdb3"
+      "899169503":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.flatpak"
+        size: 69426704
+        sha256pre: "d9d0acbe9cf45345"
+      "899169767":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.flatpak.asc"
+        size: 228
+        sha256pre: "7da655cc6c45b05c"
+      "899169840":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.oci-manifest.json"
+        size: 494
+        sha256pre: "cde4a7e518fadf70"
+      "899169906":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.oci.sig"
+        size: 386
+        sha256pre: "d80947157fb8b732"
+      "899169965":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.pkg.tar.zst"
+        size: 75522855
+        sha256pre: "dd67f29e57f3aea3"
+      "899170190":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "d005c5973740aaa4"
+      "899170255":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.rpm"
+        size: 110592516
+        sha256pre: "ed200befd8c8a794"
+      "899170634":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-linux-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "c03f284d7c680105"
+      "899170757":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-macos-aarch64-nightly.zip"
+        size: 51823336
+        sha256pre: "93ffa7c6325c224e"
+      "899171002":
+        name: "effectcraft-0.26.0-nightly.20261218.50205958754.1.geabfa177d6ea-windows-x86_64-nightly.zip"
+        size: 55226983
+        sha256pre: "e4be5e272017308b"
+  "490086326":
+    tag: "v0.27.0"
+    title: "EffectCraft v0.27.0"
+    published_at: "2026-12-20T14:17:33Z"
+    prerelease: false
+    assets:
+      "910989537":
+        name: "effectcraft-0.27.0-freebsd-aarch64.tar.gz"
+        size: 115638754
+        sha256pre: "bdf8d6792f9790f2"
+      "910989539":
+        name: "effectcraft-0.27.0-freebsd-aarch64.pkg"
+        size: 82599606
+        sha256pre: "24f2a4a2bde1762f"
+      "910989543":
+        name: "SHA256SUMS.txt"
+        size: 5797
+        sha256pre: "b65d787a51cfd7cd"
+      "910989544":
+        name: "SHA256SUMS.txt.asc"
+        size: 228
+        sha256pre: "1a202277c904b81e"
+      "910989547":
+        name: "effectcraft-0.27.0-freebsd-x86_64.pkg"
+        size: 88926438
+        sha256pre: "e0cc037370abea8f"
+      "910989575":
+        name: "effectcraft-0.27.0-freebsd-x86_64.tar.gz"
+        size: 123572161
+        sha256pre: "e9189b4006cd65eb"
+      "910989576":
+        name: "effectcraft-0.27.0-linux-aarch64.AppImage"
+        size: 100407816
+        sha256pre: "7006f8ba368ee18f"
+      "910989753":
+        name: "effectcraft-0.27.0-linux-aarch64.AppImage.asc"
+        size: 228
+        sha256pre: "9cbfb36710e0f5b6"
+      "910989754":
+        name: "effectcraft-0.27.0-linux-aarch64.AppImage.zsync"
+        size: 171852
+        sha256pre: "9f1b2c8767ccd2b0"
+      "910989789":
+        name: "effectcraft-0.27.0-linux-aarch64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "834315d8d108e370"
+      "910989792":
+        name: "effectcraft-0.27.0-linux-aarch64.deb"
+        size: 114109282
+        sha256pre: "33e9023f6de8a64b"
+      "910989812":
+        name: "effectcraft-0.27.0-linux-aarch64.deb.asc"
+        size: 228
+        sha256pre: "6812adead260b591"
+      "910989831":
+        name: "effectcraft-0.27.0-linux-aarch64.flatpak"
+        size: 66062784
+        sha256pre: "40badc897fc40f05"
+      "910989843":
+        name: "effectcraft-0.27.0-linux-aarch64.flatpak.asc"
+        size: 228
+        sha256pre: "110f42ff5ce6f2f3"
+      "910989864":
+        name: "effectcraft-0.27.0-linux-aarch64.oci-manifest.json"
+        size: 494
+        sha256pre: "e07c7cea50a2055c"
+      "910989893":
+        name: "effectcraft-0.27.0-linux-aarch64.oci.sig"
+        size: 384
+        sha256pre: "d41ec524d41a6d00"
+      "910989903":
+        name: "effectcraft-0.27.0-linux-aarch64.pkg.tar.zst"
+        size: 76629604
+        sha256pre: "04a5e9c6718100c4"
+      "910989940":
+        name: "effectcraft-0.27.0-linux-aarch64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "8faf227ef2850bdf"
+      "910989963":
+        name: "effectcraft-0.27.0-linux-aarch64.rpm"
+        size: 112886122
+        sha256pre: "5e3481703503ca93"
+      "910989982":
+        name: "effectcraft-0.27.0-linux-aarch64.rpm.asc"
+        size: 228
+        sha256pre: "c05805f6d9c6e156"
+      "910989991":
+        name: "effectcraft-0.27.0-linux-aarch64.tar.gz"
+        size: 108998676
+        sha256pre: "68d91e2082068022"
+      "910990018":
+        name: "effectcraft-0.27.0-linux-aarch64.tar.gz.asc"
+        size: 228
+        sha256pre: "338570cbafa8bc10"
+      "910990026":
+        name: "effectcraft-0.27.0-linux-riscv64.deb"
+        size: 116264898
+        sha256pre: "6f58c371e624386c"
+      "910990069":
+        name: "effectcraft-0.27.0-linux-riscv64.deb.asc"
+        size: 228
+        sha256pre: "4af9ff74165af375"
+      "910990086":
+        name: "effectcraft-0.27.0-linux-riscv64.rpm"
+        size: 115874325
+        sha256pre: "c242bccd08509f5e"
+      "910990121":
+        name: "effectcraft-0.27.0-linux-riscv64.rpm.asc"
+        size: 228
+        sha256pre: "654bc7417c8afe54"
+      "910990170":
+        name: "effectcraft-0.27.0-linux-riscv64.tar.gz"
+        size: 113880040
+        sha256pre: "80c43ba31fe0f843"
+      "910990200":
+        name: "effectcraft-0.27.0-linux-riscv64.tar.gz.asc"
+        size: 228
+        sha256pre: "fbfc23e39b63a6cd"
+      "910990220":
+        name: "effectcraft-0.27.0-linux-x86_64.AppImage"
+        size: 107383288
+        sha256pre: "6a33f392fc74c7f7"
+      "910990238":
+        name: "effectcraft-0.27.0-linux-x86_64.AppImage.asc"
+        size: 228
+        sha256pre: "3cd0d946c11c9e3c"
+      "910990274":
+        name: "effectcraft-0.27.0-linux-x86_64.AppImage.zsync"
+        size: 183771
+        sha256pre: "3b673994022e2aea"
+      "910990279":
+        name: "effectcraft-0.27.0-linux-x86_64.AppImage.zsync.asc"
+        size: 228
+        sha256pre: "396cf85419de057c"
+      "910990316":
+        name: "effectcraft-0.27.0-linux-x86_64.deb"
+        size: 119358140
+        sha256pre: "b7a3384797d7a171"
+      "910990334":
+        name: "effectcraft-0.27.0-linux-x86_64.deb.asc"
+        size: 228
+        sha256pre: "97b13894322a6aaf"
+      "910990373":
+        name: "effectcraft-0.27.0-linux-x86_64.flatpak"
+        size: 74797984
+        sha256pre: "0bb5963de385f2c1"
+      "910990388":
+        name: "effectcraft-0.27.0-linux-x86_64.flatpak.asc"
+        size: 228
+        sha256pre: "58d75924754adf13"
+      "910990435":
+        name: "effectcraft-0.27.0-linux-x86_64.oci-manifest.json"
+        size: 494
+        sha256pre: "e42ed9c2e7e45fe6"
+      "910990439":
+        name: "effectcraft-0.27.0-linux-x86_64.oci.sig"
+        size: 383
+        sha256pre: "dd74bfc6e7de4707"
+      "910990481":
+        name: "effectcraft-0.27.0-linux-x86_64.pkg.tar.zst"
+        size: 81214629
+        sha256pre: "85b92d47ba9cf83c"
+      "910990484":
+        name: "effectcraft-0.27.0-linux-x86_64.pkg.tar.zst.sig"
+        size: 119
+        sha256pre: "15b914247724263a"
+      "910990507":
+        name: "effectcraft-0.27.0-linux-x86_64.rpm"
+        size: 118500483
+        sha256pre: "5ed4469e485ec8a7"
+      "910990528":
+        name: "effectcraft-0.27.0-linux-x86_64.rpm.asc"
+        size: 228
+        sha256pre: "b09384208376937d"
+      "910990578":
+        name: "effectcraft-0.27.0-linux-x86_64.tar.gz"
+        size: 116699556
+        sha256pre: "dc9374a70cc151a4"
+      "910990600":
+        name: "effectcraft-0.27.0-linux-x86_64.tar.gz.asc"
+        size: 228
+        sha256pre: "dbf8d1a13421dbec"
+      "910990607":
+        name: "effectcraft-0.27.0-macos-aarch64.dmg"
+        size: 112809079
+        sha256pre: "f98f17eb4160ff58"
+      "910990639":
+        name: "effectcraft-0.27.0-macos-universal.dmg"
+        size: 230952645
+        sha256pre: "1ff04409250ba20b"
+      "910990679":
+        name: "effectcraft-0.27.0-macos-x86_64.dmg"
+        size: 121875237
+        sha256pre: "44f23d1425195fae"
+      "910990773":
+        name: "effectcraft-0.27.0-windows-arm64-portable.zip"
+        size: 112663556
+        sha256pre: "888bed2ac19c6301"
+      "910990814":
+        name: "effectcraft-0.27.0-windows-arm64.msi"
+        size: 82530304
+        sha256pre: "5c917a8b618fe06d"
+      "910990871":
+        name: "effectcraft-0.27.0-windows-x64-portable.zip"
+        size: 121495344
+        sha256pre: "304bb6a717a4776b"
+      "910990897":
+        name: "effectcraft-0.27.0-windows-x64.msi"
+        size: 92237824
+        sha256pre: "c2da3e6471d16017"
+      "910990975":
+        name: "effectcraft-cli-0.27.0-macos-aarch64.zip"
+        size: 54084598
+        sha256pre: "fea8842fa8bc45f1"
+      "910990984":
+        name: "effectcraft-cli-0.27.0-macos-universal.zip"
+        size: 112780322
+        sha256pre: "b09123f6c7e2e2a1"
+      "910990988":
+        name: "effectcraft-cli-0.27.0-macos-x86_64.zip"
+        size: 58713346
+        sha256pre: "6624b957e0d608c3"
+      "910991074":
+        name: "effectcraft-web-0.27.0.zip"
+        size: 33088501
+        sha256pre: "1ab5e26e1aee316f"
+      "910991088":
+        name: "release-signing-key.asc"
+        size: 803
+        sha256pre: "8e6925a173d6a713"

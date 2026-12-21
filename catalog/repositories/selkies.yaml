@@ -4,1168 +4,1039 @@ repository: "selkies-project/selkies"
 observation: "apps"
 history_complete: false
 releases:
-  "468731493":
-    tag: "2.3.0"
-    published_at: "2026-12-04T05:31:55Z"
+  "489099734":
+    tag: "4607d10"
+    published_at: "2026-12-19T13:12:49Z"
+    prerelease: true
+    assets:
+      "906047038":
+        name: "SHA256SUMS"
+        size: 3301
+        sha256pre: "ac447ab7989ab589"
+      "906047041":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 1228245
+        sha256pre: "b89d0f554bfd2693"
+      "906047047":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 1317164
+        sha256pre: "7782ef28be4bd1a5"
+      "906047048":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 1384163
+        sha256pre: "ffeb413678589b5d"
+      "906047049":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 1192535
+        sha256pre: "e6784db4da292ff0"
+      "906047050":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 15286937
+        sha256pre: "83f08f6e09fdbde0"
+      "906047053":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 15559100
+        sha256pre: "67384205802f1389"
+      "906047054":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 16306285
+        sha256pre: "006265e596182ed8"
+      "906047056":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 15126235
+        sha256pre: "331c676a29ce7ca5"
+      "906047059":
+        name: "selkies-0.0.0.dev0-arm64.deb"
+        size: 29772328
+        sha256pre: "0c28a5897bf02dd1"
+      "906047060":
+        name: "selkies-0.0.0.dev0-aarch64.AppImage"
+        size: 42703368
+        sha256pre: "c22df175770b1094"
+      "906047061":
+        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
+        size: 45806236
+        sha256pre: "eb3b8677e807a626"
+      "906047062":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
+        size: 45661764
+        sha256pre: "bc91c77dc5e202a0"
+      "906047063":
+        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
+        size: 45752822
+        sha256pre: "346dd32072a5277f"
+      "906047064":
+        name: "selkies-0.0.0.dev0-aarch64-musl"
+        size: 77406922
+        sha256pre: "655dccad85681b91"
+      "906047065":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
+        size: 45624701
+        sha256pre: "671b540325822fda"
+      "906047066":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
+        size: 48285908
+        sha256pre: "c9ff1e4b75a3118e"
+      "906047067":
+        name: "selkies-0.0.0.dev0-aarch64.apk"
+        size: 45672144
+        sha256pre: "15b7a72b6095d0ac"
+      "906047068":
+        name: "selkies-0.0.0.dev0-x86_64"
+        size: 95103103
+        sha256pre: "2cfe4daab0d3045c"
+      "906047069":
+        name: "selkies-0.0.0.dev0-aarch64"
+        size: 77240042
+        sha256pre: "bcae4349ad39e656"
+      "906047071":
+        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
+        size: 47830046
+        sha256pre: "d98113742b8779a9"
+      "906047072":
+        name: "selkies-0.0.0.dev0-x86_64.apk"
+        size: 48208530
+        sha256pre: "c233a14e49fc5054"
+      "906047073":
+        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
+        size: 46496755
+        sha256pre: "e796072d73087c18"
+      "906047074":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
+        size: 47687305
+        sha256pre: "3eedf44c65d87066"
+      "906047075":
+        name: "selkies-0.0.0.dev0.tar.gz"
+        size: 6536799
+        sha256pre: "118d43218f71ddfc"
+      "906047076":
+        name: "selkies-0.0.0.dev0-x86_64-musl"
+        size: 96772173
+        sha256pre: "e08480da897c63df"
+      "906047078":
+        name: "selkies-0.0.0.dev0-aarch64.rpm"
+        size: 34399452
+        sha256pre: "01010b4010bf976c"
+      "906047081":
+        name: "selkies-0.0.0.dev0-amd64.deb"
+        size: 34443392
+        sha256pre: "2f6d0a2e2b5ae68a"
+      "906047082":
+        name: "selkies-0.0.0.dev0-x86_64.AppImage"
+        size: 44583416
+        sha256pre: "f29cbaa6995ff404"
+      "906047084":
+        name: "selkies-0.0.0.dev0-x86_64.rpm"
+        size: 34509373
+        sha256pre: "5c07f2fafbce46c5"
+      "906047086":
+        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
+        size: 48429598
+        sha256pre: "f78be2df37a8c6a1"
+  "489326940":
+    tag: "2.3.1"
+    published_at: "2026-12-19T18:13:39Z"
     prerelease: false
     assets:
-      "830635389":
-        name: "selkies-2.3.0-py3-none-manylinux_2_28_aarch64.whl"
-        size: 44942739
-        sha256pre: "fd2e62adf64398d6"
-      "830635390":
-        name: "selkies-2.3.0-x86_64.apk"
-        size: 47482234
-        sha256pre: "a12eefa3ab298229"
-      "830635391":
-        name: "selkies-2.3.0-x86_64.rpm"
-        size: 34035041
-        sha256pre: "ce88333a43ac65aa"
-      "830635393":
-        name: "selkies-2.3.0.tar.gz"
-        size: 6214951
-        sha256pre: "fb1005d972dc0934"
-      "830635396":
-        name: "selkies-2.3.0-x86_64-musl"
-        size: 95211582
-        sha256pre: "519e0a8bdc68fa24"
-      "830635397":
-        name: "selkies-2.3.0-x86_64-linux-gnu.tar.gz"
-        size: 47108306
-        sha256pre: "ff9a276e0396d463"
-      "830635398":
-        name: "selkies-2.3.0-aarch64.apk"
-        size: 44947295
-        sha256pre: "9768c6b3c79b382a"
-      "830635399":
-        name: "selkies-2.3.0-aarch64.rpm"
-        size: 33820737
-        sha256pre: "1f461216f5e920bc"
-      "830635400":
-        name: "selkies-2.3.0-x86_64.AppImage"
-        size: 43936248
-        sha256pre: "e6b72c63cf9978c9"
-      "830635401":
-        name: "selkies-2.3.0-arm64.deb"
-        size: 29205808
-        sha256pre: "e8690529b98371b9"
-      "830635402":
-        name: "selkies-2.3.0-x86_64"
-        size: 93572319
-        sha256pre: "85fa03b4a5002ce2"
-      "830635403":
-        name: "selkies-2.3.0-py3-none-manylinux_2_17_x86_64.whl"
-        size: 46967813
-        sha256pre: "3f1a7ac9c66ba15d"
-      "830635404":
-        name: "selkies-2.3.0-amd64.deb"
-        size: 33969336
-        sha256pre: "a382ebe860d14fb2"
-      "830635405":
-        name: "selkies-2.3.0-py3-none-musllinux_1_2_x86_64.whl"
-        size: 47557823
-        sha256pre: "f147f83ca03ad462"
-      "830635406":
-        name: "selkies-2.3.0-reference.tar.gz"
-        size: 21823516
-        sha256pre: "b7306c7f99e5a122"
-      "830635407":
-        name: "selkies-2.3.0-x86_64-linux-musl.tar.gz"
-        size: 47700849
-        sha256pre: "6efbe1f0486955fe"
-      "830635410":
-        name: "pixelflux-2.3.0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 14795480
-        sha256pre: "94d286ded60b2c83"
-      "830635411":
-        name: "selkies-2.3.0-aarch64"
-        size: 75862223
-        sha256pre: "282a1f4dbdaef468"
-      "830635412":
-        name: "selkies-2.3.0-aarch64-linux-gnu.tar.gz"
-        size: 45083679
-        sha256pre: "5c27fa6a4d2ebda7"
-      "830635413":
-        name: "selkies-2.3.0-aarch64-linux-musl.tar.gz"
-        size: 45026906
-        sha256pre: "f44130dac0df1304"
-      "830635414":
-        name: "pixelflux-2.3.0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 14946368
-        sha256pre: "8c2938ff453a608d"
-      "830635415":
-        name: "selkies-2.3.0-x86_64.pkg.tar.zst"
-        size: 45816220
-        sha256pre: "4f389c6af5a1c1cf"
-      "830635416":
-        name: "selkies-2.3.0-aarch64-musl"
-        size: 75964591
-        sha256pre: "aea3754c5479c322"
-      "830635417":
-        name: "pixelflux-2.3.0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 15999334
-        sha256pre: "d9fd56b76aa3a180"
-      "830635419":
-        name: "selkies-2.3.0-py3-none-musllinux_1_2_aarch64.whl"
-        size: 44900864
-        sha256pre: "c1cfcea374f920db"
-      "830635420":
-        name: "pixelflux-2.3.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 15269610
-        sha256pre: "989d424612b61ef0"
-      "830635421":
-        name: "pcmflux-2.3.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 1229889
-        sha256pre: "1fd3f6a7e27d20f8"
-      "830635422":
-        name: "pcmflux-2.3.0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 1386178
-        sha256pre: "2e68df507efd0c9e"
-      "830635423":
-        name: "selkies-2.3.0-aarch64.AppImage"
-        size: 42039816
-        sha256pre: "c7588eb06dddd40a"
-      "830635424":
-        name: "pcmflux-2.3.0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 1194879
-        sha256pre: "ba8b7a1abb0f6390"
-      "830635425":
-        name: "pcmflux-2.3.0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 1319617
-        sha256pre: "bba4685d7a936e87"
-      "830665671":
+      "907125124":
         name: "SHA256SUMS"
         size: 3248
-        sha256pre: "84ba03d0fcd9e84d"
-  "470147197":
-    tag: "a84dce3"
-    published_at: "2026-12-05T08:20:01Z"
+        sha256pre: "fe5d367abf7a67b4"
+      "907125125":
+        name: "selkies-2.3.1-aarch64-linux-gnu.tar.gz"
+        size: 45804499
+        sha256pre: "e5be93502429a7b5"
+      "907125126":
+        name: "pcmflux-2.3.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 1228147
+        sha256pre: "b60f408732176bec"
+      "907125127":
+        name: "pixelflux-2.3.1-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 15559984
+        sha256pre: "c745538ab9fda2d4"
+      "907125128":
+        name: "selkies-2.3.1-aarch64-linux-musl.tar.gz"
+        size: 45756540
+        sha256pre: "89641aec6fb53556"
+      "907125129":
+        name: "pcmflux-2.3.1-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 1317105
+        sha256pre: "680dd394b3d01db6"
+      "907125130":
+        name: "selkies-2.3.1-amd64.deb"
+        size: 34456980
+        sha256pre: "65573350b25c8814"
+      "907125131":
+        name: "pcmflux-2.3.1-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 1192432
+        sha256pre: "e774986dec1326c0"
+      "907125132":
+        name: "selkies-2.3.1-aarch64"
+        size: 77241583
+        sha256pre: "a1c86acbe2beb727"
+      "907125133":
+        name: "pixelflux-2.3.1-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 15125464
+        sha256pre: "be14323cf7e3480d"
+      "907125135":
+        name: "pixelflux-2.3.1-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 16306997
+        sha256pre: "e46fcc805338cb69"
+      "907125136":
+        name: "selkies-2.3.1-aarch64.apk"
+        size: 45673338
+        sha256pre: "020ce6bb135e9c24"
+      "907125137":
+        name: "selkies-2.3.1-x86_64"
+        size: 95103470
+        sha256pre: "690cb3291f0779ce"
+      "907125138":
+        name: "selkies-2.3.1-aarch64.rpm"
+        size: 34400579
+        sha256pre: "7b0a97492b147a24"
+      "907125139":
+        name: "selkies-2.3.1-py3-none-musllinux_1_2_x86_64.whl"
+        size: 48277448
+        sha256pre: "c287735fc1afe682"
+      "907125140":
+        name: "selkies-2.3.1-x86_64.rpm"
+        size: 34518525
+        sha256pre: "939a92b5fc83a8ca"
+      "907125141":
+        name: "selkies-2.3.1-x86_64.apk"
+        size: 48208538
+        sha256pre: "a00217b1f355b9c5"
+      "907125143":
+        name: "selkies-2.3.1-py3-none-manylinux_2_17_x86_64.whl"
+        size: 47687853
+        sha256pre: "45fc758788f7e2dc"
+      "907125144":
+        name: "selkies-2.3.1-x86_64.AppImage"
+        size: 44595704
+        sha256pre: "c91d712f501ec8c5"
+      "907125145":
+        name: "selkies-2.3.1-x86_64.pkg.tar.zst"
+        size: 46494637
+        sha256pre: "50f91996c54a739f"
+      "907125146":
+        name: "selkies-2.3.1-x86_64-linux-gnu.tar.gz"
+        size: 47834777
+        sha256pre: "2b8d365558fbbe7f"
+      "907125147":
+        name: "selkies-2.3.1-py3-none-musllinux_1_2_aarch64.whl"
+        size: 45626314
+        sha256pre: "6ad3c11508462273"
+      "907125148":
+        name: "pcmflux-2.3.1-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 1384030
+        sha256pre: "ed1615826ab7f73f"
+      "907125149":
+        name: "selkies-2.3.1.tar.gz"
+        size: 6539031
+        sha256pre: "b253093c104fa392"
+      "907125151":
+        name: "selkies-2.3.1-reference.tar.gz"
+        size: 23044511
+        sha256pre: "6f25a5bbdb1e20ac"
+      "907125152":
+        name: "selkies-2.3.1-x86_64-musl"
+        size: 96758421
+        sha256pre: "a5b3fa15f7355b86"
+      "907125153":
+        name: "selkies-2.3.1-x86_64-linux-musl.tar.gz"
+        size: 48425088
+        sha256pre: "a57ce6f3ffde2329"
+      "907125155":
+        name: "selkies-2.3.1-aarch64.AppImage"
+        size: 42674696
+        sha256pre: "53bcb37525b84d5a"
+      "907125156":
+        name: "selkies-2.3.1-py3-none-manylinux_2_28_aarch64.whl"
+        size: 45657329
+        sha256pre: "2fc92c92c501a74f"
+      "907125157":
+        name: "selkies-2.3.1-aarch64-musl"
+        size: 77412036
+        sha256pre: "8ccafcf6ef0b2ef8"
+      "907125160":
+        name: "selkies-2.3.1-arm64.deb"
+        size: 29771368
+        sha256pre: "ae1b9d97a7d858c6"
+      "907125161":
+        name: "pixelflux-2.3.1-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 15286035
+        sha256pre: "ca647e183e0a1dcb"
+  "489526570":
+    tag: "8b41f40"
+    published_at: "2026-12-19T23:02:52Z"
     prerelease: true
     assets:
-      "835864371":
-        name: "selkies-0.0.0.dev0-x86_64.apk"
-        size: 47512621
-        sha256pre: "e024702d1569efac"
-      "835864372":
-        name: "selkies-0.0.0.dev0-x86_64.AppImage"
-        size: 43981304
-        sha256pre: "49d57dcf7982e792"
-      "835864373":
-        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
-        size: 47146179
-        sha256pre: "ab821b560a4a3d93"
-      "835864375":
-        name: "selkies-0.0.0.dev0-amd64.deb"
-        size: 34000956
-        sha256pre: "694ff94603b82607"
-      "835864376":
-        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
-        size: 45840926
-        sha256pre: "318d42f54f5f46c2"
-      "835864377":
-        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
-        size: 47734362
-        sha256pre: "3ad9f8ccb1c7e71c"
-      "835864378":
-        name: "selkies-0.0.0.dev0-arm64.deb"
-        size: 29223048
-        sha256pre: "0db6b6f47e70b56b"
-      "835864379":
-        name: "selkies-0.0.0.dev0.tar.gz"
-        size: 6272936
-        sha256pre: "a50d1235d37e1d07"
-      "835864380":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
-        size: 47591338
-        sha256pre: "882f5b9df3f2d0d6"
-      "835864381":
-        name: "selkies-0.0.0.dev0-x86_64.rpm"
-        size: 34058805
-        sha256pre: "64ff57d9e65ea622"
-      "835864382":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
-        size: 44989373
-        sha256pre: "f813366836d0332f"
-      "835864383":
-        name: "selkies-0.0.0.dev0-x86_64-musl"
-        size: 95326001
-        sha256pre: "b4f74842cf1ef6cf"
-      "835864384":
-        name: "selkies-0.0.0.dev0-aarch64.AppImage"
-        size: 42088968
-        sha256pre: "0642f62094299bd8"
-      "835864385":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 1386319
-        sha256pre: "77438dc884e08a69"
-      "835864386":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 1229978
-        sha256pre: "f86145ea03a8c2b3"
-      "835864387":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
-        size: 47004965
-        sha256pre: "2fca0e3704f92af4"
-      "835864388":
-        name: "selkies-0.0.0.dev0-x86_64"
-        size: 93688528
-        sha256pre: "83de4fbef206f8a3"
-      "835864389":
-        name: "selkies-0.0.0.dev0-aarch64.rpm"
-        size: 33820020
-        sha256pre: "423bd8063b892361"
-      "835864390":
+      "908081652":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 15293532
+        sha256pre: "da7775f85d74bd4e"
+      "908081653":
         name: "SHA256SUMS"
         size: 3301
-        sha256pre: "fb939a72519d0d19"
-      "835864391":
-        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
-        size: 45122946
-        sha256pre: "7503ac06da3e1f69"
-      "835864392":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 1194999
-        sha256pre: "1760426bcee5e5c0"
-      "835864394":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 15278043
-        sha256pre: "dba947e576548e59"
-      "835864395":
-        name: "selkies-0.0.0.dev0-aarch64"
-        size: 75928487
-        sha256pre: "bbd2e289ff1b3bcd"
-      "835864396":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 1319862
-        sha256pre: "e1e0b2fadcc4e2cb"
-      "835864397":
+        sha256pre: "05587cde0b81e680"
+      "908081654":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 1384163
+        sha256pre: "c545dd28f6d1f28d"
+      "908081655":
         name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 16008110
-        sha256pre: "d4cb0c9c44c9924d"
-      "835864398":
-        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
-        size: 45060502
-        sha256pre: "912aefd24a9eb91f"
-      "835864399":
+        size: 16314590
+        sha256pre: "c29307c5ac111563"
+      "908081656":
+        name: "selkies-0.0.0.dev0-arm64.deb"
+        size: 29812228
+        sha256pre: "35b135ac69aa2540"
+      "908081657":
+        name: "selkies-0.0.0.dev0-aarch64"
+        size: 77568513
+        sha256pre: "976d960769c105f9"
+      "908081658":
+        name: "selkies-0.0.0.dev0-aarch64.AppImage"
+        size: 42883592
+        sha256pre: "50ddbaea210cbd91"
+      "908081659":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 15565740
+        sha256pre: "3253416b7288a49e"
+      "908081660":
         name: "selkies-0.0.0.dev0-aarch64-musl"
-        size: 76093200
-        sha256pre: "a0d1e4f1208c3590"
-      "835864400":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
-        size: 44942275
-        sha256pre: "3945038bf321ed88"
-      "835864401":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 14802293
-        sha256pre: "a8d818d87525aa8c"
-      "835864402":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 14954994
-        sha256pre: "d8ffe0fe0883b01c"
-      "835864403":
+        size: 77736610
+        sha256pre: "c10403bd23f5d5ee"
+      "908081661":
         name: "selkies-0.0.0.dev0-aarch64.apk"
-        size: 44985264
-        sha256pre: "ca0148d9ed2ed486"
-  "470416389":
-    tag: "a4de824"
-    published_at: "2026-12-05T15:09:50Z"
+        size: 45851459
+        sha256pre: "3f6842d59fee86b8"
+      "908081662":
+        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
+        size: 45936259
+        sha256pre: "ad74662952f40e21"
+      "908081663":
+        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
+        size: 45988423
+        sha256pre: "56db53236dfeaf01"
+      "908081664":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 1228245
+        sha256pre: "41968ef380c28ac5"
+      "908081665":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 15134653
+        sha256pre: "9e3a772c4f7df695"
+      "908081666":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 1192535
+        sha256pre: "beccdd3382372434"
+      "908081668":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
+        size: 47880716
+        sha256pre: "2fcf6e29a0fde34a"
+      "908081669":
+        name: "selkies-0.0.0.dev0-aarch64.rpm"
+        size: 34451694
+        sha256pre: "25072863a4b54baf"
+      "908081670":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
+        size: 48477256
+        sha256pre: "c195ac7305f1b815"
+      "908081671":
+        name: "selkies-0.0.0.dev0-amd64.deb"
+        size: 34577944
+        sha256pre: "88fec57fa2222a71"
+      "908081672":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
+        size: 45844624
+        sha256pre: "a891e286106d0d54"
+      "908081673":
+        name: "selkies-0.0.0.dev0-x86_64.apk"
+        size: 48398201
+        sha256pre: "f46be9dcd958575a"
+      "908081674":
+        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
+        size: 48618038
+        sha256pre: "c0ef6cc45a409d7b"
+      "908081675":
+        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
+        size: 46681016
+        sha256pre: "1ac8beb6b675769d"
+      "908081676":
+        name: "selkies-0.0.0.dev0-x86_64-musl"
+        size: 97133822
+        sha256pre: "fcf583c6ac47519d"
+      "908081677":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
+        size: 45811402
+        sha256pre: "659365965a1ab205"
+      "908081679":
+        name: "selkies-0.0.0.dev0.tar.gz"
+        size: 6613767
+        sha256pre: "599a4191a241d9ec"
+      "908081681":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 1317164
+        sha256pre: "5c6d822847c696c4"
+      "908081682":
+        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
+        size: 48019800
+        sha256pre: "a2927878de945aa5"
+      "908081683":
+        name: "selkies-0.0.0.dev0-x86_64"
+        size: 95466406
+        sha256pre: "85b1766c4760fff0"
+      "908081684":
+        name: "selkies-0.0.0.dev0-x86_64.AppImage"
+        size: 44763640
+        sha256pre: "83454f8a5b2bd6a8"
+      "908081686":
+        name: "selkies-0.0.0.dev0-x86_64.rpm"
+        size: 34637201
+        sha256pre: "ec2b9d0f2f5f1ad9"
+  "489718876":
+    tag: "708e996"
+    published_at: "2026-12-20T04:56:08Z"
     prerelease: true
     assets:
-      "837121194":
-        name: "selkies-0.0.0.dev0-x86_64.AppImage"
-        size: 43977208
-        sha256pre: "bbf3ede6479af7d7"
-      "837121195":
-        name: "selkies-0.0.0.dev0-x86_64.apk"
-        size: 47515976
-        sha256pre: "239ddaf3b385caf0"
-      "837121196":
-        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
-        size: 47732814
-        sha256pre: "7f994c89b27a8005"
-      "837121197":
-        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
-        size: 47142423
-        sha256pre: "da54e6d2afa68ac8"
-      "837121198":
-        name: "selkies-0.0.0.dev0-x86_64.rpm"
-        size: 34060325
-        sha256pre: "5d121b1a85d72335"
-      "837121200":
+      "909104739":
+        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
+        size: 45936706
+        sha256pre: "c833b2cfd1a7c80a"
+      "909104741":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 1384163
+        sha256pre: "c64ff275b6084f05"
+      "909104742":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 15293536
+        sha256pre: "697ef644ed5025c8"
+      "909104743":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 1317164
+        sha256pre: "c9b25acc91574aa1"
+      "909104744":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 1228245
+        sha256pre: "b720b6e1f221ea44"
+      "909104745":
+        name: "selkies-0.0.0.dev0-aarch64"
+        size: 77568513
+        sha256pre: "7c22bead25aef58c"
+      "909104746":
+        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
+        size: 45991735
+        sha256pre: "9724b9d4a3ade837"
+      "909104747":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
+        size: 47881399
+        sha256pre: "edeb07cf4a85d3de"
+      "909104748":
         name: "SHA256SUMS"
         size: 3301
-        sha256pre: "1456105d3b7aca28"
-      "837121201":
-        name: "selkies-0.0.0.dev0-x86_64"
-        size: 93691760
-        sha256pre: "2edd60933d6cbb02"
-      "837121202":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
-        size: 44944060
-        sha256pre: "92955beb0b4ee332"
-      "837121203":
-        name: "selkies-0.0.0.dev0.tar.gz"
-        size: 6274785
-        sha256pre: "430980c0dd5db902"
-      "837121204":
-        name: "selkies-0.0.0.dev0-x86_64-musl"
-        size: 95330096
-        sha256pre: "b71530208b9fd089"
-      "837121205":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
-        size: 47006918
-        sha256pre: "76b079904aa1230e"
-      "837121206":
-        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
-        size: 45063422
-        sha256pre: "04ef14854c4ea78f"
-      "837121207":
+        sha256pre: "48f2b0dd4966e0f2"
+      "909104749":
         name: "selkies-0.0.0.dev0-arm64.deb"
-        size: 29226008
-        sha256pre: "df431416a34c6bd3"
-      "837121208":
-        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
-        size: 45842327
-        sha256pre: "8f43422159b7ef31"
-      "837121209":
-        name: "selkies-0.0.0.dev0-aarch64.apk"
-        size: 44984035
-        sha256pre: "064079534d541418"
-      "837121211":
-        name: "selkies-0.0.0.dev0-aarch64-musl"
-        size: 76093200
-        sha256pre: "d9e152b45290886b"
-      "837121212":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 1319862
-        sha256pre: "a738f59f484e00b9"
-      "837121213":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 16008415
-        sha256pre: "244ebdc5fa1e81a1"
-      "837121214":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 14954991
-        sha256pre: "7b93d7dbd169423d"
-      "837121215":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 14802281
-        sha256pre: "a32972056bf4f437"
-      "837121216":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
-        size: 44992703
-        sha256pre: "9fc8458cf444fbd1"
-      "837121217":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
-        size: 47596014
-        sha256pre: "a7585d2792a034c8"
-      "837121218":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 1229978
-        sha256pre: "c7d133403dece4f6"
-      "837121221":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 15278501
-        sha256pre: "f602b7fda5b8901d"
-      "837121222":
-        name: "selkies-0.0.0.dev0-aarch64.rpm"
-        size: 33819345
-        sha256pre: "40c87be92679a860"
-      "837121223":
-        name: "selkies-0.0.0.dev0-amd64.deb"
-        size: 34005896
-        sha256pre: "32c06d456b6b1584"
-      "837121224":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 1386319
-        sha256pre: "7c1fc83af11ffe4a"
-      "837121225":
-        name: "selkies-0.0.0.dev0-aarch64.AppImage"
-        size: 42093064
-        sha256pre: "522b5b40bedf9faa"
-      "837121226":
-        name: "selkies-0.0.0.dev0-aarch64"
-        size: 75928487
-        sha256pre: "2928b5ed8c9fb2bb"
-      "837121227":
+        size: 29819288
+        sha256pre: "97df9bb97817c89f"
+      "909104750":
         name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 1194999
-        sha256pre: "278c511072257530"
-      "837121228":
-        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
-        size: 45124571
-        sha256pre: "588c566d3690cbf1"
-  "470498141":
-    tag: "3689887"
-    published_at: "2026-12-05T17:06:56Z"
+        size: 1192535
+        sha256pre: "03ce6999818f2582"
+      "909104751":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 15134651
+        sha256pre: "c8b56830631730d0"
+      "909104752":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 15565736
+        sha256pre: "e656cdaf3260c701"
+      "909104753":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
+        size: 45845081
+        sha256pre: "203817e57182b6db"
+      "909104754":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 16314587
+        sha256pre: "34867c5aefdff1c0"
+      "909104755":
+        name: "selkies-0.0.0.dev0-x86_64"
+        size: 95470502
+        sha256pre: "16be47c81b63446f"
+      "909104756":
+        name: "selkies-0.0.0.dev0-aarch64.apk"
+        size: 45851856
+        sha256pre: "4046bbe5def9a6e7"
+      "909104757":
+        name: "selkies-0.0.0.dev0-aarch64.AppImage"
+        size: 42887688
+        sha256pre: "a20a3bf5a662c7b7"
+      "909104758":
+        name: "selkies-0.0.0.dev0-aarch64.rpm"
+        size: 34451750
+        sha256pre: "5c29c51f87c53fc9"
+      "909104759":
+        name: "selkies-0.0.0.dev0-aarch64-musl"
+        size: 77736609
+        sha256pre: "61f359981458911d"
+      "909104760":
+        name: "selkies-0.0.0.dev0.tar.gz"
+        size: 6613967
+        sha256pre: "3078f330d1eca9f2"
+      "909104761":
+        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
+        size: 48617847
+        sha256pre: "285f9e8508ee41a3"
+      "909104762":
+        name: "selkies-0.0.0.dev0-amd64.deb"
+        size: 34581556
+        sha256pre: "8f03cafbe454561e"
+      "909104763":
+        name: "selkies-0.0.0.dev0-x86_64.apk"
+        size: 48400320
+        sha256pre: "1c753cb5eb12f58a"
+      "909104764":
+        name: "selkies-0.0.0.dev0-x86_64-musl"
+        size: 97133822
+        sha256pre: "7dfebd2719e44a04"
+      "909104765":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
+        size: 45811657
+        sha256pre: "b5ba6753f46a6887"
+      "909104766":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
+        size: 48477740
+        sha256pre: "16746602d7c07ac1"
+      "909104767":
+        name: "selkies-0.0.0.dev0-x86_64.rpm"
+        size: 34642349
+        sha256pre: "55573cda0768c15f"
+      "909104768":
+        name: "selkies-0.0.0.dev0-x86_64.AppImage"
+        size: 44771832
+        sha256pre: "671efdd63158b65b"
+      "909104770":
+        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
+        size: 46683496
+        sha256pre: "6e2a17e8231f4d91"
+      "909104771":
+        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
+        size: 48020546
+        sha256pre: "07d5c89f1f7cc7e8"
+  "489916055":
+    tag: "491368d"
+    published_at: "2026-12-20T10:29:07Z"
     prerelease: true
     assets:
-      "837499517":
-        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
-        size: 45841793
-        sha256pre: "7f4b97ae9be88676"
-      "837499518":
-        name: "selkies-0.0.0.dev0-x86_64"
-        size: 93691759
-        sha256pre: "1a305fcc269bcb86"
-      "837499519":
-        name: "selkies-0.0.0.dev0.tar.gz"
-        size: 6274842
-        sha256pre: "2b6afc02f0da3a86"
-      "837499520":
-        name: "selkies-0.0.0.dev0-x86_64.AppImage"
-        size: 43981304
-        sha256pre: "0319c7de8d2d318f"
-      "837499521":
-        name: "selkies-0.0.0.dev0-x86_64.rpm"
-        size: 34057133
-        sha256pre: "aae7113f6aa984c8"
-      "837499523":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
-        size: 47596025
-        sha256pre: "7a30153792067009"
-      "837499524":
-        name: "selkies-0.0.0.dev0-x86_64-musl"
-        size: 95330096
-        sha256pre: "0bf19637aa17a755"
-      "837499525":
-        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
-        size: 47145701
-        sha256pre: "185e816f60fe00fd"
-      "837499526":
-        name: "selkies-0.0.0.dev0-x86_64.apk"
-        size: 47515800
-        sha256pre: "7f7b83f34caa296b"
-      "837499527":
-        name: "selkies-0.0.0.dev0-arm64.deb"
-        size: 29216700
-        sha256pre: "acff30a7ae2b5746"
-      "837499528":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
-        size: 47006927
-        sha256pre: "b183d59820dbd37c"
-      "837499529":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
-        size: 44944534
-        sha256pre: "dbbcf30ef30f796b"
-      "837499530":
-        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
-        size: 47730984
-        sha256pre: "7b82d4547b707499"
-      "837499532":
-        name: "selkies-0.0.0.dev0-aarch64"
-        size: 75928487
-        sha256pre: "ffbd0c8913763a9e"
-      "837499533":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
-        size: 44991885
-        sha256pre: "8361a7b299536b91"
-      "837499534":
-        name: "selkies-0.0.0.dev0-aarch64.rpm"
-        size: 33822981
-        sha256pre: "1cf9047bdf796bf9"
-      "837499535":
+      "910143106":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 1317164
+        sha256pre: "ff587f0a974929de"
+      "910143107":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 1384163
+        sha256pre: "6928a3e90377dec5"
+      "910143108":
+        name: "selkies-0.0.0.dev0-aarch64-musl"
+        size: 77736701
+        sha256pre: "9497acb086e3b1cf"
+      "910143109":
         name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
-        size: 45125185
-        sha256pre: "8eb0d04aa3bb7045"
-      "837499536":
-        name: "selkies-0.0.0.dev0-aarch64.AppImage"
-        size: 42088968
-        sha256pre: "e7bddcc8af8d1170"
-      "837499537":
-        name: "selkies-0.0.0.dev0-amd64.deb"
-        size: 33997712
-        sha256pre: "261458f02e77f6d3"
-      "837499538":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 1194999
-        sha256pre: "e96528589a30d07e"
-      "837499539":
-        name: "selkies-0.0.0.dev0-aarch64.apk"
-        size: 44985089
-        sha256pre: "bfe7a44e4b1acc4a"
-      "837499540":
+        size: 45987486
+        sha256pre: "d9d4ada72d6f3ef0"
+      "910143110":
+        name: "selkies-0.0.0.dev0-arm64.deb"
+        size: 29819144
+        sha256pre: "52c4c82270c710a3"
+      "910143111":
         name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 15278501
-        sha256pre: "bab5d172e0f3c34f"
-      "837499541":
+        size: 15563700
+        sha256pre: "e24054445cd5726d"
+      "910143113":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 15132763
+        sha256pre: "ac60db18d2b92e89"
+      "910143114":
+        name: "selkies-0.0.0.dev0-x86_64-musl"
+        size: 97129603
+        sha256pre: "60cf417564374d74"
+      "910143115":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
+        size: 47880753
+        sha256pre: "6c67b6e6a4b9066a"
+      "910143116":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 1192535
+        sha256pre: "78107d1e26cfbc50"
+      "910143117":
+        name: "selkies-0.0.0.dev0-aarch64.rpm"
+        size: 34447449
+        sha256pre: "d91b121055db08d9"
+      "910143118":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 16312831
+        sha256pre: "4ed6b74cc18efa13"
+      "910143119":
+        name: "selkies-0.0.0.dev0-amd64.deb"
+        size: 34585692
+        sha256pre: "e0216b635908541d"
+      "910143121":
+        name: "selkies-0.0.0.dev0-x86_64"
+        size: 95471727
+        sha256pre: "011b0164929a755c"
+      "910143123":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
+        size: 45811454
+        sha256pre: "9aeb2a94f2c3a7bd"
+      "910143124":
+        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
+        size: 48021300
+        sha256pre: "fd3a5e657de2d690"
+      "910143125":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
+        size: 45846055
+        sha256pre: "ba72490458627cdf"
+      "910143126":
+        name: "selkies-0.0.0.dev0-aarch64"
+        size: 77568790
+        sha256pre: "bcd76e188e9c0f8d"
+      "910143127":
+        name: "selkies-0.0.0.dev0.tar.gz"
+        size: 6614023
+        sha256pre: "734ef37a2f16a023"
+      "910143128":
+        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
+        size: 48616921
+        sha256pre: "49363c91468d8c61"
+      "910143129":
+        name: "selkies-0.0.0.dev0-aarch64.apk"
+        size: 45856049
+        sha256pre: "ef59f05a9a880f6a"
+      "910143130":
         name: "SHA256SUMS"
         size: 3301
-        sha256pre: "fd1ec70295f0eb0c"
-      "837499542":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 16008418
-        sha256pre: "e8edb5f463a51d16"
-      "837499543":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 1229978
-        sha256pre: "7668169f0523d8a5"
-      "837499544":
+        sha256pre: "794a8ab70079a727"
+      "910143131":
+        name: "selkies-0.0.0.dev0-x86_64.rpm"
+        size: 34644241
+        sha256pre: "3e5a457c52ffa9da"
+      "910143132":
+        name: "selkies-0.0.0.dev0-x86_64.apk"
+        size: 48398659
+        sha256pre: "c6e1d1a6634d3a70"
+      "910143133":
+        name: "selkies-0.0.0.dev0-x86_64.AppImage"
+        size: 44796408
+        sha256pre: "50db7f1433e14e97"
+      "910143134":
         name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
-        size: 45063770
-        sha256pre: "7e227b997ede9873"
-      "837499545":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 1319862
-        sha256pre: "29278ce4aacb28a4"
-      "837499546":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 14802289
-        sha256pre: "440e7cc070e67094"
-      "837499547":
-        name: "selkies-0.0.0.dev0-aarch64-musl"
-        size: 76093200
-        sha256pre: "d5a8059079da4cf4"
-      "837499549":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 1386319
-        sha256pre: "05a7ab42bab0f8e5"
-      "837499573":
+        size: 45938640
+        sha256pre: "9d6c34ee5cee14f3"
+      "910143135":
         name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 14954992
-        sha256pre: "d2f71f619539f3f4"
-  "470625215":
-    tag: "6b2eca7"
-    published_at: "2026-12-05T20:12:24Z"
+        size: 15293788
+        sha256pre: "8d17d5214fc6da42"
+      "910143136":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 1228245
+        sha256pre: "661ac895be9dff3f"
+      "910143139":
+        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
+        size: 46683437
+        sha256pre: "4df6184be6e440a5"
+      "910143140":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
+        size: 48475597
+        sha256pre: "efe4a2085ec4f1fe"
+      "910143141":
+        name: "selkies-0.0.0.dev0-aarch64.AppImage"
+        size: 42867208
+        sha256pre: "0e575f0cd59e24bc"
+  "490069891":
+    tag: "a585828"
+    published_at: "2026-12-20T13:55:54Z"
     prerelease: true
     assets:
-      "838082492":
-        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
-        size: 45128024
-        sha256pre: "91ee5a8d2cb8a7b8"
-      "838082493":
-        name: "selkies-0.0.0.dev0-x86_64.apk"
-        size: 47522768
-        sha256pre: "e72ffa141919ebc0"
-      "838082494":
-        name: "selkies-0.0.0.dev0-x86_64-musl"
-        size: 95346482
-        sha256pre: "72765b0885c23ba5"
-      "838082495":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
-        size: 44996584
-        sha256pre: "254192f7f53de92e"
-      "838082496":
-        name: "selkies-0.0.0.dev0-aarch64.AppImage"
-        size: 42097160
-        sha256pre: "df851cbcd46b8ea6"
-      "838082498":
-        name: "selkies-0.0.0.dev0-x86_64.AppImage"
-        size: 43985400
-        sha256pre: "0d471ebca7137375"
-      "838082499":
+      "910911248":
         name: "SHA256SUMS"
         size: 3301
-        sha256pre: "8a0c199dd71b1b78"
-      "838082500":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
-        size: 44953522
-        sha256pre: "44a3d5873e60f79c"
-      "838082501":
-        name: "selkies-0.0.0.dev0.tar.gz"
-        size: 6278757
-        sha256pre: "28de820aa0f9b54d"
-      "838082502":
-        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
-        size: 45068564
-        sha256pre: "15051cbeb912c094"
-      "838082503":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 14802295
-        sha256pre: "99b7773144e42113"
-      "838082504":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 14954993
-        sha256pre: "2a5d030e35901852"
-      "838082505":
-        name: "selkies-0.0.0.dev0-aarch64-musl"
-        size: 76093202
-        sha256pre: "9bb2a92aa8e73a75"
-      "838082506":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 1319862
-        sha256pre: "8f0e90980bcb6c15"
-      "838082507":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 16008418
-        sha256pre: "074a903347ec9f06"
-      "838082508":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 1229978
-        sha256pre: "adff91c95165721e"
-      "838082509":
+        sha256pre: "4a03f3a322a59262"
+      "910911250":
         name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 15278044
-        sha256pre: "9ec656a3dbd9871f"
-      "838082510":
-        name: "selkies-0.0.0.dev0-x86_64.rpm"
-        size: 34064141
-        sha256pre: "c21613eb4040ebcd"
-      "838082511":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 1386319
-        sha256pre: "6ba2d0c81c2f07c9"
-      "838082512":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 1194999
-        sha256pre: "0c055e997a9c11bf"
-      "838082513":
-        name: "selkies-0.0.0.dev0-aarch64"
-        size: 75928485
-        sha256pre: "79a4c96d21663286"
-      "838082519":
-        name: "selkies-0.0.0.dev0-x86_64"
-        size: 93708049
-        sha256pre: "bf24c0b890d49c9d"
-      "838082520":
-        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
-        size: 47153877
-        sha256pre: "024fc84d28ead53f"
-      "838082522":
-        name: "selkies-0.0.0.dev0-aarch64.apk"
-        size: 44989088
-        sha256pre: "911192bc36eea96e"
-      "838082526":
-        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
-        size: 47740448
-        sha256pre: "913e1b1fe2ce7498"
-      "838082527":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
-        size: 47011207
-        sha256pre: "bbc871db79905519"
-      "838082528":
-        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
-        size: 45846575
-        sha256pre: "8e5587e2e9e2a08a"
-      "838082529":
-        name: "selkies-0.0.0.dev0-aarch64.rpm"
-        size: 33827361
-        sha256pre: "0271a2777ff77586"
-      "838082531":
+        size: 15631293
+        sha256pre: "697abff9a47aa652"
+      "910911253":
+        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
+        size: 46011114
+        sha256pre: "22a0c795f9ab3def"
+      "910911254":
         name: "selkies-0.0.0.dev0-amd64.deb"
-        size: 34004356
-        sha256pre: "7818baeaf2c4dd8a"
-      "838082532":
+        size: 34633460
+        sha256pre: "09027e00332ca824"
+      "910911255":
         name: "selkies-0.0.0.dev0-arm64.deb"
-        size: 29221088
-        sha256pre: "8474c4a76658f18a"
-      "838082536":
+        size: 29895036
+        sha256pre: "6f3d0a38bea42eea"
+      "910911256":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 1228245
+        sha256pre: "3b40a9913597353f"
+      "910911257":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 15195680
+        sha256pre: "4d52d454ec4e8231"
+      "910911258":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 15358164
+        sha256pre: "f3f0a947f87ee623"
+      "910911260":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 1192535
+        sha256pre: "17d144d601f0c41e"
+      "910911261":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 1317164
+        sha256pre: "850f8a6d4b5aa024"
+      "910911262":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 16379978
+        sha256pre: "d297e606960ea07d"
+      "910911263":
         name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
-        size: 47603405
-        sha256pre: "cf729ce1426fa2e3"
-  "470870487":
-    tag: "b16325b"
-    published_at: "2026-12-06T03:34:12Z"
+        size: 48552593
+        sha256pre: "153790ae9ba1420f"
+      "910911264":
+        name: "selkies-0.0.0.dev0.tar.gz"
+        size: 6624369
+        sha256pre: "1f202e8780c37552"
+      "910911265":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
+        size: 47959855
+        sha256pre: "132d4aaab07e23a6"
+      "910911266":
+        name: "selkies-0.0.0.dev0-x86_64"
+        size: 95661738
+        sha256pre: "8a71047b37519a55"
+      "910911267":
+        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
+        size: 46061769
+        sha256pre: "553bc20b4a7f856c"
+      "910911269":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 1384163
+        sha256pre: "c1c285206fcc7a85"
+      "910911270":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
+        size: 45883695
+        sha256pre: "b3b5533a919276bc"
+      "910911271":
+        name: "selkies-0.0.0.dev0-aarch64.apk"
+        size: 45933064
+        sha256pre: "f7233a6a21d26f2e"
+      "910911272":
+        name: "selkies-0.0.0.dev0-aarch64.rpm"
+        size: 34534840
+        sha256pre: "b104ba684c72c3b3"
+      "910911273":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
+        size: 45919173
+        sha256pre: "a1ff3699c4c3e4db"
+      "910911274":
+        name: "selkies-0.0.0.dev0-aarch64.AppImage"
+        size: 42940936
+        sha256pre: "f09602ac570d6a0e"
+      "910911275":
+        name: "selkies-0.0.0.dev0-aarch64"
+        size: 77765366
+        sha256pre: "41260e8075915f9d"
+      "910911276":
+        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
+        size: 48103946
+        sha256pre: "197a937d9ad283f7"
+      "910911278":
+        name: "selkies-0.0.0.dev0-x86_64-musl"
+        size: 97322117
+        sha256pre: "d330ed25de2c2d90"
+      "910911279":
+        name: "selkies-0.0.0.dev0-x86_64.AppImage"
+        size: 44845560
+        sha256pre: "07a168a4a92644c8"
+      "910911280":
+        name: "selkies-0.0.0.dev0-x86_64.apk"
+        size: 48480856
+        sha256pre: "4283577291828cb0"
+      "910911283":
+        name: "selkies-0.0.0.dev0-x86_64.rpm"
+        size: 34688289
+        sha256pre: "8dcefc8fa33e775c"
+      "910911284":
+        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
+        size: 48700141
+        sha256pre: "4a8e1413df040ff2"
+      "910911285":
+        name: "selkies-0.0.0.dev0-aarch64-musl"
+        size: 77867764
+        sha256pre: "57d177d3ce7c0660"
+      "910911287":
+        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
+        size: 46753369
+        sha256pre: "fd75c967661fcb3b"
+  "490273576":
+    tag: "46aed86"
+    published_at: "2026-12-20T18:08:42Z"
     prerelease: true
     assets:
-      "839332364":
-        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
-        size: 47740799
-        sha256pre: "c3776a1460740a82"
-      "839332366":
-        name: "selkies-0.0.0.dev0.tar.gz"
-        size: 6281011
-        sha256pre: "acb9c8dae063eec9"
-      "839332367":
-        name: "selkies-0.0.0.dev0-x86_64.rpm"
-        size: 34066801
-        sha256pre: "34e12a6782837793"
-      "839332368":
-        name: "selkies-0.0.0.dev0-x86_64.AppImage"
-        size: 43989496
-        sha256pre: "3ec895d89a2b8db4"
-      "839332369":
-        name: "selkies-0.0.0.dev0-x86_64-musl"
-        size: 95346481
-        sha256pre: "e900310a918b5be0"
-      "839332370":
-        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
-        size: 47152077
-        sha256pre: "2094396c6a05d6b4"
-      "839332371":
+      "911911213":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 1228245
+        sha256pre: "7ed978f29a4a8d5c"
+      "911911214":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 1384163
+        sha256pre: "2b04e4d77521c51d"
+      "911911215":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
+        size: 16381828
+        sha256pre: "b925e9ee70d2a069"
+      "911911216":
         name: "selkies-0.0.0.dev0-x86_64.apk"
-        size: 47522206
-        sha256pre: "d02f236b349aaab4"
-      "839332373":
-        name: "selkies-0.0.0.dev0-x86_64"
-        size: 93708050
-        sha256pre: "c411603b4f1b5991"
-      "839332374":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
-        size: 47603412
-        sha256pre: "bd4b946566a1dd32"
-      "839332375":
-        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
-        size: 45846215
-        sha256pre: "695fa5ee76eedb40"
-      "839332376":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
-        size: 44996596
-        sha256pre: "d10c397ed39f41a3"
-      "839332377":
-        name: "selkies-0.0.0.dev0-aarch64.rpm"
-        size: 33827097
-        sha256pre: "2f896f2a06199237"
-      "839332378":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
-        size: 44953519
-        sha256pre: "a06f804a3fc6275d"
-      "839332379":
-        name: "selkies-0.0.0.dev0-arm64.deb"
-        size: 29226936
-        sha256pre: "fb5b751648eaa93e"
-      "839332381":
-        name: "selkies-0.0.0.dev0-aarch64.apk"
-        size: 44988786
-        sha256pre: "652bee722e66ad32"
-      "839332382":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
-        size: 47011544
-        sha256pre: "ac9d0b4f5780dae7"
-      "839332383":
+        size: 48501704
+        sha256pre: "ffd18c675a0142ba"
+      "911911217":
         name: "SHA256SUMS"
         size: 3301
-        sha256pre: "39e43b93dd2b56b5"
-      "839332384":
-        name: "selkies-0.0.0.dev0-aarch64"
-        size: 75928486
-        sha256pre: "93c015f5d1bb391e"
-      "839332385":
-        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
-        size: 45128974
-        sha256pre: "581d05b3ee0bff86"
-      "839332386":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 16008113
-        sha256pre: "1042986811bfa3cf"
-      "839332387":
-        name: "selkies-0.0.0.dev0-aarch64.AppImage"
-        size: 42097160
-        sha256pre: "534303fab4cf8ca5"
-      "839332388":
-        name: "selkies-0.0.0.dev0-amd64.deb"
-        size: 34011824
-        sha256pre: "10ef84dca74da144"
-      "839332389":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 14802284
-        sha256pre: "d9b6916ac86e4a3a"
-      "839332390":
-        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
-        size: 45069079
-        sha256pre: "b95b0b592de6b280"
-      "839332391":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 1194999
-        sha256pre: "fb71833c65597269"
-      "839332392":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 1229978
-        sha256pre: "79bfdae9a8d0b391"
-      "839332393":
+        sha256pre: "317c5a074a51d573"
+      "911911218":
+        name: "selkies-0.0.0.dev0-x86_64"
+        size: 95717480
+        sha256pre: "c0ad774327538a21"
+      "911911219":
+        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
+        size: 48131136
+        sha256pre: "a8ad7a436d8c354c"
+      "911911220":
         name: "selkies-0.0.0.dev0-aarch64-musl"
-        size: 76093202
-        sha256pre: "13da4c3451b298c7"
-      "839332395":
+        size: 77933303
+        sha256pre: "269c8a8d9612271d"
+      "911911221":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 1192535
+        sha256pre: "28ae800d77b14b0a"
+      "911911222":
         name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 15278493
-        sha256pre: "35ae86541072c5e7"
-      "839332396":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 1386319
-        sha256pre: "b07595c11b048752"
-      "839332397":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 14954986
-        sha256pre: "a39098104df3d872"
-      "839332400":
+        size: 15631880
+        sha256pre: "973ad2179a5af70d"
+      "911911223":
+        name: "selkies-0.0.0.dev0-aarch64.AppImage"
+        size: 42953224
+        sha256pre: "90a65f04a724902d"
+      "911911224":
+        name: "selkies-0.0.0.dev0-arm64.deb"
+        size: 29911356
+        sha256pre: "329466e194091ee2"
+      "911911225":
         name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 1319862
-        sha256pre: "d68244aec0f5d017"
-  "470900083":
-    tag: "9efa5c3"
-    published_at: "2026-12-06T04:33:31Z"
+        size: 1317164
+        sha256pre: "e8bc1884c41a98a4"
+      "911911226":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
+        size: 45942445
+        sha256pre: "d7b761a57dc439eb"
+      "911911227":
+        name: "selkies-0.0.0.dev0-x86_64-musl"
+        size: 97375363
+        sha256pre: "640c2f65a2ed4f61"
+      "911911228":
+        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
+        size: 46785701
+        sha256pre: "6dd0f384bc8eff58"
+      "911911229":
+        name: "selkies-0.0.0.dev0-aarch64"
+        size: 77765366
+        sha256pre: "26b785ad110c437e"
+      "911911230":
+        name: "selkies-0.0.0.dev0-aarch64.rpm"
+        size: 34545399
+        sha256pre: "06b5d1bc888b2f0b"
+      "911911232":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
+        size: 48576204
+        sha256pre: "05bb9f915fdf8838"
+      "911911233":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
+        size: 47985127
+        sha256pre: "54e02c996d615f4c"
+      "911911234":
+        name: "selkies-0.0.0.dev0.tar.gz"
+        size: 6635486
+        sha256pre: "dbd6e511e4cc20e6"
+      "911911235":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 15358484
+        sha256pre: "69480010e57e7742"
+      "911911236":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
+        size: 45906708
+        sha256pre: "6450ab8e8759b3e0"
+      "911911237":
+        name: "selkies-0.0.0.dev0-aarch64.apk"
+        size: 45950007
+        sha256pre: "2180dc84eb9f82a2"
+      "911911238":
+        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
+        size: 46036375
+        sha256pre: "b0e7a9bfe9aa41d5"
+      "911911239":
+        name: "selkies-0.0.0.dev0-x86_64.rpm"
+        size: 34708341
+        sha256pre: "7486d952b5bc2f6d"
+      "911911241":
+        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
+        size: 46086262
+        sha256pre: "e7699a62e6073452"
+      "911911242":
+        name: "selkies-0.0.0.dev0-amd64.deb"
+        size: 34644164
+        sha256pre: "89392fd48caa3faf"
+      "911911243":
+        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
+        size: 48723186
+        sha256pre: "3807d1dcfc3f52b0"
+      "911911244":
+        name: "selkies-0.0.0.dev0-x86_64.AppImage"
+        size: 44853752
+        sha256pre: "2288fd3ee7c91820"
+      "911911247":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 15196545
+        sha256pre: "d26b38a08053db6d"
+  "490451390":
+    tag: "35db467"
+    published_at: "2026-12-20T22:08:37Z"
     prerelease: true
     assets:
-      "839486996":
-        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
-        size: 45844707
-        sha256pre: "663b5dada9b701dd"
-      "839486999":
-        name: "selkies-0.0.0.dev0-x86_64.rpm"
-        size: 34064193
-        sha256pre: "a2d3d171e257df7e"
-      "839487000":
-        name: "selkies-0.0.0.dev0-x86_64"
-        size: 93708356
-        sha256pre: "814817eb477d5e99"
-      "839487001":
-        name: "selkies-0.0.0.dev0-x86_64.apk"
-        size: 47523040
-        sha256pre: "f73c6091705282d6"
-      "839487002":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
-        size: 47603479
-        sha256pre: "185431bc9fcc7fb7"
-      "839487003":
-        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
-        size: 47150306
-        sha256pre: "a54f63ed6472f810"
-      "839487004":
-        name: "selkies-0.0.0.dev0-aarch64.rpm"
-        size: 33831640
-        sha256pre: "727e51f58249d716"
-      "839487005":
-        name: "selkies-0.0.0.dev0-x86_64-musl"
-        size: 95346348
-        sha256pre: "0cb2eebf401230e8"
-      "839487007":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
-        size: 44954720
-        sha256pre: "9888946b0b7006b6"
-      "839487008":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
-        size: 44995036
-        sha256pre: "5fc398051dae9332"
-      "839487009":
-        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
-        size: 47739664
-        sha256pre: "bdd9e7b812549b3f"
-      "839487010":
-        name: "selkies-0.0.0.dev0-x86_64.AppImage"
-        size: 43981304
-        sha256pre: "ee6461a9a4611d7f"
-      "839487011":
-        name: "selkies-0.0.0.dev0.tar.gz"
-        size: 6282145
-        sha256pre: "4e708718c0e80462"
-      "839487012":
-        name: "selkies-0.0.0.dev0-amd64.deb"
-        size: 34006396
-        sha256pre: "2f036a94361caf25"
-      "839487013":
-        name: "selkies-0.0.0.dev0-aarch64.apk"
-        size: 44989333
-        sha256pre: "4ab3a69d66b499b4"
-      "839487015":
-        name: "selkies-0.0.0.dev0-arm64.deb"
-        size: 29236700
-        sha256pre: "125d53c4a5a933a2"
-      "839487016":
-        name: "selkies-0.0.0.dev0-aarch64.AppImage"
-        size: 42097160
-        sha256pre: "cea8d204d28867da"
-      "839487018":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
-        size: 47011484
-        sha256pre: "f1e48d957940f732"
-      "839487021":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 15278489
-        sha256pre: "bbbee33c5e7afdb8"
-      "839487022":
-        name: "selkies-0.0.0.dev0-aarch64-musl"
-        size: 76093349
-        sha256pre: "e5406259b4d05ddb"
-      "839487023":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 1319862
-        sha256pre: "854fea3703e1fc12"
-      "839487024":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 14954985
-        sha256pre: "2f148b23e315202b"
-      "839487025":
-        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
-        size: 45072902
-        sha256pre: "7622d76758f7558b"
-      "839487026":
-        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
-        size: 45133569
-        sha256pre: "4a326c80e900ef36"
-      "839487027":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 1194999
-        sha256pre: "9d856e51ce02ea61"
-      "839487028":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 1386319
-        sha256pre: "deea1d259ce58b0e"
-      "839487029":
+      "912770058":
         name: "SHA256SUMS"
         size: 3301
-        sha256pre: "e14b8fa5c95e4744"
-      "839487030":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 1229978
-        sha256pre: "5859faa89a85e844"
-      "839487031":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 16008417
-        sha256pre: "8bdb13f5cac78760"
-      "839487032":
-        name: "selkies-0.0.0.dev0-aarch64"
-        size: 75993753
-        sha256pre: "c9be6aaa55e20436"
-      "839487033":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 14802278
-        sha256pre: "3d3444f2feb7b422"
-  "470932374":
-    tag: "34a44aa"
-    published_at: "2026-12-06T05:37:32Z"
-    prerelease: true
-    assets:
-      "839653793":
-        name: "selkies-0.0.0.dev0-aarch64.AppImage"
-        size: 42101256
-        sha256pre: "35046470c813ffd6"
-      "839653794":
+        sha256pre: "1cb5357621b715ef"
+      "912770059":
         name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 1194999
-        sha256pre: "567f9cb01ae3db4f"
-      "839653795":
-        name: "selkies-0.0.0.dev0-x86_64"
-        size: 93704259
-        sha256pre: "0d9b3e345e8ca113"
-      "839653796":
-        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
-        size: 47739758
-        sha256pre: "3af3cb9716f948e0"
-      "839653797":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
-        size: 44953363
-        sha256pre: "5167417270af2278"
-      "839653798":
-        name: "selkies-0.0.0.dev0-aarch64.rpm"
-        size: 33823555
-        sha256pre: "756b350036fb53f5"
-      "839653799":
-        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
-        size: 47151623
-        sha256pre: "e4c07f33121a2d20"
-      "839653800":
-        name: "selkies-0.0.0.dev0-x86_64-musl"
-        size: 95342252
-        sha256pre: "1903f7d26be077ec"
-      "839653801":
-        name: "selkies-0.0.0.dev0.tar.gz"
-        size: 6283118
-        sha256pre: "9f6382e76c2b95e0"
-      "839653802":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
-        size: 47009454
-        sha256pre: "5df33aba872fa50c"
-      "839653803":
-        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
-        size: 45843407
-        sha256pre: "55eb4f4c36217282"
-      "839653804":
-        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
-        size: 45131868
-        sha256pre: "3dad3a770fd3f1f9"
-      "839653805":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 16008419
-        sha256pre: "e990f74c84a24229"
-      "839653806":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 14802278
-        sha256pre: "65b9447eae2d5609"
-      "839653807":
-        name: "selkies-0.0.0.dev0-amd64.deb"
-        size: 34006152
-        sha256pre: "dc78c0974a6335de"
-      "839653808":
-        name: "selkies-0.0.0.dev0-aarch64-musl"
-        size: 76093348
-        sha256pre: "6e9299491d30a2a2"
-      "839653809":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
-        size: 47601386
-        sha256pre: "dde802a08114e1d1"
-      "839653810":
-        name: "selkies-0.0.0.dev0-x86_64.apk"
-        size: 47522473
-        sha256pre: "72af05836912bcb0"
-      "839653811":
-        name: "selkies-0.0.0.dev0-x86_64.rpm"
-        size: 34063649
-        sha256pre: "d48f18a6d7610299"
-      "839653812":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 1229978
-        sha256pre: "b861d26637367415"
-      "839653814":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 15278490
-        sha256pre: "5bbe76cf11d9aafd"
-      "839653815":
-        name: "selkies-0.0.0.dev0-x86_64.AppImage"
-        size: 43981304
-        sha256pre: "3d8e915807958cc0"
-      "839653816":
-        name: "selkies-0.0.0.dev0-aarch64"
-        size: 75928217
-        sha256pre: "382c81931488da15"
-      "839653817":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 1319862
-        sha256pre: "10da0ef90dc00e42"
-      "839653818":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 14954993
-        sha256pre: "b1356644bcb64605"
-      "839653819":
-        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
-        size: 45071055
-        sha256pre: "5b55563ab1063a20"
-      "839653820":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
-        size: 44996143
-        sha256pre: "f64bca126695ba2c"
-      "839653821":
-        name: "SHA256SUMS"
-        size: 3301
-        sha256pre: "0926392492030acb"
-      "839653822":
+        size: 1192535
+        sha256pre: "c93fbe5f6ef05971"
+      "912770060":
         name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 1386319
-        sha256pre: "0176951600665932"
-      "839653823":
-        name: "selkies-0.0.0.dev0-arm64.deb"
-        size: 29223224
-        sha256pre: "8a1d54c29cbdfb84"
-      "839653824":
-        name: "selkies-0.0.0.dev0-aarch64.apk"
-        size: 44990302
-        sha256pre: "fee36b3b59fc10f3"
-  "470966650":
-    tag: "82b8669"
-    published_at: "2026-12-06T06:46:02Z"
-    prerelease: true
-    assets:
-      "839832941":
-        name: "selkies-0.0.0.dev0-x86_64.rpm"
-        size: 34067137
-        sha256pre: "27f69cda06b543e7"
-      "839832943":
-        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
-        size: 47152603
-        sha256pre: "570e74b46323c9a9"
-      "839832944":
-        name: "selkies-0.0.0.dev0-aarch64.rpm"
-        size: 33823567
-        sha256pre: "08159a6b9d398a29"
-      "839832946":
-        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
-        size: 47737021
-        sha256pre: "c1ef7103519c358b"
-      "839832947":
-        name: "selkies-0.0.0.dev0.tar.gz"
-        size: 6283118
-        sha256pre: "9f6382e76c2b95e0"
-      "839832948":
-        name: "selkies-0.0.0.dev0-aarch64"
-        size: 75928216
-        sha256pre: "75c82d3e2a309da1"
-      "839832949":
-        name: "selkies-0.0.0.dev0-x86_64-musl"
-        size: 95342252
-        sha256pre: "f6f07a103368303f"
-      "839832952":
-        name: "selkies-0.0.0.dev0-x86_64"
-        size: 93704259
-        sha256pre: "13ed82e6ea3dfbba"
-      "839832953":
-        name: "selkies-0.0.0.dev0-aarch64.apk"
-        size: 44990935
-        sha256pre: "76dec873d64b2757"
-      "839832954":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 1319862
-        sha256pre: "a37495e22619f795"
-      "839832955":
-        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
-        size: 45843351
-        sha256pre: "4fe6530388ce9309"
-      "839832957":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
-        size: 44953362
-        sha256pre: "c095d702e788aa10"
-      "839832958":
-        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
-        size: 47600999
-        sha256pre: "2ac8bac940e8bb8b"
-      "839832959":
-        name: "selkies-0.0.0.dev0-x86_64.AppImage"
-        size: 43981304
-        sha256pre: "44ba1c4c65ea6161"
-      "839832960":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 1194999
-        sha256pre: "d3d59688e9c216a9"
-      "839832961":
-        name: "selkies-0.0.0.dev0-amd64.deb"
-        size: 34007084
-        sha256pre: "5aecc4366f334443"
-      "839832962":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
-        size: 44996149
-        sha256pre: "c608b5139591d11c"
-      "839832963":
-        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
-        size: 47009452
-        sha256pre: "aa7b76648bccf864"
-      "839832964":
-        name: "selkies-0.0.0.dev0-x86_64.apk"
-        size: 47521884
-        sha256pre: "9911692893e8a84c"
-      "839832965":
-        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
-        size: 45070898
-        sha256pre: "49a9f99eeed719c7"
-      "839832966":
-        name: "selkies-0.0.0.dev0-arm64.deb"
-        size: 29223012
-        sha256pre: "cb48c003a316958f"
-      "839832967":
+        size: 1384163
+        sha256pre: "43701439dc8750ce"
+      "912770062":
         name: "pcmflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 1229978
-        sha256pre: "340895120a474924"
-      "839832968":
-        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
-        size: 45132756
-        sha256pre: "1936f2524546cc4c"
-      "839832969":
-        name: "SHA256SUMS"
-        size: 3301
-        sha256pre: "a894839cf8c7c4a3"
-      "839832970":
-        name: "selkies-0.0.0.dev0-aarch64-musl"
-        size: 76093348
-        sha256pre: "506390bdc1bb0c8f"
-      "839832971":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
-        size: 15278488
-        sha256pre: "33223358ed77cda3"
-      "839832973":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
-        size: 14802278
-        sha256pre: "63b33cf048eaba0b"
-      "839832974":
-        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
-        size: 14954995
-        sha256pre: "05a7dea07320d9f4"
-      "839832975":
+        size: 1228245
+        sha256pre: "d5e4d9ab27ad3c8a"
+      "912770063":
+        name: "selkies-0.0.0.dev0-aarch64-linux-musl.tar.gz"
+        size: 46036073
+        sha256pre: "3d02291818fe6451"
+      "912770064":
+        name: "selkies-0.0.0.dev0-aarch64"
+        size: 77765368
+        sha256pre: "89e13a4d5c179658"
+      "912770065":
+        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 1317164
+        sha256pre: "774abf689bd2b351"
+      "912770066":
         name: "selkies-0.0.0.dev0-aarch64.AppImage"
-        size: 42101256
-        sha256pre: "229ad1007f072bed"
-      "839832976":
+        size: 42953224
+        sha256pre: "24c86948b61580d3"
+      "912770067":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux_2_28_aarch64.whl"
+        size: 15196551
+        sha256pre: "e8239af814fdde63"
+      "912770068":
+        name: "selkies-0.0.0.dev0-aarch64-linux-gnu.tar.gz"
+        size: 46087239
+        sha256pre: "357fee1a46e933e3"
+      "912770070":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_aarch64.whl"
+        size: 15358486
+        sha256pre: "0135e5c18d49fdb8"
+      "912770071":
+        name: "selkies-0.0.0.dev0-aarch64-musl"
+        size: 77933315
+        sha256pre: "9718135c1fbe9ed1"
+      "912770072":
         name: "pixelflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 16008419
-        sha256pre: "0052d6eeeeb6f4a6"
-      "839832978":
-        name: "pcmflux-0.0.0.dev0-cp311-abi3-musllinux_1_2_x86_64.whl"
-        size: 1386319
-        sha256pre: "b80020fe284b10f8"
+        size: 16381828
+        sha256pre: "b45b3949b9ea2f32"
+      "912770073":
+        name: "pixelflux-0.0.0.dev0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+        size: 15632084
+        sha256pre: "d5cfeca49f1a3600"
+      "912770074":
+        name: "selkies-0.0.0.dev0-amd64.deb"
+        size: 34647588
+        sha256pre: "71bae013841ccbc8"
+      "912770075":
+        name: "selkies-0.0.0.dev0-aarch64.apk"
+        size: 45950002
+        sha256pre: "2a1a98d5eb501c38"
+      "912770076":
+        name: "selkies-0.0.0.dev0-arm64.deb"
+        size: 29904252
+        sha256pre: "a4473e276a344a57"
+      "912770078":
+        name: "selkies-0.0.0.dev0-aarch64.rpm"
+        size: 34545475
+        sha256pre: "95e5ac2f81041e6d"
+      "912770080":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_x86_64.whl"
+        size: 48576144
+        sha256pre: "af3e60fe6f27a1b8"
+      "912770081":
+        name: "selkies-0.0.0.dev0-x86_64-musl"
+        size: 97375371
+        sha256pre: "63a13f731968f1f7"
+      "912770082":
+        name: "selkies-0.0.0.dev0-x86_64-linux-gnu.tar.gz"
+        size: 48131637
+        sha256pre: "01559f34019cbdf9"
+      "912770083":
+        name: "selkies-0.0.0.dev0-x86_64-linux-musl.tar.gz"
+        size: 48725226
+        sha256pre: "c5dfa500ba244793"
+      "912770084":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_28_aarch64.whl"
+        size: 45942446
+        sha256pre: "5620ca4df64a63f0"
+      "912770085":
+        name: "selkies-0.0.0.dev0-x86_64"
+        size: 95717476
+        sha256pre: "c0aa3f3edbef05f0"
+      "912770086":
+        name: "selkies-0.0.0.dev0-py3-none-manylinux_2_17_x86_64.whl"
+        size: 47985142
+        sha256pre: "a6cf6fb3cc12efbc"
+      "912770088":
+        name: "selkies-0.0.0.dev0-py3-none-musllinux_1_2_aarch64.whl"
+        size: 45906722
+        sha256pre: "a45c7061ef9814e0"
+      "912770089":
+        name: "selkies-0.0.0.dev0-x86_64.pkg.tar.zst"
+        size: 46785246
+        sha256pre: "f7e1f73ea0577cb7"
+      "912770090":
+        name: "selkies-0.0.0.dev0-x86_64.rpm"
+        size: 34706329
+        sha256pre: "9ec0914dad4370c9"
+      "912770091":
+        name: "selkies-0.0.0.dev0-x86_64.AppImage"
+        size: 44857848
+        sha256pre: "5669668ef81904d5"
+      "912770092":
+        name: "selkies-0.0.0.dev0.tar.gz"
+        size: 6636319
+        sha256pre: "8384dbd01110d8b1"
+      "912770098":
+        name: "selkies-0.0.0.dev0-x86_64.apk"
+        size: 48504786
+        sha256pre: "2797459972933c64"
