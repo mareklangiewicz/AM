@@ -4,77 +4,6 @@ repository: "kubernetes-sigs/headlamp"
 observation: "apps"
 history_complete: false
 releases:
-  "374045850":
-    tag: "v0.45.0"
-    title: "0.45.0"
-    published_at: "2026-08-20T23:55:46Z"
-    prerelease: false
-    assets:
-      "522940659":
-        name: "Headlamp-0.45.0-linux-arm64.AppImage"
-        size: 148761165
-        sha256pre: "831f13c4c04571de"
-      "522940686":
-        name: "Headlamp-0.45.0-linux-arm64.tar.gz"
-        size: 140789763
-        sha256pre: "0f3facd5ae9e4422"
-      "522940722":
-        name: "Headlamp-0.45.0-linux-armv7l.AppImage"
-        size: 138004083
-        sha256pre: "c68b8940767072ff"
-      "522940762":
-        name: "Headlamp-0.45.0-linux-armv7l.tar.gz"
-        size: 132126086
-        sha256pre: "772c69b7519f31fb"
-      "522940857":
-        name: "Headlamp-0.45.0-linux-x64.AppImage"
-        size: 157796542
-        sha256pre: "3c50102b99ffed5e"
-      "522940959":
-        name: "Headlamp-0.45.0-linux-x64.tar.gz"
-        size: 149722875
-        sha256pre: "53fad75ab54432c8"
-      "522940993":
-        name: "Headlamp-0.45.0-mac-arm64.dmg"
-        size: 143705681
-        sha256pre: "4f3e7de1c048f8db"
-      "522941061":
-        name: "Headlamp-0.45.0-mac-x64.dmg"
-        size: 152084593
-        sha256pre: "f8e402244aabc99f"
-      "522941126":
-        name: "Headlamp-0.45.0-win-arm64.exe"
-        size: 111310368
-        sha256pre: "c02bf0dfd3e1be7a"
-      "522941152":
-        name: "Headlamp-0.45.0-win-x64.exe"
-        size: 119591059
-        sha256pre: "c8733a8c0d246abb"
-      "522941202":
-        name: "Headlamp-0.45.0-win-x64.msi"
-        size: 171182085
-        sha256pre: "33dc5c69d74104db"
-      "522941238":
-        name: "headlamp_0.45.0-1_amd64.deb"
-        size: 124005884
-        sha256pre: "1b90e7f72795f0a2"
-      "522941271":
-        name: "checksums.txt"
-        size: 1178
-        sha256pre: "b61b7d7168ef3dda"
-  "374094203":
-    tag: "headlamp-helm-0.45.0"
-    published_at: "2026-08-20T23:59:14Z"
-    prerelease: false
-    assets:
-      "522955119":
-        name: "headlamp-0.45.0.tgz"
-        size: 40785
-        sha256pre: "38c619e0ed5db416"
-      "522955127":
-        name: "headlamp-0.45.0.tgz.prov"
-        size: 2520
-        sha256pre: "bcc3b81ba0e53382"
   "414164197":
     tag: "v0.46.0"
     title: "0.46.0"
@@ -168,7 +97,7 @@ releases:
         sha256pre: "c97f6cb98104e66a"
   "483911465":
     tag: "pluginctl-0.2.0"
-    title: "pluginctl 0.2.0"
+    title: "headlamp-pluginctl 0.2.0"
     published_at: "2026-12-15T21:33:00Z"
     prerelease: false
     assets:
@@ -186,3 +115,127 @@ releases:
         name: "kinvolk-headlamp-plugin-0.15.0-alpha.2.tgz"
         size: 8711461
         sha256pre: "2ad2f3276059a87c"
+  "491471805":
+    tag: "v0.47.0-rc.1"
+    title: "headlamp-0.47.0-rc.1"
+    published_at: "2026-12-21T16:25:57Z"
+    prerelease: true
+    assets:
+      "916719433":
+        name: "Headlamp-0.47.0-rc.1-win-arm64.exe"
+        size: 133836108
+        sha256pre: "84d9c82eb9eeb71c"
+      "916719875":
+        name: "Headlamp-0.47.0-rc.1-win-x64.exe"
+        size: 141001753
+        sha256pre: "5741cd7986c5107d"
+      "916725439":
+        name: "Headlamp-0.47.0-rc.1-linux-arm64.AppImage"
+        size: 164320151
+        sha256pre: "e9a0b316a8b3a4f3"
+      "916727500":
+        name: "Headlamp-0.47.0-rc.1-linux-arm64.tar.gz"
+        size: 155630907
+        sha256pre: "37eda930647ef676"
+      "916728332":
+        name: "Headlamp-0.47.0-rc.1-linux-armv7l.AppImage"
+        size: 161582241
+        sha256pre: "15b62f721ca06dab"
+      "916728749":
+        name: "Headlamp-0.47.0-rc.1-linux-armv7l.tar.gz"
+        size: 154853524
+        sha256pre: "6033b5ed4d2a55c9"
+      "916729132":
+        name: "Headlamp-0.47.0-rc.1-linux-x64.AppImage"
+        size: 173230323
+        sha256pre: "105fea37098a5550"
+      "916729617":
+        name: "Headlamp-0.47.0-rc.1-linux-x64.tar.gz"
+        size: 164453428
+        sha256pre: "8884c19a9dd8daf0"
+      "916730110":
+        name: "headlamp_0.47.0-rc.1-1_amd64.deb"
+        size: 136268736
+        sha256pre: "f2ac8a588fe1d6bb"
+      "916745911":
+        name: "Headlamp-0.47.0-rc.1-mac-arm64.dmg"
+        size: 160176199
+        sha256pre: "8a7b787ce0da66b0"
+      "916746365":
+        name: "Headlamp-0.47.0-rc.1-mac-x64.dmg"
+        size: 170062189
+        sha256pre: "4b17478f3dbebf88"
+      "916746986":
+        name: "checksums.txt"
+        size: 1139
+        sha256pre: "8796e14faa53c54c"
+      "916747369":
+        name: "headlamp-0.47.0-rc.1.intoto.jsonl"
+        size: 46734
+        sha256pre: "cd2c2cb887bf5f13"
+      "916747453":
+        name: "checksums.txt.sigstore.json"
+        size: 10368
+        sha256pre: "cae108fb9fd4d072"
+  "491737985":
+    tag: "v0.47.0-rc.2"
+    title: "headlamp-0.47.0-rc.2"
+    published_at: "2026-12-21T20:16:21Z"
+    prerelease: true
+    assets:
+      "917592038":
+        name: "Headlamp-0.47.0-rc.2-win-arm64.exe"
+        size: 133838183
+        sha256pre: "7e7653a1b7c6d1f8"
+      "917592479":
+        name: "Headlamp-0.47.0-rc.2-win-x64.exe"
+        size: 141000385
+        sha256pre: "64190974a2e0fba2"
+      "917614386":
+        name: "Headlamp-0.47.0-rc.2-linux-arm64.AppImage"
+        size: 164323594
+        sha256pre: "05d00038b253fc53"
+      "917614751":
+        name: "Headlamp-0.47.0-rc.2-linux-arm64.tar.gz"
+        size: 155633039
+        sha256pre: "ce0cd0fcdfb80312"
+      "917615932":
+        name: "Headlamp-0.47.0-rc.2-linux-armv7l.AppImage"
+        size: 161581734
+        sha256pre: "4bfc1c759f47e06c"
+      "917616312":
+        name: "Headlamp-0.47.0-rc.2-linux-armv7l.tar.gz"
+        size: 154854865
+        sha256pre: "59daee84c7ead21a"
+      "917616691":
+        name: "Headlamp-0.47.0-rc.2-linux-x64.AppImage"
+        size: 173234478
+        sha256pre: "40b7e515d1fba51f"
+      "917617050":
+        name: "Headlamp-0.47.0-rc.2-linux-x64.tar.gz"
+        size: 164456547
+        sha256pre: "1b37c8c21789c781"
+      "917617423":
+        name: "headlamp_0.47.0-rc.2-1_amd64.deb"
+        size: 136269280
+        sha256pre: "91dba2348119eef2"
+      "917624443":
+        name: "Headlamp-0.47.0-rc.2-mac-arm64.dmg"
+        size: 160150851
+        sha256pre: "536b247b225ce5d1"
+      "917624783":
+        name: "Headlamp-0.47.0-rc.2-mac-x64.dmg"
+        size: 170073190
+        sha256pre: "e98aad9ad020c644"
+      "917625286":
+        name: "checksums.txt"
+        size: 1139
+        sha256pre: "a0364d0f668c9053"
+      "917625564":
+        name: "headlamp-0.47.0-rc.2.intoto.jsonl"
+        size: 47439
+        sha256pre: "4d06b0e3688b799c"
+      "917625628":
+        name: "checksums.txt.sigstore.json"
+        size: 10464
+        sha256pre: "c40f15588bf6ccc4"
