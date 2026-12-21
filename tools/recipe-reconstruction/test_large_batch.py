@@ -152,6 +152,13 @@ class LargeBatch(unittest.TestCase):
                                  'AM_YAML_RECIPE': 'x86_64/' + app,
                                  'AM_YAML_REPOSITORY': str(row['repository_id']),
                                  'AM_YAML_NOW': now})
+                        # Upstream removed AdventShow in c8ca5dd33a. Its saved
+                        # evidence still replays, but the live policy must refuse it.
+                        if app == 'adventshow':
+                            self.assertEqual(result.returncode, 3, result.stderr)
+                            self.assertIn('unsupported_recipe_policy', result.stderr)
+                            self.assertEqual(result.stdout, '')
+                            continue
                         self.assertEqual(result.returncode, 0, result.stderr)
                         self.assertEqual(result.stdout.splitlines()[-1],
                                          row['selected_asset']['browser_download_url'])
