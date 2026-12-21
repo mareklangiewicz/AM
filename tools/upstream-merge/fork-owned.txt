@@ -6,7 +6,11 @@ programs/aarch64/emmylua
 programs/aarch64/fzf
 programs/aarch64/logseq-app-db-nightly
 programs/aarch64/zmx
+# Keep the numeric Ace filename rule until upstream excludes alpha builds.
+programs/x86_64/ace-gui
 programs/x86_64/appimageupdatetool
+# Keep both x86_64 choices until ivan-hc/AM#3201 is fixed upstream.
+programs/x86_64/duckstation-gpl
 programs/x86_64/emmylua
 programs/x86_64/logseq-app-db-nightly
 programs/x86_64/logseq-app-og
