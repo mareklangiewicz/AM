@@ -1,0 +1,291 @@
+{
+ "format": 2,
+ "ours": "8feec2d1b9116021d5b1b1ecb4e208cc1c597591",
+ "upstream": "cb8fc98df30ac9787083ce1365226a1ab56ebf9f",
+ "base": "7b7b3677d6bf9f4410ca313e0606be22d0e6e2d3",
+ "counts": {
+  "untouched": 7390,
+  "re-converted": 4582,
+  "taken from upstream": 1556,
+  "fork-owned kept": 12,
+  "fell back": 7,
+  "deleted": 66
+ },
+ "files": {
+  "modules/catalog-yaml-policy.am": "3fbf82fda1100c5d72ea52ba9a58729f0156be8a49305a715d2d93ebf122690d",
+  "programs/aarch64-apps": "ded0bd772c986ce5e077d07fcea5627bcebdd8fe57a334cbb472761c5eb5b239",
+  "programs/x86_64-apps": "4a6f999e21d31fb49f2f65392e9863eadd631c99abdb081ea58b6975f8e932db",
+  "tools/catalog-collector/collection-recipes.txt": "0de362856a1f228ade6a8ef60dd5dd174d7a04e3e2dfe3aefec2054c13a7f358"
+ },
+ "hand_merged": [
+  "APP-MANAGER",
+  "modules/install.am",
+  "README.md"
+ ],
+ "attention": {
+  "fell_back": [
+   {
+    "path": "programs/aarch64/donutbrowser",
+    "form_before": "declaration",
+    "form_after": "long",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "source alias mismatch"
+     }
+    ]
+   },
+   {
+    "path": "programs/x86_64/bahnsparer",
+    "form_before": "declaration",
+    "form_after": "original",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "source alias mismatch"
+     },
+     {
+      "form": "long",
+      "reason": "unverified selection source: maxritter/bahnsparer"
+     }
+    ]
+   },
+   {
+    "path": "programs/x86_64/donutbrowser",
+    "form_before": "declaration",
+    "form_after": "long",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "source alias mismatch"
+     }
+    ]
+   },
+   {
+    "path": "programs/x86_64/libreremoteplay",
+    "form_before": "declaration",
+    "form_after": "long",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "not an instance of a reviewed AppImage template"
+     }
+    ]
+   },
+   {
+    "path": "programs/x86_64/localsend",
+    "form_before": "declaration",
+    "form_after": "original",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "not an instance of a reviewed AppImage template"
+     },
+     {
+      "form": "long",
+      "reason": "no verified identity for source: pkgforge-dev/LocalSend-AppImage"
+     }
+    ]
+   },
+   {
+    "path": "programs/x86_64/open-publisher",
+    "form_before": "declaration",
+    "form_after": "long",
+    "refusals": [
+     {
+      "form": "declaration",
+      "reason": "selector does not establish a direct AppImage suffix"
+     }
+    ]
+   },
+   {
+    "path": "programs/x86_64/wine",
+    "form_before": "long",
+    "form_after": "original",
+    "refusals": [
+     {
+      "form": "long",
+      "reason": "no supported literal URL selection"
+     }
+    ]
+   }
+  ],
+  "hand_edits_ended": [
+   "programs/x86_64/20x",
+   "programs/x86_64/2fac",
+   "programs/x86_64/a0-launcher",
+   "programs/x86_64/abcarus",
+   "programs/x86_64/accshift",
+   "programs/x86_64/ada",
+   "programs/x86_64/adbkit",
+   "programs/x86_64/adelie",
+   "programs/x86_64/aethersdr",
+   "programs/x86_64/aevum",
+   "programs/x86_64/afsplug",
+   "programs/x86_64/agaric",
+   "programs/x86_64/agency-agents-app",
+   "programs/x86_64/agent-arcade",
+   "programs/x86_64/agent-comm-hub",
+   "programs/x86_64/agent-switchboard",
+   "programs/x86_64/agent-teams-ai",
+   "programs/x86_64/agent-toolkit",
+   "programs/x86_64/wine"
+  ],
+  "fork_owned_upstream_changes": [
+   {
+    "path": "programs/x86_64/ace-gui",
+    "upstream": "changed"
+   },
+   {
+    "path": "programs/x86_64/duckstation-gpl",
+    "upstream": "changed"
+   }
+  ],
+  "sources_to_retire": [
+   {
+    "repository_id": 22700458,
+    "repository": "kozec/syncthing-gtk"
+   },
+   {
+    "repository_id": 168984397,
+    "repository": "chrishham/BypassCors"
+   },
+   {
+    "repository_id": 283141462,
+    "repository": "Noovolari/leapp"
+   },
+   {
+    "repository_id": 685189521,
+    "repository": "mantralunar/RBDOOM-3-BFG"
+   },
+   {
+    "repository_id": 686083384,
+    "repository": "mantralunar/blastem"
+   },
+   {
+    "repository_id": 794717643,
+    "repository": "Blutsh/swissfer"
+   },
+   {
+    "repository_id": 833493800,
+    "repository": "tari-project/universe"
+   },
+   {
+    "repository_id": 1097408517,
+    "repository": "Bangkah/NitroSense"
+   },
+   {
+    "repository_id": 1118058753,
+    "repository": "hooosberg/WitNote"
+   },
+   {
+    "repository_id": 1148290190,
+    "repository": "pocketpaw/pocketpaw"
+   },
+   {
+    "repository_id": 1149453176,
+    "repository": "rgdevment/CopyPaste"
+   },
+   {
+    "repository_id": 1172536438,
+    "repository": "1837620622/windsurf-unlimited-cknb"
+   },
+   {
+    "repository_id": 1178759952,
+    "repository": "delexw/claude-code-trace"
+   },
+   {
+    "repository_id": 1190804099,
+    "repository": "gnekt/My-Brain-Is-Full-Crew-UI"
+   },
+   {
+    "repository_id": 1207343947,
+    "repository": "AdventTools/AdventShow"
+   },
+   {
+    "repository_id": 1224066068,
+    "repository": "firslov/asHub"
+   },
+   {
+    "repository_id": 1256602464,
+    "repository": "AtomicError/whisper-desktop"
+   },
+   {
+    "repository_id": 1277177518,
+    "repository": "tpikachu/BrainCue"
+   },
+   {
+    "repository_id": 1289955978,
+    "repository": "onodai145/tsumugi"
+   },
+   {
+    "repository_id": 1291155173,
+    "repository": "kiteyuan/kiya-agent"
+   },
+   {
+    "repository_id": 1297076895,
+    "repository": "Gianluca-Improta/cinekive"
+   },
+   {
+    "repository_id": 1298216890,
+    "repository": "EasyCode-Obsidian/Stone"
+   },
+   {
+    "repository_id": 1306092159,
+    "repository": "jswysnemc/sai"
+   },
+   {
+    "repository_id": 1321823266,
+    "repository": "agustinsacco/phosphor"
+   },
+   {
+    "repository_id": 1328872306,
+    "repository": "jomvick/Kiyoshi"
+   },
+   {
+    "repository_id": 1329785051,
+    "repository": "BeetleBot/ActOne-Screenplay"
+   },
+   {
+    "repository_id": 1335673673,
+    "repository": "changexbc/workbuddy-switch"
+   },
+   {
+    "repository_id": 1345550046,
+    "repository": "wlphp/cloudhub-tools"
+   },
+   {
+    "repository_id": 1364113349,
+    "repository": "tinuxongit/Citropy"
+   },
+   {
+    "repository_id": 1367145045,
+    "repository": "Linchevatel/hyperion-browser"
+   },
+   {
+    "repository_id": 1368466597,
+    "repository": "rustimby/RustLED-4k"
+   },
+   {
+    "repository_id": 1374841989,
+    "repository": "Thregren/jubeat-chart-viewer"
+   },
+   {
+    "repository_id": 1376139741,
+    "repository": "echo-matt/Dawn-installer"
+   },
+   {
+    "repository_id": 1394538882,
+    "repository": "asfaraguest/tatap"
+   },
+   {
+    "repository_id": 1402385468,
+    "repository": "ganochenkodg/fRAG"
+   }
+  ]
+ },
+ "recipes_sha256": "a95e0932563fd32bf7898a8848453c6fe00e7459912fb81c64e3b38eb8a255db",
+ "unmerged_after_apply": [
+  "APP-MANAGER"
+ ]
+}

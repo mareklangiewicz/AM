@@ -4,15 +4,15 @@
 # AM-RECIPE-DECLARATION 1
 set -eu
 APP=melo
-CATALOG_ALIAS=https://api.github.com/repos/melo-foundation/melo/releases
+CATALOG_ALIAS=https://api.github.com/repos/melo-foundation/melo/releases/latest
 DESKTOP_STRIP_NO_SANDBOX=true
 CATALOG_FORMAT=3
 CATALOG_RECIPE=x86_64/melo
 CATALOG_REPOSITORY_ID=1384781498
 CATALOG_REPOSITORY=melo-foundation/melo
-CATALOG_CHANNEL=any
+CATALOG_CHANNEL=stable
 CATALOG_ASSET_PATTERN='^.*$'
-CATALOG_URL_RULES='[{"pattern":"https.*download.*appimage$","ignore_case":true,"exclude":false},{"pattern":"i386|i686|armhf|aarch64|arm64|armv7l","ignore_case":true,"exclude":true},{"pattern":"lite","ignore_case":false,"exclude":true}]'
+CATALOG_URL_RULES='[{"pattern":"https.*download.*appimage$","ignore_case":true,"exclude":false},{"pattern":"i386|i686|armhf|aarch64|arm64|armv7l","ignore_case":true,"exclude":true},{"pattern":"lite|anylinux","ignore_case":false,"exclude":true}]'
 
 # shellcheck source=modules/appimage.am
 . "/opt/am/modules/appimage.am"

@@ -637,7 +637,7 @@ _online_check_tool() {
 _online_check() {
 	if ! _online_check_tool; then
 		printf $"\n %b is offline, please check your internet connection and try again\n\n" "$AMCLI"
-		exit 0
+		exit "${1:-0}"
 	fi
 }
 
@@ -2515,7 +2515,7 @@ _catalog_update() {
 			(
 				cd "$argpath" || exit 1
 				ARGS=$arg ARGPATHS=$argpath GH_APPS='' GH_API_ALLOWED=0
-				_online_check
+				_online_check 1
 				_update_github_api_key_in_the_updater_files
 				_update_determine_gh_apps_number
 				APPNAME=$arg; start=$(date +%s)
@@ -2546,7 +2546,7 @@ _use_update() {
 		if [ "$sync" = true ]; then _use_sync || catalog_status=1; fi
 		return "$catalog_status"
 	fi
-	_online_check
+	_online_check 1
 	_update_launchers
 }
 
@@ -2867,10 +2867,12 @@ case "$1" in
 		set -o pipefail # Preserve visible updater refusal through color filtering.
 		if [ -n "$NO_COLOR" ]; then
 			_use_update "$@" | sed -e 's/\x1b\[[0-9;]*m//g'
+			exit "${PIPESTATUS[0]}"
 		elif [ -t 1 ]; then
 			_use_update "$@"
 		else
 			_use_update "$@" | sed -e 's/\x1b\[[0-9;]*m//g'
+			exit "${PIPESTATUS[0]}"
 		fi
 		;;
 	'version'|'-v'|'--version')

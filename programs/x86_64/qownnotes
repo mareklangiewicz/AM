@@ -4,12 +4,12 @@
 # AM-RECIPE-DECLARATION 1
 set -eu
 APP=qownnotes
-CATALOG_ALIAS=https://api.github.com/repos/pbek/QOwnNotes/releases
+CATALOG_ALIAS=https://api.github.com/repos/pbek/QOwnNotes/releases/latest
 CATALOG_FORMAT=3
 CATALOG_RECIPE=x86_64/qownnotes
 CATALOG_REPOSITORY_ID=27436491
 CATALOG_REPOSITORY=pbek/QOwnNotes
-CATALOG_CHANNEL=any
+CATALOG_CHANNEL=stable
 CATALOG_ASSET_PATTERN='^.*$'
 CATALOG_URL_RULES='[{"pattern":"https.*mage$","ignore_case":true,"exclude":false},{"pattern":"i386|i686|aarch64|arm64|armv7l","ignore_case":true,"exclude":true}]'
 

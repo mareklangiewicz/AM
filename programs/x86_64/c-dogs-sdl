@@ -12,7 +12,7 @@ CATALOG_REPOSITORY_ID=1142427106
 CATALOG_REPOSITORY=pkgforge-dev/C-Dogs_SDL-AppImage
 CATALOG_CHANNEL=any
 CATALOG_ASSET_PATTERN='^.*$'
-CATALOG_URL_RULES='[{"pattern":"https.*download.*","ignore_case":true,"exclude":false},{"pattern":"amd64|x86_64|x64|x86-64","ignore_case":true,"exclude":false},{"pattern":"appimage$","ignore_case":true,"exclude":false}]'
+CATALOG_URL_RULES='[{"pattern":"https.*download.*mage$","ignore_case":true,"exclude":false},{"pattern":"amd64|x86_64|x64|x86-64","ignore_case":true,"exclude":false}]'
 
 # shellcheck source=modules/appimage.am
 . "/opt/am/modules/appimage.am"

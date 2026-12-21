@@ -22,6 +22,16 @@ _read_rep() {
 	eval "$var_name=\$results"
 }
 
+# Escape the text in $1 for the replacement of a sed "s#...#...#" command
+_template_sed_escape() {
+	printf '%s' "$1" | sed 's/[\\&#]/\\&/g'
+}
+
+# Same as above, for text that ends up between double quotes in the installation script
+_template_sed_escape_quoted() {
+	printf '%s' "$1" | sed 's/[\\"$`]/\\&/g; s/[\\&#]/\\&/g'
+}
+
 # Installation scripts are mainly for the x86_64 architecture: if there is not one for x86_64, there is no alternative architecture counterpart
 
 MAIN_ARCH="x86_64"
@@ -106,7 +116,7 @@ _template_remove_duplicated_lines() {
 	[ -z "$COMMENT" ] && rm -f ./am-scripts/"$MAIN_ARCH"/"$arg" && echo $" OPERATION ABORTED!" && echo "" && exit 1
 	# Remove duplicated lines
 	if grep -q "^◆ $arg " ./am-scripts/list; then
-		sed -i "s/^◆ $arg .*/◆ $arg : ${COMMENT^}/g" ./am-scripts/list
+		sed -i "s#^◆ $arg .*#◆ $arg : $(_template_sed_escape "${COMMENT^}")#g" ./am-scripts/list
 	else
 		printf "◆ %b : %b\n" "$arg" "${COMMENT^}" >> ./am-scripts/list
 	fi
@@ -117,7 +127,7 @@ _template_comment_fixer() {
 }
 
 _template_description_if_hosted_elsewhere() {
-	sed -i "s#REPLACETHIS#$RESPONSE#g" ./am-scripts/"$MAIN_ARCH"/"$arg"
+	sed -i "s#REPLACETHIS#$(_template_sed_escape_quoted "$RESPONSE")#g" ./am-scripts/"$MAIN_ARCH"/"$arg"
 	# ADD A DESCRIPTION FOR THIS APPLICATION
 	_read_rep $" ◆ ADD A BRIEF DESCRIPTION FOR THIS APPLICATION $(echo -e '\n : ')" COMMENT
 	case "$COMMENT" in
@@ -206,7 +216,7 @@ _template_generate_desktop_file() {
 
 	# ICON
 	mkdir -p icons
-	curl -s -Lo ./icons/"$APP" ICONURL
+	curl -s -Lo ./icons/"$APP" "ICONURL"
 
 	# LAUNCHER
 	echo "[Desktop Entry]
@@ -322,7 +332,7 @@ _trmplate_read_github_repo_info_filters() {
 
 _template_if_github() {
 	SITE="https://github.com"
-	RESPONSE=$(echo "$RESPONSE" | sed 's#https://github.com/##g' | cut -f1,2 -d'/')
+	RESPONSE=$(echo "$RESPONSE" | sed 's#https://github.com/##g; s/[?#].*//' | cut -f1,2 -d'/')
 	CURL_COMMAND_REF="$CURLLS https://api.github.com/repos"
 
 	if [ -z "$HeaderAuthWithGITPAT" ]; then
@@ -345,7 +355,7 @@ _template_if_github() {
 
 _template_if_codeberg() {
 	SITE="https://codeberg.org"
-	RESPONSE=$(echo "$RESPONSE" | sed 's#https://codeberg.org/##g' | cut -f1,2 -d'/')
+	RESPONSE=$(echo "$RESPONSE" | sed 's#https://codeberg.org/##g; s/[?#].*//' | cut -f1,2 -d'/')
 	COMMENT=$(_use_online_reading_tool https://codeberg.org/"$RESPONSE" 2>/dev/null | grep "description.*content" | tail -1 | sed 's/content="/\n/; s/">//g' | tail -1)
 	CURL_COMMAND_REF="$CURLLS https://codeberg.org"
 	CURL_COMMAND_REF_PREVIEW="$CURL_COMMAND_REF"
@@ -573,6 +583,7 @@ for arg in $ARGS; do
 	# If the argument is a github url, then extract the appname from the URL
 	github_origin=""
 	if echo "$arg" | grep -q "^https://github.com/.*"; then
+		arg=$(echo "$arg" | sed -- 's/[?#].*//; s#/*$##')
 		github_origin="$arg"
 		arg_github_repo=$(echo "$arg" | sed -- 's#/releases*$##g')
 		arg=$(echo "$arg" | sed -- 's#/releases*$##g; s/-appimage$//g; s:.*/::; s/_/-/g; s/\.github\.io$//g; s/\./-/g; s/-releases$//g; s/-release$//g; s/-builder$//g; s/-official$//g')
@@ -698,7 +709,7 @@ for arg in $ARGS; do
 				case "$ICONURL" in
 				'')	sed -i "s#ICONURL#https://raw.githubusercontent.com/Portable-Linux-Apps/Portable-Linux-Apps.github.io/main/icons/$arg.png#g" ./am-scripts/"$MAIN_ARCH"/"$arg"
 					;;
-				*)	sed -i "s#ICONURL#$ICONURL#g" ./am-scripts/"$MAIN_ARCH"/"$arg"
+				*)	sed -i "s#ICONURL#$(_template_sed_escape_quoted "$ICONURL")#g" ./am-scripts/"$MAIN_ARCH"/"$arg"
 					;;
 				esac
 				echo "$DIVIDING_LINE"
@@ -706,7 +717,7 @@ for arg in $ARGS; do
 				_read_rep $" ◆ NAME OF THE APP (for the \"Name\" entry of the .desktop file): " APPNAME
 				case "$APPNAME" in
 				*)
-					sed -i "s#APPNAME#$APPNAME#g" ./am-scripts/"$MAIN_ARCH"/"$arg"
+					sed -i "s#APPNAME#$(_template_sed_escape_quoted "$APPNAME")#g" ./am-scripts/"$MAIN_ARCH"/"$arg"
 					;;
 				esac
 				echo "$DIVIDING_LINE"

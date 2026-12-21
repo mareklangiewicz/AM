@@ -4,15 +4,15 @@
 # AM-RECIPE-DECLARATION 1
 set -eu
 APP=duckstation-gpl
-CATALOG_ALIAS=https://api.github.com/repos/pkgforge-dev/DuckStation-GPL-AppImage-Enhanced/releases/latest
+CATALOG_ALIAS=https://api.github.com/repos/pkgforge-dev/DuckStation-GPL-AppImage-Enhanced/releases
 DESKTOP_STRIP_NO_SANDBOX=true
 CATALOG_FORMAT=3
 CATALOG_RECIPE=aarch64/duckstation-gpl
 CATALOG_REPOSITORY_ID=1187034058
 CATALOG_REPOSITORY=pkgforge-dev/DuckStation-GPL-AppImage-Enhanced
-CATALOG_CHANNEL=stable
+CATALOG_CHANNEL=any
 CATALOG_ASSET_PATTERN='^.*$'
-CATALOG_URL_RULES='[{"pattern":"https.*mage$","ignore_case":true,"exclude":false},{"pattern":"aarch64|arm64","ignore_case":true,"exclude":false}]'
+CATALOG_URL_RULES='[{"pattern":"https.*download.*mage$","ignore_case":true,"exclude":false},{"pattern":"aarch64|arm64","ignore_case":true,"exclude":false}]'
 CATALOG_APP=duckstation-gpl.src-1187034058
 
 # shellcheck source=modules/appimage.am

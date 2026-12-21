@@ -12,7 +12,7 @@ CATALOG_REPOSITORY_ID=1281819363
 CATALOG_REPOSITORY=kristofferR/Chatpane
 CATALOG_CHANNEL=any
 CATALOG_ASSET_PATTERN='^.*$'
-CATALOG_URL_RULES='[{"pattern":"https.*download.*","ignore_case":true,"exclude":false},{"pattern":"arm","ignore_case":true,"exclude":false},{"pattern":"appimage$","ignore_case":true,"exclude":false}]'
+CATALOG_URL_RULES='[{"pattern":"https.*download.*mage$","ignore_case":true,"exclude":false},{"pattern":"arm","ignore_case":true,"exclude":false}]'
 
 # shellcheck source=modules/appimage.am
 . "/opt/am/modules/appimage.am"
