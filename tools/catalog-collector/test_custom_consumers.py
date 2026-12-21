@@ -79,13 +79,13 @@ class CustomConsumers(unittest.TestCase):
 
     def test_a_chosen_url_seen_over_two_weeks_ago_warns_and_one_seen_less_does_not(self):
         r=self.release()
-        url='https://example.org/wine-x86_64.AppImage'
-        r['assets']={'1':dict(name='wine-x86_64.AppImage',url=url,size=1,content_type='application/octet-stream')}
-        self.prepare('wine',{'1':r})
+        url='https://example.org/python-x86_64.AppImage'
+        r['assets']={'1':dict(name='python-x86_64.AppImage',url=url,size=1,content_type='application/octet-stream')}
+        self.prepare('python',{'1':r})
         for clock,warnings in [('2026-11-22T12:00:00Z',0),('2026-11-24T12:00:01Z',1)]:  # 13 and 15 days
             with self.subTest(clock=clock):
                 self.clock=clock
-                result=self.read('wine','--url','--selected-url',url)
+                result=self.read('python','--url','--selected-url',url)
                 self.assertEqual(result.returncode,0,result.stderr)
                 self.assertEqual(result.stdout,url+'\n')
                 self.assertEqual(result.stderr.count('last seen 15 days ago'),warnings,result.stderr)
