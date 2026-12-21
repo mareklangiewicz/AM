@@ -166,14 +166,19 @@ check_clock
 export AM_YAML_NOW
 # Older catalogs have no shared clock. Check it once per command when present.
 catalog_seen=''
-if [ ! -e "$cache/checked-catalog-clock" ]; then
+# Extra tools follow a successful primary selection.
+if [ -z "$AM_YAML_TOOL" ] && [ ! -e "$cache/checked-catalog-clock" ]; then
     catalog_seen=$(printf '%s\n' "$source_info" | sed -n '4p')
 fi
 AM_YAML_CATALOG_OBSERVED_AT=$catalog_seen AM_YAML_WARNING=$scratch/warning \
     awk -f "$here/catalog-yaml-policy.am" "$scratch/facts" > "$scratch/result" || exit 1
 if [ -n "$catalog_seen" ]; then
     : > "$cache/checked-catalog-clock"
-    if [ -s "$scratch/warning.catalog" ]; then
+    if [ -s "$scratch/warning.catalog" ] && {
+        [ -z "${AM_CATALOG_WARNING_DIR-}" ] ||
+            mkdir "$AM_CATALOG_WARNING_DIR/warned" 2>/dev/null ||
+            [ ! -d "$AM_CATALOG_WARNING_DIR/warned" ]
+    }; then
         printf 'AM YAML catalog: warning: release catalog last refreshed at %s (over 36 hours ago). Updates may be missing.\n' "$catalog_seen" >&2
     fi
 fi

@@ -14,6 +14,7 @@ import fixture_manager as harness
 from fixture_manager import ROOT, NOW
 import documents
 import fixture_catalog
+import pinned_recipes
 
 SOURCE='https://raw.githubusercontent.com/selected-owner/selected.repo/feature/catalog'
 OLD='2026-11-11T15:18:01Z'  # 15 days after NOW, when the fixture's releases were seen
@@ -177,9 +178,30 @@ pathlib.Path(sys.argv[sys.argv.index('-O')+1]).write_text("#!/bin/sh\\napp=${0##
         self.assertEqual(r.stderr.count(b'warning: obsidian catalog data last seen 15 days ago'),1,r.stderr)
         self.assertEqual(r.stderr.count(b'warning: nvim catalog data last seen 15 days ago'),1,r.stderr)
 
-    def test_batch_warns_once_only_after_36_hours_without_a_catalog_refresh(self):
-        self.install()
-        self.install('x86_64/nvim')
+    def test_toolset_clock_warning(self):
+        repository = subprocess.check_output([
+            'git', '-C', ROOT, 'show', pinned_recipes.COMMIT+':catalog/repositories/emmylua.yaml'])
+        self.repo = fixture_catalog.bare(self.path/'tools.git')
+        fixture_catalog.publish(self.repo, {
+            'catalog/repositories/emmylua.yaml': repository,
+            'catalog/apps.yaml': documents.encode('apps', {
+                'observed_at': '2026-11-24T16:15:03Z', 'observations': {},
+                'apps': {'emmylua': dict(repository='repositories/emmylua.yaml', x86_64='declaration')},
+            }),
+        })
+        self.clock = '2026-11-26T16:15:03Z'
+        self.script('wget', "import sys; sys.exit('reached asset download')")
+        result = subprocess.run(['/bin/sh', '-c', """
+            . "$MODULE"
+            APP=emmylua CATALOG_FORMAT=3 CATALOG_RECIPE=x86_64/emmylua
+            PACKAGE_LAYOUT=toolset PACKAGE_KIND=executable PACKAGE_TOOLS='emmylua_ls emmylua_check'
+            am_package fixture
+        """], env={**self.env(), 'MODULE': str(harness.LIFECYCLE), 'APPS_DIR': str(self.root),
+                   'CATALOG_YAML_HELPER': str(self.module_dir/'catalog-yaml.am')}, capture_output=True)
+        self.assertIn(b'reached asset download', result.stderr)
+        self.assertEqual(result.stderr.count(b'warning: release catalog'), 1, result.stderr)
+
+    def publish_shared_clock(self):
         files = fixture_catalog.tree(self.apps, self.repositories)
         files['catalog/apps.yaml'] = documents.encode('apps', {
             'observed_at': NOW, 'observations': {},
@@ -188,6 +210,21 @@ pathlib.Path(sys.argv[sys.argv.index('-O')+1]).write_text("#!/bin/sh\\napp=${0##
         })
         self.repo = fixture_catalog.bare(self.path/'catalog-clock.git')
         fixture_catalog.publish(self.repo, files)
+
+    def test_install_clock_warning(self):
+        self.publish_shared_clock()
+        self.clock = '2026-10-29T03:18:01Z'
+        result = self.run_manager_install(amrepo=SOURCE, argv=['-i', 'obsidian', 'nvim'],
+            recipes={'nvim': self.recipe_file('x86_64/nvim').read_text()})
+        self.assertEqual(result.returncode, 0, result.stderr)
+        for app in ('obsidian', 'nvim'):
+            self.assertTrue((self.root/'opt'/app/'AM-updater').exists(), result.stderr)
+        self.assertEqual(result.stderr.count(b'warning: release catalog'), 1, result.stderr)
+
+    def test_batch_warns_once_only_after_36_hours_without_a_catalog_refresh(self):
+        self.install()
+        self.install('x86_64/nvim')
+        self.publish_shared_clock()
         for clock, warnings in [('2026-10-29T03:18:00Z', 0), ('2026-10-29T03:18:01Z', 1)]:
             self.clock = clock
             result = self.manager(['-u', 'obsidian', 'nvim'], source=SOURCE)

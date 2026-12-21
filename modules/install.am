@@ -154,6 +154,10 @@ if [ "$(ls -A "$CACHEDIR"/AMCACHEPATH 2>/dev/null)" ]; then
 fi
 
 _install_exec_installation_script() {
+	local -a warning_env=()
+	if [ -n "${catalog_warning_dir-}" ] && grep -qx '# AM-CATALOG-RECIPE 1' ./"$arg"; then
+		warning_env=(env "AM_CATALOG_WARNING_DIR=$catalog_warning_dir")
+	fi
 	if [ "$(ls -A "$CACHEDIR"/AMCACHEPATH 2>/dev/null)" ] && [ -n "$SUDOCMD" ]; then
 		$SUDOCMD chmod a-w "$CACHEDIR"/AMCACHEPATH
 		# Check allowed binaries
@@ -199,9 +203,9 @@ _install_exec_installation_script() {
 			done
 		fi
 		trap '$SUDOCMD chmod u+w "$CACHEDIR"/AMCACHEPATH' EXIT INT TERM
-		$SUDOCMD PATH="$PATH" ./"$arg"
+		$SUDOCMD PATH="$PATH" "${warning_env[@]}" ./"$arg"
 	else
-		$SUDOCMD ./"$arg"
+		$SUDOCMD "${warning_env[@]}" ./"$arg"
 	fi
 }
 
@@ -1381,6 +1385,8 @@ case "$1" in
 		esac
 		[ "$1" = "-ias" ] && FLAGS=$(printf "%b\n--sandbox\n" "$FLAGS")
 
+		# Share only a warning marker. Each installer can still fail independently.
+		catalog_warning_dir=$(mktemp -d) || catalog_warning_dir=
 		for arg in $entries; do
 			echo ""
 			cd "$REALDIR" || return 1
@@ -1470,6 +1476,11 @@ case "$1" in
 			fi
 			echo "____________________________________________________________________________"
 		done
+		if [ -n "$catalog_warning_dir" ]; then
+			rmdir "$catalog_warning_dir/warned" 2>/dev/null || :
+			rmdir "$catalog_warning_dir" 2>/dev/null || :
+			unset catalog_warning_dir
+		fi
 		echo "============================================================================"
 		printf $"\n                  %bEND OF ALL INSTALLATION PROCESSES\n\033[0m" "${LightBlue}"
 		if [ -f "$AMCACHEDIR"/installed ]; then
