@@ -2,46 +2,8 @@ $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1404680371
 repository: "mitcad/Mitcad"
 observation: "apps"
-history_complete: true
+history_complete: false
 releases:
-  "476614099":
-    tag: "v0.86.0"
-    title: "MitCad 0.86.0: Print Regions for multicolour printing, Clone Body, Extrude Taper Edges, vertex chamfers and corner setbacks in Fillet and Chamfer, construction points from an offset or a coordinate table, sketch patterns that fit an extent, drawing cross-sections, a drawing Decimal Separator, Rigid Groups on Flexible parts, joint drags that follow the pointer, Replace Component from STEP, IGES and .kicad_pcb, 18 new interface languages, and many Shell, Fillet, Chamfer, Boundary Surface, pattern, sketch, drawing, assembly and import fixes"
-    published_at: "2026-12-10T12:08:19Z"
-    prerelease: false
-    assets:
-      "860215057":
-        name: "mitcad-0.86.0-windows-x64.exe"
-        size: 280353186
-        sha256pre: "b78e107a893371cc"
-      "860215795":
-        name: "mitcad-0.86.0-windows-x64.zip"
-        size: 389344373
-        sha256pre: "b4395603bc08e913"
-      "860218028":
-        name: "Mitcad-0.86.0-x86_64.AppImage"
-        size: 413534712
-        sha256pre: "26909d67406609b9"
-      "860219052":
-        name: "mitcad-browser-2026.1210.626-windows-x64.zip"
-        size: 192915822
-        sha256pre: "57ba06e08c913807"
-      "860219535":
-        name: "mitcad-browser-2026.1210.625-linux-x64.zip"
-        size: 372576480
-        sha256pre: "7a12100eaecc26fb"
-      "864037837":
-        name: "Mitcad-0.86.0-macos-arm64.dmg"
-        size: 391987419
-        sha256pre: "e748252a822b6b74"
-      "864039001":
-        name: "mitcad-browser-2026.1211.537-macos-arm64.zip"
-        size: 147147248
-        sha256pre: "8ea04889083cdf00"
-      "864039638":
-        name: "update-manifest.json"
-        size: 8986
-        sha256pre: "452643faa765bbc8"
   "478171747":
     tag: "v0.87.0"
     title: "MitCad 0.87.0: .sldprt and .sldasm import, Copy and Paste of bodies between designs, Curve Through Points, Curve on Face end conditions, Convert to Curve options, library textures for every material, a Tear bend relief, Snap to Grid and surface finish placement in drawings, Measure between points on faces and in both units, Joint X and Y offsets, sketches on cones, Surface Loft to a point, and many Fillet, Chamfer, Shell, sheet metal, drawing and import fixes"
@@ -272,7 +234,45 @@ releases:
         name: "mitcad-browser-2026.1220.1635-linux-x64.zip"
         size: 372599731
         sha256pre: "9aae1d33228127ca"
-      "912025321":
+      "917323730":
+        name: "Mitcad-0.94.0-macos-arm64.dmg"
+        size: 474144396
+        sha256pre: "9458b30d5b3dac0f"
+      "917325600":
+        name: "mitcad-browser-2026.1221.1807-macos-arm64.zip"
+        size: 147162768
+        sha256pre: "4bfc418c0a4c5975"
+      "917326267":
         name: "update-manifest.json"
-        size: 8600
-        sha256pre: "26c94b1a6a41c4b2"
+        size: 8992
+        sha256pre: "47a3c2959f8770ec"
+  "492509149":
+    tag: "v0.95.0"
+    title: "MitCad 0.95.0 fixes more than 30 reported faults. Its largest additions"
+    published_at: "2026-12-22T08:54:23Z"
+    prerelease: false
+    assets:
+      "920571328":
+        name: "mitcad-0.95.0-windows-x64.exe"
+        size: 333011875
+        sha256pre: "a28fea1b0ba0abf4"
+      "920572591":
+        name: "mitcad-0.95.0-windows-x64.zip"
+        size: 464721712
+        sha256pre: "325f678d6d25a6f6"
+      "920574553":
+        name: "Mitcad-0.95.0-x86_64.AppImage"
+        size: 484022776
+        sha256pre: "0a1ffb0827c343dd"
+      "920576631":
+        name: "mitcad-browser-2026.1222.649-windows-x64.zip"
+        size: 192944368
+        sha256pre: "6ff51ecb9bcaf850"
+      "920577416":
+        name: "mitcad-browser-2026.1222.617-linux-x64.zip"
+        size: 372605031
+        sha256pre: "1ceba3727145e026"
+      "920578751":
+        name: "update-manifest.json"
+        size: 8596
+        sha256pre: "dc9132aac106f672"

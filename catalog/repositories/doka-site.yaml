@@ -46,44 +46,6 @@ releases:
         name: "latest-linux.yml"
         size: 525
         sha256pre: "d007e6bc40ea7cbe"
-  "356086822":
-    tag: "v1.7.0"
-    title: "1.7.0"
-    published_at: "2026-07-18T11:32:38Z"
-    prerelease: false
-    assets:
-      "481415714":
-        name: "Doka-1.7.0-arm64.dmg"
-        size: 164344208
-        sha256pre: "19575a032a2a5596"
-      "481415715":
-        name: "Doka-1.7.0-arm64.dmg.blockmap"
-        size: 174129
-        sha256pre: "96c8dbea55db367c"
-      "481415780":
-        name: "latest-mac.yml"
-        size: 337
-        sha256pre: "a8dc7a72eef252c5"
-      "481418335":
-        name: "Doka-Setup-1.7.0.exe"
-        size: 376124507
-        sha256pre: "4969bb2ab8d567fe"
-      "481418337":
-        name: "Doka-Setup-1.7.0.exe.blockmap"
-        size: 392390
-        sha256pre: "9f1ed1bdd012e0b0"
-      "481418415":
-        name: "latest.yml"
-        size: 337
-        sha256pre: "5026132212d9d3c4"
-      "481419113":
-        name: "Doka-1.7.0-amd64.deb"
-        size: 320758088
-        sha256pre: "4940c244e8ebb99d"
-      "481419278":
-        name: "latest-linux.yml"
-        size: 337
-        sha256pre: "80d846a351fddb7f"
   "363742411":
     tag: "v1.7.1"
     title: "1.7.1"
@@ -274,71 +236,81 @@ releases:
         name: "latest-linux.yml"
         size: 337
         sha256pre: "7a3290f4eda91180"
-  "488103211":
-    tag: "v2.0.0-beta.1"
-    title: "Doka 2.0.0-beta.1"
-    published_at: "2026-12-18T15:40:57Z"
+  "492807278":
+    tag: "v2.0.0"
+    title: "Doka 2.0.0"
+    published_at: "2026-12-22T12:42:53Z"
     prerelease: true
     assets:
-      "901759599":
+      "921512692":
+        name: "Doka-2.0.0-darwin-aarch64.dmg"
+        size: 43752049
+        sha256pre: "8611eae008cd9146"
+      "921538937":
+        name: "Doka-2.0.0-windows-x86_64.exe"
+        size: 37076992
+        sha256pre: "45062fde9b7eeef2"
+      "921554082":
+        name: "Doka-2.0.0-linux-x86_64.deb"
+        size: 32888504
+        sha256pre: "d112f3593faee82e"
+      "921560609":
         name: "SHA256SUMS"
-        size: 325
-        sha256pre: "d8daf9e7b2ce0c79"
-      "901759904":
-        name: "Doka-Tauri-2.0.0-beta.1-darwin-aarch64.dmg.sig"
-        size: 464
-        sha256pre: "0da07a11bdf5cd69"
-      "901759923":
-        name: "Doka-Tauri-2.0.0-beta.1-windows-x86_64.exe"
-        size: 33169032
-        sha256pre: "1b8fcef5b8fbe93c"
-      "901760013":
-        name: "Doka-Tauri-2.0.0-beta.1-linux-x86_64.deb"
-        size: 31067938
-        sha256pre: "66035fa568ca18e6"
-      "901760177":
-        name: "Doka-Tauri-2.0.0-beta.1-darwin-aarch64.dmg"
-        size: 11516046
-        sha256pre: "60f19dd985b9482f"
-      "901760190":
-        name: "Doka-Tauri-2.0.0-beta.1-windows-x86_64.exe.sig"
-        size: 464
-        sha256pre: "149c04a6930b3b9d"
-      "901760320":
-        name: "Doka-Tauri-2.0.0-beta.1-linux-x86_64.deb.sig"
-        size: 464
-        sha256pre: "177641c52d67a566"
-  "488877258":
-    tag: "v2.0.0-beta.2"
-    title: "Doka 2.0.0-beta.2"
-    published_at: "2026-12-19T07:32:54Z"
+        size: 286
+        sha256pre: "364dab9ac7176388"
+      "921560611":
+        name: "Doka-2.0.0-linux-x86_64.deb.sig"
+        size: 436
+        sha256pre: "5f71c31348811caa"
+      "921560617":
+        name: "Doka-2.0.0-windows-x86_64.exe.sig"
+        size: 440
+        sha256pre: "57fa43d16b89442f"
+      "921560618":
+        name: "Doka-2.0.0-darwin-aarch64.dmg.sig"
+        size: 440
+        sha256pre: "de230e3fddca6d6f"
+  "492918656":
+    tag: "v2.0.1"
+    title: "Doka 2.0.1"
+    published_at: "2026-12-22T13:59:55Z"
     prerelease: true
     assets:
-      "905058503":
-        name: "Doka-Tauri-2.0.0-beta.2-darwin-aarch64.dmg.sig"
-        size: 464
-        sha256pre: "fe2cf3f810186e8d"
-      "905058504":
-        name: "Doka-Tauri-2.0.0-beta.2-linux-x86_64.deb"
-        size: 31045052
-        sha256pre: "80cdcbd7cba2470f"
-      "905058507":
-        name: "Doka-Tauri-2.0.0-beta.2-darwin-aarch64.dmg"
-        size: 11492314
-        sha256pre: "23b998c4405ff410"
-      "905058510":
-        name: "Doka-Tauri-2.0.0-beta.2-linux-x86_64.deb.sig"
-        size: 464
-        sha256pre: "5c11c1b945ac47f6"
-      "905059837":
-        name: "Doka-Tauri-2.0.0-beta.2-windows-x86_64.exe"
-        size: 33225962
-        sha256pre: "17651b2e233c22b3"
-      "905061905":
-        name: "Doka-Tauri-2.0.0-beta.2-windows-x86_64.exe.sig"
-        size: 464
-        sha256pre: "27b6a2181786f3e5"
-      "905062266":
+      "921874329":
+        name: "Doka-2.0.1-windows-x86_64.exe"
+        size: 37075516
+        sha256pre: "82da681a8813fb2e"
+      "921874330":
+        name: "Doka-2.0.1-linux-x86_64.deb"
+        size: 32888210
+        sha256pre: "6e0d2141f6e0e0dd"
+      "921874366":
+        name: "Doka-2.0.1-windows-x86_64.exe.sig"
+        size: 440
+        sha256pre: "4e3a71c9235ae1e2"
+      "921874367":
+        name: "Doka-2.0.1-darwin-aarch64.dmg"
+        size: 43753032
+        sha256pre: "f733951847a3d2b2"
+      "921874368":
+        name: "Doka-2.0.1-darwin-aarch64.dmg.sig"
+        size: 440
+        sha256pre: "1e750790524501de"
+      "921876509":
+        name: "Doka-2.0.1-linux-x86_64.deb.sig"
+        size: 436
+        sha256pre: "d2628c0c639b773f"
+      "921876551":
         name: "SHA256SUMS"
-        size: 325
-        sha256pre: "01d4887c5ad4cea5"
+        size: 286
+        sha256pre: "a73fc47c5ae2a0ed"
+  "494066927":
+    tag: "voice-doka-v1"
+    title: "Голос «Дока» для плагина звонков"
+    published_at: "2026-12-23T05:35:51Z"
+    prerelease: true
+    assets:
+      "926020884":
+        name: "doka-v1.f32"
+        size: 273372
+        sha256pre: "d36034f693db8b99"
