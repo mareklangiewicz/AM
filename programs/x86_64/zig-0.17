@@ -1,0 +1,70 @@
+#!/bin/sh
+
+# AM INSTALL SCRIPT VERSION 3.5
+# Fork-owned. Zig releases are on ziglang.org, not GitHub, so there is no catalog source.
+# Stays on 0.17.x: Zig breaks its language between minor versions, and Neovim's build needs this one.
+set -u
+APP=zig-0.17
+SITE="https://ziglang.org"
+
+# CREATE DIRECTORIES AND ADD REMOVER
+[ -n "$APP" ] && mkdir -p "/opt/$APP" && cd "/opt/$APP" || exit 1
+cat > ./remove << 'EOF'
+#!/bin/sh
+set -e
+[ "$(readlink /usr/local/bin/zig)" != "/opt/zig-0.17/zig" ] || rm -f /usr/local/bin/zig
+rm -R -f "/opt/zig-0.17"
+EOF
+chmod a+x ./remove || exit 1
+
+# SCRIPT TO UPDATE THE PROGRAM, also used below for the first download
+cat > ./AM-updater << 'EOF'
+#!/bin/sh
+set -u
+APP=zig-0.17
+SITE="https://ziglang.org"
+version0=$(cat "/opt/$APP/version" 2>/dev/null)
+# One "VERSION URL SHA256" line per 0.17.x release, newest last
+release=$(curl -Lsf "$SITE/download/index.json" | awk -F'"' '
+	/\{ *$/ { if ($2 ~ /^(master|[0-9])/) { v = $2; t = "" } else t = $2 }
+	v ~ /^0\.17\.[0-9]+$/ && t == "x86_64-linux" && $2 == "tarball" { url = $4 }
+	v ~ /^0\.17\.[0-9]+$/ && t == "x86_64-linux" && $2 == "shasum" { print v, url, $4 }
+' | sort -V | tail -n 1)
+number=$(echo "$release" | cut -d' ' -f1)
+version=$(echo "$release" | cut -d' ' -f2)
+shasum=$(echo "$release" | cut -d' ' -f3)
+case $version in "$SITE"/*.tar.xz) ;; *) echo "Error getting link"; exit 1 ;; esac
+[ "${#shasum}" -eq 64 ] || { echo "Error getting checksum"; exit 1; }
+if [ "$version" != "$version0" ]; then
+	rm -R -f "/opt/$APP/tmp"
+	mkdir "/opt/$APP/tmp" && cd "/opt/$APP/tmp" || exit 1
+	trap 'rm -R -f "/opt/$APP/tmp"' EXIT
+	[ -z "$version0" ] || notify-send "A new version of $APP is available, please wait" 2>/dev/null
+	# ziglang.org is slow and asks for its mirrors to be used; the checksum always comes from ziglang.org
+	file=${version##*/}
+	verified=false
+	for url in $(curl -Lsf "$SITE/download/community-mirrors.txt" | grep '^https://' | shuf | head -n 5 | sed "s#/*\$#/$file#") "$version"; do
+		rm -f "./$file"
+		if [ "$url" = "$version" ]; then wget "$url"; else timeout 180 wget "$url"; fi
+		if echo "$shasum  $file" | sha256sum -c - 2>/dev/null; then verified=true; break; fi
+		echo "No valid download from $url"
+	done
+	[ "$verified" = true ] || { echo "Nothing matched the checksum, $APP not changed"; exit 1; }
+	tar fx "./$file" && rm -f "./$file" || exit 1
+	[ "$(./*/zig version)" = "$number" ] || { echo "The new zig does not run, $APP not changed"; exit 1; }
+	cd .. || exit 1
+	# Replace the standard library whole: a file left from the old version would still be importable
+	rm -R -f ./zig ./lib ./doc ./LICENSE ./README.md
+	mv ./tmp/*/* ./ || exit 1
+	echo "$version" > ./version
+	[ -z "$version0" ] || notify-send "$APP is updated!" 2>/dev/null
+	exit 0
+else
+	echo "Update not needed!"
+fi
+EOF
+chmod a+x ./AM-updater || exit 1
+
+# DOWNLOAD THE APP AND LINK TO PATH
+./AM-updater || exit 1
+[ "$(readlink /usr/local/bin/zig)" = "/opt/$APP/zig" ] || ln -s "/opt/$APP/zig" /usr/local/bin/zig
