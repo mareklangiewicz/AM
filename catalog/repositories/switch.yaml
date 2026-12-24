@@ -4,215 +4,191 @@ repository: "sandbox-quantum/switch"
 observation: "apps"
 history_complete: false
 releases:
-  "489890399":
-    tag: "switch-client-v0.2.0"
-    title: "@sandboxaq/switch-client 0.2.0"
-    published_at: "2026-12-20T09:51:57Z"
+  "494419248":
+    tag: "switch-agent-controller-v0.33.5-dev.1047.g8eec499"
+    title: "switch-agent-controller 0.33.5-dev.1047.g8eec499 (dev build of main)"
+    published_at: "2026-12-23T10:44:11Z"
+    prerelease: true
+    assets:
+      "927409853":
+        name: "switch-agent-controller-0.33.5-dev.1047.g8eec499.tgz.sig"
+        size: 89
+        sha256pre: "1079dc5497ceed36"
+      "927409854":
+        name: "switch-agent-controller-0.33.5-dev.1047.g8eec499.tgz"
+        size: 2570249
+        sha256pre: "8a2ca748cc81661a"
+  "494539511":
+    tag: "switch-agent-controller-v0.33.5-dev.1048.g2bba486"
+    title: "switch-agent-controller 0.33.5-dev.1048.g2bba486 (dev build of main)"
+    published_at: "2026-12-23T12:20:59Z"
+    prerelease: true
+    assets:
+      "927873338":
+        name: "switch-agent-controller-0.33.5-dev.1048.g2bba486.tgz"
+        size: 2570249
+        sha256pre: "f0cc7a1152bc2359"
+      "927873341":
+        name: "switch-agent-controller-0.33.5-dev.1048.g2bba486.tgz.sig"
+        size: 89
+        sha256pre: "eed3bc7ca69bdb1b"
+  "494627306":
+    tag: "switch-agent-controller-v0.33.5-dev.1049.gb4eb064"
+    title: "switch-agent-controller 0.33.5-dev.1049.gb4eb064 (dev build of main)"
+    published_at: "2026-12-23T13:25:50Z"
+    prerelease: true
+    assets:
+      "928183130":
+        name: "switch-agent-controller-0.33.5-dev.1049.gb4eb064.tgz.sig"
+        size: 89
+        sha256pre: "d4928085f34af65e"
+      "928183132":
+        name: "switch-agent-controller-0.33.5-dev.1049.gb4eb064.tgz"
+        size: 2573409
+        sha256pre: "67f5f028637e7839"
+  "494716851":
+    tag: "switch-console-v0.43.0"
+    title: "Switch Console 0.43.0"
+    published_at: "2026-12-23T15:00:36Z"
     prerelease: false
     assets:
-      "910007173":
-        name: "sandboxaq-switch-client-0.2.0.tgz"
-        size: 317046
-        sha256pre: "080dd8fb50c4c842"
-  "490171081":
-    tag: "v0.43.0-canary.3"
-    title: "Switch Console Canary 0.43.0-canary.3"
-    published_at: "2026-12-20T16:29:41Z"
+      "928551097":
+        name: "switch-console-x86_64.AppImage"
+        size: 417153606
+        sha256pre: "ef2e8079d9f6be4d"
+      "928551098":
+        name: "switch-console-amd64.deb"
+        size: 326413484
+        sha256pre: "efc6182caefffe19"
+      "928551099":
+        name: "switch-console-x86_64.rpm"
+        size: 276454548
+        sha256pre: "abb5b8df0a01c37a"
+      "928551100":
+        name: "latest-linux.yml"
+        size: 694
+        sha256pre: "f7d9c34c59841eb7"
+      "928557780":
+        name: "switch-console-aarch64.rpm"
+        size: 263545357
+        sha256pre: "b71fb6bfc7d51273"
+      "928557782":
+        name: "latest-linux-arm64.yml"
+        size: 693
+        sha256pre: "8c5168eaf898ca11"
+      "928557789":
+        name: "switch-console-arm64.AppImage"
+        size: 412529776
+        sha256pre: "bac87db862edb7d8"
+      "928557791":
+        name: "switch-console-arm64.deb"
+        size: 309210192
+        sha256pre: "228e2cfedea6fa64"
+      "928572598":
+        name: "switch-console-arm64.zip.blockmap"
+        size: 424607
+        sha256pre: "d49a16f9fb0d3e39"
+      "928572600":
+        name: "switch-console-arm64.dmg.blockmap"
+        size: 422646
+        sha256pre: "319ccdcdcea99df0"
+      "928572601":
+        name: "switch-console-arm64.zip"
+        size: 406955777
+        sha256pre: "8420fe08389fb980"
+      "928572603":
+        name: "switch-console-arm64.dmg"
+        size: 402916723
+        sha256pre: "c77e68b16715f014"
+      "928605585":
+        name: "switch-console-x64.exe.blockmap"
+        size: 339184
+        sha256pre: "2771f0007d3ee6b1"
+      "928605587":
+        name: "switch-console-x64.msi"
+        size: 345169920
+        sha256pre: "1da559fb67bdaa57"
+      "928605591":
+        name: "latest.yml"
+        size: 342
+        sha256pre: "9cc3e46f250934df"
+      "928605594":
+        name: "switch-console-x64.exe"
+        size: 324468944
+        sha256pre: "f1644160b1440c8d"
+      "928645035":
+        name: "switch-console-x64.dmg"
+        size: 415595989
+        sha256pre: "76fc5072a9607ae8"
+      "928645041":
+        name: "switch-console-x64.zip.blockmap"
+        size: 437177
+        sha256pre: "76e47a9ad75da452"
+      "928645049":
+        name: "switch-console-x64.zip"
+        size: 419794811
+        sha256pre: "05bd5072a5fa1e1a"
+      "928645055":
+        name: "switch-console-x64.dmg.blockmap"
+        size: 436379
+        sha256pre: "8d14bfdab2448b35"
+      "928659782":
+        name: "latest-mac.yml"
+        size: 807
+        sha256pre: "71543fcdc50fa340"
+  "494718178":
+    tag: "switch-agent-controller-v0.33.5-dev.1050.gcad52a7"
+    title: "switch-agent-controller 0.33.5-dev.1050.gcad52a7 (dev build of main)"
+    published_at: "2026-12-23T14:30:47Z"
     prerelease: true
     assets:
-      "911436019":
-        name: "switch-console-canary-x86_64.AppImage"
-        size: 416599409
-        sha256pre: "3ce8071930bf6293"
-      "911436020":
-        name: "switch-console-canary-amd64.deb"
-        size: 325955772
-        sha256pre: "e0627de2219c4915"
-      "911436025":
-        name: "canary-linux.yml"
-        size: 731
-        sha256pre: "0700df7bda793c39"
-      "911436028":
-        name: "switch-console-canary-x86_64.rpm"
-        size: 276133976
-        sha256pre: "cd921bbd015e6cea"
-      "911447754":
-        name: "switch-console-canary-arm64.deb"
-        size: 308800548
-        sha256pre: "4589f19c6173fdd2"
-      "911447755":
-        name: "switch-console-canary-arm64.AppImage"
-        size: 411976437
-        sha256pre: "8b05989c6aa12d0d"
-      "911447759":
-        name: "canary-linux-arm64.yml"
-        size: 730
-        sha256pre: "4c2f26aac81f236a"
-      "911447761":
-        name: "switch-console-canary-aarch64.rpm"
-        size: 263239725
-        sha256pre: "6b9df7c8cbed909f"
-      "911460397":
-        name: "switch-console-canary-arm64.zip.blockmap"
-        size: 422398
-        sha256pre: "f840d9ed2a274905"
-      "911460399":
-        name: "switch-console-canary-arm64.zip"
-        size: 405638783
-        sha256pre: "4509e16505a5aeba"
-      "911460400":
-        name: "switch-console-canary-arm64.dmg.blockmap"
-        size: 420235
-        sha256pre: "93b11088c6548c01"
-      "911460411":
-        name: "switch-console-canary-arm64.dmg"
-        size: 400484476
-        sha256pre: "a02f05d75f43839a"
-      "911509338":
-        name: "switch-console-canary-x64.exe.blockmap"
-        size: 338770
-        sha256pre: "1d902475f7e2c600"
-      "911509342":
-        name: "canary.yml"
-        size: 365
-        sha256pre: "4e8b7abf5c7d62b5"
-      "911509343":
-        name: "switch-console-canary-x64.msi"
-        size: 344801280
-        sha256pre: "75deb684ef71e96f"
-      "911509344":
-        name: "switch-console-canary-x64.exe"
-        size: 324347832
-        sha256pre: "11b172ec440344b5"
-      "911526146":
-        name: "switch-console-canary-x64.dmg.blockmap"
-        size: 431266
-        sha256pre: "1fca8ea280b509ca"
-      "911526157":
-        name: "switch-console-canary-x64.zip"
-        size: 418482208
-        sha256pre: "d2635865a035ba77"
-      "911526158":
-        name: "switch-console-canary-x64.zip.blockmap"
-        size: 436457
-        sha256pre: "b557a780c63fec73"
-      "911526160":
-        name: "switch-console-canary-x64.dmg"
-        size: 413181581
-        sha256pre: "e42ec9c7718a938b"
-      "911530112":
-        name: "canary-mac.yml"
-        size: 851
-        sha256pre: "310e5b21fea14d00"
-  "491364250":
-    tag: "switch-agent-controller-v0.33.5-dev.1018.g467db25"
-    title: "switch-agent-controller 0.33.5-dev.1018.g467db25 (dev build of main)"
-    published_at: "2026-12-21T14:45:43Z"
-    prerelease: true
-    assets:
-      "916322839":
-        name: "switch-agent-controller-0.33.5-dev.1018.g467db25.tgz"
-        size: 2487810
-        sha256pre: "b485ffc932b7d2da"
-      "916322866":
-        name: "switch-agent-controller-0.33.5-dev.1018.g467db25.tgz.sig"
+      "928513201":
+        name: "switch-agent-controller-0.33.5-dev.1050.gcad52a7.tgz.sig"
         size: 89
-        sha256pre: "1bf3ce55d0453254"
-  "491422482":
-    tag: "switch-agent-controller-v0.33.5-dev.1019.g9a96c01"
-    title: "switch-agent-controller 0.33.5-dev.1019.g9a96c01 (dev build of main)"
-    published_at: "2026-12-21T15:27:05Z"
+        sha256pre: "ebe48805d1875600"
+      "928513206":
+        name: "switch-agent-controller-0.33.5-dev.1050.gcad52a7.tgz"
+        size: 2573403
+        sha256pre: "9ff6bc683ec73ffa"
+  "494952743":
+    tag: "switch-agent-controller-v0.33.5-dev.1052.g2733d00"
+    title: "switch-agent-controller 0.33.5-dev.1052.g2733d00 (dev build of main)"
+    published_at: "2026-12-23T17:19:17Z"
     prerelease: true
     assets:
-      "916508626":
-        name: "switch-agent-controller-0.33.5-dev.1019.g9a96c01.tgz.sig"
+      "929373964":
+        name: "switch-agent-controller-0.33.5-dev.1052.g2733d00.tgz.sig"
         size: 89
-        sha256pre: "167c41e013086558"
-      "916508628":
-        name: "switch-agent-controller-0.33.5-dev.1019.g9a96c01.tgz"
-        size: 2520887
-        sha256pre: "85980b75cc3cbc9a"
-  "491439417":
-    tag: "switch-agent-controller-v0.33.5-dev.1020.g030f80b"
-    title: "switch-agent-controller 0.33.5-dev.1020.g030f80b (dev build of main)"
-    published_at: "2026-12-21T15:39:21Z"
+        sha256pre: "010c32f9b1b675c4"
+      "929373967":
+        name: "switch-agent-controller-0.33.5-dev.1052.g2733d00.tgz"
+        size: 2577510
+        sha256pre: "6825b7f1cd67b50a"
+  "495008641":
+    tag: "switch-agent-controller-v0.33.5-dev.1053.gcd76dc3"
+    title: "switch-agent-controller 0.33.5-dev.1053.gcd76dc3 (dev build of main)"
+    published_at: "2026-12-23T18:03:10Z"
     prerelease: true
     assets:
-      "916559298":
-        name: "switch-agent-controller-0.33.5-dev.1020.g030f80b.tgz.sig"
+      "929591213":
+        name: "switch-agent-controller-0.33.5-dev.1053.gcd76dc3.tgz"
+        size: 2577508
+        sha256pre: "d157b40b351a99fa"
+      "929591214":
+        name: "switch-agent-controller-0.33.5-dev.1053.gcd76dc3.tgz.sig"
         size: 89
-        sha256pre: "73617e3a8c8690d6"
-      "916559299":
-        name: "switch-agent-controller-0.33.5-dev.1020.g030f80b.tgz"
-        size: 2520888
-        sha256pre: "3893b1656bb76724"
-  "491565076":
-    tag: "switch-agent-controller-v0.33.5-dev.1021.g6cd8dd5"
-    title: "switch-agent-controller 0.33.5-dev.1021.g6cd8dd5 (dev build of main)"
-    published_at: "2026-12-21T17:14:42Z"
+        sha256pre: "5b7a654f53e2f5fb"
+  "495097229":
+    tag: "switch-agent-controller-v0.33.5-dev.1054.g2c400bc"
+    title: "switch-agent-controller 0.33.5-dev.1054.g2c400bc (dev build of main)"
+    published_at: "2026-12-23T19:11:13Z"
     prerelease: true
     assets:
-      "916977958":
-        name: "switch-agent-controller-0.33.5-dev.1021.g6cd8dd5.tgz"
-        size: 2525550
-        sha256pre: "53da9075fef3de71"
-      "916977962":
-        name: "switch-agent-controller-0.33.5-dev.1021.g6cd8dd5.tgz.sig"
+      "929913308":
+        name: "switch-agent-controller-0.33.5-dev.1054.g2c400bc.tgz"
+        size: 2577507
+        sha256pre: "88eb6c7f1c813d04"
+      "929913310":
+        name: "switch-agent-controller-0.33.5-dev.1054.g2c400bc.tgz.sig"
         size: 89
-        sha256pre: "14c2374aaa32e969"
-  "491572030":
-    tag: "switch-agent-controller-v0.33.5-dev.1022.g12b0043"
-    title: "switch-agent-controller 0.33.5-dev.1022.g12b0043 (dev build of main)"
-    published_at: "2026-12-21T17:20:18Z"
-    prerelease: true
-    assets:
-      "917002053":
-        name: "switch-agent-controller-0.33.5-dev.1022.g12b0043.tgz"
-        size: 2525551
-        sha256pre: "5c1b3419a5fae678"
-      "917002054":
-        name: "switch-agent-controller-0.33.5-dev.1022.g12b0043.tgz.sig"
-        size: 89
-        sha256pre: "cf01a40cff4f7a94"
-  "491641860":
-    tag: "switch-agent-controller-v0.33.5-dev.1023.g584441c"
-    title: "switch-agent-controller 0.33.5-dev.1023.g584441c (dev build of main)"
-    published_at: "2026-12-21T18:15:57Z"
-    prerelease: true
-    assets:
-      "917232669":
-        name: "switch-agent-controller-0.33.5-dev.1023.g584441c.tgz"
-        size: 2536823
-        sha256pre: "52a38e033fcc882d"
-      "917232671":
-        name: "switch-agent-controller-0.33.5-dev.1023.g584441c.tgz.sig"
-        size: 89
-        sha256pre: "84a037ebc082c7f0"
-  "491779776":
-    tag: "switch-agent-controller-v0.33.5-dev.1024.gf168b4d"
-    title: "switch-agent-controller 0.33.5-dev.1024.gf168b4d (dev build of main)"
-    published_at: "2026-12-21T20:07:23Z"
-    prerelease: true
-    assets:
-      "917662047":
-        name: "switch-agent-controller-0.33.5-dev.1024.gf168b4d.tgz"
-        size: 2536816
-        sha256pre: "7b7f369a45b16e95"
-      "917662048":
-        name: "switch-agent-controller-0.33.5-dev.1024.gf168b4d.tgz.sig"
-        size: 89
-        sha256pre: "7e6568f7e7250014"
-  "491973452":
-    tag: "switch-agent-controller-v0.33.5-dev.1025.g98130b1"
-    title: "switch-agent-controller 0.33.5-dev.1025.g98130b1 (dev build of main)"
-    published_at: "2026-12-21T22:52:40Z"
-    prerelease: true
-    assets:
-      "918307680":
-        name: "switch-agent-controller-0.33.5-dev.1025.g98130b1.tgz.sig"
-        size: 89
-        sha256pre: "bdcb7cb17aeaab0e"
-      "918307681":
-        name: "switch-agent-controller-0.33.5-dev.1025.g98130b1.tgz"
-        size: 2536823
-        sha256pre: "202ad32f74a50760"
+        sha256pre: "a76cd96628b08993"

@@ -2,7 +2,7 @@ $schema: "../../schemas/catalog.schema.yaml#/$defs/repository"
 repository_id: 1273870399
 repository: "alexvilelabah/bah-browser"
 observation: "apps"
-history_complete: true
+history_complete: false
 releases:
   "360103237":
     tag: "v1.7.10-linux-test"
@@ -14,32 +14,6 @@ releases:
         name: "Bah-1.7.10.AppImage"
         size: 200405649
         sha256pre: "0cb7f0632d254035"
-  "412002657":
-    tag: "v1.8.13"
-    title: "Bah 1.8.13"
-    published_at: "2026-10-13T18:52:01Z"
-    prerelease: false
-    assets:
-      "637943525":
-        name: "Bah-Setup-1.8.13.exe"
-        size: 162026741
-        sha256pre: "3a2e353f404c4e45"
-      "637944015":
-        name: "Bah-Setup-1.8.13.exe.blockmap"
-        size: 169261
-        sha256pre: "a62c44f6f115b9fa"
-      "637944041":
-        name: "latest.yml"
-        size: 338
-        sha256pre: "0792f0a0e546d51d"
-      "637952333":
-        name: "Bah-1.8.13-arm64.dmg"
-        size: 193077427
-        sha256pre: "4b7cb10ce86248d3"
-      "637965348":
-        name: "Bah-1.8.13-x64.dmg"
-        size: 198541211
-        sha256pre: "c83efbdbf029d462"
   "413357344":
     tag: "v1.8.14"
     title: "Bah 1.8.14"
@@ -222,3 +196,29 @@ releases:
         name: "Bah-1.9.5-arm64.dmg"
         size: 204940528
         sha256pre: "b9aecf068ee30d1b"
+  "493814172":
+    tag: "v1.9.6"
+    title: "Bah 1.9.6"
+    published_at: "2026-12-23T00:47:36Z"
+    prerelease: false
+    assets:
+      "924858539":
+        name: "Bah-Setup-1.9.6.exe"
+        size: 172043668
+        sha256pre: "15c57078857310f4"
+      "924859635":
+        name: "Bah-Setup-1.9.6.exe.blockmap"
+        size: 180083
+        sha256pre: "cbb3334ca0f108ca"
+      "924859706":
+        name: "latest.yml"
+        size: 335
+        sha256pre: "f9ba6a7d698a2a47"
+      "924866189":
+        name: "Bah-1.9.6-arm64.dmg"
+        size: 204947460
+        sha256pre: "deb7a3b8df91ad14"
+      "924875654":
+        name: "Bah-1.9.6-x64.dmg"
+        size: 212639822
+        sha256pre: "1c946b0e769981be"
