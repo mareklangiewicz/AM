@@ -4,579 +4,334 @@ repository: "UniClipboard/UniClipboard"
 observation: "apps"
 history_complete: false
 releases:
-  "489188049":
-    tag: "ios/v3.7.0-build.254"
-    title: "Unic iOS 3.7.0 (build 254)"
-    published_at: "2026-12-19T15:11:50Z"
-    prerelease: false
+  "495333107":
+    tag: "ios/v3.8.0-build.261"
+    title: "Unic iOS 3.8.0 (build 261)"
+    published_at: "2026-12-23T22:44:26Z"
+    prerelease: true
     assets:
-      "906461820":
+      "930896633":
         name: "UniClipboard.ipa"
-        size: 40826038
-        sha256pre: "254574f66e1d3728"
-  "491198738":
-    tag: "cli/v2.7.0-build.3"
-    published_at: "2026-12-21T13:02:06Z"
+        size: 36968438
+        sha256pre: "5c48fcd9d7838447"
+  "495751794":
+    tag: "android/v3.8.0-build.262"
+    title: "Unic Android 3.8.0 (build 262)"
+    published_at: "2026-12-24T07:10:08Z"
     prerelease: true
     assets:
-      "915831051":
-        name: "release-manifest.json"
-        size: 414620
-        sha256pre: "5898a55cca6f0104"
-      "915831159":
-        name: "uniclipboard-cli-darwin-x64-2.7.0-build.3.tgz"
-        size: 35682165
-        sha256pre: "7e2525223a453271"
-      "915831322":
-        name: "uniclipboard-cli-darwin-arm64-2.7.0-build.3.tgz"
-        size: 32972598
-        sha256pre: "b60689eae8eec965"
-      "915831532":
-        name: "uniclipboard-cli-linux-x64-2.7.0-build.3.tgz"
-        size: 35005291
-        sha256pre: "ef38e179e75d0ea9"
-      "915831804":
-        name: "uniclipboard-cli-linux-arm64-2.7.0-build.3.tgz"
-        size: 32233431
-        sha256pre: "a67c4d389b3a6d21"
-      "915832015":
-        name: "uniclipboard-cli-win32-x64-2.7.0-build.3.tgz"
-        size: 34974067
-        sha256pre: "94b3f9908fece788"
-      "915832169":
-        name: "uniclipboard-cli-win32-arm64-2.7.0-build.3.tgz"
-        size: 31775918
-        sha256pre: "7c06d3778a53e9e7"
-      "915832369":
-        name: "uniclipboard-cli-2.7.0-build.3.tgz"
-        size: 12161
-        sha256pre: "172a96daa64da9ee"
-  "491214487":
-    tag: "desktop/v2.7.0-build.3"
-    title: "Unic Desktop 2.7.0 (build 3)"
-    published_at: "2026-12-21T13:01:47Z"
-    prerelease: true
-    assets:
-      "915875962":
+      "932951824":
         name: "SHA256SUMS.txt"
-        size: 3635
-        sha256pre: "cceb60195de706d1"
-      "915876082":
-        name: "desktop-cli-manifest.json"
-        size: 414620
-        sha256pre: "5898a55cca6f0104"
-      "915876188":
-        name: "desktop-notes.json"
-        size: 841
-        sha256pre: "e0f3c4270dcc62b8"
-      "915876287":
-        name: "release-manifest.json"
-        size: 14744
-        sha256pre: "e914a81d5773a711"
-      "915876376":
-        name: "release-page.json"
-        size: 1030
-        sha256pre: "4309c201e3a502f5"
-      "915876460":
-        name: "uniclipboard-2.7.0-build.3-darwin-amd64.app.tar.gz"
-        size: 64694152
-        sha256pre: "a851ab3baaed91e9"
-      "915876840":
-        name: "uniclipboard-2.7.0-build.3-darwin-amd64.app.tar.gz.sig"
-        size: 89
-        sha256pre: "e9c7d6798442f55b"
-      "915876942":
-        name: "uniclipboard-2.7.0-build.3-darwin-amd64.dmg"
-        size: 65730999
-        sha256pre: "d314d4f91e73e89c"
-      "915877372":
-        name: "uniclipboard-2.7.0-build.3-darwin-arm64.app.tar.gz"
-        size: 59527509
-        sha256pre: "add4a82fc086f570"
-      "915878040":
-        name: "uniclipboard-2.7.0-build.3-darwin-arm64.app.tar.gz.sig"
-        size: 89
-        sha256pre: "192bc9aacaa45d04"
-      "915878107":
-        name: "uniclipboard-2.7.0-build.3-darwin-arm64.dmg"
-        size: 60146220
-        sha256pre: "87942215e3b0ff39"
-      "915878388":
-        name: "uniclipboard-2.7.0-build.3-linux-amd64.AppImage"
-        size: 60463608
-        sha256pre: "7815fb37cc916238"
-      "915878761":
-        name: "uniclipboard-2.7.0-build.3-linux-amd64.AppImage.tar.gz"
-        size: 59960121
-        sha256pre: "977be5f0ee33e202"
-      "915879104":
-        name: "uniclipboard-2.7.0-build.3-linux-amd64.deb"
-        size: 65883326
-        sha256pre: "70f222e92d4ecdd0"
-      "915879645":
-        name: "uniclipboard-2.7.0-build.3-linux-amd64.pkg.tar.zst"
-        size: 65326633
-        sha256pre: "2544399834f1c455"
-      "915880138":
-        name: "uniclipboard-2.7.0-build.3-linux-amd64.rpm"
-        size: 67770421
-        sha256pre: "6e93f54a6c0c3a23"
-      "915880584":
-        name: "uniclipboard-2.7.0-build.3-linux-amd64.update.tar.gz"
-        size: 64658552
-        sha256pre: "060fb08472d727a7"
-      "915881012":
-        name: "uniclipboard-2.7.0-build.3-linux-amd64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "ab65a7c157c2905e"
-      "915881117":
-        name: "uniclipboard-2.7.0-build.3-linux-arm64.AppImage"
-        size: 55130632
-        sha256pre: "8efd9fca2b55a251"
-      "915881456":
-        name: "uniclipboard-2.7.0-build.3-linux-arm64.AppImage.tar.gz"
-        size: 54627663
-        sha256pre: "95ee79f42c6faa26"
-      "915881771":
-        name: "uniclipboard-2.7.0-build.3-linux-arm64.deb"
-        size: 60749460
-        sha256pre: "79c4fa0e3bc5f7f7"
-      "915882175":
-        name: "uniclipboard-2.7.0-build.3-linux-arm64.pkg.tar.zst"
-        size: 59570555
-        sha256pre: "144d099c485b270e"
-      "915882842":
-        name: "uniclipboard-2.7.0-build.3-linux-arm64.rpm"
-        size: 62420252
-        sha256pre: "c12b97d66935e808"
-      "915883674":
-        name: "uniclipboard-2.7.0-build.3-linux-arm64.update.tar.gz"
-        size: 59312565
-        sha256pre: "3b88bcb75dfcd085"
-      "915884189":
-        name: "uniclipboard-2.7.0-build.3-linux-arm64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "31fc020282f16743"
-      "915884261":
-        name: "uniclipboard-2.7.0-build.3-windows-amd64-portable.zip"
-        size: 65178029
-        sha256pre: "87f944d525952f02"
-      "915884714":
-        name: "uniclipboard-2.7.0-build.3-windows-amd64-setup.exe"
-        size: 65232397
-        sha256pre: "ae0e66a5cd4026d1"
-      "915885364":
-        name: "uniclipboard-2.7.0-build.3-windows-amd64.update.tar.gz"
-        size: 64770034
-        sha256pre: "b60cfccb00525a05"
-      "915886478":
-        name: "uniclipboard-2.7.0-build.3-windows-amd64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "3c4080e1723e5617"
-      "915886596":
-        name: "uniclipboard-2.7.0-build.3-windows-arm64-portable.zip"
-        size: 59097160
-        sha256pre: "7b6d22949ed0c5a3"
-      "915887023":
-        name: "uniclipboard-2.7.0-build.3-windows-arm64-setup.exe"
-        size: 59304859
-        sha256pre: "33843cf0cf01764e"
-      "915887530":
-        name: "uniclipboard-2.7.0-build.3-windows-arm64.update.tar.gz"
-        size: 58823114
-        sha256pre: "396f38e7b6531ccf"
-      "915887939":
-        name: "uniclipboard-2.7.0-build.3-windows-arm64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "0b26d06aafac49d0"
-  "492035925":
-    tag: "cli/v2.7.0-build.4"
-    published_at: "2026-12-22T00:10:35Z"
-    prerelease: true
-    assets:
-      "918565205":
-        name: "release-manifest.json"
-        size: 416000
-        sha256pre: "cf6b0a6836a6d5cb"
-      "918565330":
-        name: "uniclipboard-cli-darwin-x64-2.7.0-build.4.tgz"
-        size: 35740255
-        sha256pre: "92a315f6b1f97da5"
-      "918565591":
-        name: "uniclipboard-cli-darwin-arm64-2.7.0-build.4.tgz"
-        size: 33035838
-        sha256pre: "80ba6622a1576337"
-      "918565854":
-        name: "uniclipboard-cli-linux-x64-2.7.0-build.4.tgz"
-        size: 35060152
-        sha256pre: "f8fbb98556eb3070"
-      "918566035":
-        name: "uniclipboard-cli-linux-arm64-2.7.0-build.4.tgz"
-        size: 32281024
-        sha256pre: "b430c8c513df47e9"
-      "918566229":
-        name: "uniclipboard-cli-win32-x64-2.7.0-build.4.tgz"
-        size: 35036575
-        sha256pre: "604ab6db2cd34d4a"
-      "918566390":
-        name: "uniclipboard-cli-win32-arm64-2.7.0-build.4.tgz"
-        size: 31825737
-        sha256pre: "8d4b57176d5aa722"
-      "918566531":
-        name: "uniclipboard-cli-2.7.0-build.4.tgz"
-        size: 12160
-        sha256pre: "1c78d0362cb4ca4e"
-  "492045549":
-    tag: "desktop/v2.7.0-build.4"
-    title: "Unic Desktop 2.7.0 (build 4)"
-    published_at: "2026-12-22T00:16:54Z"
-    prerelease: true
-    assets:
-      "918605996":
-        name: "SHA256SUMS.txt"
-        size: 3635
-        sha256pre: "9a8ae7e75cff8e75"
-      "918606073":
-        name: "desktop-cli-manifest.json"
-        size: 416000
-        sha256pre: "cf6b0a6836a6d5cb"
-      "918606126":
-        name: "desktop-notes.json"
-        size: 801
-        sha256pre: "d15bc0283ee06d83"
-      "918606212":
-        name: "release-manifest.json"
-        size: 14744
-        sha256pre: "834b93b279ab9194"
-      "918606258":
-        name: "release-page.json"
-        size: 1868
-        sha256pre: "08e685628f1064ca"
-      "918606321":
-        name: "uniclipboard-2.7.0-build.4-darwin-amd64.app.tar.gz"
-        size: 64751509
-        sha256pre: "fcae841a74d6b6a4"
-      "918606631":
-        name: "uniclipboard-2.7.0-build.4-darwin-amd64.app.tar.gz.sig"
-        size: 89
-        sha256pre: "27e9f9e7475bc8b1"
-      "918606706":
-        name: "uniclipboard-2.7.0-build.4-darwin-amd64.dmg"
-        size: 65783201
-        sha256pre: "3d9e3ed8abc8e719"
-      "918607099":
-        name: "uniclipboard-2.7.0-build.4-darwin-arm64.app.tar.gz"
-        size: 59568934
-        sha256pre: "5daeaa8cb97d50b1"
-      "918607463":
-        name: "uniclipboard-2.7.0-build.4-darwin-arm64.app.tar.gz.sig"
-        size: 89
-        sha256pre: "e857734a5e596fd8"
-      "918607581":
-        name: "uniclipboard-2.7.0-build.4-darwin-arm64.dmg"
-        size: 60193412
-        sha256pre: "32baf2373a624980"
-      "918607897":
-        name: "uniclipboard-2.7.0-build.4-linux-amd64.AppImage"
-        size: 60533240
-        sha256pre: "7d92592a64ac20c6"
-      "918608259":
-        name: "uniclipboard-2.7.0-build.4-linux-amd64.AppImage.tar.gz"
-        size: 60030160
-        sha256pre: "56c83bc5e34a4e3f"
-      "918608527":
-        name: "uniclipboard-2.7.0-build.4-linux-amd64.deb"
-        size: 65926750
-        sha256pre: "871d719ab3c49bfe"
-      "918608921":
-        name: "uniclipboard-2.7.0-build.4-linux-amd64.pkg.tar.zst"
-        size: 65412662
-        sha256pre: "0e9fe7c533db3efe"
-      "918609309":
-        name: "uniclipboard-2.7.0-build.4-linux-amd64.rpm"
-        size: 67814140
-        sha256pre: "6c8474ae3160d8b0"
-      "918609923":
-        name: "uniclipboard-2.7.0-build.4-linux-amd64.update.tar.gz"
-        size: 64711121
-        sha256pre: "f36307d6f47ea3d7"
-      "918610371":
-        name: "uniclipboard-2.7.0-build.4-linux-amd64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "407be2bec1484d66"
-      "918610458":
-        name: "uniclipboard-2.7.0-build.4-linux-arm64.AppImage"
-        size: 55118344
-        sha256pre: "8942951c7d942c3e"
-      "918610819":
-        name: "uniclipboard-2.7.0-build.4-linux-arm64.AppImage.tar.gz"
-        size: 54616080
-        sha256pre: "e5d3302c8990b882"
-      "918611135":
-        name: "uniclipboard-2.7.0-build.4-linux-arm64.deb"
-        size: 60802632
-        sha256pre: "29fba5c5dc668ab2"
-      "918611583":
-        name: "uniclipboard-2.7.0-build.4-linux-arm64.pkg.tar.zst"
-        size: 59612661
-        sha256pre: "dff239dbe8ef5833"
-      "918611985":
-        name: "uniclipboard-2.7.0-build.4-linux-arm64.rpm"
-        size: 62442708
-        sha256pre: "534cd8af90af6539"
-      "918612300":
-        name: "uniclipboard-2.7.0-build.4-linux-arm64.update.tar.gz"
-        size: 59355826
-        sha256pre: "1885870d9f04b493"
-      "918612562":
-        name: "uniclipboard-2.7.0-build.4-linux-arm64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "b2b1141e0f9f41b1"
-      "918612647":
-        name: "uniclipboard-2.7.0-build.4-windows-amd64-portable.zip"
-        size: 65231950
-        sha256pre: "4620b53909337200"
-      "918612896":
-        name: "uniclipboard-2.7.0-build.4-windows-amd64-setup.exe"
-        size: 65295250
-        sha256pre: "c134bef2572552f0"
-      "918613161":
-        name: "uniclipboard-2.7.0-build.4-windows-amd64.update.tar.gz"
-        size: 64819799
-        sha256pre: "6c2a11bcb9085696"
-      "918613382":
-        name: "uniclipboard-2.7.0-build.4-windows-amd64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "d4dbd846657b702b"
-      "918613451":
-        name: "uniclipboard-2.7.0-build.4-windows-arm64-portable.zip"
-        size: 59147354
-        sha256pre: "5836868e4d1be624"
-      "918613740":
-        name: "uniclipboard-2.7.0-build.4-windows-arm64-setup.exe"
-        size: 59341220
-        sha256pre: "ba46116999c589d6"
-      "918614040":
-        name: "uniclipboard-2.7.0-build.4-windows-arm64.update.tar.gz"
-        size: 58872345
-        sha256pre: "882fdde78e7e85ed"
-      "918614332":
-        name: "uniclipboard-2.7.0-build.4-windows-arm64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "e05ec5434a9eac05"
-  "492048902":
-    tag: "android/v3.8.0-build.257"
-    title: "Unic Android 3.8.0 (build 257)"
-    published_at: "2026-12-22T00:19:19Z"
-    prerelease: true
-    assets:
-      "918620284":
-        name: "SHA256SUMS.txt"
-        size: 545
-        sha256pre: "ee70368bdf4def22"
-      "918620352":
+        size: 733
+        sha256pre: "84a5755bbbfd2450"
+      "932951892":
         name: "android-notes.json"
-        size: 239
-        sha256pre: "796fc55c05dd3697"
-      "918620449":
-        name: "armv7-candidate.json"
-        size: 546
-        sha256pre: "d3bbaf67ada178d2"
-      "918620498":
-        name: "candidate.json"
-        size: 542
-        sha256pre: "3b5e2771d602bb7b"
-      "918620573":
-        name: "release-page.json"
-        size: 1988
-        sha256pre: "704e24675f7bd099"
-      "918620633":
-        name: "unic-android-3.8.0-257-arm64-v8a.apk"
-        size: 115189989
-        sha256pre: "a3fa53e1ce625567"
-      "918621007":
-        name: "unic-android-3.8.0-257-armeabi-v7a.apk"
-        size: 106227993
-        sha256pre: "2d42d8ab97593252"
-  "492272584":
-    tag: "desktop/v2.7.0-build.5"
-    title: "Unic Desktop 2.7.0 (build 5)"
-    published_at: "2026-12-22T04:55:13Z"
-    prerelease: true
-    assets:
-      "919620384":
-        name: "SHA256SUMS.txt"
-        size: 3635
-        sha256pre: "15297e59e1c08c8e"
-      "919620461":
-        name: "desktop-cli-manifest.json"
-        size: 416000
-        sha256pre: "cf6b0a6836a6d5cb"
-      "919620543":
-        name: "desktop-notes.json"
-        size: 241
-        sha256pre: "b121760da3dfd8e7"
-      "919620627":
-        name: "release-manifest.json"
-        size: 14744
-        sha256pre: "b7a0a0e98124caea"
-      "919620682":
-        name: "release-page.json"
-        size: 1029
-        sha256pre: "27747382c8b8b7f9"
-      "919620745":
-        name: "uniclipboard-2.7.0-build.5-darwin-amd64.app.tar.gz"
-        size: 64751613
-        sha256pre: "b1444f8ff6f08bb7"
-      "919621024":
-        name: "uniclipboard-2.7.0-build.5-darwin-amd64.app.tar.gz.sig"
-        size: 89
-        sha256pre: "847023392f5906c5"
-      "919621093":
-        name: "uniclipboard-2.7.0-build.5-darwin-amd64.dmg"
-        size: 65783191
-        sha256pre: "288469c3dfe173a8"
-      "919621357":
-        name: "uniclipboard-2.7.0-build.5-darwin-arm64.app.tar.gz"
-        size: 59568902
-        sha256pre: "210fc02f56d9f4a2"
-      "919621603":
-        name: "uniclipboard-2.7.0-build.5-darwin-arm64.app.tar.gz.sig"
-        size: 89
-        sha256pre: "fdd3c19d4845c332"
-      "919621687":
-        name: "uniclipboard-2.7.0-build.5-darwin-arm64.dmg"
-        size: 60193463
-        sha256pre: "6c347676c2fc282b"
-      "919621943":
-        name: "uniclipboard-2.7.0-build.5-linux-amd64.AppImage"
-        size: 60533240
-        sha256pre: "1eee13c707d6f671"
-      "919622277":
-        name: "uniclipboard-2.7.0-build.5-linux-amd64.AppImage.tar.gz"
-        size: 60030148
-        sha256pre: "69772fe0170054e3"
-      "919622708":
-        name: "uniclipboard-2.7.0-build.5-linux-amd64.deb"
-        size: 65926746
-        sha256pre: "f21261ddf00c5336"
-      "919623046":
-        name: "uniclipboard-2.7.0-build.5-linux-amd64.pkg.tar.zst"
-        size: 65412663
-        sha256pre: "fc66b6b2e0555f3c"
-      "919623422":
-        name: "uniclipboard-2.7.0-build.5-linux-amd64.rpm"
-        size: 67814152
-        sha256pre: "7a3b6d3e2dc2e2d8"
-      "919623741":
-        name: "uniclipboard-2.7.0-build.5-linux-amd64.update.tar.gz"
-        size: 64711147
-        sha256pre: "0ed7bd1c0639da72"
-      "919624053":
-        name: "uniclipboard-2.7.0-build.5-linux-amd64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "2e72eed7731e46af"
-      "919624137":
-        name: "uniclipboard-2.7.0-build.5-linux-arm64.AppImage"
-        size: 55118344
-        sha256pre: "068823ee5221169f"
-      "919624427":
-        name: "uniclipboard-2.7.0-build.5-linux-arm64.AppImage.tar.gz"
-        size: 54616066
-        sha256pre: "8547584f784e66bc"
-      "919624651":
-        name: "uniclipboard-2.7.0-build.5-linux-arm64.deb"
-        size: 60802638
-        sha256pre: "4dcb6ec49403be39"
-      "919624881":
-        name: "uniclipboard-2.7.0-build.5-linux-arm64.pkg.tar.zst"
-        size: 59612547
-        sha256pre: "a4fa6c2605429235"
-      "919625091":
-        name: "uniclipboard-2.7.0-build.5-linux-arm64.rpm"
-        size: 62442722
-        sha256pre: "78844733ad127318"
-      "919625357":
-        name: "uniclipboard-2.7.0-build.5-linux-arm64.update.tar.gz"
-        size: 59355820
-        sha256pre: "009ed5d67025c13a"
-      "919625634":
-        name: "uniclipboard-2.7.0-build.5-linux-arm64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "adfa502525dea3b2"
-      "919625703":
-        name: "uniclipboard-2.7.0-build.5-windows-amd64-portable.zip"
-        size: 65232246
-        sha256pre: "d0ac972ce59af41a"
-      "919625966":
-        name: "uniclipboard-2.7.0-build.5-windows-amd64-setup.exe"
-        size: 65295662
-        sha256pre: "8a836de92c751cea"
-      "919626199":
-        name: "uniclipboard-2.7.0-build.5-windows-amd64.update.tar.gz"
-        size: 64820862
-        sha256pre: "2e4d76afebd631b3"
-      "919626498":
-        name: "uniclipboard-2.7.0-build.5-windows-amd64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "ac94e126d495e28e"
-      "919626633":
-        name: "uniclipboard-2.7.0-build.5-windows-arm64-portable.zip"
-        size: 59146462
-        sha256pre: "c7ce7f02316d75c2"
-      "919626963":
-        name: "uniclipboard-2.7.0-build.5-windows-arm64-setup.exe"
-        size: 59341053
-        sha256pre: "32c2ef66620a9e67"
-      "919627239":
-        name: "uniclipboard-2.7.0-build.5-windows-arm64.update.tar.gz"
-        size: 58872870
-        sha256pre: "1f04e288bdefd0af"
-      "919627514":
-        name: "uniclipboard-2.7.0-build.5-windows-arm64.update.tar.gz.sig"
-        size: 89
-        sha256pre: "6c9bf7c5d20622c4"
-  "492674534":
-    tag: "android/v3.8.0-build.258"
-    title: "Unic Android 3.8.0 (build 258)"
-    published_at: "2026-12-22T11:04:46Z"
-    prerelease: true
-    assets:
-      "921133419":
-        name: "SHA256SUMS.txt"
-        size: 545
-        sha256pre: "850500634eab4757"
-      "921133491":
-        name: "android-notes.json"
-        size: 814
-        sha256pre: "ba8d771ee131f638"
-      "921133577":
+        size: 2498
+        sha256pre: "d8f86532d9c84d59"
+      "932951989":
         name: "armv7-candidate.json"
         size: 545
-        sha256pre: "d9209c6826440a19"
-      "921133665":
+        sha256pre: "a34e85687f02b73c"
+      "932952062":
         name: "candidate.json"
         size: 541
-        sha256pre: "05f9842b4ebb3027"
-      "921133777":
+        sha256pre: "5d457a32f7d78770"
+      "932952135":
         name: "release-page.json"
-        size: 1911
-        sha256pre: "0868c52dea094bb5"
-      "921133889":
-        name: "unic-android-3.8.0-258-arm64-v8a.apk"
-        size: 34496547
-        sha256pre: "1bf83052027dc56f"
-      "921135176":
-        name: "unic-android-3.8.0-258-armeabi-v7a.apk"
-        size: 35479633
-        sha256pre: "a3f123a898fcab61"
-  "492682950":
-    tag: "ios/v3.8.0-build.258"
-    title: "Unic iOS 3.8.0 (build 258)"
-    published_at: "2026-12-22T11:10:34Z"
+        size: 1500
+        sha256pre: "4e33023252b268bd"
+      "932952202":
+        name: "unic-android-3.8.0-262-arm64-v8a.apk"
+        size: 34529315
+        sha256pre: "5202d2f6f0ae64f2"
+      "932952479":
+        name: "unic-android-3.8.0-262-armeabi-v7a.apk"
+        size: 35508305
+        sha256pre: "b95960016a261ce7"
+      "932953820":
+        name: "unic-android-3.8.0-262-x86_64.apk"
+        size: 36593630
+        sha256pre: "7c1fec24ea3df945"
+      "932954157":
+        name: "x86_64-candidate.json"
+        size: 535
+        sha256pre: "46f9aa123c701c21"
+  "495954728":
+    tag: "android/v3.8.0-build.263"
+    title: "Unic Android 3.8.0 (build 263)"
+    published_at: "2026-12-24T10:28:00Z"
     prerelease: true
     assets:
-      "921164200":
+      "933835136":
+        name: "SHA256SUMS.txt"
+        size: 733
+        sha256pre: "41f920c18716e419"
+      "933835239":
+        name: "android-notes.json"
+        size: 283
+        sha256pre: "b6f2074c5e3fba79"
+      "933835331":
+        name: "armv7-candidate.json"
+        size: 545
+        sha256pre: "2ccd5e443b45ecae"
+      "933835435":
+        name: "candidate.json"
+        size: 541
+        sha256pre: "7052c68eb532b230"
+      "933835521":
+        name: "release-page.json"
+        size: 651
+        sha256pre: "39ad1cd1b686f708"
+      "933835606":
+        name: "unic-android-3.8.0-263-arm64-v8a.apk"
+        size: 34529315
+        sha256pre: "fbedb4e090a219ce"
+      "933835984":
+        name: "unic-android-3.8.0-263-armeabi-v7a.apk"
+        size: 35512401
+        sha256pre: "f5b4c1ea233a846f"
+      "933837017":
+        name: "unic-android-3.8.0-263-x86_64.apk"
+        size: 36597726
+        sha256pre: "c9d81829202b50e2"
+      "933837257":
+        name: "x86_64-candidate.json"
+        size: 535
+        sha256pre: "a3db19932700341d"
+  "495981480":
+    tag: "cli/v2.7.0-build.8"
+    published_at: "2026-12-24T11:00:22Z"
+    prerelease: true
+    assets:
+      "933949356":
+        name: "release-manifest.json"
+        size: 420860
+        sha256pre: "2b952bc51aaa89d1"
+      "933949501":
+        name: "uniclipboard-cli-darwin-x64-2.7.0-build.8.tgz"
+        size: 35786352
+        sha256pre: "b7bddd686fe3a4ec"
+      "933949814":
+        name: "uniclipboard-cli-darwin-arm64-2.7.0-build.8.tgz"
+        size: 33069740
+        sha256pre: "cc51de2bb83b0836"
+      "933951061":
+        name: "uniclipboard-cli-linux-x64-2.7.0-build.8.tgz"
+        size: 35100139
+        sha256pre: "6f9dead53e69bd28"
+      "933951275":
+        name: "uniclipboard-cli-linux-arm64-2.7.0-build.8.tgz"
+        size: 32317265
+        sha256pre: "62a9df5c5eed095b"
+      "933951542":
+        name: "uniclipboard-cli-win32-x64-2.7.0-build.8.tgz"
+        size: 35082903
+        sha256pre: "9ddd0a3530857f6a"
+      "933951955":
+        name: "uniclipboard-cli-win32-arm64-2.7.0-build.8.tgz"
+        size: 31874163
+        sha256pre: "9fa53b897ed35747"
+      "933952239":
+        name: "uniclipboard-cli-2.7.0-build.8.tgz"
+        size: 13061
+        sha256pre: "e98cae987d229ec1"
+  "495990397":
+    tag: "ios/v3.8.0-build.262"
+    title: "Unic iOS 3.8.0 (build 262)"
+    published_at: "2026-12-24T10:59:33Z"
+    prerelease: true
+    assets:
+      "933985447":
         name: "UniClipboard.ipa"
-        size: 36917303
-        sha256pre: "8e2c8f32f7f66470"
+        size: 37302121
+        sha256pre: "eef82a80e8b2268e"
+  "496017061":
+    tag: "desktop/v2.7.0-build.9"
+    title: "Unic Desktop 2.7.0 (build 9)"
+    published_at: "2026-12-24T11:27:36Z"
+    prerelease: false
+    assets:
+      "934095028":
+        name: "SHA256SUMS.txt"
+        size: 3635
+        sha256pre: "de08671f9816bb2c"
+      "934095120":
+        name: "desktop-cli-manifest.json"
+        size: 420860
+        sha256pre: "2b952bc51aaa89d1"
+      "934095207":
+        name: "desktop-notes.json"
+        size: 1944
+        sha256pre: "dfba5d211b635d6e"
+      "934095281":
+        name: "release-manifest.json"
+        size: 14744
+        sha256pre: "fa76e5d41c66654f"
+      "934095385":
+        name: "release-page.json"
+        size: 496
+        sha256pre: "c362b32caa2fdad6"
+      "934095489":
+        name: "uniclipboard-2.7.0-build.9-darwin-amd64.app.tar.gz"
+        size: 65406890
+        sha256pre: "945e3159e4dbe285"
+      "934097138":
+        name: "uniclipboard-2.7.0-build.9-darwin-amd64.app.tar.gz.sig"
+        size: 89
+        sha256pre: "68f5e0b092efe97b"
+      "934097218":
+        name: "uniclipboard-2.7.0-build.9-darwin-amd64.dmg"
+        size: 66457641
+        sha256pre: "d212119cc4343b4d"
+      "934097635":
+        name: "uniclipboard-2.7.0-build.9-darwin-arm64.app.tar.gz"
+        size: 60172797
+        sha256pre: "e42d4266dc20cdfb"
+      "934098794":
+        name: "uniclipboard-2.7.0-build.9-darwin-arm64.app.tar.gz.sig"
+        size: 89
+        sha256pre: "f5ee3ad9a848b790"
+      "934098945":
+        name: "uniclipboard-2.7.0-build.9-darwin-arm64.dmg"
+        size: 60764625
+        sha256pre: "f9d54ab216259317"
+      "934100866":
+        name: "uniclipboard-2.7.0-build.9-linux-amd64.AppImage"
+        size: 60705272
+        sha256pre: "02a23f273a7d8bee"
+      "934101237":
+        name: "uniclipboard-2.7.0-build.9-linux-amd64.AppImage.tar.gz"
+        size: 60207487
+        sha256pre: "66916e2493a877cd"
+      "934101792":
+        name: "uniclipboard-2.7.0-build.9-linux-amd64.deb"
+        size: 66153322
+        sha256pre: "09a9b60f4ebc0a87"
+      "934102134":
+        name: "uniclipboard-2.7.0-build.9-linux-amd64.pkg.tar.zst"
+        size: 65518956
+        sha256pre: "1018577aa201b82f"
+      "934102496":
+        name: "uniclipboard-2.7.0-build.9-linux-amd64.rpm"
+        size: 68086982
+        sha256pre: "a1daecc145bc3aef"
+      "934102976":
+        name: "uniclipboard-2.7.0-build.9-linux-amd64.update.tar.gz"
+        size: 64936837
+        sha256pre: "66fd1dae799b61e2"
+      "934103416":
+        name: "uniclipboard-2.7.0-build.9-linux-amd64.update.tar.gz.sig"
+        size: 89
+        sha256pre: "c1809362e0aabf41"
+      "934103499":
+        name: "uniclipboard-2.7.0-build.9-linux-arm64.AppImage"
+        size: 55388680
+        sha256pre: "bb346b62986af174"
+      "934103771":
+        name: "uniclipboard-2.7.0-build.9-linux-arm64.AppImage.tar.gz"
+        size: 54879744
+        sha256pre: "cb7292cca837910f"
+      "934104030":
+        name: "uniclipboard-2.7.0-build.9-linux-arm64.deb"
+        size: 61020954
+        sha256pre: "77598b32f5f5218b"
+      "934105502":
+        name: "uniclipboard-2.7.0-build.9-linux-arm64.pkg.tar.zst"
+        size: 59799322
+        sha256pre: "20c3ba8b7f82c6cb"
+      "934106999":
+        name: "uniclipboard-2.7.0-build.9-linux-arm64.rpm"
+        size: 62692684
+        sha256pre: "190068eec2d14dd0"
+      "934107368":
+        name: "uniclipboard-2.7.0-build.9-linux-arm64.update.tar.gz"
+        size: 59575585
+        sha256pre: "bcad57c441f8a762"
+      "934107877":
+        name: "uniclipboard-2.7.0-build.9-linux-arm64.update.tar.gz.sig"
+        size: 89
+        sha256pre: "1f147ce33d429dba"
+      "934107971":
+        name: "uniclipboard-2.7.0-build.9-windows-amd64-portable.zip"
+        size: 65483568
+        sha256pre: "69ca7b453a809714"
+      "934108208":
+        name: "uniclipboard-2.7.0-build.9-windows-amd64-setup.exe"
+        size: 65548279
+        sha256pre: "bbefe6eafe404798"
+      "934109825":
+        name: "uniclipboard-2.7.0-build.9-windows-amd64.update.tar.gz"
+        size: 65068299
+        sha256pre: "8105fed8b0045069"
+      "934110245":
+        name: "uniclipboard-2.7.0-build.9-windows-amd64.update.tar.gz.sig"
+        size: 89
+        sha256pre: "d1d1ec7156a74aaa"
+      "934110311":
+        name: "uniclipboard-2.7.0-build.9-windows-arm64-portable.zip"
+        size: 59368523
+        sha256pre: "01b110464c9cac00"
+      "934110709":
+        name: "uniclipboard-2.7.0-build.9-windows-arm64-setup.exe"
+        size: 59574896
+        sha256pre: "bc542cc181e6441a"
+      "934111030":
+        name: "uniclipboard-2.7.0-build.9-windows-arm64.update.tar.gz"
+        size: 59100341
+        sha256pre: "f16e55ac821b842d"
+      "934111301":
+        name: "uniclipboard-2.7.0-build.9-windows-arm64.update.tar.gz.sig"
+        size: 89
+        sha256pre: "6ca35f7edf90bf53"
+  "496189399":
+    tag: "android/v3.8.0-build.264"
+    title: "Unic Android 3.8.0 (build 264)"
+    published_at: "2026-12-24T14:03:27Z"
+    prerelease: false
+    assets:
+      "934840678":
+        name: "SHA256SUMS.txt"
+        size: 733
+        sha256pre: "c320dacf5f0478c0"
+      "934840770":
+        name: "android-notes.json"
+        size: 514
+        sha256pre: "91a05ff9e27513c6"
+      "934840839":
+        name: "armv7-candidate.json"
+        size: 545
+        sha256pre: "d97724d015d60e8a"
+      "934840903":
+        name: "candidate.json"
+        size: 541
+        sha256pre: "f0222f2ffcf04f4a"
+      "934840984":
+        name: "release-page.json"
+        size: 1057
+        sha256pre: "bf6896b8eaa2a750"
+      "934841116":
+        name: "unic-android-3.8.0-264-arm64-v8a.apk"
+        size: 34582563
+        sha256pre: "1fbf6fb4178cb11c"
+      "934841530":
+        name: "unic-android-3.8.0-264-armeabi-v7a.apk"
+        size: 35565649
+        sha256pre: "f1de4448f211dae7"
+      "934841924":
+        name: "unic-android-3.8.0-264-x86_64.apk"
+        size: 36650974
+        sha256pre: "8ed7dc1b1b921ae8"
+      "934843492":
+        name: "x86_64-candidate.json"
+        size: 535
+        sha256pre: "f35c68309aa58bcc"
+  "496243824":
+    tag: "ios/v3.8.0-build.264"
+    title: "Unic iOS 3.8.0 (build 264)"
+    published_at: "2026-12-24T14:49:33Z"
+    prerelease: true
+    assets:
+      "935069083":
+        name: "UniClipboard.ipa"
+        size: 37376632
+        sha256pre: "fc92b263c8ce7b26"
