@@ -4,1139 +4,755 @@ repository: "yetone/alma-releases"
 observation: "apps"
 history_complete: false
 releases:
-  "494600612":
-    tag: "v0.4.3000"
-    title: "Alma v0.4.3000"
-    published_at: "2026-12-23T13:07:54Z"
+  "497480869":
+    tag: "v0.4.3062"
+    title: "Alma v0.4.3062"
+    published_at: "2026-12-25T16:00:21Z"
     prerelease: false
     assets:
-      "928092540":
-        name: "latest.yml"
-        size: 697
-        sha256pre: "c25e4568544db1ac"
-      "928092541":
-        name: "alma-0.4.3000-linux-amd64.deb"
-        size: 304415320
-        sha256pre: "e7cd536c3fc14449"
-      "928092542":
-        name: "alma-0.4.3000-win-x64.exe.blockmap"
-        size: 59884
-        sha256pre: "e2cb61ed61f01f2f"
-      "928092544":
-        name: "alma-0.4.3000-linux-arm64.zip"
-        size: 303478925
-        sha256pre: "431314e50f1b3c23"
-      "928092545":
-        name: "alma-0.4.3000-win-x64.zip.blockmap"
-        size: 88167
-        sha256pre: "6e8164433fc3a318"
-      "928092547":
-        name: "alma-0.4.3000-linux-arm64.AppImage.blockmap"
-        size: 69087
-        sha256pre: "cc4df530fe83eb78"
-      "928092548":
-        name: "alma-0.4.3000-win-x64.exe"
-        size: 222496468
-        sha256pre: "7f46b917cae4105e"
-      "928092549":
-        name: "alma-0.4.3000-linux-aarch64.rpm.blockmap"
-        size: 80667
-        sha256pre: "ff4205cf16780193"
-      "928092550":
-        name: "alma-0.4.3000-linux-x86_64.AppImage.blockmap"
-        size: 73708
-        sha256pre: "a99ac49994b73c74"
-      "928092552":
-        name: "alma-0.4.3000-linux-x86_64.rpm.blockmap"
-        size: 84008
-        sha256pre: "03aea2579403c087"
-      "928092553":
-        name: "alma-0.4.3000-linux-x86_64.rpm"
-        size: 304974108
-        sha256pre: "5bc5b299e5e6e6c5"
-      "928092555":
-        name: "alma-0.4.3000-linux-arm64.deb"
-        size: 292224086
-        sha256pre: "3835a9f442c80fc6"
-      "928092556":
-        name: "alma-0.4.3000-linux-arm64.AppImage"
-        size: 258550280
-        sha256pre: "e03d450713ab4c62"
-      "928092557":
-        name: "alma-0.4.3000-linux-amd64.deb.blockmap"
-        size: 83497
-        sha256pre: "64135d9655ab2a86"
-      "928092558":
+      "941452923":
+        name: "alma-0.4.3062-linux-amd64.deb"
+        size: 305567266
+        sha256pre: "918e9a7aa2294ac8"
+      "941452925":
+        name: "alma-0.4.3062-win-x64.exe"
+        size: 223365264
+        sha256pre: "19753bfc53de1e15"
+      "941452926":
+        name: "alma-0.4.3062-win-x64.zip"
+        size: 329720123
+        sha256pre: "062011780987396d"
+      "941452927":
+        name: "alma-0.4.3062-linux-x64.zip"
+        size: 318370298
+        sha256pre: "c8322e175646f917"
+      "941452928":
         name: "latest-linux.yml"
-        size: 1040
-        sha256pre: "5a03326001aff27d"
-      "928092559":
-        name: "alma-server-0.4.3000-linux-arm64.tar.gz"
-        size: 256444471
-        sha256pre: "c15a9e40b810321c"
-      "928092560":
+        size: 1460
+        sha256pre: "610c4dbbf201a134"
+      "941452929":
+        name: "alma-0.4.3062-linux-arm64.deb"
+        size: 293307414
+        sha256pre: "a0050a6c2890b321"
+      "941452930":
+        name: "alma-server-0.4.3062-linux-arm64.tar.gz"
+        size: 257243787
+        sha256pre: "0c8e74f72a15934c"
+      "941452932":
+        name: "alma-0.4.3062-linux-x86_64.rpm"
+        size: 306140089
+        sha256pre: "bec2d3cc617009e7"
+      "941452933":
+        name: "alma-0.4.3062-linux-arm64.zip"
+        size: 304675392
+        sha256pre: "f9df94b971c98fe8"
+      "941452934":
+        name: "alma-server-0.4.3062-linux-x64.tar.gz"
+        size: 266769914
+        sha256pre: "e529353bc6874d8e"
+      "941452935":
+        name: "alma-0.4.3062-linux-arm64.AppImage"
+        size: 259615240
+        sha256pre: "67189c422228de14"
+      "941452936":
+        name: "alma-0.4.3062-linux-x86_64.rpm.blockmap"
+        size: 84127
+        sha256pre: "8f1dab1eb2d0da32"
+      "941452937":
+        name: "alma-0.4.3062-linux-x86_64.AppImage"
+        size: 272435704
+        sha256pre: "8fc532ad7f9486d3"
+      "941452938":
+        name: "alma-0.4.3062-win-x64.exe.blockmap"
+        size: 60394
+        sha256pre: "1cfb0c5060b703df"
+      "941452941":
+        name: "alma-0.4.3062-linux-x86_64.AppImage.blockmap"
+        size: 73995
+        sha256pre: "dfaad23f117c2a5e"
+      "941452942":
+        name: "alma-0.4.3062-linux-arm64.AppImage.blockmap"
+        size: 69233
+        sha256pre: "2d527cd78fc56a9d"
+      "941452943":
+        name: "alma-0.4.3062-linux-arm64.deb.blockmap"
+        size: 81524
+        sha256pre: "bcb5bb426370b28e"
+      "941452944":
+        name: "alma-0.4.3062-win-x64.zip.blockmap"
+        size: 90981
+        sha256pre: "dfcf679728abdb5a"
+      "941452945":
+        name: "latest.yml"
+        size: 1117
+        sha256pre: "8722a27cd459fbca"
+      "941452946":
+        name: "alma-0.4.3062-linux-arm64.zip.blockmap"
+        size: 80007
+        sha256pre: "b0e41c22d5cc564e"
+      "941452947":
         name: "latest-linux-arm64.yml"
-        size: 1041
-        sha256pre: "bc5a190861a78064"
-      "928092561":
-        name: "alma-0.4.3000-linux-x86_64.AppImage"
-        size: 271358456
-        sha256pre: "b2ac9d6a46b88370"
-      "928092562":
-        name: "alma-server-0.4.3000-linux-x64.tar.gz"
-        size: 265922027
-        sha256pre: "b8d4f47508f0d217"
-      "928092564":
-        name: "alma-0.4.3000-linux-arm64.deb.blockmap"
-        size: 79503
-        sha256pre: "6962df45dc98cafc"
-      "928092566":
-        name: "alma-0.4.3000-linux-aarch64.rpm"
-        size: 292757755
-        sha256pre: "db569d3f6348ce51"
-      "928092573":
-        name: "alma-0.4.3000-linux-x64.zip"
-        size: 317076487
-        sha256pre: "993a90d7756f8e23"
-      "928092574":
-        name: "alma-0.4.3000-win-x64.zip"
-        size: 328599657
-        sha256pre: "80aff816e5df6390"
-      "928092576":
-        name: "alma-0.4.3000-linux-arm64.zip.blockmap"
-        size: 79294
-        sha256pre: "748afd56a3cdfed9"
-      "928092582":
-        name: "alma-0.4.3000-linux-x64.zip.blockmap"
-        size: 82746
-        sha256pre: "e72db9ee238484d0"
-      "928133895":
-        name: "alma-0.4.3000-mac-arm64.dmg"
-        size: 211022518
-        sha256pre: "78666bcfbdb88592"
-      "928133896":
-        name: "alma-0.4.3000-mac-arm64.zip"
-        size: 266637374
-        sha256pre: "631fbfbdca1cde61"
-      "928133898":
+        size: 1461
+        sha256pre: "91ce0a6cf5cae8c3"
+      "941452948":
+        name: "alma-0.4.3062-linux-x64.zip.blockmap"
+        size: 85267
+        sha256pre: "78d05de5021a5fc1"
+      "941452949":
+        name: "alma-0.4.3062-linux-aarch64.rpm.blockmap"
+        size: 81642
+        sha256pre: "db0b024a5e7251e9"
+      "941452950":
+        name: "alma-0.4.3062-linux-aarch64.rpm"
+        size: 293847000
+        sha256pre: "d617af4ff6d9040d"
+      "941452953":
+        name: "alma-0.4.3062-linux-amd64.deb.blockmap"
+        size: 84018
+        sha256pre: "c428df8ad25c357d"
+      "941494761":
+        name: "alma-0.4.3062-mac-x64.zip"
+        size: 286406491
+        sha256pre: "30c0a4668bc6f992"
+      "941494768":
+        name: "alma-0.4.3062-mac-arm64.dmg"
+        size: 212025526
+        sha256pre: "f9caa061bcb08a0b"
+      "941494769":
         name: "latest-mac.yml"
-        size: 969
-        sha256pre: "65372bcf68f5bc71"
-      "928133903":
-        name: "alma-0.4.3000-mac-x64.dmg"
-        size: 233875636
-        sha256pre: "01b3d4b6e619dd6d"
-      "928133905":
-        name: "alma-0.4.3000-mac-x64.zip"
-        size: 285209865
-        sha256pre: "f281f1db95c38d30"
-      "928133968":
-        name: "alma-0.4.3000-mac-arm64.dmg.blockmap"
-        size: 56020
-        sha256pre: "fe557f3909f6a014"
-      "928134022":
-        name: "alma-0.4.3000-mac-arm64.zip.blockmap"
-        size: 70389
-        sha256pre: "3a6bcc7c8174a341"
-      "928134094":
-        name: "alma-0.4.3000-mac-x64.dmg.blockmap"
-        size: 62639
-        sha256pre: "38cacd9a5a53ab38"
-      "928134145":
-        name: "alma-0.4.3000-mac-x64.zip.blockmap"
-        size: 76845
-        sha256pre: "c63e8e66cb89a13f"
-  "494773340":
-    tag: "v0.4.3001"
-    title: "Alma v0.4.3001"
-    published_at: "2026-12-23T15:08:56Z"
+        size: 1403
+        sha256pre: "1193730c644475a3"
+      "941494770":
+        name: "alma-0.4.3062-mac-arm64.zip"
+        size: 267743907
+        sha256pre: "cb468f24fefb485e"
+      "941494772":
+        name: "alma-0.4.3062-mac-x64.dmg"
+        size: 235015347
+        sha256pre: "d63123f936314c75"
+      "941494827":
+        name: "alma-0.4.3062-mac-arm64.dmg.blockmap"
+        size: 57329
+        sha256pre: "e788e6f670e569a8"
+      "941494899":
+        name: "alma-0.4.3062-mac-arm64.zip.blockmap"
+        size: 71272
+        sha256pre: "f6ca4110e8695ee4"
+      "941494944":
+        name: "alma-0.4.3062-mac-x64.dmg.blockmap"
+        size: 63365
+        sha256pre: "2b0cc22ddb0a14c6"
+      "941495027":
+        name: "alma-0.4.3062-mac-x64.zip.blockmap"
+        size: 78401
+        sha256pre: "6cce9aa8ca98297b"
+  "497518491":
+    tag: "android-v10.25"
+    title: "Alma Android 10.25"
+    published_at: "2026-12-25T16:44:25Z"
     prerelease: false
     assets:
-      "928703345":
-        name: "alma-0.4.3001-win-x64.zip"
-        size: 328656376
-        sha256pre: "657bc4c405842a89"
-      "928703348":
-        name: "alma-0.4.3001-linux-x64.zip"
-        size: 317249922
-        sha256pre: "0f7d7d59cf1212cb"
-      "928703349":
-        name: "alma-0.4.3001-win-x64.exe"
-        size: 222480901
-        sha256pre: "c883f2c57e7c466f"
-      "928703352":
-        name: "latest.yml"
-        size: 786
-        sha256pre: "622ea72dd28009ad"
-      "928703353":
-        name: "alma-0.4.3001-linux-arm64.zip"
-        size: 303569674
-        sha256pre: "de31395c38f52285"
-      "928703356":
-        name: "alma-0.4.3001-linux-aarch64.rpm"
-        size: 292842536
-        sha256pre: "7db3695e6e118880"
-      "928703357":
-        name: "alma-0.4.3001-linux-arm64.deb"
-        size: 292269738
-        sha256pre: "ed3af6a17737f4cc"
-      "928703358":
-        name: "alma-0.4.3001-linux-amd64.deb"
-        size: 304462232
-        sha256pre: "a2451872ddc179c3"
-      "928703359":
-        name: "alma-server-0.4.3001-linux-x64.tar.gz"
-        size: 265964780
-        sha256pre: "9e02f72df9ba2147"
-      "928703361":
-        name: "alma-0.4.3001-linux-x86_64.AppImage"
-        size: 271378936
-        sha256pre: "425fec7e709c6e42"
-      "928703362":
-        name: "alma-0.4.3001-linux-x86_64.AppImage.blockmap"
-        size: 72176
-        sha256pre: "35b82e515390ffb4"
-      "928703365":
-        name: "alma-0.4.3001-win-x64.exe.blockmap"
-        size: 59751
-        sha256pre: "3d60383fff21b0f0"
-      "928703366":
-        name: "alma-0.4.3001-linux-x64.zip.blockmap"
-        size: 83770
-        sha256pre: "6e92fd1cf57b4b15"
-      "928703367":
-        name: "alma-0.4.3001-linux-x86_64.rpm.blockmap"
-        size: 81768
-        sha256pre: "66174b9f45a06431"
-      "928703369":
-        name: "latest-linux-arm64.yml"
-        size: 1130
-        sha256pre: "1259cb9b7bbdbee3"
-      "928703371":
-        name: "latest-linux.yml"
-        size: 1129
-        sha256pre: "1ba8eaf0f5582fee"
-      "928703372":
-        name: "alma-0.4.3001-win-x64.zip.blockmap"
-        size: 87906
-        sha256pre: "761307f5a3008efe"
-      "928703373":
-        name: "alma-0.4.3001-linux-arm64.zip.blockmap"
-        size: 79340
-        sha256pre: "ebd184fd69b8b760"
-      "928703374":
-        name: "alma-0.4.3001-linux-aarch64.rpm.blockmap"
-        size: 79897
-        sha256pre: "5fea76180aa3e67f"
-      "928703375":
-        name: "alma-0.4.3001-linux-amd64.deb.blockmap"
-        size: 83382
-        sha256pre: "14c17718c63ecacc"
-      "928703376":
-        name: "alma-0.4.3001-linux-x86_64.rpm"
-        size: 305017731
-        sha256pre: "0f00ea48f0341b7d"
-      "928703378":
-        name: "alma-0.4.3001-linux-arm64.AppImage"
-        size: 258611720
-        sha256pre: "6a39eb8392b5deb5"
-      "928703379":
-        name: "alma-server-0.4.3001-linux-arm64.tar.gz"
-        size: 256477330
-        sha256pre: "63163027e98335f4"
-      "928703380":
-        name: "alma-0.4.3001-linux-arm64.deb.blockmap"
-        size: 81169
-        sha256pre: "118d21eec32e3542"
-      "928703382":
-        name: "alma-0.4.3001-linux-arm64.AppImage.blockmap"
-        size: 69026
-        sha256pre: "0bb72a657cf9e221"
-      "928760335":
-        name: "latest-mac.yml"
-        size: 1066
-        sha256pre: "76b7965007975e98"
-      "928760337":
-        name: "alma-0.4.3001-mac-arm64.dmg"
-        size: 211042485
-        sha256pre: "33315668f658aa3e"
-      "928760338":
-        name: "alma-0.4.3001-mac-x64.dmg"
-        size: 233858740
-        sha256pre: "e655d2783c151494"
-      "928760339":
-        name: "alma-0.4.3001-mac-arm64.zip"
-        size: 266683895
-        sha256pre: "a701e6eeef6b4a54"
-      "928760340":
-        name: "alma-0.4.3001-mac-x64.zip"
-        size: 285260029
-        sha256pre: "cbd1a8529d924321"
-      "928760439":
-        name: "alma-0.4.3001-mac-arm64.dmg.blockmap"
-        size: 54958
-        sha256pre: "588cbb40349ca9df"
-      "928760523":
-        name: "alma-0.4.3001-mac-arm64.zip.blockmap"
-        size: 70097
-        sha256pre: "548118aa8114386e"
-      "928760633":
-        name: "alma-0.4.3001-mac-x64.dmg.blockmap"
-        size: 63090
-        sha256pre: "fc04d4045e2c4fa5"
-      "928760691":
-        name: "alma-0.4.3001-mac-x64.zip.blockmap"
-        size: 77496
-        sha256pre: "7e8611d228268dca"
-  "494786636":
-    tag: "v0.4.3002"
-    title: "Alma v0.4.3002"
-    published_at: "2026-12-23T15:18:44Z"
+      "941646454":
+        name: "Alma-10.25.apk"
+        size: 77144009
+        sha256pre: "161890c09b3b0c2d"
+      "941646455":
+        name: "Alma-10.25.dm"
+        size: 10131
+        sha256pre: "a4ac545447c78a97"
+  "497527662":
+    tag: "v0.4.3063"
+    title: "Alma v0.4.3063"
+    published_at: "2026-12-25T16:55:34Z"
     prerelease: false
     assets:
-      "928749811":
-        name: "alma-0.4.3002-linux-arm64.deb"
-        size: 292269740
-        sha256pre: "8d45e4d968abc46c"
-      "928749816":
+      "941695488":
+        name: "alma-0.4.3063-linux-amd64.deb"
+        size: 305637288
+        sha256pre: "e3f92373f0e8c724"
+      "941695489":
+        name: "alma-0.4.3063-linux-aarch64.rpm"
+        size: 293955578
+        sha256pre: "8a54c95d827c31ea"
+      "941695492":
+        name: "alma-0.4.3063-linux-x64.zip"
+        size: 318427300
+        sha256pre: "888cf3aa94cc0273"
+      "941695493":
+        name: "alma-0.4.3063-linux-arm64.deb"
+        size: 293385112
+        sha256pre: "2fbae1c6d9014326"
+      "941695494":
+        name: "alma-0.4.3063-linux-x86_64.rpm"
+        size: 306210878
+        sha256pre: "f7ef630c2b2246b3"
+      "941695495":
+        name: "alma-0.4.3063-win-x64.zip"
+        size: 329817544
+        sha256pre: "2832cb5035faae66"
+      "941695496":
         name: "latest-linux-arm64.yml"
-        size: 966
-        sha256pre: "c7dce46e7b6caf00"
-      "928749817":
-        name: "alma-0.4.3002-linux-amd64.deb"
-        size: 304462418
-        sha256pre: "ac3bdd7afd2bf0ba"
-      "928749818":
-        name: "alma-0.4.3002-win-x64.zip.blockmap"
-        size: 88685
-        sha256pre: "60edaf077d5b34a4"
-      "928749820":
-        name: "alma-0.4.3002-linux-x64.zip"
-        size: 317250837
-        sha256pre: "6ee4542ce161c1d7"
-      "928749821":
-        name: "alma-0.4.3002-linux-arm64.deb.blockmap"
-        size: 78921
-        sha256pre: "791fd71292640a92"
-      "928749823":
-        name: "alma-server-0.4.3002-linux-x64.tar.gz"
-        size: 265965388
-        sha256pre: "01691947c7cdf183"
-      "928749825":
-        name: "alma-0.4.3002-linux-x86_64.rpm.blockmap"
-        size: 83297
-        sha256pre: "6bd3bbaa1b3d32f6"
-      "928749826":
-        name: "alma-server-0.4.3002-linux-arm64.tar.gz"
-        size: 256468867
-        sha256pre: "6278735e8d1144f5"
-      "928749827":
-        name: "alma-0.4.3002-win-x64.exe"
-        size: 222523956
-        sha256pre: "a726dba77e20ef14"
-      "928749829":
-        name: "alma-0.4.3002-linux-x86_64.rpm"
-        size: 305016137
-        sha256pre: "f10bccba964b5940"
-      "928749830":
-        name: "alma-0.4.3002-win-x64.zip"
-        size: 328655619
-        sha256pre: "eaa750003f9fca55"
-      "928749831":
-        name: "alma-0.4.3002-linux-x86_64.AppImage"
-        size: 271383032
-        sha256pre: "c596679d36f39697"
-      "928749833":
+        size: 1571
+        sha256pre: "9209f8db0bf585a0"
+      "941695497":
+        name: "alma-0.4.3063-win-x64.zip.blockmap"
+        size: 89141
+        sha256pre: "e4008b6ed0748546"
+      "941695499":
         name: "latest.yml"
-        size: 622
-        sha256pre: "4e84e808fddcaf53"
-      "928749834":
-        name: "alma-0.4.3002-linux-arm64.AppImage"
-        size: 258611720
-        sha256pre: "01c45bcff7ab575c"
-      "928749835":
+        size: 1227
+        sha256pre: "6e13e9002d1e7676"
+      "941695500":
+        name: "alma-0.4.3063-win-x64.exe"
+        size: 223461859
+        sha256pre: "f5d2b3d343b9f9ec"
+      "941695501":
+        name: "alma-0.4.3063-linux-x86_64.rpm.blockmap"
+        size: 84589
+        sha256pre: "96dde348ee23c693"
+      "941695504":
         name: "latest-linux.yml"
-        size: 965
-        sha256pre: "2d7ddc71527d6915"
-      "928749836":
-        name: "alma-0.4.3002-linux-arm64.zip"
-        size: 303570951
-        sha256pre: "2bc865013504380b"
-      "928749837":
-        name: "alma-0.4.3002-win-x64.exe.blockmap"
-        size: 61126
-        sha256pre: "3a8d3a68963a7217"
-      "928749838":
-        name: "alma-0.4.3002-linux-amd64.deb.blockmap"
-        size: 81303
-        sha256pre: "4fe8139d301a8f8d"
-      "928749839":
-        name: "alma-0.4.3002-linux-aarch64.rpm"
-        size: 292828831
-        sha256pre: "28ba898f4455da96"
-      "928749841":
-        name: "alma-0.4.3002-linux-x64.zip.blockmap"
-        size: 84369
-        sha256pre: "198c3709dedb7aa3"
-      "928749842":
-        name: "alma-0.4.3002-linux-arm64.zip.blockmap"
-        size: 78911
-        sha256pre: "d768e311dcdd3fbc"
-      "928749843":
-        name: "alma-0.4.3002-linux-aarch64.rpm.blockmap"
-        size: 81197
-        sha256pre: "10599a4ceffb9483"
-      "928749844":
-        name: "alma-0.4.3002-linux-x86_64.AppImage.blockmap"
-        size: 72372
-        sha256pre: "ef2c60088b7d4819"
-      "928749845":
-        name: "alma-0.4.3002-linux-arm64.AppImage.blockmap"
-        size: 68354
-        sha256pre: "ed19d0ac8418460d"
-      "928835416":
-        name: "alma-0.4.3002-mac-x64.zip"
-        size: 285260396
-        sha256pre: "caf7599b86dc680b"
-      "928835417":
-        name: "alma-0.4.3002-mac-arm64.zip"
-        size: 266685350
-        sha256pre: "beb972630ec9c101"
-      "928835419":
-        name: "alma-0.4.3002-mac-x64.dmg"
-        size: 233861812
-        sha256pre: "90b56a7dc417ee35"
-      "928835420":
+        size: 1570
+        sha256pre: "12944e6dd35eb0b6"
+      "941695505":
+        name: "alma-0.4.3063-linux-arm64.zip"
+        size: 304717052
+        sha256pre: "ba93e302a5bd9313"
+      "941695506":
+        name: "alma-0.4.3063-linux-x64.zip.blockmap"
+        size: 83534
+        sha256pre: "b51a516d74637abf"
+      "941695507":
+        name: "alma-0.4.3063-win-x64.exe.blockmap"
+        size: 62352
+        sha256pre: "a09b5f5784afd9c8"
+      "941695508":
+        name: "alma-0.4.3063-linux-x86_64.AppImage"
+        size: 272501240
+        sha256pre: "5cf23852d7f2a1b7"
+      "941695509":
+        name: "alma-0.4.3063-linux-x86_64.AppImage.blockmap"
+        size: 72999
+        sha256pre: "3f50da3f15d50371"
+      "941695510":
+        name: "alma-0.4.3063-linux-arm64.AppImage"
+        size: 259676680
+        sha256pre: "c3242d1aef98c5fd"
+      "941695511":
+        name: "alma-0.4.3063-linux-arm64.AppImage.blockmap"
+        size: 68912
+        sha256pre: "4c6dd1f4a308d315"
+      "941695512":
+        name: "alma-0.4.3063-linux-arm64.zip.blockmap"
+        size: 79580
+        sha256pre: "648fe4bbeb4d39ce"
+      "941695513":
+        name: "alma-server-0.4.3063-linux-x64.tar.gz"
+        size: 266818526
+        sha256pre: "7bed52ceb83a1657"
+      "941695514":
+        name: "alma-0.4.3063-linux-aarch64.rpm.blockmap"
+        size: 80863
+        sha256pre: "34cce20e8cd86436"
+      "941695515":
+        name: "alma-0.4.3063-linux-arm64.deb.blockmap"
+        size: 80125
+        sha256pre: "f2baea0cb318de12"
+      "941695516":
+        name: "alma-0.4.3063-linux-amd64.deb.blockmap"
+        size: 84794
+        sha256pre: "c9fda48165571b33"
+      "941695524":
+        name: "alma-server-0.4.3063-linux-arm64.tar.gz"
+        size: 257282679
+        sha256pre: "5214b83ad6752c1b"
+      "941749078":
+        name: "alma-0.4.3063-mac-arm64.dmg"
+        size: 212201653
+        sha256pre: "c544cb7ed64c6fb8"
+      "941749079":
+        name: "alma-0.4.3063-mac-x64.zip"
+        size: 286489828
+        sha256pre: "76b2d26e762e1e28"
+      "941749080":
+        name: "alma-0.4.3063-mac-arm64.zip"
+        size: 267817888
+        sha256pre: "279105359f07949d"
+      "941749081":
         name: "latest-mac.yml"
+        size: 1552
+        sha256pre: "f64bce5ccd110a9d"
+      "941749083":
+        name: "alma-0.4.3063-mac-x64.dmg"
+        size: 234926772
+        sha256pre: "2fb4d92abc698d67"
+      "941749136":
+        name: "alma-0.4.3063-mac-arm64.dmg.blockmap"
+        size: 56358
+        sha256pre: "a6f49f809fa3bbd7"
+      "941749259":
+        name: "alma-0.4.3063-mac-arm64.zip.blockmap"
+        size: 71153
+        sha256pre: "c7d26338f57377b0"
+      "941749311":
+        name: "alma-0.4.3063-mac-x64.dmg.blockmap"
+        size: 62128
+        sha256pre: "54ffcf0a21136464"
+      "941749362":
+        name: "alma-0.4.3063-mac-x64.zip.blockmap"
+        size: 78696
+        sha256pre: "36f4fc189d0bcca8"
+  "497536709":
+    tag: "android-v10.26"
+    title: "Alma Android 10.26"
+    published_at: "2026-12-25T17:05:48Z"
+    prerelease: false
+    assets:
+      "941741594":
+        name: "Alma-10.26.dm"
+        size: 10142
+        sha256pre: "b926dc2077c439da"
+      "941741597":
+        name: "Alma-10.26.apk"
+        size: 77144009
+        sha256pre: "6edf691682a1b2c1"
+  "497554334":
+    tag: "v0.4.3064"
+    title: "Alma v0.4.3064"
+    published_at: "2026-12-25T17:27:25Z"
+    prerelease: false
+    assets:
+      "941836444":
+        name: "alma-0.4.3064-linux-x64.zip"
+        size: 318443218
+        sha256pre: "0b989fce045e2edc"
+      "941836445":
+        name: "alma-0.4.3064-win-x64.zip"
+        size: 329836047
+        sha256pre: "a665a740334dc8ab"
+      "941836447":
+        name: "alma-0.4.3064-linux-arm64.zip"
+        size: 304665730
+        sha256pre: "3676fa1d3651f3c0"
+      "941836448":
+        name: "alma-0.4.3064-win-x64.exe"
+        size: 223469224
+        sha256pre: "ef8248563a407454"
+      "941836449":
+        name: "alma-0.4.3064-linux-arm64.deb"
+        size: 293384680
+        sha256pre: "59828b3229092f8b"
+      "941836450":
+        name: "alma-0.4.3064-linux-x86_64.rpm"
+        size: 306220296
+        sha256pre: "41875432cc993c3c"
+      "941836452":
+        name: "alma-0.4.3064-linux-aarch64.rpm"
+        size: 293982773
+        sha256pre: "6aa00c31142cb04c"
+      "941836453":
+        name: "alma-0.4.3064-linux-x86_64.AppImage"
+        size: 272554488
+        sha256pre: "a5cfb435ccb54bf0"
+      "941836457":
+        name: "latest.yml"
+        size: 1433
+        sha256pre: "63e09cd5346a0ccf"
+      "941836459":
+        name: "latest-linux-arm64.yml"
+        size: 1777
+        sha256pre: "e429448c564c387d"
+      "941836460":
+        name: "alma-0.4.3064-linux-amd64.deb"
+        size: 305645592
+        sha256pre: "a440047aef543d1a"
+      "941836461":
+        name: "latest-linux.yml"
+        size: 1776
+        sha256pre: "8962d10bdfab0c61"
+      "941836462":
+        name: "alma-0.4.3064-linux-x86_64.rpm.blockmap"
+        size: 83394
+        sha256pre: "476a742a128c8913"
+      "941836463":
+        name: "alma-server-0.4.3064-linux-arm64.tar.gz"
+        size: 257289697
+        sha256pre: "e320f7f98a4904b2"
+      "941836464":
+        name: "alma-0.4.3064-win-x64.zip.blockmap"
+        size: 89023
+        sha256pre: "13ec8b5e9f7dccb6"
+      "941836466":
+        name: "alma-server-0.4.3064-linux-x64.tar.gz"
+        size: 266835099
+        sha256pre: "867c5acfbcb3b7be"
+      "941836471":
+        name: "alma-0.4.3064-win-x64.exe.blockmap"
+        size: 61010
+        sha256pre: "ef34e92994cfbc10"
+      "941836472":
+        name: "alma-0.4.3064-linux-arm64.AppImage.blockmap"
+        size: 67988
+        sha256pre: "e38aba9abc99e4be"
+      "941836475":
+        name: "alma-0.4.3064-linux-arm64.AppImage"
+        size: 259705352
+        sha256pre: "a1026fdc54602044"
+      "941836478":
+        name: "alma-0.4.3064-linux-x86_64.AppImage.blockmap"
+        size: 73421
+        sha256pre: "f2c0b06fb79850a2"
+      "941836480":
+        name: "alma-0.4.3064-linux-x64.zip.blockmap"
+        size: 83829
+        sha256pre: "d5ee93a5c599b0b2"
+      "941836482":
+        name: "alma-0.4.3064-linux-amd64.deb.blockmap"
+        size: 84105
+        sha256pre: "d7122f495285d034"
+      "941836483":
+        name: "alma-0.4.3064-linux-aarch64.rpm.blockmap"
+        size: 80997
+        sha256pre: "7e27d9ffe260f90e"
+      "941836484":
+        name: "alma-0.4.3064-linux-arm64.zip.blockmap"
+        size: 79500
+        sha256pre: "3d13c81f4439c6e3"
+      "941836486":
+        name: "alma-0.4.3064-linux-arm64.deb.blockmap"
+        size: 80353
+        sha256pre: "6d6d4cdea73c8b4e"
+      "941910646":
+        name: "latest-mac.yml"
+        size: 1736
+        sha256pre: "e0f605c60aa7693a"
+      "941910647":
+        name: "alma-0.4.3064-mac-x64.dmg"
+        size: 234901171
+        sha256pre: "65476b175db48a53"
+      "941910648":
+        name: "alma-0.4.3064-mac-arm64.zip"
+        size: 267825359
+        sha256pre: "4e2b09e8b54db902"
+      "941910650":
+        name: "alma-0.4.3064-mac-arm64.dmg"
+        size: 212171958
+        sha256pre: "edceea2c5b66ff1e"
+      "941910651":
+        name: "alma-0.4.3064-mac-x64.zip"
+        size: 286500927
+        sha256pre: "ef261d2060f7ceae"
+      "941910710":
+        name: "alma-0.4.3064-mac-arm64.dmg.blockmap"
+        size: 55853
+        sha256pre: "11af7deba4c56609"
+      "941910771":
+        name: "alma-0.4.3064-mac-arm64.zip.blockmap"
+        size: 71030
+        sha256pre: "3ff2c1af71f698a5"
+      "941910855":
+        name: "alma-0.4.3064-mac-x64.dmg.blockmap"
+        size: 62818
+        sha256pre: "0ae507ce34fa9baa"
+      "941910899":
+        name: "alma-0.4.3064-mac-x64.zip.blockmap"
+        size: 78026
+        sha256pre: "c02b50ac21609d6b"
+  "497589611":
+    tag: "v0.4.3065"
+    title: "Alma v0.4.3065"
+    published_at: "2026-12-25T18:09:16Z"
+    prerelease: false
+    assets:
+      "942023754":
+        name: "alma-0.4.3065-linux-x64.zip"
+        size: 318465936
+        sha256pre: "757219c8d7440731"
+      "942023756":
+        name: "alma-0.4.3065-linux-arm64.zip"
+        size: 304699065
+        sha256pre: "6af7d7ac2e5089c4"
+      "942023757":
+        name: "alma-0.4.3065-linux-arm64.AppImage"
+        size: 259697160
+        sha256pre: "7e539e20bf0c5740"
+      "942023760":
+        name: "alma-0.4.3065-linux-aarch64.rpm"
+        size: 293982335
+        sha256pre: "3d19ec18fda63129"
+      "942023761":
+        name: "alma-0.4.3065-linux-arm64.deb"
+        size: 293398810
+        sha256pre: "6f48c04e0292c2d8"
+      "942023762":
+        name: "alma-0.4.3065-win-x64.zip"
+        size: 329860593
+        sha256pre: "7a1cc583709884a7"
+      "942023763":
+        name: "alma-server-0.4.3065-linux-x64.tar.gz"
+        size: 266848431
+        sha256pre: "25c05400c5bc0b65"
+      "942023764":
+        name: "alma-0.4.3065-linux-x86_64.AppImage"
+        size: 272558584
+        sha256pre: "8c940a67fb68287a"
+      "942023765":
+        name: "alma-0.4.3065-linux-amd64.deb"
+        size: 305657858
+        sha256pre: "025e58d90d656390"
+      "942023766":
+        name: "alma-0.4.3065-linux-x86_64.rpm"
+        size: 306218664
+        sha256pre: "f35bb7d0b0b0b6dd"
+      "942023767":
+        name: "alma-0.4.3065-win-x64.exe"
+        size: 223447849
+        sha256pre: "8c234af457cb2c2c"
+      "942023768":
+        name: "alma-0.4.3065-linux-x64.zip.blockmap"
+        size: 84533
+        sha256pre: "1a2a7503b6aa3a10"
+      "942023769":
+        name: "alma-0.4.3065-linux-arm64.zip.blockmap"
+        size: 79813
+        sha256pre: "68c2636366bc4bec"
+      "942023770":
+        name: "latest-linux.yml"
         size: 1011
-        sha256pre: "bea77234e78d7c81"
-      "928835421":
-        name: "alma-0.4.3002-mac-arm64.dmg"
-        size: 211006645
-        sha256pre: "3b4f6e4f9803ea6b"
-      "928835502":
-        name: "alma-0.4.3002-mac-arm64.dmg.blockmap"
-        size: 54622
-        sha256pre: "3bb2c97a5587b1c3"
-      "928835553":
-        name: "alma-0.4.3002-mac-arm64.zip.blockmap"
-        size: 71792
-        sha256pre: "719199f76b7be940"
-      "928835616":
-        name: "alma-0.4.3002-mac-x64.dmg.blockmap"
-        size: 62751
-        sha256pre: "87d6fffd2088d788"
-      "928835692":
-        name: "alma-0.4.3002-mac-x64.zip.blockmap"
-        size: 76485
-        sha256pre: "a16effef891afc6a"
-  "494871270":
-    tag: "v0.4.3003"
-    title: "Alma v0.4.3003"
-    published_at: "2026-12-23T16:20:07Z"
+        sha256pre: "9fcd23474aca829e"
+      "942023771":
+        name: "alma-0.4.3065-linux-x86_64.rpm.blockmap"
+        size: 82236
+        sha256pre: "86c9fe8a52d44640"
+      "942023772":
+        name: "alma-0.4.3065-linux-arm64.deb.blockmap"
+        size: 81462
+        sha256pre: "f08f4441a9245ee5"
+      "942023774":
+        name: "alma-0.4.3065-win-x64.zip.blockmap"
+        size: 89452
+        sha256pre: "b9a53ebbb05adea5"
+      "942023775":
+        name: "latest.yml"
+        size: 668
+        sha256pre: "57bb713aa8acb5bd"
+      "942023776":
+        name: "latest-linux-arm64.yml"
+        size: 1012
+        sha256pre: "707c5ab645237823"
+      "942023777":
+        name: "alma-0.4.3065-linux-aarch64.rpm.blockmap"
+        size: 80248
+        sha256pre: "3644589281bb0691"
+      "942023778":
+        name: "alma-0.4.3065-win-x64.exe.blockmap"
+        size: 59310
+        sha256pre: "a9d1d124f09fbbe0"
+      "942023779":
+        name: "alma-0.4.3065-linux-x86_64.AppImage.blockmap"
+        size: 73851
+        sha256pre: "c4ef609890b4e98b"
+      "942023780":
+        name: "alma-0.4.3065-linux-arm64.AppImage.blockmap"
+        size: 69006
+        sha256pre: "86eaea6ae63d4542"
+      "942023781":
+        name: "alma-server-0.4.3065-linux-arm64.tar.gz"
+        size: 257306063
+        sha256pre: "46d653be2d1324e8"
+      "942023783":
+        name: "alma-0.4.3065-linux-amd64.deb.blockmap"
+        size: 84067
+        sha256pre: "309ceeca06ede713"
+      "942093866":
+        name: "alma-0.4.3065-mac-x64.zip"
+        size: 286514905
+        sha256pre: "f468f7eec1011103"
+      "942093867":
+        name: "alma-0.4.3065-mac-arm64.zip"
+        size: 267839701
+        sha256pre: "b81ecad558af6e59"
+      "942093868":
+        name: "alma-0.4.3065-mac-x64.dmg"
+        size: 234868404
+        sha256pre: "e809e89f99544aaf"
+      "942093869":
+        name: "alma-0.4.3065-mac-arm64.dmg"
+        size: 212197046
+        sha256pre: "d9cc922eb5c17be3"
+      "942093870":
+        name: "latest-mac.yml"
+        size: 947
+        sha256pre: "5a8cf878110a84e6"
+      "942093915":
+        name: "alma-0.4.3065-mac-arm64.dmg.blockmap"
+        size: 58350
+        sha256pre: "8c5b1c02e8862a42"
+      "942093958":
+        name: "alma-0.4.3065-mac-arm64.zip.blockmap"
+        size: 71421
+        sha256pre: "f3ef11cf381593fd"
+      "942094017":
+        name: "alma-0.4.3065-mac-x64.dmg.blockmap"
+        size: 64714
+        sha256pre: "98c9eb31512c76e7"
+      "942094071":
+        name: "alma-0.4.3065-mac-x64.zip.blockmap"
+        size: 79466
+        sha256pre: "2a297a87890dba57"
+  "497599711":
+    tag: "android-v10.27"
+    title: "Alma Android 10.27"
+    published_at: "2026-12-25T18:21:27Z"
     prerelease: false
     assets:
-      "929061051":
-        name: "latest-linux-arm64.yml"
-        size: 1546
-        sha256pre: "6bde9dfd80221253"
-      "929061052":
-        name: "alma-server-0.4.3003-linux-x64.tar.gz"
-        size: 265966480
-        sha256pre: "a79d6344fb0884ed"
-      "929061053":
-        name: "alma-0.4.3003-linux-amd64.deb"
-        size: 304472056
-        sha256pre: "820a4a8162771691"
-      "929061054":
-        name: "alma-0.4.3003-linux-arm64.deb"
-        size: 292268068
-        sha256pre: "f4e5a9605e1dc554"
-      "929061055":
-        name: "alma-0.4.3003-linux-arm64.AppImage"
-        size: 258615816
-        sha256pre: "a08e92a6fb1df980"
-      "929061056":
-        name: "alma-0.4.3003-linux-aarch64.rpm"
-        size: 292819811
-        sha256pre: "aa96becf35480c24"
-      "929061057":
-        name: "alma-0.4.3003-linux-x64.zip"
-        size: 317238425
-        sha256pre: "6ad4f06f31b2a8fe"
-      "929061058":
-        name: "latest.yml"
-        size: 1202
-        sha256pre: "e7eb1f423203758e"
-      "929061059":
-        name: "alma-server-0.4.3003-linux-arm64.tar.gz"
-        size: 256467535
-        sha256pre: "108fcc3091614402"
-      "929061060":
-        name: "latest-linux.yml"
-        size: 1545
-        sha256pre: "72484e1871d6e6a6"
-      "929061062":
-        name: "alma-0.4.3003-linux-x86_64.AppImage"
-        size: 271370744
-        sha256pre: "599690be72bd9157"
-      "929061063":
-        name: "alma-0.4.3003-linux-arm64.zip"
-        size: 303524804
-        sha256pre: "728313b73a1f1c2d"
-      "929061064":
-        name: "alma-0.4.3003-linux-x86_64.rpm"
-        size: 305018612
-        sha256pre: "0026797fc5c0c864"
-      "929061065":
-        name: "alma-0.4.3003-linux-x86_64.rpm.blockmap"
-        size: 82483
-        sha256pre: "16330d74b39d59b2"
-      "929061067":
-        name: "alma-0.4.3003-win-x64.exe.blockmap"
-        size: 59222
-        sha256pre: "b7b0ff2c4a304e0b"
-      "929061068":
-        name: "alma-0.4.3003-linux-x86_64.AppImage.blockmap"
-        size: 72735
-        sha256pre: "7b37715b0f1ee9d5"
-      "929061069":
-        name: "alma-0.4.3003-win-x64.zip.blockmap"
-        size: 88846
-        sha256pre: "00166e8f2dd61cfa"
-      "929061070":
-        name: "alma-0.4.3003-linux-arm64.zip.blockmap"
-        size: 79030
-        sha256pre: "0253afdbd668e71b"
-      "929061071":
-        name: "alma-0.4.3003-linux-aarch64.rpm.blockmap"
-        size: 80496
-        sha256pre: "19849d814cb0b7df"
-      "929061073":
-        name: "alma-0.4.3003-linux-x64.zip.blockmap"
-        size: 83389
-        sha256pre: "5b8261bf6d6c2f2a"
-      "929061074":
-        name: "alma-0.4.3003-win-x64.exe"
-        size: 222491503
-        sha256pre: "12c598ebf6b45f19"
-      "929061075":
-        name: "alma-0.4.3003-linux-arm64.AppImage.blockmap"
-        size: 68684
-        sha256pre: "01c5eb16112c6ee4"
-      "929061077":
-        name: "alma-0.4.3003-win-x64.zip"
-        size: 328597653
-        sha256pre: "f1fe0b22f93e59bd"
-      "929061078":
-        name: "alma-0.4.3003-linux-amd64.deb.blockmap"
-        size: 82552
-        sha256pre: "1dab807f39760c74"
-      "929061085":
-        name: "alma-0.4.3003-linux-arm64.deb.blockmap"
-        size: 80914
-        sha256pre: "7bdd13e0c2e0f28b"
-      "929146039":
-        name: "alma-0.4.3003-mac-x64.dmg"
-        size: 233815732
-        sha256pre: "dc277faeb28f020e"
-      "929146040":
-        name: "latest-mac.yml"
-        size: 1631
-        sha256pre: "67a1495397ae2523"
-      "929146045":
-        name: "alma-0.4.3003-mac-arm64.dmg"
-        size: 211040950
-        sha256pre: "85de2c33a48c2a97"
-      "929146046":
-        name: "alma-0.4.3003-mac-arm64.zip"
-        size: 266693174
-        sha256pre: "3f5626967b7ec6e4"
-      "929146047":
-        name: "alma-0.4.3003-mac-x64.zip"
-        size: 285266456
-        sha256pre: "9a6f9e4eca02adf6"
-      "929146105":
-        name: "alma-0.4.3003-mac-arm64.dmg.blockmap"
-        size: 56840
-        sha256pre: "cc1a1297bed16b84"
-      "929146314":
-        name: "alma-0.4.3003-mac-arm64.zip.blockmap"
-        size: 70990
-        sha256pre: "5fc3148fcb50ef88"
-      "929146502":
-        name: "alma-0.4.3003-mac-x64.dmg.blockmap"
-        size: 61393
-        sha256pre: "e27b82fd0e52d50c"
-      "929146698":
-        name: "alma-0.4.3003-mac-x64.zip.blockmap"
-        size: 78045
-        sha256pre: "ebcecda1a5b8cde2"
-  "494913655":
-    tag: "v0.4.3004"
-    title: "Alma v0.4.3004"
-    published_at: "2026-12-23T16:50:46Z"
+      "942077224":
+        name: "Alma-10.27.apk"
+        size: 77144009
+        sha256pre: "87fe9caa0905c52f"
+      "942077242":
+        name: "Alma-10.27.dm"
+        size: 10159
+        sha256pre: "163b5c5ec65838d9"
+  "497621177":
+    tag: "v0.4.3066"
+    title: "Alma v0.4.3066"
+    published_at: "2026-12-25T18:49:13Z"
     prerelease: false
     assets:
-      "929219589":
-        name: "alma-0.4.3004-win-x64.zip"
-        size: 328719898
-        sha256pre: "722bb52a1eea66ff"
-      "929219590":
-        name: "alma-0.4.3004-linux-x64.zip"
-        size: 317247825
-        sha256pre: "3a1a6cd422bbd226"
-      "929219591":
-        name: "alma-0.4.3004-linux-x86_64.rpm"
-        size: 305082712
-        sha256pre: "490e2a2086bda54d"
-      "929219594":
-        name: "alma-0.4.3004-linux-x86_64.AppImage.blockmap"
-        size: 73221
-        sha256pre: "97961242e955ff60"
-      "929219596":
-        name: "alma-0.4.3004-linux-arm64.zip"
-        size: 303526493
-        sha256pre: "9ee125dc5919f2aa"
-      "929219598":
-        name: "alma-0.4.3004-linux-arm64.AppImage.blockmap"
-        size: 68860
-        sha256pre: "a418e894388bfe11"
-      "929219599":
-        name: "alma-0.4.3004-linux-aarch64.rpm"
-        size: 292864989
-        sha256pre: "7b9bfc84750df776"
-      "929219601":
-        name: "alma-0.4.3004-win-x64.exe"
-        size: 222571745
-        sha256pre: "5a8ae993066530f0"
-      "929219604":
-        name: "alma-0.4.3004-linux-arm64.deb"
-        size: 292325790
-        sha256pre: "172de19a0b86cc8c"
-      "929219605":
-        name: "alma-0.4.3004-linux-arm64.zip.blockmap"
-        size: 78497
-        sha256pre: "1e41d0016c02c5ba"
-      "929219606":
-        name: "alma-0.4.3004-linux-x86_64.AppImage"
-        size: 271407608
-        sha256pre: "56c99c1c962494cf"
-      "929219607":
-        name: "alma-0.4.3004-linux-x64.zip.blockmap"
-        size: 84046
-        sha256pre: "0650c16163b1c228"
-      "929219608":
-        name: "alma-0.4.3004-win-x64.zip.blockmap"
-        size: 88320
-        sha256pre: "770d5f316d114c22"
-      "929219609":
+      "942194725":
+        name: "alma-0.4.3066-linux-arm64.zip"
+        size: 304718994
+        sha256pre: "2eb3b9f1749641e5"
+      "942194726":
         name: "latest.yml"
-        size: 1604
-        sha256pre: "b29f78cfb66271dd"
-      "929219611":
-        name: "alma-0.4.3004-linux-aarch64.rpm.blockmap"
-        size: 78779
-        sha256pre: "a1351a570606b60e"
-      "929219612":
-        name: "alma-0.4.3004-linux-x86_64.rpm.blockmap"
-        size: 83195
-        sha256pre: "722df9e6de361155"
-      "929219613":
-        name: "alma-0.4.3004-linux-arm64.deb.blockmap"
-        size: 78515
-        sha256pre: "efd181b92c5ea275"
-      "929219614":
-        name: "alma-0.4.3004-linux-amd64.deb"
-        size: 304522324
-        sha256pre: "80606585a9d4d7d6"
-      "929219616":
-        name: "alma-0.4.3004-linux-amd64.deb.blockmap"
-        size: 82618
-        sha256pre: "e899d5ca12977c1d"
-      "929219619":
-        name: "alma-server-0.4.3004-linux-arm64.tar.gz"
-        size: 256523959
-        sha256pre: "abb9a18438be2f4e"
-      "929219621":
-        name: "alma-0.4.3004-linux-arm64.AppImage"
-        size: 258652680
-        sha256pre: "9a8df8b6b3520759"
-      "929219622":
-        name: "latest-linux-arm64.yml"
-        size: 1948
-        sha256pre: "6d5072beed610360"
-      "929219624":
-        name: "alma-server-0.4.3004-linux-x64.tar.gz"
-        size: 266015782
-        sha256pre: "87a5b193ce29bba5"
-      "929219628":
+        size: 658
+        sha256pre: "0d1c20006f51dfed"
+      "942194727":
+        name: "alma-0.4.3066-linux-x64.zip"
+        size: 318531060
+        sha256pre: "d6dd97e492a701a3"
+      "942194729":
+        name: "alma-0.4.3066-linux-aarch64.rpm"
+        size: 293982237
+        sha256pre: "6e9d3fd796a049bc"
+      "942194730":
+        name: "alma-0.4.3066-win-x64.zip"
+        size: 329931755
+        sha256pre: "234cbeae3d3d618e"
+      "942194731":
+        name: "alma-0.4.3066-linux-arm64.deb"
+        size: 293413602
+        sha256pre: "38f6360e34d56460"
+      "942194732":
+        name: "alma-0.4.3066-linux-x86_64.rpm"
+        size: 306264024
+        sha256pre: "3e76522e5a1dc84c"
+      "942194733":
+        name: "alma-server-0.4.3066-linux-arm64.tar.gz"
+        size: 257303308
+        sha256pre: "f7f4f1122a58911d"
+      "942194734":
+        name: "alma-0.4.3066-win-x64.exe"
+        size: 223483250
+        sha256pre: "c151307399152769"
+      "942194735":
+        name: "alma-server-0.4.3066-linux-x64.tar.gz"
+        size: 266856454
+        sha256pre: "a9065ebc4ffee29a"
+      "942194736":
+        name: "alma-0.4.3066-linux-amd64.deb"
+        size: 305690642
+        sha256pre: "9b75e9a68288628f"
+      "942194738":
         name: "latest-linux.yml"
-        size: 1947
-        sha256pre: "60c1efdbf4a5cfd1"
-      "929219632":
-        name: "alma-0.4.3004-win-x64.exe.blockmap"
-        size: 60243
-        sha256pre: "d50eda8950ca9399"
-      "929341174":
-        name: "alma-0.4.3004-mac-x64.zip"
-        size: 285319402
-        sha256pre: "ed9e170ee0a68b8b"
-      "929341179":
-        name: "alma-0.4.3004-mac-arm64.zip"
-        size: 266737319
-        sha256pre: "3e72f4704e61c27d"
-      "929341180":
-        name: "alma-0.4.3004-mac-x64.dmg"
-        size: 233875636
-        sha256pre: "14a7cd31be74430c"
-      "929341195":
-        name: "latest-mac.yml"
-        size: 1820
-        sha256pre: "db1b35bc89a4e8ac"
-      "929341196":
-        name: "alma-0.4.3004-mac-arm64.dmg"
-        size: 211079862
-        sha256pre: "5e62f38e12cc3912"
-      "929341403":
-        name: "alma-0.4.3004-mac-arm64.dmg.blockmap"
-        size: 53777
-        sha256pre: "5ba3e712e792a446"
-      "929341582":
-        name: "alma-0.4.3004-mac-arm64.zip.blockmap"
-        size: 69970
-        sha256pre: "50ceaecbfd6392b7"
-      "929341748":
-        name: "alma-0.4.3004-mac-x64.dmg.blockmap"
-        size: 63429
-        sha256pre: "cad2813f3778bdbb"
-      "929342127":
-        name: "alma-0.4.3004-mac-x64.zip.blockmap"
-        size: 77024
-        sha256pre: "cb0227d9337e0620"
-  "494974615":
-    tag: "v0.4.3005"
-    title: "Alma v0.4.3005"
-    published_at: "2026-12-23T17:36:40Z"
-    prerelease: false
-    assets:
-      "929459033":
-        name: "alma-0.4.3005-linux-x64.zip.blockmap"
-        size: 84272
-        sha256pre: "88deae1ef55aa4e9"
-      "929459034":
+        size: 1001
+        sha256pre: "899e547941b691fd"
+      "942194741":
+        name: "alma-0.4.3066-linux-x86_64.AppImage"
+        size: 272570872
+        sha256pre: "093ecfa32dba9740"
+      "942194743":
         name: "latest-linux-arm64.yml"
-        size: 1401
-        sha256pre: "c883c066b74bc60b"
-      "929459035":
-        name: "alma-0.4.3005-linux-aarch64.rpm"
-        size: 292932907
-        sha256pre: "7e4116830623c999"
-      "929459037":
-        name: "alma-0.4.3005-win-x64.zip"
-        size: 328718442
-        sha256pre: "ea32518ef17c3e6b"
-      "929459039":
-        name: "latest-linux.yml"
-        size: 1400
-        sha256pre: "2f88a4231da337f6"
-      "929459040":
-        name: "alma-0.4.3005-win-x64.exe"
-        size: 222574095
-        sha256pre: "1067a64c51991142"
-      "929459041":
-        name: "alma-0.4.3005-win-x64.zip.blockmap"
-        size: 90205
-        sha256pre: "3f2fb0095df56350"
-      "929459042":
-        name: "latest.yml"
-        size: 1057
-        sha256pre: "d66938e24a88257d"
-      "929459043":
-        name: "alma-0.4.3005-linux-aarch64.rpm.blockmap"
-        size: 79543
-        sha256pre: "5fe493cd2e8ab1df"
-      "929459044":
-        name: "alma-0.4.3005-linux-x86_64.rpm"
-        size: 305123081
-        sha256pre: "6e64c6e1ead2dd9b"
-      "929459045":
-        name: "alma-0.4.3005-linux-arm64.deb"
-        size: 292328434
-        sha256pre: "163d54dec2fd8662"
-      "929459046":
-        name: "alma-0.4.3005-linux-x86_64.AppImage"
-        size: 271481336
-        sha256pre: "a92dd2041f5d5336"
-      "929459047":
-        name: "alma-server-0.4.3005-linux-x64.tar.gz"
-        size: 266031649
-        sha256pre: "57540a2263745f3a"
-      "929459048":
-        name: "alma-0.4.3005-linux-arm64.zip"
-        size: 303543887
-        sha256pre: "2ad123ea0019a9cf"
-      "929459049":
-        name: "alma-0.4.3005-linux-arm64.AppImage.blockmap"
-        size: 69657
-        sha256pre: "86594871b54a970e"
-      "929459050":
-        name: "alma-0.4.3005-linux-arm64.zip.blockmap"
-        size: 79488
-        sha256pre: "cbd1ed19eac89bd0"
-      "929459051":
-        name: "alma-0.4.3005-linux-x64.zip"
-        size: 317301299
-        sha256pre: "330bd2607575242a"
-      "929459052":
-        name: "alma-0.4.3005-linux-x86_64.rpm.blockmap"
-        size: 84600
-        sha256pre: "6f732e11ed895a89"
-      "929459053":
-        name: "alma-0.4.3005-linux-arm64.AppImage"
-        size: 258689544
-        sha256pre: "b4cc311230c80a38"
-      "929459054":
-        name: "alma-server-0.4.3005-linux-arm64.tar.gz"
-        size: 256538939
-        sha256pre: "612c67729b140329"
-      "929459055":
-        name: "alma-0.4.3005-linux-amd64.deb"
-        size: 304542526
-        sha256pre: "f27ca5a079359b6f"
-      "929459056":
-        name: "alma-0.4.3005-linux-x86_64.AppImage.blockmap"
-        size: 74401
-        sha256pre: "247a10622f64ef82"
-      "929459057":
-        name: "alma-0.4.3005-linux-amd64.deb.blockmap"
-        size: 83878
-        sha256pre: "5bba814508cb0b98"
-      "929459063":
-        name: "alma-0.4.3005-win-x64.exe.blockmap"
-        size: 60450
-        sha256pre: "3ca677a1ad5edbe3"
-      "929459065":
-        name: "alma-0.4.3005-linux-arm64.deb.blockmap"
-        size: 81050
-        sha256pre: "9dc715f4d2cfdccf"
-      "929485512":
-        name: "alma-0.4.3005-mac-arm64.zip"
-        size: 266761882
-        sha256pre: "860e6ce76720518d"
-      "929485513":
+        size: 1002
+        sha256pre: "f696b56969c92808"
+      "942194744":
+        name: "alma-0.4.3066-win-x64.zip.blockmap"
+        size: 90028
+        sha256pre: "5b1f4a9e176a598e"
+      "942194746":
+        name: "alma-0.4.3066-linux-arm64.AppImage"
+        size: 259746312
+        sha256pre: "93bab0ef04eb8d06"
+      "942194747":
+        name: "alma-0.4.3066-win-x64.exe.blockmap"
+        size: 62491
+        sha256pre: "397dd819ea57bb1b"
+      "942194748":
+        name: "alma-0.4.3066-linux-x86_64.rpm.blockmap"
+        size: 83749
+        sha256pre: "bfb15880a415a67b"
+      "942194750":
+        name: "alma-0.4.3066-linux-x64.zip.blockmap"
+        size: 83711
+        sha256pre: "cdd6cdc9c69de543"
+      "942194751":
+        name: "alma-0.4.3066-linux-x86_64.AppImage.blockmap"
+        size: 73729
+        sha256pre: "169208b23cf21c37"
+      "942194753":
+        name: "alma-0.4.3066-linux-arm64.AppImage.blockmap"
+        size: 69156
+        sha256pre: "a917abd3241530bd"
+      "942194754":
+        name: "alma-0.4.3066-linux-arm64.deb.blockmap"
+        size: 81221
+        sha256pre: "a1bc0d0b59daea12"
+      "942194755":
+        name: "alma-0.4.3066-linux-aarch64.rpm.blockmap"
+        size: 80179
+        sha256pre: "8666f49cca7184d5"
+      "942194756":
+        name: "alma-0.4.3066-linux-amd64.deb.blockmap"
+        size: 83521
+        sha256pre: "c687024d273ca201"
+      "942194757":
+        name: "alma-0.4.3066-linux-arm64.zip.blockmap"
+        size: 80024
+        sha256pre: "92ba00024ffe0088"
+      "942233348":
+        name: "alma-0.4.3066-mac-arm64.dmg"
+        size: 212206773
+        sha256pre: "8b851f894787ad71"
+      "942233353":
+        name: "alma-0.4.3066-mac-x64.dmg"
+        size: 235013299
+        sha256pre: "2876e3f5636c8723"
+      "942233354":
+        name: "alma-0.4.3066-mac-arm64.zip"
+        size: 267856216
+        sha256pre: "c287de2bf9d77d00"
+      "942233355":
+        name: "alma-0.4.3066-mac-x64.zip"
+        size: 286534956
+        sha256pre: "e8a88ef0f75c3475"
+      "942233359":
         name: "latest-mac.yml"
-        size: 1333
-        sha256pre: "4a78525704ce7ce1"
-      "929485519":
-        name: "alma-0.4.3005-mac-x64.dmg"
-        size: 233907892
-        sha256pre: "d2b3c30807d2bc47"
-      "929485520":
-        name: "alma-0.4.3005-mac-x64.zip"
-        size: 285346306
-        sha256pre: "f7ba26bb7fdfb764"
-      "929485525":
-        name: "alma-0.4.3005-mac-arm64.dmg"
-        size: 211212981
-        sha256pre: "5d15d584a062a26e"
-      "929485600":
-        name: "alma-0.4.3005-mac-arm64.dmg.blockmap"
-        size: 55509
-        sha256pre: "ce39ac8545e0b8da"
-      "929485684":
-        name: "alma-0.4.3005-mac-arm64.zip.blockmap"
-        size: 71759
-        sha256pre: "aea982025ef2ce8f"
-      "929485746":
-        name: "alma-0.4.3005-mac-x64.dmg.blockmap"
-        size: 63485
-        sha256pre: "79052b7a662e58a8"
-      "929485843":
-        name: "alma-0.4.3005-mac-x64.zip.blockmap"
-        size: 77903
-        sha256pre: "24f40a5e186456df"
-  "495023369":
-    tag: "v0.4.3006"
-    title: "Alma v0.4.3006"
-    published_at: "2026-12-23T18:15:31Z"
-    prerelease: false
-    assets:
-      "929642366":
-        name: "alma-0.4.3006-win-x64.zip.blockmap"
-        size: 88604
-        sha256pre: "7af6ada7318b5f52"
-      "929642368":
-        name: "alma-0.4.3006-linux-x64.zip.blockmap"
-        size: 84880
-        sha256pre: "9083e5085973e42a"
-      "929642370":
-        name: "alma-0.4.3006-linux-arm64.deb"
-        size: 292335084
-        sha256pre: "353f61df4af59c27"
-      "929642371":
-        name: "alma-0.4.3006-win-x64.zip"
-        size: 328710209
-        sha256pre: "0d52cefbd18af17a"
-      "929642372":
-        name: "alma-0.4.3006-linux-arm64.AppImage.blockmap"
-        size: 69591
-        sha256pre: "ca8d5061ba98004b"
-      "929642373":
-        name: "latest-linux.yml"
-        size: 1457
-        sha256pre: "6ffbbdf9e0e20ea9"
-      "929642374":
-        name: "latest-linux-arm64.yml"
-        size: 1458
-        sha256pre: "cc2a8297c988502f"
-      "929642375":
-        name: "alma-0.4.3006-linux-amd64.deb"
-        size: 304537700
-        sha256pre: "1f891f7dbb66575e"
-      "929642376":
-        name: "alma-0.4.3006-linux-amd64.deb.blockmap"
-        size: 83284
-        sha256pre: "c065a5353f7de3a8"
-      "929642377":
-        name: "alma-0.4.3006-linux-aarch64.rpm"
-        size: 292928491
-        sha256pre: "7cade48a39e9b80c"
-      "929642380":
-        name: "alma-0.4.3006-linux-arm64.zip.blockmap"
-        size: 80240
-        sha256pre: "481d9ccab693ead8"
-      "929642382":
-        name: "alma-0.4.3006-linux-x86_64.AppImage"
-        size: 271485432
-        sha256pre: "a3020b1c03ed72af"
-      "929642383":
-        name: "alma-server-0.4.3006-linux-arm64.tar.gz"
-        size: 256550687
-        sha256pre: "8dab22512a6c598c"
-      "929642385":
-        name: "alma-0.4.3006-win-x64.exe"
-        size: 222560492
-        sha256pre: "836a44bbc533e6d4"
-      "929642386":
-        name: "latest.yml"
-        size: 1114
-        sha256pre: "af96bfca9e8f863b"
-      "929642387":
-        name: "alma-0.4.3006-linux-x64.zip"
-        size: 317340812
-        sha256pre: "225a0a3e17a14391"
-      "929642388":
-        name: "alma-0.4.3006-linux-x86_64.AppImage.blockmap"
-        size: 73664
-        sha256pre: "080b7ee2be86008b"
-      "929642389":
-        name: "alma-0.4.3006-linux-aarch64.rpm.blockmap"
-        size: 80208
-        sha256pre: "ff00dca0544a30f9"
-      "929642392":
-        name: "alma-server-0.4.3006-linux-x64.tar.gz"
-        size: 266025803
-        sha256pre: "f22462bc627dfd0b"
-      "929642393":
-        name: "alma-0.4.3006-linux-arm64.deb.blockmap"
-        size: 79905
-        sha256pre: "f4957fb5d2f2b320"
-      "929642394":
-        name: "alma-0.4.3006-linux-arm64.AppImage"
-        size: 258689544
-        sha256pre: "693fa1c0c10324c6"
-      "929642395":
-        name: "alma-0.4.3006-win-x64.exe.blockmap"
-        size: 58855
-        sha256pre: "f1f4aac9f97a99c0"
-      "929642397":
-        name: "alma-0.4.3006-linux-x86_64.rpm.blockmap"
-        size: 84229
-        sha256pre: "db8afdaf56c7fae4"
-      "929642399":
-        name: "alma-0.4.3006-linux-arm64.zip"
-        size: 303574494
-        sha256pre: "86641b1f2ddec976"
-      "929642400":
-        name: "alma-0.4.3006-linux-x86_64.rpm"
-        size: 305121618
-        sha256pre: "3e0d7a559b09a297"
-      "929674184":
-        name: "alma-0.4.3006-mac-x64.dmg"
-        size: 233895604
-        sha256pre: "31ee60cfd3b704e4"
-      "929674186":
-        name: "alma-0.4.3006-mac-arm64.dmg"
-        size: 211215030
-        sha256pre: "b9ff2c9a9d8dfc05"
-      "929674187":
-        name: "latest-mac.yml"
-        size: 1514
-        sha256pre: "1aa980a24b1e7ca3"
-      "929674189":
-        name: "alma-0.4.3006-mac-arm64.zip"
-        size: 266764019
-        sha256pre: "65d0e75835b982dd"
-      "929674191":
-        name: "alma-0.4.3006-mac-x64.zip"
-        size: 285347822
-        sha256pre: "bbb3f1878f143b3b"
-      "929674251":
-        name: "alma-0.4.3006-mac-arm64.dmg.blockmap"
-        size: 55965
-        sha256pre: "fff25a5747eacac7"
-      "929674325":
-        name: "alma-0.4.3006-mac-arm64.zip.blockmap"
-        size: 71848
-        sha256pre: "48be80dc3f3533ae"
-      "929674376":
-        name: "alma-0.4.3006-mac-x64.dmg.blockmap"
-        size: 62655
-        sha256pre: "f76810802c214090"
-      "929674442":
-        name: "alma-0.4.3006-mac-x64.zip.blockmap"
-        size: 78135
-        sha256pre: "bc17e10a053fd139"
-  "495059218":
-    tag: "v0.4.3007"
-    title: "Alma v0.4.3007"
-    published_at: "2026-12-23T18:48:08Z"
-    prerelease: false
-    assets:
-      "929778117":
-        name: "alma-0.4.3007-linux-x64.zip"
-        size: 317360263
-        sha256pre: "c9920e60e0b89d18"
-      "929778120":
-        name: "alma-0.4.3007-linux-x86_64.rpm"
-        size: 305136582
-        sha256pre: "4ccc5a2e8ca89479"
-      "929778123":
-        name: "alma-0.4.3007-win-x64.zip"
-        size: 328753844
-        sha256pre: "1a43dfbb0a5d4394"
-      "929778124":
-        name: "alma-0.4.3007-linux-amd64.deb.blockmap"
-        size: 83164
-        sha256pre: "4d42a7230424feba"
-      "929778126":
-        name: "alma-0.4.3007-linux-arm64.deb.blockmap"
-        size: 80041
-        sha256pre: "f31f07418779aab1"
-      "929778127":
-        name: "latest-linux.yml"
-        size: 1139
-        sha256pre: "9820bce465213af9"
-      "929778128":
-        name: "alma-0.4.3007-linux-x86_64.AppImage.blockmap"
-        size: 73833
-        sha256pre: "3df58af3cfd94b2a"
-      "929778129":
-        name: "alma-0.4.3007-win-x64.zip.blockmap"
-        size: 89541
-        sha256pre: "9ec437290a58c2b3"
-      "929778130":
-        name: "alma-0.4.3007-linux-arm64.AppImage"
-        size: 258726408
-        sha256pre: "3e139ef0c8b27021"
-      "929778131":
-        name: "alma-0.4.3007-linux-aarch64.rpm.blockmap"
-        size: 81189
-        sha256pre: "11ddeb558f36df07"
-      "929778132":
-        name: "alma-server-0.4.3007-linux-arm64.tar.gz"
-        size: 256564865
-        sha256pre: "149c1e529898ce71"
-      "929778133":
-        name: "alma-0.4.3007-linux-arm64.deb"
-        size: 292382312
-        sha256pre: "852f1c7e817c96b5"
-      "929778135":
-        name: "latest-linux-arm64.yml"
-        size: 1140
-        sha256pre: "097779cd7d49b8e9"
-      "929778136":
-        name: "alma-0.4.3007-linux-x86_64.rpm.blockmap"
-        size: 83930
-        sha256pre: "7c11516d70909f3c"
-      "929778139":
-        name: "alma-0.4.3007-linux-x86_64.AppImage"
-        size: 271497720
-        sha256pre: "ba9dd988e6b92741"
-      "929778140":
-        name: "alma-0.4.3007-linux-aarch64.rpm"
-        size: 292929099
-        sha256pre: "8d52d9ecca342c42"
-      "929778141":
-        name: "alma-0.4.3007-linux-amd64.deb"
-        size: 304577704
-        sha256pre: "0b475708c117cd8d"
-      "929778142":
-        name: "alma-0.4.3007-win-x64.exe.blockmap"
-        size: 59800
-        sha256pre: "3cd15bac073abec6"
-      "929778143":
-        name: "latest.yml"
-        size: 796
-        sha256pre: "95c083555f1703db"
-      "929778145":
-        name: "alma-server-0.4.3007-linux-x64.tar.gz"
-        size: 266061331
-        sha256pre: "6d47a0a967f65b2b"
-      "929778150":
-        name: "alma-0.4.3007-linux-arm64.zip.blockmap"
-        size: 79106
-        sha256pre: "18ad7c0a5dec9420"
-      "929778151":
-        name: "alma-0.4.3007-win-x64.exe"
-        size: 222623135
-        sha256pre: "fd9f977d911e86d8"
-      "929778154":
-        name: "alma-0.4.3007-linux-arm64.AppImage.blockmap"
-        size: 69567
-        sha256pre: "5d263c2f511911a2"
-      "929778160":
-        name: "alma-0.4.3007-linux-arm64.zip"
-        size: 303685304
-        sha256pre: "effaec5003429519"
-      "929778163":
-        name: "alma-0.4.3007-linux-x64.zip.blockmap"
-        size: 84902
-        sha256pre: "0b7adb2f2e73e695"
-      "929826184":
-        name: "latest-mac.yml"
-        size: 1129
-        sha256pre: "01eb30494b2b2d78"
-      "929826185":
-        name: "alma-0.4.3007-mac-x64.dmg"
-        size: 233878196
-        sha256pre: "23d12b7ccc17244a"
-      "929826191":
-        name: "alma-0.4.3007-mac-arm64.dmg"
-        size: 211190454
-        sha256pre: "bc0b88bc0f556ded"
-      "929826192":
-        name: "alma-0.4.3007-mac-arm64.zip"
-        size: 266791201
-        sha256pre: "3c8a657f3715083a"
-      "929826195":
-        name: "alma-0.4.3007-mac-x64.zip"
-        size: 285376598
-        sha256pre: "d7988fc0afb8fcb4"
-      "929826242":
-        name: "alma-0.4.3007-mac-arm64.dmg.blockmap"
-        size: 56460
-        sha256pre: "25fdc9ee86119133"
-      "929826310":
-        name: "alma-0.4.3007-mac-arm64.zip.blockmap"
-        size: 71585
-        sha256pre: "265ec57e39b2a733"
-      "929826382":
-        name: "alma-0.4.3007-mac-x64.dmg.blockmap"
-        size: 62674
-        sha256pre: "264bf4994d5ba833"
-      "929826434":
-        name: "alma-0.4.3007-mac-x64.zip.blockmap"
-        size: 77820
-        sha256pre: "c092f3cc635f1db2"
+        size: 991
+        sha256pre: "13c7bba6ee4a21a4"
+      "942233455":
+        name: "alma-0.4.3066-mac-arm64.dmg.blockmap"
+        size: 56991
+        sha256pre: "a43778a7c0ad837c"
+      "942233508":
+        name: "alma-0.4.3066-mac-arm64.zip.blockmap"
+        size: 71637
+        sha256pre: "ef187630d503f6d4"
+      "942233573":
+        name: "alma-0.4.3066-mac-x64.dmg.blockmap"
+        size: 63784
+        sha256pre: "4f357569da1cc39b"
+      "942233643":
+        name: "alma-0.4.3066-mac-x64.zip.blockmap"
+        size: 78771
+        sha256pre: "4cb7c1ac6f53e6f8"
