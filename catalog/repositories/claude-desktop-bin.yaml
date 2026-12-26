@@ -4,1050 +4,180 @@ repository: "patrickjaja/claude-desktop-bin"
 observation: "apps"
 history_complete: false
 releases:
-  "491851882":
-    tag: "v19.39161.7"
-    title: "Claude Desktop 19.39161.7 (legacy mirror)"
-    published_at: "2026-12-21T20:59:59Z"
-    prerelease: false
-    assets:
-      "917863098":
-        name: "Claude_Desktop-19.39161.7-1-aarch64.AppImage.zsync"
-        size: 460048
-        sha256pre: "f75b565005d4ab5b"
-      "917863101":
-        name: "Claude_Desktop-19.39161.7-1-x86_64.AppImage.zsync"
-        size: 465779
-        sha256pre: "2b99b84db5d97419"
-      "917863102":
-        name: "Claude_Desktop-19.39161.7-1-x86_64.AppImage"
-        size: 272394744
-        sha256pre: "5244aeff84d2eb5d"
-      "917863104":
-        name: "Claude_Desktop-19.39161.7-1-aarch64.AppImage"
-        size: 269040136
-        sha256pre: "ee70a000acfe5db8"
-      "917863109":
-        name: "PKGBUILD"
-        size: 13555
-        sha256pre: "de019183b6516c2e"
-      "917863166":
-        name: "claude-desktop-19.39161.7-1-linux.tar.gz"
-        size: 289814250
-        sha256pre: "34d2d779dbfe7dcf"
-      "917863169":
-        name: "claude-desktop-19.39161.7-1-linux-aarch64.tar.gz"
-        size: 287380068
-        sha256pre: "66b77e1f69096404"
-      "917863192":
-        name: "claude-desktop-bin-aarch64.db"
-        size: 2355
-        sha256pre: "98e8fe8623879166"
-      "917863277":
-        name: "claude-desktop-bin-aarch64.db.sig"
-        size: 566
-        sha256pre: "e84b61dbe6550900"
-      "917863357":
-        name: "claude-desktop-bin-aarch64.files"
-        size: 3541
-        sha256pre: "bea5ba86db494b32"
-      "917863414":
-        name: "claude-desktop-bin-aarch64.files.sig"
-        size: 566
-        sha256pre: "4b6255791fe9c415"
-      "917863461":
-        name: "claude-desktop-bin.db"
-        size: 2361
-        sha256pre: "7b37a89ead09f358"
-      "917863525":
-        name: "claude-desktop-bin.db.sig"
-        size: 566
-        sha256pre: "c8365aa5a5d1608d"
-      "917863604":
-        name: "claude-desktop-bin.files"
-        size: 3544
-        sha256pre: "27129124a43bce5e"
-      "917863668":
-        name: "claude-desktop-bin.files.sig"
-        size: 566
-        sha256pre: "ea10ca97352c2748"
-      "917863736":
-        name: "claude-desktop-bin_19.39161.7-1_all.deb"
-        size: 1076
-        sha256pre: "d90d01504d908a7f"
-      "917863782":
-        name: "claude-desktop-extra-19.39161.7-1-aarch64.pkg.tar.zst"
-        size: 276545333
-        sha256pre: "493a8e1d03f86e05"
-      "917864382":
-        name: "claude-desktop-extra-19.39161.7-1-aarch64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "cb8a7adfcf6655cd"
-      "917864446":
-        name: "claude-desktop-extra-19.39161.7-1-x86_64.pkg.tar.zst"
-        size: 279174653
-        sha256pre: "7b6882ea75c98422"
-      "917864530":
-        name: "claude-desktop-extra-19.39161.7-1-x86_64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "21857eb85ab6e137"
-      "917864616":
-        name: "claude-desktop-extra-19.39161.7-1.aarch64.rpm"
-        size: 215307365
-        sha256pre: "7c695898aa2d2379"
-      "917864872":
-        name: "claude-desktop-extra-19.39161.7-1.x86_64.rpm"
-        size: 218102434
-        sha256pre: "e6a8b6969522c0fb"
-      "917864932":
-        name: "claude-desktop-extra-aarch64.db"
-        size: 2355
-        sha256pre: "98e8fe8623879166"
-      "917864939":
-        name: "claude-desktop-extra-aarch64.db.sig"
-        size: 566
-        sha256pre: "e84b61dbe6550900"
-      "917864984":
-        name: "claude-desktop-extra-aarch64.db.tar.gz"
-        size: 2355
-        sha256pre: "98e8fe8623879166"
-      "917864992":
-        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
-        size: 566
-        sha256pre: "e84b61dbe6550900"
-      "917865029":
-        name: "claude-desktop-extra-aarch64.files"
-        size: 3541
-        sha256pre: "bea5ba86db494b32"
-      "917865036":
-        name: "claude-desktop-extra-aarch64.files.sig"
-        size: 566
-        sha256pre: "4b6255791fe9c415"
-      "917865074":
-        name: "claude-desktop-extra-aarch64.files.tar.gz"
-        size: 3541
-        sha256pre: "bea5ba86db494b32"
-      "917865081":
-        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
-        size: 566
-        sha256pre: "4b6255791fe9c415"
-      "917865116":
-        name: "claude-desktop-extra.db"
-        size: 2361
-        sha256pre: "7b37a89ead09f358"
-      "917865139":
-        name: "claude-desktop-extra.db.sig"
-        size: 566
-        sha256pre: "c8365aa5a5d1608d"
-      "917865173":
-        name: "claude-desktop-extra.db.tar.gz"
-        size: 2361
-        sha256pre: "7b37a89ead09f358"
-      "917865182":
-        name: "claude-desktop-extra.db.tar.gz.sig"
-        size: 566
-        sha256pre: "c8365aa5a5d1608d"
-      "917865210":
-        name: "claude-desktop-extra.files"
-        size: 3544
-        sha256pre: "27129124a43bce5e"
-      "917865232":
-        name: "claude-desktop-extra.files.tar.gz"
-        size: 3544
-        sha256pre: "27129124a43bce5e"
-      "917865233":
-        name: "claude-desktop-extra.files.sig"
-        size: 566
-        sha256pre: "ea10ca97352c2748"
-      "917865251":
-        name: "claude-desktop-extra.files.tar.gz.sig"
-        size: 566
-        sha256pre: "ea10ca97352c2748"
-      "917865284":
-        name: "claude-desktop-extra.install"
-        size: 4212
-        sha256pre: "af45c09e10ff6598"
-      "917865286":
-        name: "claude-desktop-extra_19.39161.7-1_amd64.deb"
-        size: 218231678
-        sha256pre: "09434dd869363249"
-      "917865319":
-        name: "claude-desktop-extra_19.39161.7-1_arm64.deb"
-        size: 215179216
-        sha256pre: "2120a19a07a33362"
-      "917865338":
-        name: "default.SRCINFO"
-        size: 4021
-        sha256pre: "7461e518a7c1561b"
-  "492586851":
-    tag: "v19.39161.7-2"
-    title: "Claude Desktop 19.39161.7 (patch release 2) (legacy mirror)"
-    published_at: "2026-12-22T09:56:51Z"
-    prerelease: false
-    assets:
-      "920835358":
-        name: "Claude_Desktop-19.39161.7-2-aarch64.AppImage"
-        size: 270842376
-        sha256pre: "5faf44aa988d60e1"
-      "920835359":
-        name: "PKGBUILD"
-        size: 13559
-        sha256pre: "153e8f2a64051fe8"
-      "920835361":
-        name: "Claude_Desktop-19.39161.7-2-aarch64.AppImage.zsync"
-        size: 463128
-        sha256pre: "32b0be6429f3c073"
-      "920835365":
-        name: "Claude_Desktop-19.39161.7-2-x86_64.AppImage.zsync"
-        size: 469069
-        sha256pre: "0d3795fb1bb4c70e"
-      "920835367":
-        name: "Claude_Desktop-19.39161.7-2-x86_64.AppImage"
-        size: 274319864
-        sha256pre: "6cbff84319480ccb"
-      "920835436":
-        name: "claude-desktop-19.39161.7-2-linux-aarch64.tar.gz"
-        size: 289399740
-        sha256pre: "659823b36e73a488"
-      "920835459":
-        name: "claude-desktop-bin-aarch64.db"
-        size: 2359
-        sha256pre: "b0c9e38d14115c60"
-      "920835463":
-        name: "claude-desktop-19.39161.7-2-linux.tar.gz"
-        size: 291939986
-        sha256pre: "a040c7d439ad021d"
-      "920835521":
-        name: "claude-desktop-bin-aarch64.db.sig"
-        size: 566
-        sha256pre: "d83d23f31b93689e"
-      "920835583":
-        name: "claude-desktop-bin-aarch64.files"
-        size: 3543
-        sha256pre: "d398a39c9c856a9a"
-      "920835680":
-        name: "claude-desktop-bin-aarch64.files.sig"
-        size: 566
-        sha256pre: "af2d51009339e517"
-      "920835749":
-        name: "claude-desktop-bin.db"
-        size: 2356
-        sha256pre: "4b6ae49bd6e78203"
-      "920835812":
-        name: "claude-desktop-bin.db.sig"
-        size: 566
-        sha256pre: "06b54e3bf656dee2"
-      "920835905":
-        name: "claude-desktop-bin.files"
-        size: 3542
-        sha256pre: "a275bf004e14e224"
-      "920836000":
-        name: "claude-desktop-bin.files.sig"
-        size: 566
-        sha256pre: "a72542e26b7124a3"
-      "920836065":
-        name: "claude-desktop-bin_19.39161.7-2_all.deb"
-        size: 1078
-        sha256pre: "d1c779f580310b66"
-      "920836114":
-        name: "claude-desktop-extra-19.39161.7-2-aarch64.pkg.tar.zst"
-        size: 278428135
-        sha256pre: "1e3a6087b3bc7e6e"
-      "920836588":
-        name: "claude-desktop-extra-19.39161.7-2-aarch64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "df55600c05e037f4"
-      "920836627":
-        name: "claude-desktop-extra-19.39161.7-2-x86_64.pkg.tar.zst"
-        size: 281236561
-        sha256pre: "376bc3ed25c335c2"
-      "920836664":
-        name: "claude-desktop-extra-19.39161.7-2-x86_64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "2acf66eb26d60017"
-      "920836712":
-        name: "claude-desktop-extra-19.39161.7-2.aarch64.rpm"
-        size: 216936923
-        sha256pre: "b908454d50e72672"
-      "920836722":
-        name: "claude-desktop-extra-19.39161.7-2.x86_64.rpm"
-        size: 219978062
-        sha256pre: "5a54cfcee0a08355"
-      "920836865":
-        name: "claude-desktop-extra-aarch64.db"
-        size: 2359
-        sha256pre: "b0c9e38d14115c60"
-      "920836918":
-        name: "claude-desktop-extra-aarch64.db.sig"
-        size: 566
-        sha256pre: "d83d23f31b93689e"
-      "920836999":
-        name: "claude-desktop-extra-aarch64.db.tar.gz"
-        size: 2359
-        sha256pre: "b0c9e38d14115c60"
-      "920837046":
-        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
-        size: 566
-        sha256pre: "d83d23f31b93689e"
-      "920837098":
-        name: "claude-desktop-extra-aarch64.files"
-        size: 3543
-        sha256pre: "d398a39c9c856a9a"
-      "920837152":
-        name: "claude-desktop-extra-aarch64.files.sig"
-        size: 566
-        sha256pre: "af2d51009339e517"
-      "920837218":
-        name: "claude-desktop-extra-aarch64.files.tar.gz"
-        size: 3543
-        sha256pre: "d398a39c9c856a9a"
-      "920837276":
-        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
-        size: 566
-        sha256pre: "af2d51009339e517"
-      "920837364":
-        name: "claude-desktop-extra.db"
-        size: 2356
-        sha256pre: "4b6ae49bd6e78203"
-      "920837444":
-        name: "claude-desktop-extra.db.sig"
-        size: 566
-        sha256pre: "06b54e3bf656dee2"
-      "920837483":
-        name: "claude-desktop-extra.db.tar.gz"
-        size: 2356
-        sha256pre: "4b6ae49bd6e78203"
-      "920837505":
-        name: "claude-desktop-extra.db.tar.gz.sig"
-        size: 566
-        sha256pre: "06b54e3bf656dee2"
-      "920837532":
-        name: "claude-desktop-extra.files"
-        size: 3542
-        sha256pre: "a275bf004e14e224"
-      "920837561":
-        name: "claude-desktop-extra.files.sig"
-        size: 566
-        sha256pre: "a72542e26b7124a3"
-      "920837593":
-        name: "claude-desktop-extra.files.tar.gz"
-        size: 3542
-        sha256pre: "a275bf004e14e224"
-      "920837597":
-        name: "claude-desktop-extra.files.tar.gz.sig"
-        size: 566
-        sha256pre: "a72542e26b7124a3"
-      "920837650":
-        name: "claude-desktop-extra.install"
-        size: 4212
-        sha256pre: "af45c09e10ff6598"
-      "920837658":
-        name: "claude-desktop-extra_19.39161.7-2_amd64.deb"
-        size: 220137188
-        sha256pre: "3201e5528d50ed3a"
-      "920837662":
-        name: "claude-desktop-extra_19.39161.7-2_arm64.deb"
-        size: 216765768
-        sha256pre: "12e12c2fd65cf16f"
-      "920837703":
-        name: "default.SRCINFO"
-        size: 4025
-        sha256pre: "a30326e630a7f59d"
-  "492834478":
-    tag: "v19.39161.7-3"
-    title: "Claude Desktop 19.39161.7 (patch release 3) (legacy mirror)"
-    published_at: "2026-12-22T12:49:27Z"
-    prerelease: false
-    assets:
-      "921601138":
-        name: "Claude_Desktop-19.39161.7-3-x86_64.AppImage"
-        size: 274328056
-        sha256pre: "3daad27d9e30e294"
-      "921601139":
-        name: "Claude_Desktop-19.39161.7-3-x86_64.AppImage.zsync"
-        size: 469083
-        sha256pre: "1ae91651ba49a499"
-      "921601140":
-        name: "Claude_Desktop-19.39161.7-3-aarch64.AppImage"
-        size: 270846472
-        sha256pre: "f0370c2269a62cd5"
-      "921601144":
-        name: "PKGBUILD"
-        size: 13559
-        sha256pre: "92b569d5bd7f336e"
-      "921601148":
-        name: "Claude_Desktop-19.39161.7-3-aarch64.AppImage.zsync"
-        size: 463135
-        sha256pre: "55514517c74ce8ff"
-      "921601205":
-        name: "claude-desktop-19.39161.7-3-linux-aarch64.tar.gz"
-        size: 289410091
-        sha256pre: "056bdd34d129ddf0"
-      "921601213":
-        name: "claude-desktop-19.39161.7-3-linux.tar.gz"
-        size: 291921189
-        sha256pre: "361a738ba3b1a07b"
-      "921601234":
-        name: "claude-desktop-bin-aarch64.db"
-        size: 2362
-        sha256pre: "5c711694c7d64562"
-      "921601274":
-        name: "claude-desktop-bin-aarch64.db.sig"
-        size: 566
-        sha256pre: "b0e912895b61d8c9"
-      "921601333":
-        name: "claude-desktop-bin-aarch64.files"
-        size: 3551
-        sha256pre: "63b3bd9cd74a6050"
-      "921601400":
-        name: "claude-desktop-bin-aarch64.files.sig"
-        size: 566
-        sha256pre: "247869f01546085a"
-      "921601468":
-        name: "claude-desktop-bin.db"
-        size: 2368
-        sha256pre: "12f52155a0e06b5c"
-      "921601527":
-        name: "claude-desktop-bin.db.sig"
-        size: 566
-        sha256pre: "93156937748ae3fa"
-      "921601576":
-        name: "claude-desktop-bin.files"
-        size: 3551
-        sha256pre: "c25c64aa1a6970c8"
-      "921601638":
-        name: "claude-desktop-bin.files.sig"
-        size: 566
-        sha256pre: "82c545b81e61365b"
-      "921601680":
-        name: "claude-desktop-bin_19.39161.7-3_all.deb"
-        size: 1074
-        sha256pre: "3dfdc6e07c329af7"
-      "921601781":
-        name: "claude-desktop-extra-19.39161.7-3-aarch64.pkg.tar.zst"
-        size: 278421901
-        sha256pre: "cf41006600239e7c"
-      "921601989":
-        name: "claude-desktop-extra-19.39161.7-3-aarch64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "23f968c559b42597"
-      "921602048":
-        name: "claude-desktop-extra-19.39161.7-3-x86_64.pkg.tar.zst"
-        size: 281223822
-        sha256pre: "9eda3732bdedc6c2"
-      "921602166":
-        name: "claude-desktop-extra-19.39161.7-3-x86_64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "8e3adab34733272c"
-      "921602209":
-        name: "claude-desktop-extra-19.39161.7-3.aarch64.rpm"
-        size: 216933633
-        sha256pre: "b2c1590ae0d5e982"
-      "921602279":
-        name: "claude-desktop-extra-19.39161.7-3.x86_64.rpm"
-        size: 219982652
-        sha256pre: "7facc565a8463d49"
-      "921602321":
-        name: "claude-desktop-extra-aarch64.db"
-        size: 2362
-        sha256pre: "5c711694c7d64562"
-      "921602385":
-        name: "claude-desktop-extra-aarch64.db.sig"
-        size: 566
-        sha256pre: "b0e912895b61d8c9"
-      "921602443":
-        name: "claude-desktop-extra-aarch64.db.tar.gz"
-        size: 2362
-        sha256pre: "5c711694c7d64562"
-      "921602487":
-        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
-        size: 566
-        sha256pre: "b0e912895b61d8c9"
-      "921602488":
-        name: "claude-desktop-extra-aarch64.files"
-        size: 3551
-        sha256pre: "63b3bd9cd74a6050"
-      "921602544":
-        name: "claude-desktop-extra-aarch64.files.sig"
-        size: 566
-        sha256pre: "247869f01546085a"
-      "921602592":
-        name: "claude-desktop-extra-aarch64.files.tar.gz"
-        size: 3551
-        sha256pre: "63b3bd9cd74a6050"
-      "921602603":
-        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
-        size: 566
-        sha256pre: "247869f01546085a"
-      "921602635":
-        name: "claude-desktop-extra.db"
-        size: 2368
-        sha256pre: "12f52155a0e06b5c"
-      "921602646":
-        name: "claude-desktop-extra.db.sig"
-        size: 566
-        sha256pre: "93156937748ae3fa"
-      "921602648":
-        name: "claude-desktop-extra.db.tar.gz"
-        size: 2368
-        sha256pre: "12f52155a0e06b5c"
-      "921602673":
-        name: "claude-desktop-extra.db.tar.gz.sig"
-        size: 566
-        sha256pre: "93156937748ae3fa"
-      "921602680":
-        name: "claude-desktop-extra.files"
-        size: 3551
-        sha256pre: "c25c64aa1a6970c8"
-      "921602686":
-        name: "claude-desktop-extra.files.sig"
-        size: 566
-        sha256pre: "82c545b81e61365b"
-      "921602727":
-        name: "claude-desktop-extra.files.tar.gz"
-        size: 3551
-        sha256pre: "c25c64aa1a6970c8"
-      "921602737":
-        name: "claude-desktop-extra.files.tar.gz.sig"
-        size: 566
-        sha256pre: "82c545b81e61365b"
-      "921602740":
-        name: "claude-desktop-extra.install"
-        size: 4212
-        sha256pre: "af45c09e10ff6598"
-      "921602780":
-        name: "claude-desktop-extra_19.39161.7-3_amd64.deb"
-        size: 220147242
-        sha256pre: "68ac78a98ba942b7"
-      "921602802":
-        name: "claude-desktop-extra_19.39161.7-3_arm64.deb"
-        size: 216722054
-        sha256pre: "5d27c27b73cbadf5"
-      "921602804":
-        name: "default.SRCINFO"
-        size: 4025
-        sha256pre: "5ed04726eb37d240"
-  "493459407":
-    tag: "v19.39161.7-4"
-    title: "Claude Desktop 19.39161.7 (patch release 4) (legacy mirror)"
-    published_at: "2026-12-22T20:06:23Z"
-    prerelease: false
-    assets:
-      "923673821":
-        name: "Claude_Desktop-19.39161.7-4-aarch64.AppImage.zsync"
-        size: 463128
-        sha256pre: "3ff30ad62533b5a9"
-      "923673824":
-        name: "PKGBUILD"
-        size: 13559
-        sha256pre: "366d3e1b43d9272a"
-      "923673826":
-        name: "Claude_Desktop-19.39161.7-4-x86_64.AppImage"
-        size: 274319864
-        sha256pre: "e1835a4f295aeadf"
-      "923673828":
-        name: "Claude_Desktop-19.39161.7-4-aarch64.AppImage"
-        size: 270842376
-        sha256pre: "9fbc0897243e7bf9"
-      "923673832":
-        name: "Claude_Desktop-19.39161.7-4-x86_64.AppImage.zsync"
-        size: 469069
-        sha256pre: "fd9bb648f795e276"
-      "923673878":
-        name: "claude-desktop-19.39161.7-4-linux-aarch64.tar.gz"
-        size: 289406760
-        sha256pre: "5f8a1b5f6ec8733e"
-      "923673910":
-        name: "claude-desktop-19.39161.7-4-linux.tar.gz"
-        size: 291919509
-        sha256pre: "abc0ddfea1f9dccc"
-      "923673911":
-        name: "claude-desktop-bin-aarch64.db"
-        size: 2358
-        sha256pre: "b939fcbe5e96912a"
-      "923673976":
-        name: "claude-desktop-bin-aarch64.db.sig"
-        size: 566
-        sha256pre: "08c03f0af528fa37"
-      "923674025":
-        name: "claude-desktop-bin-aarch64.files"
-        size: 3539
-        sha256pre: "d37855c2a86b8014"
-      "923674073":
-        name: "claude-desktop-bin-aarch64.files.sig"
-        size: 566
-        sha256pre: "6db156f1e0440d1b"
-      "923674139":
-        name: "claude-desktop-bin.db"
-        size: 2361
-        sha256pre: "2fda4144ccfc49ca"
-      "923674230":
-        name: "claude-desktop-bin.db.sig"
-        size: 566
-        sha256pre: "276b94b2ffbc5246"
-      "923674289":
-        name: "claude-desktop-bin.files"
-        size: 3544
-        sha256pre: "d06701879f89a4ab"
-      "923674326":
-        name: "claude-desktop-bin.files.sig"
-        size: 566
-        sha256pre: "bae12d327b480c00"
-      "923674368":
-        name: "claude-desktop-bin_19.39161.7-4_all.deb"
-        size: 1076
-        sha256pre: "b107674183fa5c5f"
-      "923674419":
-        name: "claude-desktop-extra-19.39161.7-4-aarch64.pkg.tar.zst"
-        size: 278417584
-        sha256pre: "3319d0205a5048fd"
-      "923674822":
-        name: "claude-desktop-extra-19.39161.7-4-aarch64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "d6d20cb49ce4d26d"
-      "923674857":
-        name: "claude-desktop-extra-19.39161.7-4-x86_64.pkg.tar.zst"
-        size: 281218817
-        sha256pre: "f01f18e0847a3dd3"
-      "923674885":
-        name: "claude-desktop-extra-19.39161.7-4-x86_64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "284e272472b7d78e"
-      "923674907":
-        name: "claude-desktop-extra-19.39161.7-4.aarch64.rpm"
-        size: 216947753
-        sha256pre: "0afb812c296a3b2b"
-      "923674912":
-        name: "claude-desktop-extra-19.39161.7-4.x86_64.rpm"
-        size: 219982455
-        sha256pre: "0345594296389e7b"
-      "923674946":
-        name: "claude-desktop-extra-aarch64.db"
-        size: 2358
-        sha256pre: "b939fcbe5e96912a"
-      "923675011":
-        name: "claude-desktop-extra-aarch64.db.sig"
-        size: 566
-        sha256pre: "08c03f0af528fa37"
-      "923675063":
-        name: "claude-desktop-extra-aarch64.db.tar.gz"
-        size: 2358
-        sha256pre: "b939fcbe5e96912a"
-      "923675118":
-        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
-        size: 566
-        sha256pre: "08c03f0af528fa37"
-      "923675183":
-        name: "claude-desktop-extra-aarch64.files"
-        size: 3539
-        sha256pre: "d37855c2a86b8014"
-      "923675219":
-        name: "claude-desktop-extra-aarch64.files.sig"
-        size: 566
-        sha256pre: "6db156f1e0440d1b"
-      "923675234":
-        name: "claude-desktop-extra-aarch64.files.tar.gz"
-        size: 3539
-        sha256pre: "d37855c2a86b8014"
-      "923675263":
-        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
-        size: 566
-        sha256pre: "6db156f1e0440d1b"
-      "923675280":
-        name: "claude-desktop-extra.db"
-        size: 2361
-        sha256pre: "2fda4144ccfc49ca"
-      "923675300":
-        name: "claude-desktop-extra.db.sig"
-        size: 566
-        sha256pre: "276b94b2ffbc5246"
-      "923675324":
-        name: "claude-desktop-extra.db.tar.gz"
-        size: 2361
-        sha256pre: "2fda4144ccfc49ca"
-      "923675358":
-        name: "claude-desktop-extra.db.tar.gz.sig"
-        size: 566
-        sha256pre: "276b94b2ffbc5246"
-      "923675371":
-        name: "claude-desktop-extra.files"
-        size: 3544
-        sha256pre: "d06701879f89a4ab"
-      "923675399":
-        name: "claude-desktop-extra.files.sig"
-        size: 566
-        sha256pre: "bae12d327b480c00"
-      "923675410":
-        name: "claude-desktop-extra.files.tar.gz"
-        size: 3544
-        sha256pre: "d06701879f89a4ab"
-      "923675435":
-        name: "claude-desktop-extra.files.tar.gz.sig"
-        size: 566
-        sha256pre: "bae12d327b480c00"
-      "923675447":
-        name: "claude-desktop-extra.install"
-        size: 4212
-        sha256pre: "af45c09e10ff6598"
-      "923675476":
-        name: "claude-desktop-extra_19.39161.7-4_amd64.deb"
-        size: 220147574
-        sha256pre: "1f08be74078dec37"
-      "923675506":
-        name: "claude-desktop-extra_19.39161.7-4_arm64.deb"
-        size: 216759084
-        sha256pre: "5b4d535ff63853c0"
-      "923675531":
-        name: "default.SRCINFO"
-        size: 4025
-        sha256pre: "978787f8eecac8e2"
-  "493742584":
-    tag: "v19.39161.7-5"
-    title: "Claude Desktop 19.39161.7 (patch release 5) (legacy mirror)"
-    published_at: "2026-12-22T23:44:37Z"
-    prerelease: false
-    assets:
-      "924607609":
-        name: "Claude_Desktop-19.39161.7-5-x86_64.AppImage.zsync"
-        size: 469195
-        sha256pre: "942b3cb91fcc648a"
-      "924607613":
-        name: "Claude_Desktop-19.39161.7-5-aarch64.AppImage.zsync"
-        size: 463191
-        sha256pre: "a0ca9f43f7fc4995"
-      "924607615":
-        name: "PKGBUILD"
-        size: 13559
-        sha256pre: "21a27366190ad6d6"
-      "924607617":
-        name: "Claude_Desktop-19.39161.7-5-x86_64.AppImage"
-        size: 274393592
-        sha256pre: "bfd4b5227b9e253b"
-      "924607618":
-        name: "Claude_Desktop-19.39161.7-5-aarch64.AppImage"
-        size: 270879240
-        sha256pre: "ec45b14082d21892"
-      "924607660":
-        name: "claude-desktop-19.39161.7-5-linux-aarch64.tar.gz"
-        size: 289432026
-        sha256pre: "b55f42dd94511663"
-      "924607664":
-        name: "claude-desktop-19.39161.7-5-linux.tar.gz"
-        size: 292002094
-        sha256pre: "8618d970ec06d9f9"
-      "924607671":
-        name: "claude-desktop-bin-aarch64.db"
-        size: 2355
-        sha256pre: "cc39a098e8829ed0"
-      "924607708":
-        name: "claude-desktop-bin-aarch64.db.sig"
-        size: 566
-        sha256pre: "fd2bdebbff25dcb0"
-      "924607774":
-        name: "claude-desktop-bin-aarch64.files"
-        size: 3537
-        sha256pre: "13aa4d7c5aa55b72"
-      "924607832":
-        name: "claude-desktop-bin-aarch64.files.sig"
-        size: 566
-        sha256pre: "e65c6b47556f2011"
-      "924607878":
-        name: "claude-desktop-bin.db"
-        size: 2364
-        sha256pre: "5e78e9e1ea68b2a9"
-      "924607918":
-        name: "claude-desktop-bin.db.sig"
-        size: 566
-        sha256pre: "0866ea7aed2d05dc"
-      "924607971":
-        name: "claude-desktop-bin.files"
-        size: 3544
-        sha256pre: "a405c965cec5552e"
-      "924608006":
-        name: "claude-desktop-bin.files.sig"
-        size: 566
-        sha256pre: "987ded02e6bb9a1a"
-      "924608069":
-        name: "claude-desktop-bin_19.39161.7-5_all.deb"
-        size: 1074
-        sha256pre: "1dad2fcda084a52f"
-      "924608144":
-        name: "claude-desktop-extra-19.39161.7-5-aarch64.pkg.tar.zst"
-        size: 278506161
-        sha256pre: "d097f815f78d56aa"
-      "924608636":
-        name: "claude-desktop-extra-19.39161.7-5-aarch64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "72524609aff57cba"
-      "924608738":
-        name: "claude-desktop-extra-19.39161.7-5-x86_64.pkg.tar.zst"
-        size: 281260298
-        sha256pre: "74b54152d187a527"
-      "924608873":
-        name: "claude-desktop-extra-19.39161.7-5-x86_64.pkg.tar.zst.sig"
-        size: 566
-        sha256pre: "c0f0a0345e0d2fc2"
-      "924608963":
-        name: "claude-desktop-extra-19.39161.7-5.aarch64.rpm"
-        size: 216978742
-        sha256pre: "482e6716902f11ba"
-      "924609940":
-        name: "claude-desktop-extra-19.39161.7-5.x86_64.rpm"
-        size: 220074549
-        sha256pre: "52e1f25a84cde892"
-      "924610375":
-        name: "claude-desktop-extra-aarch64.db"
-        size: 2355
-        sha256pre: "cc39a098e8829ed0"
-      "924610377":
-        name: "claude-desktop-extra-aarch64.db.sig"
-        size: 566
-        sha256pre: "fd2bdebbff25dcb0"
-      "924610435":
-        name: "claude-desktop-extra-aarch64.db.tar.gz"
-        size: 2355
-        sha256pre: "cc39a098e8829ed0"
-      "924610437":
-        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
-        size: 566
-        sha256pre: "fd2bdebbff25dcb0"
-      "924610491":
-        name: "claude-desktop-extra-aarch64.files"
-        size: 3537
-        sha256pre: "13aa4d7c5aa55b72"
-      "924610496":
-        name: "claude-desktop-extra-aarch64.files.sig"
-        size: 566
-        sha256pre: "e65c6b47556f2011"
-      "924610547":
-        name: "claude-desktop-extra-aarch64.files.tar.gz"
-        size: 3537
-        sha256pre: "13aa4d7c5aa55b72"
-      "924610565":
-        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
-        size: 566
-        sha256pre: "e65c6b47556f2011"
-      "924610609":
-        name: "claude-desktop-extra.db"
-        size: 2364
-        sha256pre: "5e78e9e1ea68b2a9"
-      "924610612":
-        name: "claude-desktop-extra.db.sig"
-        size: 566
-        sha256pre: "0866ea7aed2d05dc"
-      "924610669":
-        name: "claude-desktop-extra.db.tar.gz"
-        size: 2364
-        sha256pre: "5e78e9e1ea68b2a9"
-      "924610672":
-        name: "claude-desktop-extra.db.tar.gz.sig"
-        size: 566
-        sha256pre: "0866ea7aed2d05dc"
-      "924610727":
-        name: "claude-desktop-extra.files"
-        size: 3544
-        sha256pre: "a405c965cec5552e"
-      "924610733":
-        name: "claude-desktop-extra.files.sig"
-        size: 566
-        sha256pre: "987ded02e6bb9a1a"
-      "924610761":
-        name: "claude-desktop-extra.files.tar.gz"
-        size: 3544
-        sha256pre: "a405c965cec5552e"
-      "924610781":
-        name: "claude-desktop-extra.files.tar.gz.sig"
-        size: 566
-        sha256pre: "987ded02e6bb9a1a"
-      "924610787":
-        name: "claude-desktop-extra.install"
-        size: 4212
-        sha256pre: "af45c09e10ff6598"
-      "924610799":
-        name: "claude-desktop-extra_19.39161.7-5_amd64.deb"
-        size: 220139162
-        sha256pre: "2c39e86e5d2ec028"
-      "924610814":
-        name: "claude-desktop-extra_19.39161.7-5_arm64.deb"
-        size: 216768476
-        sha256pre: "e6cb4ea634e86dd2"
-      "924610832":
-        name: "default.SRCINFO"
-        size: 4025
-        sha256pre: "209817fbe2e51dc0"
   "494049297":
     tag: "v19.56994.1"
     title: "Claude Desktop 19.56994.1 (legacy mirror)"
     published_at: "2026-12-23T05:15:23Z"
     prerelease: false
     assets:
-      "925939127":
-        name: "Claude_Desktop-19.56994.1-1-aarch64.AppImage.zsync"
-        size: 425146
-        sha256pre: "44c02dc558c8733d"
-      "925939130":
-        name: "Claude_Desktop-19.56994.1-1-aarch64.AppImage"
-        size: 248617480
-        sha256pre: "a1b8fd81a0aae760"
-      "925939133":
-        name: "Claude_Desktop-19.56994.1-1-x86_64.AppImage"
-        size: 251984376
-        sha256pre: "54d0f6d0bc8b7b20"
-      "925939134":
-        name: "Claude_Desktop-19.56994.1-1-x86_64.AppImage.zsync"
-        size: 430898
-        sha256pre: "8cf221fc572c4524"
-      "925939135":
+      "936960897":
         name: "PKGBUILD"
-        size: 13555
-        sha256pre: "8ebecfddb6ef0933"
-      "925939204":
+        size: 6720
+        sha256pre: "98b8c26f2c9c51c5"
+      "936960898":
+        name: "Claude_Desktop-19.56994.1-1-aarch64.AppImage.zsync"
+        size: 428702
+        sha256pre: "40d5ab1e46a380d1"
+      "936960899":
+        name: "Claude_Desktop-19.56994.1-1-x86_64.AppImage.zsync"
+        size: 434706
+        sha256pre: "c1052d2ab9153cf9"
+      "936960900":
+        name: "Claude_Desktop-19.56994.1-1-x86_64.AppImage"
+        size: 254212600
+        sha256pre: "66b9665a3b62476a"
+      "936960901":
+        name: "Claude_Desktop-19.56994.1-1-aarch64.AppImage"
+        size: 250698248
+        sha256pre: "c291d1f9c765c384"
+      "936960966":
         name: "claude-desktop-19.56994.1-1-linux-aarch64.tar.gz"
-        size: 266176499
-        sha256pre: "56398d522e37c1ae"
-      "925939207":
+        size: 268534226
+        sha256pre: "a3bc78b8cfdd86fd"
+      "936960990":
         name: "claude-desktop-19.56994.1-1-linux.tar.gz"
-        size: 268658682
-        sha256pre: "cc267e169550ef0a"
-      "925939215":
+        size: 271169338
+        sha256pre: "663c769bf4d464a7"
+      "936961040":
         name: "claude-desktop-bin-aarch64.db"
-        size: 2358
-        sha256pre: "43879793f3528f0e"
-      "925939268":
+        size: 2361
+        sha256pre: "cde85eab7ca6e430"
+      "936961160":
         name: "claude-desktop-bin-aarch64.db.sig"
         size: 566
-        sha256pre: "27ef506874c26816"
-      "925939318":
+        sha256pre: "489c79e6f19ff036"
+      "936961246":
         name: "claude-desktop-bin-aarch64.files"
-        size: 3540
-        sha256pre: "ffad631ba6dda76b"
-      "925939389":
+        size: 3547
+        sha256pre: "06d8f59108435cb8"
+      "936961316":
         name: "claude-desktop-bin-aarch64.files.sig"
         size: 566
-        sha256pre: "38335d17348c2784"
-      "925939470":
+        sha256pre: "643aab9273bd4e91"
+      "936961409":
         name: "claude-desktop-bin.db"
-        size: 2363
-        sha256pre: "3d18f4ceafabd433"
-      "925939503":
+        size: 2370
+        sha256pre: "c37d1c29f1bd63db"
+      "936961461":
         name: "claude-desktop-bin.db.sig"
         size: 566
-        sha256pre: "72c42678a7fda34e"
-      "925939566":
+        sha256pre: "18af8020d352d0a4"
+      "936961513":
         name: "claude-desktop-bin.files"
-        size: 3544
-        sha256pre: "4ae14e39f8ac164f"
-      "925939609":
+        size: 3556
+        sha256pre: "e1af4a3bb54d3c0c"
+      "936961516":
         name: "claude-desktop-bin.files.sig"
         size: 566
-        sha256pre: "6d51a348bf934243"
-      "925939661":
-        name: "claude-desktop-bin_19.56994.1-1_all.deb"
-        size: 1076
-        sha256pre: "7fb531dbeca28106"
-      "925939712":
+        sha256pre: "ab244ec8a910d939"
+      "936961585":
         name: "claude-desktop-extra-19.56994.1-1-aarch64.pkg.tar.zst"
-        size: 256358248
-        sha256pre: "0964199c8c51b2fe"
-      "925939842":
+        size: 258627488
+        sha256pre: "28265526e3a316e8"
+      "936961587":
+        name: "claude-desktop-bin_19.56994.1-1_all.deb"
+        size: 1078
+        sha256pre: "77ba03db4304e3c2"
+      "936961676":
         name: "claude-desktop-extra-19.56994.1-1-aarch64.pkg.tar.zst.sig"
         size: 566
-        sha256pre: "d14db0ff0c99d628"
-      "925939895":
+        sha256pre: "9de020966892cfce"
+      "936961747":
         name: "claude-desktop-extra-19.56994.1-1-x86_64.pkg.tar.zst"
-        size: 259167650
-        sha256pre: "762f78351e1e8aab"
-      "925939919":
+        size: 261546097
+        sha256pre: "eeafdd5d7f482ae2"
+      "936962089":
         name: "claude-desktop-extra-19.56994.1-1-x86_64.pkg.tar.zst.sig"
         size: 566
-        sha256pre: "277882f6ac54186d"
-      "925939943":
+        sha256pre: "2d15e083eecb9585"
+      "936962136":
         name: "claude-desktop-extra-19.56994.1-1.aarch64.rpm"
-        size: 199785448
-        sha256pre: "4aaee7a74f466557"
-      "925939982":
+        size: 201706249
+        sha256pre: "6301f223722ccef6"
+      "936962232":
         name: "claude-desktop-extra-19.56994.1-1.x86_64.rpm"
-        size: 202849789
-        sha256pre: "c38a936fe3e8cb9b"
-      "925940020":
+        size: 204946396
+        sha256pre: "e95801577c238c25"
+      "936962296":
         name: "claude-desktop-extra-aarch64.db"
-        size: 2358
-        sha256pre: "43879793f3528f0e"
-      "925940083":
+        size: 2361
+        sha256pre: "cde85eab7ca6e430"
+      "936962323":
         name: "claude-desktop-extra-aarch64.db.sig"
         size: 566
-        sha256pre: "27ef506874c26816"
-      "925940114":
+        sha256pre: "489c79e6f19ff036"
+      "936962355":
         name: "claude-desktop-extra-aarch64.db.tar.gz"
-        size: 2358
-        sha256pre: "43879793f3528f0e"
-      "925940162":
+        size: 2361
+        sha256pre: "cde85eab7ca6e430"
+      "936962370":
         name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
         size: 566
-        sha256pre: "27ef506874c26816"
-      "925940212":
+        sha256pre: "489c79e6f19ff036"
+      "936962423":
         name: "claude-desktop-extra-aarch64.files"
-        size: 3540
-        sha256pre: "ffad631ba6dda76b"
-      "925940248":
+        size: 3547
+        sha256pre: "06d8f59108435cb8"
+      "936962433":
         name: "claude-desktop-extra-aarch64.files.sig"
         size: 566
-        sha256pre: "38335d17348c2784"
-      "925940297":
+        sha256pre: "643aab9273bd4e91"
+      "936962471":
         name: "claude-desktop-extra-aarch64.files.tar.gz"
-        size: 3540
-        sha256pre: "ffad631ba6dda76b"
-      "925940353":
+        size: 3547
+        sha256pre: "06d8f59108435cb8"
+      "936962481":
         name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
         size: 566
-        sha256pre: "38335d17348c2784"
-      "925940366":
+        sha256pre: "643aab9273bd4e91"
+      "936962497":
         name: "claude-desktop-extra.db"
-        size: 2363
-        sha256pre: "3d18f4ceafabd433"
-      "925940402":
+        size: 2370
+        sha256pre: "c37d1c29f1bd63db"
+      "936962524":
         name: "claude-desktop-extra.db.sig"
         size: 566
-        sha256pre: "72c42678a7fda34e"
-      "925940422":
+        sha256pre: "18af8020d352d0a4"
+      "936962533":
         name: "claude-desktop-extra.db.tar.gz"
-        size: 2363
-        sha256pre: "3d18f4ceafabd433"
-      "925940455":
+        size: 2370
+        sha256pre: "c37d1c29f1bd63db"
+      "936962566":
         name: "claude-desktop-extra.db.tar.gz.sig"
         size: 566
-        sha256pre: "72c42678a7fda34e"
-      "925940464":
+        sha256pre: "18af8020d352d0a4"
+      "936962617":
         name: "claude-desktop-extra.files"
-        size: 3544
-        sha256pre: "4ae14e39f8ac164f"
-      "925940502":
+        size: 3556
+        sha256pre: "e1af4a3bb54d3c0c"
+      "936962622":
         name: "claude-desktop-extra.files.sig"
         size: 566
-        sha256pre: "6d51a348bf934243"
-      "925940519":
+        sha256pre: "ab244ec8a910d939"
+      "936962642":
         name: "claude-desktop-extra.files.tar.gz"
-        size: 3544
-        sha256pre: "4ae14e39f8ac164f"
-      "925940565":
+        size: 3556
+        sha256pre: "e1af4a3bb54d3c0c"
+      "936962685":
         name: "claude-desktop-extra.files.tar.gz.sig"
         size: 566
-        sha256pre: "6d51a348bf934243"
-      "925940572":
+        sha256pre: "ab244ec8a910d939"
+      "936962688":
         name: "claude-desktop-extra.install"
         size: 4212
         sha256pre: "af45c09e10ff6598"
-      "925940617":
+      "936962721":
         name: "claude-desktop-extra_19.56994.1-1_amd64.deb"
-        size: 202956634
-        sha256pre: "72d5e32205de4f87"
-      "925940631":
+        size: 205040910
+        sha256pre: "a84f127d701eb07f"
+      "936962759":
         name: "claude-desktop-extra_19.56994.1-1_arm64.deb"
-        size: 199605540
-        sha256pre: "ec2f399c4fcbf077"
-      "925941626":
+        size: 201562492
+        sha256pre: "9758209f65b3ff07"
+      "936962761":
         name: "default.SRCINFO"
-        size: 4021
-        sha256pre: "b130ffcb392ae873"
+        size: 3948
+        sha256pre: "1d6f47c4404ca0d0"
   "494303790":
     tag: "v19.56994.1-2"
     title: "Claude Desktop 19.56994.1 (patch release 2) (legacy mirror)"
@@ -1396,3 +526,873 @@ releases:
         name: "default.SRCINFO"
         size: 3933
         sha256pre: "1498bc993a0c309d"
+  "496074331":
+    tag: "v19.56994.1-4"
+    title: "Claude Desktop 19.56994.1 (patch release 4) (legacy mirror)"
+    published_at: "2026-12-24T12:17:35Z"
+    prerelease: false
+    assets:
+      "934343870":
+        name: "Claude_Desktop-19.56994.1-4-aarch64.AppImage.zsync"
+        size: 428702
+        sha256pre: "df9a5fe7d7167fb6"
+      "934343872":
+        name: "Claude_Desktop-19.56994.1-4-x86_64.AppImage"
+        size: 254212600
+        sha256pre: "8735ae44e24f003d"
+      "934343873":
+        name: "Claude_Desktop-19.56994.1-4-aarch64.AppImage"
+        size: 250698248
+        sha256pre: "89a2e99acd4916d6"
+      "934343882":
+        name: "Claude_Desktop-19.56994.1-4-x86_64.AppImage.zsync"
+        size: 434706
+        sha256pre: "3c95ff89db9f704c"
+      "934343883":
+        name: "PKGBUILD"
+        size: 6701
+        sha256pre: "1525e52d187e9a96"
+      "934343984":
+        name: "claude-desktop-19.56994.1-4-linux-aarch64.tar.gz"
+        size: 268534226
+        sha256pre: "a3bc78b8cfdd86fd"
+      "934344023":
+        name: "claude-desktop-19.56994.1-4-linux.tar.gz"
+        size: 271169338
+        sha256pre: "663c769bf4d464a7"
+      "934344061":
+        name: "claude-desktop-bin-aarch64.db"
+        size: 2361
+        sha256pre: "142b24d7b8ab5bce"
+      "934344139":
+        name: "claude-desktop-bin-aarch64.db.sig"
+        size: 566
+        sha256pre: "83c33956c02da996"
+      "934344213":
+        name: "claude-desktop-bin-aarch64.files"
+        size: 3542
+        sha256pre: "adbc12a250a98a50"
+      "934344341":
+        name: "claude-desktop-bin-aarch64.files.sig"
+        size: 566
+        sha256pre: "30443fed985b44b2"
+      "934344393":
+        name: "claude-desktop-bin.db"
+        size: 2360
+        sha256pre: "18500bc81f7b51a2"
+      "934344447":
+        name: "claude-desktop-bin.db.sig"
+        size: 566
+        sha256pre: "c1b864edf8356483"
+      "934344507":
+        name: "claude-desktop-bin.files"
+        size: 3541
+        sha256pre: "1d15cde1fff215d8"
+      "934344569":
+        name: "claude-desktop-bin.files.sig"
+        size: 566
+        sha256pre: "78ecd6b7f418a26e"
+      "934344647":
+        name: "claude-desktop-bin_19.56994.1-4_all.deb"
+        size: 1078
+        sha256pre: "e4323a228f31b4ae"
+      "934344702":
+        name: "claude-desktop-extra-19.56994.1-4-aarch64.pkg.tar.zst"
+        size: 258627275
+        sha256pre: "6d0a184357a6dc1d"
+      "934345062":
+        name: "claude-desktop-extra-19.56994.1-4-x86_64.pkg.tar.zst"
+        size: 261546233
+        sha256pre: "3f568001872d02cd"
+      "934345063":
+        name: "claude-desktop-extra-19.56994.1-4-aarch64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "9873e401d63fc6cd"
+      "934345124":
+        name: "claude-desktop-extra-19.56994.1-4-x86_64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "4eeadb99acc5c166"
+      "934345133":
+        name: "claude-desktop-extra-19.56994.1-4.aarch64.rpm"
+        size: 201706256
+        sha256pre: "eb5e2738cc15c350"
+      "934345176":
+        name: "claude-desktop-extra-19.56994.1-4.x86_64.rpm"
+        size: 204946131
+        sha256pre: "5c4af90910ce4091"
+      "934346092":
+        name: "claude-desktop-extra-aarch64.db"
+        size: 2361
+        sha256pre: "142b24d7b8ab5bce"
+      "934346158":
+        name: "claude-desktop-extra-aarch64.db.sig"
+        size: 566
+        sha256pre: "83c33956c02da996"
+      "934346215":
+        name: "claude-desktop-extra-aarch64.db.tar.gz"
+        size: 2361
+        sha256pre: "142b24d7b8ab5bce"
+      "934346263":
+        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
+        size: 566
+        sha256pre: "83c33956c02da996"
+      "934346278":
+        name: "claude-desktop-extra-aarch64.files"
+        size: 3542
+        sha256pre: "adbc12a250a98a50"
+      "934346343":
+        name: "claude-desktop-extra-aarch64.files.sig"
+        size: 566
+        sha256pre: "30443fed985b44b2"
+      "934346345":
+        name: "claude-desktop-extra-aarch64.files.tar.gz"
+        size: 3542
+        sha256pre: "adbc12a250a98a50"
+      "934346392":
+        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
+        size: 566
+        sha256pre: "30443fed985b44b2"
+      "934346394":
+        name: "claude-desktop-extra.db"
+        size: 2360
+        sha256pre: "18500bc81f7b51a2"
+      "934346452":
+        name: "claude-desktop-extra.db.sig"
+        size: 566
+        sha256pre: "c1b864edf8356483"
+      "934346455":
+        name: "claude-desktop-extra.db.tar.gz"
+        size: 2360
+        sha256pre: "18500bc81f7b51a2"
+      "934346509":
+        name: "claude-desktop-extra.db.tar.gz.sig"
+        size: 566
+        sha256pre: "c1b864edf8356483"
+      "934346519":
+        name: "claude-desktop-extra.files"
+        size: 3541
+        sha256pre: "1d15cde1fff215d8"
+      "934346564":
+        name: "claude-desktop-extra.files.sig"
+        size: 566
+        sha256pre: "78ecd6b7f418a26e"
+      "934346582":
+        name: "claude-desktop-extra.files.tar.gz"
+        size: 3541
+        sha256pre: "1d15cde1fff215d8"
+      "934346608":
+        name: "claude-desktop-extra.files.tar.gz.sig"
+        size: 566
+        sha256pre: "78ecd6b7f418a26e"
+      "934346627":
+        name: "claude-desktop-extra.install"
+        size: 4212
+        sha256pre: "af45c09e10ff6598"
+      "934346669":
+        name: "claude-desktop-extra_19.56994.1-4_amd64.deb"
+        size: 205041360
+        sha256pre: "682121b860f6a569"
+      "934346704":
+        name: "claude-desktop-extra_19.56994.1-4_arm64.deb"
+        size: 201564420
+        sha256pre: "df9cd76f0b235331"
+      "934346743":
+        name: "default.SRCINFO"
+        size: 3933
+        sha256pre: "d88062956e75390b"
+  "496625260":
+    tag: "v19.56994.1-5"
+    title: "Claude Desktop 19.56994.1 (patch release 5) (legacy mirror)"
+    published_at: "2026-12-24T21:25:59Z"
+    prerelease: false
+    assets:
+      "936846324":
+        name: "Claude_Desktop-19.56994.1-5-x86_64.AppImage.zsync"
+        size: 434706
+        sha256pre: "750e2d50e175cd11"
+      "936846326":
+        name: "Claude_Desktop-19.56994.1-5-aarch64.AppImage.zsync"
+        size: 428702
+        sha256pre: "04f6784272b0beea"
+      "936846333":
+        name: "Claude_Desktop-19.56994.1-5-aarch64.AppImage"
+        size: 250698248
+        sha256pre: "79eb8502b25c0b14"
+      "936846336":
+        name: "Claude_Desktop-19.56994.1-5-x86_64.AppImage"
+        size: 254212600
+        sha256pre: "7a3c02e096e15875"
+      "936846337":
+        name: "PKGBUILD"
+        size: 6720
+        sha256pre: "cc1fd888037af8f7"
+      "936846396":
+        name: "claude-desktop-19.56994.1-5-linux-aarch64.tar.gz"
+        size: 268534226
+        sha256pre: "a3bc78b8cfdd86fd"
+      "936846487":
+        name: "claude-desktop-bin-aarch64.db"
+        size: 2363
+        sha256pre: "0ef024f407bba9ea"
+      "936846489":
+        name: "claude-desktop-19.56994.1-5-linux.tar.gz"
+        size: 271169338
+        sha256pre: "663c769bf4d464a7"
+      "936846549":
+        name: "claude-desktop-bin-aarch64.db.sig"
+        size: 566
+        sha256pre: "1622f713615a4761"
+      "936846613":
+        name: "claude-desktop-bin-aarch64.files"
+        size: 3549
+        sha256pre: "c6c24e9cb563cbd6"
+      "936846659":
+        name: "claude-desktop-bin-aarch64.files.sig"
+        size: 566
+        sha256pre: "b5a8e905c31d42a8"
+      "936846726":
+        name: "claude-desktop-bin.db"
+        size: 2371
+        sha256pre: "7e11495caf9e1233"
+      "936846766":
+        name: "claude-desktop-bin.db.sig"
+        size: 566
+        sha256pre: "a2309bf2284f85fb"
+      "936846820":
+        name: "claude-desktop-bin.files"
+        size: 3552
+        sha256pre: "190951af7e39fdb1"
+      "936846876":
+        name: "claude-desktop-bin.files.sig"
+        size: 566
+        sha256pre: "45fc7caf684fc057"
+      "936846937":
+        name: "claude-desktop-bin_19.56994.1-5_all.deb"
+        size: 1076
+        sha256pre: "4ef90b797d824683"
+      "936847003":
+        name: "claude-desktop-extra-19.56994.1-5-aarch64.pkg.tar.zst"
+        size: 258627471
+        sha256pre: "78e59e333dda7c1f"
+      "936847224":
+        name: "claude-desktop-extra-19.56994.1-5-aarch64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "83578b1d11e40666"
+      "936847278":
+        name: "claude-desktop-extra-19.56994.1-5-x86_64.pkg.tar.zst"
+        size: 261546122
+        sha256pre: "a6662b4a283f4b77"
+      "936847290":
+        name: "claude-desktop-extra-19.56994.1-5-x86_64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "77ee32ab768b73fe"
+      "936847325":
+        name: "claude-desktop-extra-19.56994.1-5.aarch64.rpm"
+        size: 201706170
+        sha256pre: "763b0ae7d0fc465e"
+      "936847355":
+        name: "claude-desktop-extra-19.56994.1-5.x86_64.rpm"
+        size: 204946282
+        sha256pre: "cab10df43490fe74"
+      "936847782":
+        name: "claude-desktop-extra-aarch64.db"
+        size: 2363
+        sha256pre: "0ef024f407bba9ea"
+      "936847841":
+        name: "claude-desktop-extra-aarch64.db.sig"
+        size: 566
+        sha256pre: "1622f713615a4761"
+      "936847869":
+        name: "claude-desktop-extra-aarch64.db.tar.gz"
+        size: 2363
+        sha256pre: "0ef024f407bba9ea"
+      "936847928":
+        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
+        size: 566
+        sha256pre: "1622f713615a4761"
+      "936847935":
+        name: "claude-desktop-extra-aarch64.files"
+        size: 3549
+        sha256pre: "c6c24e9cb563cbd6"
+      "936847961":
+        name: "claude-desktop-extra-aarch64.files.sig"
+        size: 566
+        sha256pre: "b5a8e905c31d42a8"
+      "936847963":
+        name: "claude-desktop-extra-aarch64.files.tar.gz"
+        size: 3549
+        sha256pre: "c6c24e9cb563cbd6"
+      "936848016":
+        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
+        size: 566
+        sha256pre: "b5a8e905c31d42a8"
+      "936848017":
+        name: "claude-desktop-extra.db"
+        size: 2371
+        sha256pre: "7e11495caf9e1233"
+      "936848068":
+        name: "claude-desktop-extra.db.sig"
+        size: 566
+        sha256pre: "a2309bf2284f85fb"
+      "936848071":
+        name: "claude-desktop-extra.db.tar.gz"
+        size: 2371
+        sha256pre: "7e11495caf9e1233"
+      "936848128":
+        name: "claude-desktop-extra.db.tar.gz.sig"
+        size: 566
+        sha256pre: "a2309bf2284f85fb"
+      "936848136":
+        name: "claude-desktop-extra.files"
+        size: 3552
+        sha256pre: "190951af7e39fdb1"
+      "936848177":
+        name: "claude-desktop-extra.files.sig"
+        size: 566
+        sha256pre: "45fc7caf684fc057"
+      "936848184":
+        name: "claude-desktop-extra.files.tar.gz"
+        size: 3552
+        sha256pre: "190951af7e39fdb1"
+      "936848194":
+        name: "claude-desktop-extra.files.tar.gz.sig"
+        size: 566
+        sha256pre: "45fc7caf684fc057"
+      "936848222":
+        name: "claude-desktop-extra.install"
+        size: 4212
+        sha256pre: "af45c09e10ff6598"
+      "936848233":
+        name: "claude-desktop-extra_19.56994.1-5_amd64.deb"
+        size: 205040392
+        sha256pre: "a81e59bcaf972d13"
+      "936848259":
+        name: "claude-desktop-extra_19.56994.1-5_arm64.deb"
+        size: 201562940
+        sha256pre: "2ea2dceea02fded7"
+      "936848282":
+        name: "default.SRCINFO"
+        size: 3952
+        sha256pre: "2a7f9b3621ae1f91"
+  "496673098":
+    tag: "v19.56994.1-6"
+    title: "Claude Desktop 19.56994.1 (patch release 6) (legacy mirror)"
+    published_at: "2026-12-24T22:28:20Z"
+    prerelease: false
+    assets:
+      "937084227":
+        name: "Claude_Desktop-19.56994.1-6-x86_64.AppImage"
+        size: 254212600
+        sha256pre: "862eee3180d2bea4"
+      "937084232":
+        name: "Claude_Desktop-19.56994.1-6-aarch64.AppImage"
+        size: 250698248
+        sha256pre: "7b9a8b4bfc6d55e7"
+      "937084234":
+        name: "Claude_Desktop-19.56994.1-6-aarch64.AppImage.zsync"
+        size: 428702
+        sha256pre: "42d1a634a54088de"
+      "937084239":
+        name: "PKGBUILD"
+        size: 6720
+        sha256pre: "a3c15b51e71aa785"
+      "937084248":
+        name: "Claude_Desktop-19.56994.1-6-x86_64.AppImage.zsync"
+        size: 434706
+        sha256pre: "082149dc9a359192"
+      "937084285":
+        name: "claude-desktop-19.56994.1-6-linux-aarch64.tar.gz"
+        size: 268534226
+        sha256pre: "a3bc78b8cfdd86fd"
+      "937084302":
+        name: "claude-desktop-19.56994.1-6-linux.tar.gz"
+        size: 271169338
+        sha256pre: "663c769bf4d464a7"
+      "937084363":
+        name: "claude-desktop-bin-aarch64.db"
+        size: 2365
+        sha256pre: "4ac5384279bb8039"
+      "937084423":
+        name: "claude-desktop-bin-aarch64.db.sig"
+        size: 566
+        sha256pre: "e5a7970748e47123"
+      "937084464":
+        name: "claude-desktop-bin-aarch64.files"
+        size: 3547
+        sha256pre: "b020816c26e62bae"
+      "937084507":
+        name: "claude-desktop-bin-aarch64.files.sig"
+        size: 566
+        sha256pre: "3aaf89e5b2db94fb"
+      "937084555":
+        name: "claude-desktop-bin.db"
+        size: 2362
+        sha256pre: "91cc788bd62cf38b"
+      "937084615":
+        name: "claude-desktop-bin.db.sig"
+        size: 566
+        sha256pre: "a8aa91e00275011e"
+      "937084660":
+        name: "claude-desktop-bin.files"
+        size: 3546
+        sha256pre: "ba2c27678fe5a258"
+      "937084703":
+        name: "claude-desktop-bin.files.sig"
+        size: 566
+        sha256pre: "90b9c13ef5077047"
+      "937084757":
+        name: "claude-desktop-bin_19.56994.1-6_all.deb"
+        size: 1078
+        sha256pre: "395992c2cc9d0139"
+      "937084843":
+        name: "claude-desktop-extra-19.56994.1-6-aarch64.pkg.tar.zst"
+        size: 258627342
+        sha256pre: "5c7c4d2f2f629350"
+      "937085141":
+        name: "claude-desktop-extra-19.56994.1-6-aarch64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "38754069ea560e29"
+      "937085182":
+        name: "claude-desktop-extra-19.56994.1-6-x86_64.pkg.tar.zst"
+        size: 261546130
+        sha256pre: "9b428713e349e45f"
+      "937085229":
+        name: "claude-desktop-extra-19.56994.1-6-x86_64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "c0d668d2075bdc70"
+      "937085293":
+        name: "claude-desktop-extra-19.56994.1-6.aarch64.rpm"
+        size: 201706239
+        sha256pre: "299bfa1daf6f8e99"
+      "937085823":
+        name: "claude-desktop-extra-19.56994.1-6.x86_64.rpm"
+        size: 204946239
+        sha256pre: "e7d671bd34bb2e11"
+      "937085946":
+        name: "claude-desktop-extra-aarch64.db"
+        size: 2365
+        sha256pre: "4ac5384279bb8039"
+      "937086011":
+        name: "claude-desktop-extra-aarch64.db.sig"
+        size: 566
+        sha256pre: "e5a7970748e47123"
+      "937086058":
+        name: "claude-desktop-extra-aarch64.db.tar.gz"
+        size: 2365
+        sha256pre: "4ac5384279bb8039"
+      "937086118":
+        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
+        size: 566
+        sha256pre: "e5a7970748e47123"
+      "937086164":
+        name: "claude-desktop-extra-aarch64.files"
+        size: 3547
+        sha256pre: "b020816c26e62bae"
+      "937086214":
+        name: "claude-desktop-extra-aarch64.files.sig"
+        size: 566
+        sha256pre: "3aaf89e5b2db94fb"
+      "937086242":
+        name: "claude-desktop-extra-aarch64.files.tar.gz"
+        size: 3547
+        sha256pre: "b020816c26e62bae"
+      "937086323":
+        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
+        size: 566
+        sha256pre: "3aaf89e5b2db94fb"
+      "937086356":
+        name: "claude-desktop-extra.db"
+        size: 2362
+        sha256pre: "91cc788bd62cf38b"
+      "937086396":
+        name: "claude-desktop-extra.db.sig"
+        size: 566
+        sha256pre: "a8aa91e00275011e"
+      "937086440":
+        name: "claude-desktop-extra.db.tar.gz"
+        size: 2362
+        sha256pre: "91cc788bd62cf38b"
+      "937086487":
+        name: "claude-desktop-extra.db.tar.gz.sig"
+        size: 566
+        sha256pre: "a8aa91e00275011e"
+      "937086538":
+        name: "claude-desktop-extra.files"
+        size: 3546
+        sha256pre: "ba2c27678fe5a258"
+      "937086554":
+        name: "claude-desktop-extra.files.sig"
+        size: 566
+        sha256pre: "90b9c13ef5077047"
+      "937086572":
+        name: "claude-desktop-extra.files.tar.gz"
+        size: 3546
+        sha256pre: "ba2c27678fe5a258"
+      "937086586":
+        name: "claude-desktop-extra.files.tar.gz.sig"
+        size: 566
+        sha256pre: "90b9c13ef5077047"
+      "937086614":
+        name: "claude-desktop-extra.install"
+        size: 4212
+        sha256pre: "af45c09e10ff6598"
+      "937086621":
+        name: "claude-desktop-extra_19.56994.1-6_amd64.deb"
+        size: 205039478
+        sha256pre: "278b91281dd2488c"
+      "937086642":
+        name: "claude-desktop-extra_19.56994.1-6_arm64.deb"
+        size: 201558528
+        sha256pre: "5ca54c01812ce4d6"
+      "937086928":
+        name: "default.SRCINFO"
+        size: 3952
+        sha256pre: "06c1ad707c8973ac"
+  "497052006":
+    tag: "v20.3155.1"
+    title: "Claude Desktop 20.3155.1 (legacy mirror)"
+    published_at: "2026-12-25T07:17:16Z"
+    prerelease: false
+    assets:
+      "939179838":
+        name: "Claude_Desktop-20.3155.1-1-aarch64.AppImage.zsync"
+        size: 438633
+        sha256pre: "8d95fae43b9a6d47"
+      "939179848":
+        name: "Claude_Desktop-20.3155.1-1-x86_64.AppImage"
+        size: 260020728
+        sha256pre: "8b1656599a3d7ef4"
+      "939179850":
+        name: "PKGBUILD"
+        size: 6719
+        sha256pre: "ba3eb53205b4ebeb"
+      "939179851":
+        name: "Claude_Desktop-20.3155.1-1-aarch64.AppImage"
+        size: 256510472
+        sha256pre: "f34bc1d2e9c5b277"
+      "939179856":
+        name: "Claude_Desktop-20.3155.1-1-x86_64.AppImage.zsync"
+        size: 444630
+        sha256pre: "dd4331e23404ddf2"
+      "939179894":
+        name: "claude-desktop-20.3155.1-1-linux-aarch64.tar.gz"
+        size: 274776801
+        sha256pre: "80923885c9e18726"
+      "939179906":
+        name: "claude-desktop-20.3155.1-1-linux.tar.gz"
+        size: 277398599
+        sha256pre: "74dd83f30ce0ed4d"
+      "939179919":
+        name: "claude-desktop-bin-aarch64.db"
+        size: 2365
+        sha256pre: "3dd89238bc2544d5"
+      "939180000":
+        name: "claude-desktop-bin-aarch64.db.sig"
+        size: 566
+        sha256pre: "5adef56234969ae3"
+      "939180044":
+        name: "claude-desktop-bin-aarch64.files"
+        size: 3541
+        sha256pre: "b8b37a0337220f7b"
+      "939180114":
+        name: "claude-desktop-bin-aarch64.files.sig"
+        size: 566
+        sha256pre: "a7830c354b376491"
+      "939180165":
+        name: "claude-desktop-bin.db"
+        size: 2368
+        sha256pre: "b581dd3e3caabce4"
+      "939180233":
+        name: "claude-desktop-bin.db.sig"
+        size: 566
+        sha256pre: "abc43629dea68150"
+      "939180315":
+        name: "claude-desktop-bin.files"
+        size: 3539
+        sha256pre: "54b6a2dc61612eb1"
+      "939180373":
+        name: "claude-desktop-bin.files.sig"
+        size: 566
+        sha256pre: "82459c65b6f4a0f1"
+      "939180481":
+        name: "claude-desktop-bin_20.3155.1-1_all.deb"
+        size: 1072
+        sha256pre: "231863a46865b7e8"
+      "939180533":
+        name: "claude-desktop-extra-20.3155.1-1-aarch64.pkg.tar.zst"
+        size: 264384600
+        sha256pre: "32182d78e5394853"
+      "939181241":
+        name: "claude-desktop-extra-20.3155.1-1-aarch64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "da77ba9b0bab0c23"
+      "939181320":
+        name: "claude-desktop-extra-20.3155.1-1-x86_64.pkg.tar.zst"
+        size: 267322244
+        sha256pre: "3c6cde91aa592793"
+      "939181675":
+        name: "claude-desktop-extra-20.3155.1-1-x86_64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "8c6ff81d0ed5bd89"
+      "939181726":
+        name: "claude-desktop-extra-20.3155.1-1.aarch64.rpm"
+        size: 206710668
+        sha256pre: "8734fb8cd71bf134"
+      "939182281":
+        name: "claude-desktop-extra-20.3155.1-1.x86_64.rpm"
+        size: 209888777
+        sha256pre: "0f053e0fb4540ded"
+      "939182646":
+        name: "claude-desktop-extra-aarch64.db"
+        size: 2365
+        sha256pre: "3dd89238bc2544d5"
+      "939182681":
+        name: "claude-desktop-extra-aarch64.db.sig"
+        size: 566
+        sha256pre: "5adef56234969ae3"
+      "939182733":
+        name: "claude-desktop-extra-aarch64.db.tar.gz"
+        size: 2365
+        sha256pre: "3dd89238bc2544d5"
+      "939182779":
+        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
+        size: 566
+        sha256pre: "5adef56234969ae3"
+      "939182838":
+        name: "claude-desktop-extra-aarch64.files"
+        size: 3541
+        sha256pre: "b8b37a0337220f7b"
+      "939182886":
+        name: "claude-desktop-extra-aarch64.files.sig"
+        size: 566
+        sha256pre: "a7830c354b376491"
+      "939182943":
+        name: "claude-desktop-extra-aarch64.files.tar.gz"
+        size: 3541
+        sha256pre: "b8b37a0337220f7b"
+      "939182982":
+        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
+        size: 566
+        sha256pre: "a7830c354b376491"
+      "939183042":
+        name: "claude-desktop-extra.db"
+        size: 2368
+        sha256pre: "b581dd3e3caabce4"
+      "939183074":
+        name: "claude-desktop-extra.db.sig"
+        size: 566
+        sha256pre: "abc43629dea68150"
+      "939183106":
+        name: "claude-desktop-extra.db.tar.gz"
+        size: 2368
+        sha256pre: "b581dd3e3caabce4"
+      "939183124":
+        name: "claude-desktop-extra.db.tar.gz.sig"
+        size: 566
+        sha256pre: "abc43629dea68150"
+      "939183197":
+        name: "claude-desktop-extra.files"
+        size: 3539
+        sha256pre: "54b6a2dc61612eb1"
+      "939183207":
+        name: "claude-desktop-extra.files.sig"
+        size: 566
+        sha256pre: "82459c65b6f4a0f1"
+      "939183256":
+        name: "claude-desktop-extra.files.tar.gz"
+        size: 3539
+        sha256pre: "54b6a2dc61612eb1"
+      "939183262":
+        name: "claude-desktop-extra.files.tar.gz.sig"
+        size: 566
+        sha256pre: "82459c65b6f4a0f1"
+      "939183270":
+        name: "claude-desktop-extra.install"
+        size: 4212
+        sha256pre: "af45c09e10ff6598"
+      "939183323":
+        name: "claude-desktop-extra_20.3155.1-1_amd64.deb"
+        size: 210000292
+        sha256pre: "a9498610532f8411"
+      "939183346":
+        name: "default.SRCINFO"
+        size: 3943
+        sha256pre: "a5441ad166f89127"
+      "939183348":
+        name: "claude-desktop-extra_20.3155.1-1_arm64.deb"
+        size: 206541936
+        sha256pre: "bab6d7fa01e265b9"
+  "497161189":
+    tag: "v20.3155.1-2"
+    title: "Claude Desktop 20.3155.1 (patch release 2) (legacy mirror)"
+    published_at: "2026-12-25T09:35:12Z"
+    prerelease: false
+    assets:
+      "939766805":
+        name: "Claude_Desktop-20.3155.1-2-aarch64.AppImage.zsync"
+        size: 438500
+        sha256pre: "37df97dbb714909a"
+      "939766815":
+        name: "Claude_Desktop-20.3155.1-2-x86_64.AppImage"
+        size: 259947000
+        sha256pre: "7eca5eddc4a276d4"
+      "939766816":
+        name: "Claude_Desktop-20.3155.1-2-aarch64.AppImage"
+        size: 256432648
+        sha256pre: "25ca00b257e2c91a"
+      "939766819":
+        name: "Claude_Desktop-20.3155.1-2-x86_64.AppImage.zsync"
+        size: 444504
+        sha256pre: "b6893585d92efb77"
+      "939766821":
+        name: "PKGBUILD"
+        size: 6719
+        sha256pre: "17c25154ba53e00d"
+      "939766903":
+        name: "claude-desktop-20.3155.1-2-linux-aarch64.tar.gz"
+        size: 274697202
+        sha256pre: "448e39252a8efc2a"
+      "939766911":
+        name: "claude-desktop-20.3155.1-2-linux.tar.gz"
+        size: 277324672
+        sha256pre: "59d52cc920155230"
+      "939766916":
+        name: "claude-desktop-bin-aarch64.db"
+        size: 2369
+        sha256pre: "b9ef5ba18bab5b9c"
+      "939767010":
+        name: "claude-desktop-bin-aarch64.db.sig"
+        size: 566
+        sha256pre: "426c9ed0cfc3c639"
+      "939767064":
+        name: "claude-desktop-bin-aarch64.files"
+        size: 3541
+        sha256pre: "d64284b4981f0578"
+      "939767122":
+        name: "claude-desktop-bin-aarch64.files.sig"
+        size: 566
+        sha256pre: "f356ab81354e5ff7"
+      "939767168":
+        name: "claude-desktop-bin.db"
+        size: 2368
+        sha256pre: "8e81d220a4fe8617"
+      "939767248":
+        name: "claude-desktop-bin.db.sig"
+        size: 566
+        sha256pre: "d8611bc475c65d2c"
+      "939767309":
+        name: "claude-desktop-bin.files"
+        size: 3544
+        sha256pre: "a576a5d66b9158c5"
+      "939767358":
+        name: "claude-desktop-bin.files.sig"
+        size: 566
+        sha256pre: "13ba94b411d6d5b7"
+      "939767427":
+        name: "claude-desktop-bin_20.3155.1-2_all.deb"
+        size: 1072
+        sha256pre: "bcb60b6ac8ad6015"
+      "939767479":
+        name: "claude-desktop-extra-20.3155.1-2-aarch64.pkg.tar.zst"
+        size: 264324608
+        sha256pre: "9d4d8534d5503317"
+      "939768222":
+        name: "claude-desktop-extra-20.3155.1-2-aarch64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "8b047d7cf3fb10a1"
+      "939768274":
+        name: "claude-desktop-extra-20.3155.1-2-x86_64.pkg.tar.zst"
+        size: 267225550
+        sha256pre: "8e89404c804466b0"
+      "939768520":
+        name: "claude-desktop-extra-20.3155.1-2-x86_64.pkg.tar.zst.sig"
+        size: 566
+        sha256pre: "aa465bae3cef8ba3"
+      "939768566":
+        name: "claude-desktop-extra-20.3155.1-2.aarch64.rpm"
+        size: 206653798
+        sha256pre: "0ea6c6581abf5b44"
+      "939768627":
+        name: "claude-desktop-extra-20.3155.1-2.x86_64.rpm"
+        size: 209830319
+        sha256pre: "b5c2b8a0d3b7660c"
+      "939769273":
+        name: "claude-desktop-extra-aarch64.db"
+        size: 2369
+        sha256pre: "b9ef5ba18bab5b9c"
+      "939769341":
+        name: "claude-desktop-extra-aarch64.db.sig"
+        size: 566
+        sha256pre: "426c9ed0cfc3c639"
+      "939769353":
+        name: "claude-desktop-extra-aarch64.db.tar.gz"
+        size: 2369
+        sha256pre: "b9ef5ba18bab5b9c"
+      "939769388":
+        name: "claude-desktop-extra-aarch64.db.tar.gz.sig"
+        size: 566
+        sha256pre: "426c9ed0cfc3c639"
+      "939769392":
+        name: "claude-desktop-extra-aarch64.files"
+        size: 3541
+        sha256pre: "d64284b4981f0578"
+      "939769421":
+        name: "claude-desktop-extra-aarch64.files.sig"
+        size: 566
+        sha256pre: "f356ab81354e5ff7"
+      "939769450":
+        name: "claude-desktop-extra-aarch64.files.tar.gz"
+        size: 3541
+        sha256pre: "d64284b4981f0578"
+      "939769453":
+        name: "claude-desktop-extra-aarch64.files.tar.gz.sig"
+        size: 566
+        sha256pre: "f356ab81354e5ff7"
+      "939769480":
+        name: "claude-desktop-extra.db"
+        size: 2368
+        sha256pre: "8e81d220a4fe8617"
+      "939769508":
+        name: "claude-desktop-extra.db.sig"
+        size: 566
+        sha256pre: "d8611bc475c65d2c"
+      "939769512":
+        name: "claude-desktop-extra.db.tar.gz"
+        size: 2368
+        sha256pre: "8e81d220a4fe8617"
+      "939769526":
+        name: "claude-desktop-extra.db.tar.gz.sig"
+        size: 566
+        sha256pre: "d8611bc475c65d2c"
+      "939769556":
+        name: "claude-desktop-extra.files"
+        size: 3544
+        sha256pre: "a576a5d66b9158c5"
+      "939769567":
+        name: "claude-desktop-extra.files.sig"
+        size: 566
+        sha256pre: "13ba94b411d6d5b7"
+      "939769569":
+        name: "claude-desktop-extra.files.tar.gz"
+        size: 3544
+        sha256pre: "a576a5d66b9158c5"
+      "939769606":
+        name: "claude-desktop-extra.files.tar.gz.sig"
+        size: 566
+        sha256pre: "13ba94b411d6d5b7"
+      "939769617":
+        name: "claude-desktop-extra.install"
+        size: 4212
+        sha256pre: "af45c09e10ff6598"
+      "939769663":
+        name: "claude-desktop-extra_20.3155.1-2_arm64.deb"
+        size: 206458610
+        sha256pre: "a8951e2a02b8096c"
+      "939769675":
+        name: "default.SRCINFO"
+        size: 3947
+        sha256pre: "ebefbb9c20d8ee4f"
+      "939791357":
+        name: "claude-desktop-extra_20.3155.1-2_amd64.deb"
+        size: 209942602
+        sha256pre: "422a5ea5dbbe03cd"
