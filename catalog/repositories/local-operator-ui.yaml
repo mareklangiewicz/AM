@@ -4,639 +4,723 @@ repository: "damianvtran/local-operator-ui"
 observation: "apps"
 history_complete: false
 releases:
-  "495440124":
-    tag: "v0.80.9"
-    title: "0.80.9: Hide internal subagent completion notices from the transcript"
-    published_at: "2026-12-24T00:46:16Z"
+  "497837972":
+    tag: "v0.80.25"
+    title: "0.80.25: Model picker groups and sticky provider headers"
+    published_at: "2026-12-25T23:42:59Z"
     prerelease: false
     assets:
-      "931538080":
+      "943476034":
+        name: "latest-mac.yml"
+        size: 859
+        sha256pre: "5a49e0e2ee12ffc6"
+      "943476129":
+        name: "local-operator-ui-0.80.25-arm64.dmg"
+        size: 190511760
+        sha256pre: "8cc6485285bc9d0f"
+      "943476679":
+        name: "local-operator-ui-0.80.25-arm64.dmg.blockmap"
+        size: 199356
+        sha256pre: "f671a33c20db4b96"
+      "943476766":
+        name: "local-operator-ui-0.80.25-arm64.zip"
+        size: 184756443
+        sha256pre: "d6ff3f04646614d1"
+      "943477957":
+        name: "local-operator-ui-0.80.25-arm64.zip.blockmap"
+        size: 190054
+        sha256pre: "31a235bd2f17d2ca"
+      "943478036":
+        name: "local-operator-ui-0.80.25-x64.dmg"
+        size: 202494160
+        sha256pre: "201f931f2fc175cd"
+      "943478549":
+        name: "local-operator-ui-0.80.25-x64.dmg.blockmap"
+        size: 211694
+        sha256pre: "f1f532787be61304"
+      "943478615":
+        name: "local-operator-ui-0.80.25-x64.zip"
+        size: 196589654
+        sha256pre: "782179f5d3d7d156"
+      "943479747":
+        name: "local-operator-ui-0.80.25-x64.zip.blockmap"
+        size: 206494
+        sha256pre: "bdb39f99af851bbe"
+      "943479835":
+        name: "latest.yml"
+        size: 711
+        sha256pre: "fb5375b2b76634c3"
+      "943479917":
+        name: "local-operator-ui-setup-0.80.25-arm64.exe"
+        size: 154032336
+        sha256pre: "52b87a9fbdab7014"
+      "943480368":
+        name: "local-operator-ui-setup-0.80.25-arm64.exe.blockmap"
+        size: 162449
+        sha256pre: "1e1a55907d68d84d"
+      "943480483":
+        name: "local-operator-ui-setup-0.80.25-x64.exe"
+        size: 159702000
+        sha256pre: "0995a4abdbfa72fb"
+      "943480940":
+        name: "local-operator-ui-setup-0.80.25-x64.exe.blockmap"
+        size: 167232
+        sha256pre: "33c7b1cc7f31a6ef"
+      "943481050":
+        name: "local-operator-ui-setup-0.80.25.exe"
+        size: 313114608
+        sha256pre: "eae4bb642e343a68"
+      "943482735":
+        name: "local-operator-ui-setup-0.80.25.exe.blockmap"
+        size: 327914
+        sha256pre: "0f68ad1822219bcd"
+      "943482871":
+        name: "latest-linux.yml"
+        size: 739
+        sha256pre: "0b93a73dfcd3ae8a"
+      "943482948":
+        name: "local-operator-ui-0.80.25-amd64.deb"
+        size: 139263456
+        sha256pre: "cd2abbbd31dde1f5"
+      "943483726":
+        name: "local-operator-ui-0.80.25-x86_64.AppImage"
+        size: 172995214
+        sha256pre: "f22430f2d70694ee"
+      "943485308":
+        name: "local-operator-ui-0.80.25-x86_64.AppImage.zsync"
+        size: 295906
+        sha256pre: "eac0d26be997787d"
+      "943485395":
+        name: "local-operator-ui-0.80.25-x86_64.rpm"
+        size: 122637941
+        sha256pre: "8e302d0baa0db2be"
+  "497860561":
+    tag: "v0.80.26"
+    title: "0.80.26: Google sign-in and live background tabs in Browser Canvas"
+    published_at: "2026-12-26T00:16:10Z"
+    prerelease: false
+    assets:
+      "943605824":
+        name: "latest-mac.yml"
+        size: 859
+        sha256pre: "491b7d3b0b52203a"
+      "943605885":
+        name: "local-operator-ui-0.80.26-arm64.dmg"
+        size: 190485614
+        sha256pre: "ee4829f4f2e0c69d"
+      "943606952":
+        name: "local-operator-ui-0.80.26-arm64.dmg.blockmap"
+        size: 200905
+        sha256pre: "329221fc517fd077"
+      "943607037":
+        name: "local-operator-ui-0.80.26-arm64.zip"
+        size: 184767453
+        sha256pre: "a4ce09baf828a533"
+      "943608168":
+        name: "local-operator-ui-0.80.26-arm64.zip.blockmap"
+        size: 190518
+        sha256pre: "0b82fed159d764b0"
+      "943608224":
+        name: "local-operator-ui-0.80.26-x64.dmg"
+        size: 202524715
+        sha256pre: "ea01a9d606f88c3e"
+      "943608810":
+        name: "local-operator-ui-0.80.26-x64.dmg.blockmap"
+        size: 211818
+        sha256pre: "3c06ec8e53694418"
+      "943608867":
+        name: "local-operator-ui-0.80.26-x64.zip"
+        size: 196601169
+        sha256pre: "e88b81c7c0f2f6a5"
+      "943609197":
+        name: "local-operator-ui-0.80.26-x64.zip.blockmap"
+        size: 206355
+        sha256pre: "3798f0cf2c24ac79"
+      "943609270":
+        name: "latest.yml"
+        size: 711
+        sha256pre: "d02827060b1b1e9b"
+      "943609316":
+        name: "local-operator-ui-setup-0.80.26-arm64.exe"
+        size: 154039376
+        sha256pre: "e41079e65fd05fd4"
+      "943609632":
+        name: "local-operator-ui-setup-0.80.26-arm64.exe.blockmap"
+        size: 163006
+        sha256pre: "5d1f17283e2d9a03"
+      "943609699":
+        name: "local-operator-ui-setup-0.80.26-x64.exe"
+        size: 159710704
+        sha256pre: "e9ff64f0d9f68f02"
+      "943610023":
+        name: "local-operator-ui-setup-0.80.26-x64.exe.blockmap"
+        size: 166988
+        sha256pre: "76483e2b633fc99d"
+      "943610083":
+        name: "local-operator-ui-setup-0.80.26.exe"
+        size: 313130360
+        sha256pre: "d57c21f0687c156c"
+      "943611091":
+        name: "local-operator-ui-setup-0.80.26.exe.blockmap"
+        size: 328176
+        sha256pre: "fa2c804012db9c5a"
+      "943611153":
+        name: "latest-linux.yml"
+        size: 739
+        sha256pre: "472e50056e259c5d"
+      "943611214":
+        name: "local-operator-ui-0.80.26-amd64.deb"
+        size: 139409788
+        sha256pre: "9be725609921c4b1"
+      "943611988":
+        name: "local-operator-ui-0.80.26-x86_64.AppImage"
+        size: 173015088
+        sha256pre: "6aa54357a9b59509"
+      "943612925":
+        name: "local-operator-ui-0.80.26-x86_64.AppImage.zsync"
+        size: 295941
+        sha256pre: "c2cc8dccf3d3aa90"
+      "943612991":
+        name: "local-operator-ui-0.80.26-x86_64.rpm"
+        size: 122648757
+        sha256pre: "8b71fcb1c3fa9a09"
+  "497943618":
+    tag: "v0.80.27"
+    title: "0.80.27: Cross-device notification read sync"
+    published_at: "2026-12-26T02:07:44Z"
+    prerelease: false
+    assets:
+      "944032326":
+        name: "latest-mac.yml"
+        size: 859
+        sha256pre: "a2e922cd97188d99"
+      "944032384":
+        name: "local-operator-ui-0.80.27-arm64.dmg"
+        size: 190478234
+        sha256pre: "2d066c1226a64034"
+      "944033547":
+        name: "local-operator-ui-0.80.27-arm64.dmg.blockmap"
+        size: 198963
+        sha256pre: "29c0d8de896c3d92"
+      "944033596":
+        name: "local-operator-ui-0.80.27-arm64.zip"
+        size: 184769903
+        sha256pre: "cf7a798236792e61"
+      "944034764":
+        name: "local-operator-ui-0.80.27-arm64.zip.blockmap"
+        size: 190396
+        sha256pre: "9fd9477ce8f2f21a"
+      "944034841":
+        name: "local-operator-ui-0.80.27-x64.dmg"
+        size: 202540162
+        sha256pre: "7c7ed08b25167e49"
+      "944035765":
+        name: "local-operator-ui-0.80.27-x64.dmg.blockmap"
+        size: 212268
+        sha256pre: "21ff407c26c22970"
+      "944035820":
+        name: "local-operator-ui-0.80.27-x64.zip"
+        size: 196601166
+        sha256pre: "66b2742bfe2d25c0"
+      "944036267":
+        name: "local-operator-ui-0.80.27-x64.zip.blockmap"
+        size: 206581
+        sha256pre: "215dac0a3fe0ad66"
+      "944036344":
+        name: "latest.yml"
+        size: 711
+        sha256pre: "10ae8eb9f87589db"
+      "944036389":
+        name: "local-operator-ui-setup-0.80.27-arm64.exe"
+        size: 154042520
+        sha256pre: "638fa0c98bffafea"
+      "944036673":
+        name: "local-operator-ui-setup-0.80.27-arm64.exe.blockmap"
+        size: 162728
+        sha256pre: "2f681aa266655c09"
+      "944036730":
+        name: "local-operator-ui-setup-0.80.27-x64.exe"
+        size: 159711696
+        sha256pre: "c0261698d591b816"
+      "944037748":
+        name: "local-operator-ui-setup-0.80.27-x64.exe.blockmap"
+        size: 167067
+        sha256pre: "fa0cbac66e5c3c21"
+      "944037822":
+        name: "local-operator-ui-setup-0.80.27.exe"
+        size: 313134504
+        sha256pre: "3fd12591c36cce98"
+      "944039090":
+        name: "local-operator-ui-setup-0.80.27.exe.blockmap"
+        size: 328140
+        sha256pre: "632ca0b7506f41b5"
+      "944039141":
+        name: "latest-linux.yml"
+        size: 739
+        sha256pre: "817a6c075f445623"
+      "944039220":
+        name: "local-operator-ui-0.80.27-amd64.deb"
+        size: 139411780
+        sha256pre: "7739ac779f790d6b"
+      "944039647":
+        name: "local-operator-ui-0.80.27-x86_64.AppImage"
+        size: 173012086
+        sha256pre: "cbb0f0ae11dcbff9"
+      "944040096":
+        name: "local-operator-ui-0.80.27-x86_64.AppImage.zsync"
+        size: 295934
+        sha256pre: "891b3f293a61a08d"
+      "944040180":
+        name: "local-operator-ui-0.80.27-x86_64.rpm"
+        size: 122649885
+        sha256pre: "91bdd3a635a6bb3d"
+  "498074027":
+    tag: "v0.80.28"
+    title: "0.80.28: Background sends and recoverable attachments"
+    published_at: "2026-12-26T05:23:22Z"
+    prerelease: false
+    assets:
+      "944735904":
+        name: "latest-mac.yml"
+        size: 859
+        sha256pre: "d79f44b75650d36a"
+      "944735998":
+        name: "local-operator-ui-0.80.28-arm64.dmg"
+        size: 190494583
+        sha256pre: "81911db55ebdfa4d"
+      "944737146":
+        name: "local-operator-ui-0.80.28-arm64.dmg.blockmap"
+        size: 198255
+        sha256pre: "e6ad41c870072470"
+      "944737221":
+        name: "local-operator-ui-0.80.28-arm64.zip"
+        size: 184770406
+        sha256pre: "fca4dc12f46ff2c0"
+      "944737838":
+        name: "local-operator-ui-0.80.28-arm64.zip.blockmap"
+        size: 190482
+        sha256pre: "3d549d6c3791089c"
+      "944737927":
+        name: "local-operator-ui-0.80.28-x64.dmg"
+        size: 202524582
+        sha256pre: "49ea84c0d3d832cf"
+      "944738682":
+        name: "local-operator-ui-0.80.28-x64.dmg.blockmap"
+        size: 211936
+        sha256pre: "d8aa7c152ae57432"
+      "944738738":
+        name: "local-operator-ui-0.80.28-x64.zip"
+        size: 196603636
+        sha256pre: "14433e444a6171e1"
+      "944739803":
+        name: "local-operator-ui-0.80.28-x64.zip.blockmap"
+        size: 206337
+        sha256pre: "7df80bbccd7dd27b"
+      "944739868":
+        name: "latest.yml"
+        size: 711
+        sha256pre: "9e1067c77a10d107"
+      "944739923":
+        name: "local-operator-ui-setup-0.80.28-arm64.exe"
+        size: 154048656
+        sha256pre: "6164c0487f941796"
+      "944741539":
+        name: "local-operator-ui-setup-0.80.28-arm64.exe.blockmap"
+        size: 162967
+        sha256pre: "5a153905b83c19b2"
+      "944741654":
+        name: "local-operator-ui-setup-0.80.28-x64.exe"
+        size: 159710096
+        sha256pre: "46051fdb603ec3bd"
+      "944742065":
+        name: "local-operator-ui-setup-0.80.28-x64.exe.blockmap"
+        size: 167272
+        sha256pre: "c2447984ebdfe0ee"
+      "944742138":
+        name: "local-operator-ui-setup-0.80.28.exe"
+        size: 313139040
+        sha256pre: "b47c6c7aa134fe5d"
+      "944743907":
+        name: "local-operator-ui-setup-0.80.28.exe.blockmap"
+        size: 328539
+        sha256pre: "d2f6fe7255e98729"
+      "944744031":
+        name: "latest-linux.yml"
+        size: 739
+        sha256pre: "207b142f11fe9807"
+      "944744133":
+        name: "local-operator-ui-0.80.28-amd64.deb"
+        size: 139416320
+        sha256pre: "1c0989bdce48cd47"
+      "944745535":
+        name: "local-operator-ui-0.80.28-x86_64.AppImage"
+        size: 173015355
+        sha256pre: "393e2b33ae91c488"
+      "944745918":
+        name: "local-operator-ui-0.80.28-x86_64.AppImage.zsync"
+        size: 295941
+        sha256pre: "2b7e96c42218eed7"
+      "944745989":
+        name: "local-operator-ui-0.80.28-x86_64.rpm"
+        size: 122654497
+        sha256pre: "7d27ee290252c8f4"
+  "498212685":
+    tag: "v0.81.0"
+    title: "0.81.0: Four new desktop languages and a compact provider-rail model picker"
+    published_at: "2026-12-26T08:47:39Z"
+    prerelease: false
+    assets:
+      "945522480":
         name: "latest-mac.yml"
         size: 853
-        sha256pre: "0d454f0cc78cb0e1"
-      "931538148":
-        name: "local-operator-ui-0.80.9-arm64.dmg"
-        size: 190366150
-        sha256pre: "c7421260fd6754c9"
-      "931538760":
-        name: "local-operator-ui-0.80.9-arm64.dmg.blockmap"
-        size: 198710
-        sha256pre: "45541df6f4f3f236"
-      "931538815":
-        name: "local-operator-ui-0.80.9-arm64.zip"
-        size: 184644380
-        sha256pre: "93350edf25b576e2"
-      "931539274":
-        name: "local-operator-ui-0.80.9-arm64.zip.blockmap"
-        size: 190559
-        sha256pre: "13d4aa6af1f9e8c7"
-      "931539349":
-        name: "local-operator-ui-0.80.9-x64.dmg"
-        size: 202401805
-        sha256pre: "5ed61d48f814f0da"
-      "931539861":
-        name: "local-operator-ui-0.80.9-x64.dmg.blockmap"
-        size: 211226
-        sha256pre: "9b24016f107b3f05"
-      "931539913":
-        name: "local-operator-ui-0.80.9-x64.zip"
-        size: 196471513
-        sha256pre: "e3ca15049a3be1fe"
-      "931540802":
-        name: "local-operator-ui-0.80.9-x64.zip.blockmap"
-        size: 206819
-        sha256pre: "d5169ffffa27af9d"
-      "931540859":
+        sha256pre: "e4bde562d4772351"
+      "945522577":
+        name: "local-operator-ui-0.81.0-arm64.dmg"
+        size: 192892900
+        sha256pre: "35e187f8bd84e307"
+      "945523290":
+        name: "local-operator-ui-0.81.0-arm64.dmg.blockmap"
+        size: 203452
+        sha256pre: "170af4d6468ba5ef"
+      "945523391":
+        name: "local-operator-ui-0.81.0-arm64.zip"
+        size: 187071148
+        sha256pre: "4bcff21eaac1a27a"
+      "945524080":
+        name: "local-operator-ui-0.81.0-arm64.zip.blockmap"
+        size: 193082
+        sha256pre: "8fba03713a6f93ab"
+      "945524207":
+        name: "local-operator-ui-0.81.0-x64.dmg"
+        size: 204921649
+        sha256pre: "9a984a43552422b8"
+      "945525977":
+        name: "local-operator-ui-0.81.0-x64.dmg.blockmap"
+        size: 213758
+        sha256pre: "606801caf81bb5b7"
+      "945526078":
+        name: "local-operator-ui-0.81.0-x64.zip"
+        size: 198902349
+        sha256pre: "febbc123bd16b274"
+      "945526542":
+        name: "local-operator-ui-0.81.0-x64.zip.blockmap"
+        size: 209091
+        sha256pre: "b97dae22f9706339"
+      "945526617":
         name: "latest.yml"
         size: 706
-        sha256pre: "f51274376031b906"
-      "931540919":
-        name: "local-operator-ui-setup-0.80.9-arm64.exe"
-        size: 154011664
-        sha256pre: "5157d3993f1dba9e"
-      "931541458":
-        name: "local-operator-ui-setup-0.80.9-arm64.exe.blockmap"
-        size: 162917
-        sha256pre: "7ac970050e2c60ce"
-      "931541529":
-        name: "local-operator-ui-setup-0.80.9-x64.exe"
-        size: 159673576
-        sha256pre: "cc1188001383f667"
-      "931541893":
-        name: "local-operator-ui-setup-0.80.9-x64.exe.blockmap"
-        size: 167270
-        sha256pre: "36654813d78a117d"
-      "931541959":
-        name: "local-operator-ui-setup-0.80.9.exe"
-        size: 313065512
-        sha256pre: "2470b551fd295785"
-      "931542538":
-        name: "local-operator-ui-setup-0.80.9.exe.blockmap"
-        size: 328606
-        sha256pre: "fe666067734e395f"
-      "931542604":
+        sha256pre: "8fed85aaf4dfcf0f"
+      "945526684":
+        name: "local-operator-ui-setup-0.81.0-arm64.exe"
+        size: 155897072
+        sha256pre: "3344d7d0545c6849"
+      "945527077":
+        name: "local-operator-ui-setup-0.81.0-arm64.exe.blockmap"
+        size: 164785
+        sha256pre: "b078a84349937298"
+      "945527174":
+        name: "local-operator-ui-setup-0.81.0-x64.exe"
+        size: 161564224
+        sha256pre: "bdfe715d43448a3b"
+      "945527633":
+        name: "local-operator-ui-setup-0.81.0-x64.exe.blockmap"
+        size: 168237
+        sha256pre: "0401fbaa3b9ba395"
+      "945527709":
+        name: "local-operator-ui-setup-0.81.0.exe"
+        size: 316841576
+        sha256pre: "23c8028934c74fec"
+      "945529365":
+        name: "local-operator-ui-setup-0.81.0.exe.blockmap"
+        size: 331667
+        sha256pre: "2442ee0c14d31a27"
+      "945529445":
         name: "latest-linux.yml"
         size: 734
-        sha256pre: "5ae9297e9b35c532"
-      "931542666":
-        name: "local-operator-ui-0.80.9-amd64.deb"
-        size: 139408004
-        sha256pre: "64e661ebdda6cfa9"
-      "931543222":
-        name: "local-operator-ui-0.80.9-x86_64.AppImage"
-        size: 172986599
-        sha256pre: "16dd4fbd2baef7ea"
-      "931543918":
-        name: "local-operator-ui-0.80.9-x86_64.AppImage.zsync"
-        size: 295890
-        sha256pre: "241cef079d8ea44a"
-      "931543993":
-        name: "local-operator-ui-0.80.9-x86_64.rpm"
-        size: 122614028
-        sha256pre: "476bf814bf4c3272"
-  "495473543":
-    tag: "v0.80.10"
-    title: "0.80.10: steady browsing icon and plain-Send ask approval"
-    published_at: "2026-12-24T01:27:20Z"
+        sha256pre: "fb9c5bac890a6024"
+      "945529513":
+        name: "local-operator-ui-0.81.0-amd64.deb"
+        size: 140243960
+        sha256pre: "5b1c9e0180d79060"
+      "945530488":
+        name: "local-operator-ui-0.81.0-x86_64.AppImage"
+        size: 175487885
+        sha256pre: "edb6a26413fc9cbb"
+      "945531567":
+        name: "local-operator-ui-0.81.0-x86_64.AppImage.zsync"
+        size: 300160
+        sha256pre: "8a94e6723a1075ea"
+      "945531692":
+        name: "local-operator-ui-0.81.0-x86_64.rpm"
+        size: 124436072
+        sha256pre: "e2de8a2d4fec54fc"
+  "498402531":
+    tag: "v0.81.1"
+    title: "0.81.1: Voice prompts that hang now report back"
+    published_at: "2026-12-26T12:43:25Z"
     prerelease: false
     assets:
-      "931693785":
+      "946538259":
         name: "latest-mac.yml"
-        size: 859
-        sha256pre: "973a376e9d282362"
-      "931693852":
-        name: "local-operator-ui-0.80.10-arm64.dmg"
-        size: 190329278
-        sha256pre: "dbfbc11899133685"
-      "931694295":
-        name: "local-operator-ui-0.80.10-arm64.dmg.blockmap"
-        size: 197752
-        sha256pre: "ec037f2df26bbddb"
-      "931694404":
-        name: "local-operator-ui-0.80.10-arm64.zip"
-        size: 184633354
-        sha256pre: "1fe34090eb819ff9"
-      "931694834":
-        name: "local-operator-ui-0.80.10-arm64.zip.blockmap"
-        size: 189962
-        sha256pre: "b56fda1345f3e80f"
-      "931694913":
-        name: "local-operator-ui-0.80.10-x64.dmg"
-        size: 202362511
-        sha256pre: "c83e3b370348118e"
-      "931695445":
-        name: "local-operator-ui-0.80.10-x64.dmg.blockmap"
-        size: 212041
-        sha256pre: "565c333670484217"
-      "931695541":
-        name: "local-operator-ui-0.80.10-x64.zip"
-        size: 196457209
-        sha256pre: "c0297ae024c252ff"
-      "931695976":
-        name: "local-operator-ui-0.80.10-x64.zip.blockmap"
-        size: 206748
-        sha256pre: "3d26aa7ecc91ef4b"
-      "931696082":
+        size: 853
+        sha256pre: "0da1bec3c80c93f1"
+      "946538334":
+        name: "local-operator-ui-0.81.1-arm64.dmg"
+        size: 192897714
+        sha256pre: "c92466fa46054542"
+      "946538894":
+        name: "local-operator-ui-0.81.1-arm64.dmg.blockmap"
+        size: 203420
+        sha256pre: "7a20dfffc3a3386c"
+      "946538958":
+        name: "local-operator-ui-0.81.1-arm64.zip"
+        size: 187070138
+        sha256pre: "4f6444a67660ce54"
+      "946540214":
+        name: "local-operator-ui-0.81.1-arm64.zip.blockmap"
+        size: 193113
+        sha256pre: "8095140520b6b5d2"
+      "946540291":
+        name: "local-operator-ui-0.81.1-x64.dmg"
+        size: 204924470
+        sha256pre: "366e821b2ab2c516"
+      "946540780":
+        name: "local-operator-ui-0.81.1-x64.dmg.blockmap"
+        size: 214175
+        sha256pre: "545207dd72f163da"
+      "946540861":
+        name: "local-operator-ui-0.81.1-x64.zip"
+        size: 198907206
+        sha256pre: "de828c20d4195449"
+      "946542102":
+        name: "local-operator-ui-0.81.1-x64.zip.blockmap"
+        size: 209309
+        sha256pre: "bf5a7591e3a45fa6"
+      "946542178":
         name: "latest.yml"
-        size: 711
-        sha256pre: "c674916b1b8aa250"
-      "931696163":
-        name: "local-operator-ui-setup-0.80.10-arm64.exe"
-        size: 153995904
-        sha256pre: "abe2e6e9d2235961"
-      "931696598":
-        name: "local-operator-ui-setup-0.80.10-arm64.exe.blockmap"
-        size: 162427
-        sha256pre: "3cba32dfa078b688"
-      "931696695":
-        name: "local-operator-ui-setup-0.80.10-x64.exe"
-        size: 159662568
-        sha256pre: "78e3cd93aabbc7a2"
-      "931697198":
-        name: "local-operator-ui-setup-0.80.10-x64.exe.blockmap"
-        size: 167259
-        sha256pre: "f38e07cb7ce7cfa9"
-      "931697272":
-        name: "local-operator-ui-setup-0.80.10.exe"
-        size: 313038736
-        sha256pre: "96c7ab4e08e108c4"
-      "931698017":
-        name: "local-operator-ui-setup-0.80.10.exe.blockmap"
-        size: 327971
-        sha256pre: "becc3c283a8b4247"
-      "931698088":
+        size: 706
+        sha256pre: "c30cf5e64c7447aa"
+      "946542248":
+        name: "local-operator-ui-setup-0.81.1-arm64.exe"
+        size: 155897960
+        sha256pre: "8e97b661b12bb59b"
+      "946542605":
+        name: "local-operator-ui-setup-0.81.1-arm64.exe.blockmap"
+        size: 165111
+        sha256pre: "0d26c0ec033f0622"
+      "946542655":
+        name: "local-operator-ui-setup-0.81.1-x64.exe"
+        size: 161568440
+        sha256pre: "a82c0b9058578c86"
+      "946543826":
+        name: "local-operator-ui-setup-0.81.1-x64.exe.blockmap"
+        size: 169042
+        sha256pre: "a73944edc0450fca"
+      "946543907":
+        name: "local-operator-ui-setup-0.81.1.exe"
+        size: 316846672
+        sha256pre: "c78f85c51fa4a3c8"
+      "946544483":
+        name: "local-operator-ui-setup-0.81.1.exe.blockmap"
+        size: 332502
+        sha256pre: "53f2c39877611162"
+      "946544569":
         name: "latest-linux.yml"
-        size: 739
-        sha256pre: "900182481c0a4715"
-      "931698139":
-        name: "local-operator-ui-0.80.10-amd64.deb"
-        size: 139402760
-        sha256pre: "39e79081776b2a99"
-      "931698838":
-        name: "local-operator-ui-0.80.10-x86_64.AppImage"
-        size: 172949756
-        sha256pre: "ff4d655549031d05"
-      "931699355":
-        name: "local-operator-ui-0.80.10-x86_64.AppImage.zsync"
-        size: 295829
-        sha256pre: "f6afecf530d84e68"
-      "931699464":
-        name: "local-operator-ui-0.80.10-x86_64.rpm"
-        size: 122603517
-        sha256pre: "7a2ffc442ed23e83"
-  "495525229":
-    tag: "v0.80.11"
-    title: "0.80.11: phone-signed answers stay trusted on the desktop"
-    published_at: "2026-12-24T02:31:25Z"
+        size: 734
+        sha256pre: "33c25110b690ec3d"
+      "946544640":
+        name: "local-operator-ui-0.81.1-amd64.deb"
+        size: 140048356
+        sha256pre: "4ace563efa34a6cf"
+      "946545776":
+        name: "local-operator-ui-0.81.1-x86_64.AppImage"
+        size: 175491971
+        sha256pre: "02191b5cae3a0dea"
+      "946546982":
+        name: "local-operator-ui-0.81.1-x86_64.AppImage.zsync"
+        size: 300167
+        sha256pre: "5b8fcaed8324e6b2"
+      "946547058":
+        name: "local-operator-ui-0.81.1-x86_64.rpm"
+        size: 124435720
+        sha256pre: "36c24340186b7eb3"
+  "498412247":
+    tag: "v0.81.2"
+    title: "0.81.2: Calm, stable backend update status"
+    published_at: "2026-12-26T12:53:42Z"
     prerelease: false
     assets:
-      "931973697":
+      "946577752":
         name: "latest-mac.yml"
-        size: 859
-        sha256pre: "7c736068a1a5af7a"
-      "931973819":
-        name: "local-operator-ui-0.80.11-arm64.dmg"
-        size: 190329170
-        sha256pre: "5f672eed43275fb8"
-      "931975276":
-        name: "local-operator-ui-0.80.11-arm64.dmg.blockmap"
-        size: 198002
-        sha256pre: "ec6785fd936810c7"
-      "931975359":
-        name: "local-operator-ui-0.80.11-arm64.zip"
-        size: 184632281
-        sha256pre: "0c36c85504ea2c37"
-      "931976153":
-        name: "local-operator-ui-0.80.11-arm64.zip.blockmap"
-        size: 189805
-        sha256pre: "3ac0c8ce146f1bda"
-      "931976280":
-        name: "local-operator-ui-0.80.11-x64.dmg"
-        size: 202357716
-        sha256pre: "b5486dfee7bcd5fa"
-      "931977192":
-        name: "local-operator-ui-0.80.11-x64.dmg.blockmap"
-        size: 212289
-        sha256pre: "2c88d33c82d46e3e"
-      "931977310":
-        name: "local-operator-ui-0.80.11-x64.zip"
-        size: 196458351
-        sha256pre: "1573b3b8b2294ed9"
-      "931978068":
-        name: "local-operator-ui-0.80.11-x64.zip.blockmap"
-        size: 206699
-        sha256pre: "6785216f115c0d10"
-      "931978153":
+        size: 853
+        sha256pre: "5d309f042efa59a0"
+      "946577837":
+        name: "local-operator-ui-0.81.2-arm64.dmg"
+        size: 192908760
+        sha256pre: "9669ebf6731a0349"
+      "946579495":
+        name: "local-operator-ui-0.81.2-arm64.dmg.blockmap"
+        size: 201878
+        sha256pre: "3162c2aeb93910a6"
+      "946579597":
+        name: "local-operator-ui-0.81.2-arm64.zip"
+        size: 187075550
+        sha256pre: "5303b2d0a8334aa9"
+      "946580931":
+        name: "local-operator-ui-0.81.2-arm64.zip.blockmap"
+        size: 192576
+        sha256pre: "5fa1c0c6c985f7a0"
+      "946581001":
+        name: "local-operator-ui-0.81.2-x64.dmg"
+        size: 204920686
+        sha256pre: "7a201b816ba27024"
+      "946581983":
+        name: "local-operator-ui-0.81.2-x64.dmg.blockmap"
+        size: 213701
+        sha256pre: "3a86adcf86e5f546"
+      "946582078":
+        name: "local-operator-ui-0.81.2-x64.zip"
+        size: 198908416
+        sha256pre: "9b048727549d3d4e"
+      "946583340":
+        name: "local-operator-ui-0.81.2-x64.zip.blockmap"
+        size: 209160
+        sha256pre: "7e9709130d3ee5f1"
+      "946583421":
         name: "latest.yml"
-        size: 711
-        sha256pre: "e28a086aaa71ce7a"
-      "931978260":
-        name: "local-operator-ui-setup-0.80.11-arm64.exe"
-        size: 153993368
-        sha256pre: "cd65a22bd9b06e03"
-      "931979207":
-        name: "local-operator-ui-setup-0.80.11-arm64.exe.blockmap"
-        size: 162794
-        sha256pre: "393220fe653f7009"
-      "931979291":
-        name: "local-operator-ui-setup-0.80.11-x64.exe"
-        size: 159664304
-        sha256pre: "98e4b88afe5c93bc"
-      "931979876":
-        name: "local-operator-ui-setup-0.80.11-x64.exe.blockmap"
-        size: 167037
-        sha256pre: "0ab4da762dca0a6c"
-      "931979970":
-        name: "local-operator-ui-setup-0.80.11.exe"
-        size: 313037944
-        sha256pre: "68a48bd906550209"
-      "931980819":
-        name: "local-operator-ui-setup-0.80.11.exe.blockmap"
-        size: 328060
-        sha256pre: "d85d6281a44fc0d1"
-      "931980931":
+        size: 706
+        sha256pre: "4916e0e7914f741b"
+      "946583458":
+        name: "local-operator-ui-setup-0.81.2-arm64.exe"
+        size: 155895720
+        sha256pre: "a28d2d8b24c3399a"
+      "946583980":
+        name: "local-operator-ui-setup-0.81.2-arm64.exe.blockmap"
+        size: 164717
+        sha256pre: "ada724863a025575"
+      "946584094":
+        name: "local-operator-ui-setup-0.81.2-x64.exe"
+        size: 161567352
+        sha256pre: "d9568d305ca93d52"
+      "946585281":
+        name: "local-operator-ui-setup-0.81.2-x64.exe.blockmap"
+        size: 168719
+        sha256pre: "76dc67f813d079cf"
+      "946585348":
+        name: "local-operator-ui-setup-0.81.2.exe"
+        size: 316843352
+        sha256pre: "3f94566cd0b8e850"
+      "946586346":
+        name: "local-operator-ui-setup-0.81.2.exe.blockmap"
+        size: 331827
+        sha256pre: "50e2ee359257b875"
+      "946586440":
         name: "latest-linux.yml"
-        size: 739
-        sha256pre: "681abb75d6a761d6"
-      "931981032":
-        name: "local-operator-ui-0.80.11-amd64.deb"
-        size: 139402848
-        sha256pre: "9dfb8f0ff3ce20b9"
-      "931981521":
-        name: "local-operator-ui-0.80.11-x86_64.AppImage"
-        size: 172950157
-        sha256pre: "67a39fae1984a89b"
-      "931982202":
-        name: "local-operator-ui-0.80.11-x86_64.AppImage.zsync"
-        size: 295829
-        sha256pre: "7157c634fb2887de"
-      "931982312":
-        name: "local-operator-ui-0.80.11-x86_64.rpm"
-        size: 122603589
-        sha256pre: "fdaa6b6e4ad537d4"
-  "495543538":
-    tag: "v0.80.12"
-    title: "0.80.12: hear the reply while you talk, and recent models first"
-    published_at: "2026-12-24T02:53:28Z"
+        size: 734
+        sha256pre: "0ce3a84aa79518ea"
+      "946586509":
+        name: "local-operator-ui-0.81.2-amd64.deb"
+        size: 140246704
+        sha256pre: "b1e5e3644318d1da"
+      "946587744":
+        name: "local-operator-ui-0.81.2-x86_64.AppImage"
+        size: 175483396
+        sha256pre: "d4ba6928d9a65c9d"
+      "946589493":
+        name: "local-operator-ui-0.81.2-x86_64.AppImage.zsync"
+        size: 300153
+        sha256pre: "0775d400b4bbf75e"
+      "946589562":
+        name: "local-operator-ui-0.81.2-x86_64.rpm"
+        size: 124444560
+        sha256pre: "028407052131a0ea"
+  "498596284":
+    tag: "v0.81.3"
+    title: "0.81.3: Prepare new chats while you compose"
+    published_at: "2026-12-26T16:07:37Z"
     prerelease: false
     assets:
-      "932073799":
+      "947472399":
         name: "latest-mac.yml"
-        size: 859
-        sha256pre: "08bc179dd013579e"
-      "932073874":
-        name: "local-operator-ui-0.80.12-arm64.dmg"
-        size: 190359406
-        sha256pre: "c8234c21e5d8eb09"
-      "932074381":
-        name: "local-operator-ui-0.80.12-arm64.dmg.blockmap"
-        size: 199099
-        sha256pre: "40e07bc584075871"
-      "932074441":
-        name: "local-operator-ui-0.80.12-arm64.zip"
-        size: 184638443
-        sha256pre: "1f8610bdc73c6f23"
-      "932075006":
-        name: "local-operator-ui-0.80.12-arm64.zip.blockmap"
-        size: 189863
-        sha256pre: "ba02b31ae310bb4f"
-      "932075100":
-        name: "local-operator-ui-0.80.12-x64.dmg"
-        size: 202400716
-        sha256pre: "d06ebc7dd7b59189"
-      "932075738":
-        name: "local-operator-ui-0.80.12-x64.dmg.blockmap"
-        size: 212578
-        sha256pre: "471de5cc8d247a65"
-      "932075828":
-        name: "local-operator-ui-0.80.12-x64.zip"
-        size: 196462231
-        sha256pre: "403b62834c82952c"
-      "932076467":
-        name: "local-operator-ui-0.80.12-x64.zip.blockmap"
-        size: 205871
-        sha256pre: "2930ae8647e6ceec"
-      "932076567":
+        size: 853
+        sha256pre: "d8f65b31de0702be"
+      "947472472":
+        name: "local-operator-ui-0.81.3-arm64.dmg"
+        size: 192906312
+        sha256pre: "de60f76fb7cfc9e4"
+      "947473193":
+        name: "local-operator-ui-0.81.3-arm64.dmg.blockmap"
+        size: 203665
+        sha256pre: "afec4087df854f65"
+      "947473290":
+        name: "local-operator-ui-0.81.3-arm64.zip"
+        size: 187076502
+        sha256pre: "f4e21a00913f3c42"
+      "947474607":
+        name: "local-operator-ui-0.81.3-arm64.zip.blockmap"
+        size: 193000
+        sha256pre: "b07d22dc6b39328a"
+      "947474700":
+        name: "local-operator-ui-0.81.3-x64.dmg"
+        size: 204914561
+        sha256pre: "e18ffd8f39e3a10f"
+      "947476044":
+        name: "local-operator-ui-0.81.3-x64.dmg.blockmap"
+        size: 214197
+        sha256pre: "1e9041c4686dd101"
+      "947476159":
+        name: "local-operator-ui-0.81.3-x64.zip"
+        size: 198911226
+        sha256pre: "cc240434ba580d49"
+      "947476808":
+        name: "local-operator-ui-0.81.3-x64.zip.blockmap"
+        size: 209067
+        sha256pre: "19d956f7f6c07edb"
+      "947476999":
         name: "latest.yml"
-        size: 711
-        sha256pre: "8a6f5c082f4670cb"
-      "932076630":
-        name: "local-operator-ui-setup-0.80.12-arm64.exe"
-        size: 154011832
-        sha256pre: "7039814fb72305bb"
-      "932077018":
-        name: "local-operator-ui-setup-0.80.12-arm64.exe.blockmap"
-        size: 162863
-        sha256pre: "fa1cf1e57fc83ef6"
-      "932077074":
-        name: "local-operator-ui-setup-0.80.12-x64.exe"
-        size: 159674464
-        sha256pre: "5e2fd7a77876e420"
-      "932077432":
-        name: "local-operator-ui-setup-0.80.12-x64.exe.blockmap"
-        size: 166893
-        sha256pre: "19b68ef6b0aa4e6e"
-      "932077491":
-        name: "local-operator-ui-setup-0.80.12.exe"
-        size: 313066576
-        sha256pre: "c7cee2a5884bcf2d"
-      "932078226":
-        name: "local-operator-ui-setup-0.80.12.exe.blockmap"
-        size: 327994
-        sha256pre: "e1026051242a341d"
-      "932078325":
+        size: 706
+        sha256pre: "5b9c27cd3bec25e4"
+      "947477079":
+        name: "local-operator-ui-setup-0.81.3-arm64.exe"
+        size: 155898912
+        sha256pre: "993f7972825c2a79"
+      "947479277":
+        name: "local-operator-ui-setup-0.81.3-arm64.exe.blockmap"
+        size: 164789
+        sha256pre: "57855f876331c380"
+      "947479378":
+        name: "local-operator-ui-setup-0.81.3-x64.exe"
+        size: 161567992
+        sha256pre: "35182a146c1fa2fc"
+      "947480571":
+        name: "local-operator-ui-setup-0.81.3-x64.exe.blockmap"
+        size: 169462
+        sha256pre: "cb003ab1ad7f530f"
+      "947480696":
+        name: "local-operator-ui-setup-0.81.3.exe"
+        size: 316847176
+        sha256pre: "1c310e7ac7acc6be"
+      "947484270":
+        name: "local-operator-ui-setup-0.81.3.exe.blockmap"
+        size: 332442
+        sha256pre: "dd5ddd7165b81e5b"
+      "947484392":
         name: "latest-linux.yml"
-        size: 739
-        sha256pre: "e20c72e27c91146d"
-      "932078430":
-        name: "local-operator-ui-0.80.12-amd64.deb"
-        size: 139422028
-        sha256pre: "c6ad03eacbf2a668"
-      "932079015":
-        name: "local-operator-ui-0.80.12-x86_64.AppImage"
-        size: 172945676
-        sha256pre: "abee77800dcf9421"
-      "932080412":
-        name: "local-operator-ui-0.80.12-x86_64.AppImage.zsync"
-        size: 295822
-        sha256pre: "a3840d763575cc73"
-      "932080504":
-        name: "local-operator-ui-0.80.12-x86_64.rpm"
-        size: 122606889
-        sha256pre: "6c2bad3712446d4d"
-  "495663600":
-    tag: "v0.80.13"
-    title: "0.80.13: crash-free computer use under the floating HUD, faster Electron actions, and companion auto-recovery"
-    published_at: "2026-12-24T05:24:07Z"
-    prerelease: false
-    assets:
-      "932650772":
-        name: "latest-mac.yml"
-        size: 859
-        sha256pre: "e5cc60b6c6573e1d"
-      "932650859":
-        name: "local-operator-ui-0.80.13-arm64.dmg"
-        size: 190384773
-        sha256pre: "fb1628b728301786"
-      "932651299":
-        name: "local-operator-ui-0.80.13-arm64.dmg.blockmap"
-        size: 201286
-        sha256pre: "c4aa539b841e4d2a"
-      "932651356":
-        name: "local-operator-ui-0.80.13-arm64.zip"
-        size: 184653034
-        sha256pre: "44fb682c3c3a1f92"
-      "932651814":
-        name: "local-operator-ui-0.80.13-arm64.zip.blockmap"
-        size: 190075
-        sha256pre: "bb0b8e2f4fc4ffee"
-      "932651889":
-        name: "local-operator-ui-0.80.13-x64.dmg"
-        size: 202414018
-        sha256pre: "7cd2fc8ec3515e86"
-      "932653345":
-        name: "local-operator-ui-0.80.13-x64.dmg.blockmap"
-        size: 211292
-        sha256pre: "f540d5b16c495aa9"
-      "932653417":
-        name: "local-operator-ui-0.80.13-x64.zip"
-        size: 196478548
-        sha256pre: "53f717e0344e69b0"
-      "932654531":
-        name: "local-operator-ui-0.80.13-x64.zip.blockmap"
-        size: 206201
-        sha256pre: "ccf0e1f7f2e2da74"
-      "932654602":
-        name: "latest.yml"
-        size: 711
-        sha256pre: "52419055386a5285"
-      "932654681":
-        name: "local-operator-ui-setup-0.80.13-arm64.exe"
-        size: 154018672
-        sha256pre: "2e787aa85e051e18"
-      "932655233":
-        name: "local-operator-ui-setup-0.80.13-arm64.exe.blockmap"
-        size: 162503
-        sha256pre: "7a4b8183c83e818b"
-      "932655339":
-        name: "local-operator-ui-setup-0.80.13-x64.exe"
-        size: 159677952
-        sha256pre: "d1ca01fda7a6953e"
-      "932656788":
-        name: "local-operator-ui-setup-0.80.13-x64.exe.blockmap"
-        size: 167153
-        sha256pre: "59fac1c02909c3f9"
-      "932656845":
-        name: "local-operator-ui-setup-0.80.13.exe"
-        size: 313076904
-        sha256pre: "9048efc91dbffbb0"
-      "932658546":
-        name: "local-operator-ui-setup-0.80.13.exe.blockmap"
-        size: 327953
-        sha256pre: "443de27f843dde8b"
-      "932658602":
-        name: "latest-linux.yml"
-        size: 739
-        sha256pre: "8a1a34f21ec2ad6e"
-      "932658649":
-        name: "local-operator-ui-0.80.13-amd64.deb"
-        size: 139284712
-        sha256pre: "441b37c0117cef30"
-      "932659029":
-        name: "local-operator-ui-0.80.13-x86_64.AppImage"
-        size: 172953786
-        sha256pre: "c79276611de553cf"
-      "932660191":
-        name: "local-operator-ui-0.80.13-x86_64.AppImage.zsync"
-        size: 295836
-        sha256pre: "e8d6f18753a1c937"
-      "932660270":
-        name: "local-operator-ui-0.80.13-x86_64.rpm"
-        size: 122609113
-        sha256pre: "15fe23a57a35c0ef"
-  "495721455":
-    tag: "v0.80.14"
-    title: "0.80.14: Cooperative Input & Aligned Inline Screenshots"
-    published_at: "2026-12-24T06:33:37Z"
-    prerelease: false
-    assets:
-      "932922721":
-        name: "latest-mac.yml"
-        size: 859
-        sha256pre: "4791b3b89d10b2d0"
-      "932922816":
-        name: "local-operator-ui-0.80.14-arm64.dmg"
-        size: 190388239
-        sha256pre: "a51939bcb561abce"
-      "932923241":
-        name: "local-operator-ui-0.80.14-arm64.dmg.blockmap"
-        size: 201633
-        sha256pre: "e860c6040c1e5e32"
-      "932923319":
-        name: "local-operator-ui-0.80.14-arm64.zip"
-        size: 184653924
-        sha256pre: "386b7175908b8dd3"
-      "932923959":
-        name: "local-operator-ui-0.80.14-arm64.zip.blockmap"
-        size: 189812
-        sha256pre: "d01ade09fe5d7097"
-      "932924085":
-        name: "local-operator-ui-0.80.14-x64.dmg"
-        size: 202418611
-        sha256pre: "1232b391ebf66940"
-      "932924597":
-        name: "local-operator-ui-0.80.14-x64.dmg.blockmap"
-        size: 211797
-        sha256pre: "7ab779e21401192d"
-      "932924691":
-        name: "local-operator-ui-0.80.14-x64.zip"
-        size: 196480263
-        sha256pre: "8b26649109f2a68d"
-      "932926026":
-        name: "local-operator-ui-0.80.14-x64.zip.blockmap"
-        size: 206451
-        sha256pre: "9fcac0ffa8505f67"
-      "932926106":
-        name: "latest.yml"
-        size: 711
-        sha256pre: "c6b294228e05eae6"
-      "932926191":
-        name: "local-operator-ui-setup-0.80.14-arm64.exe"
-        size: 154016648
-        sha256pre: "4ea546fc4a158d6c"
-      "932927642":
-        name: "local-operator-ui-setup-0.80.14-arm64.exe.blockmap"
-        size: 162792
-        sha256pre: "b5a1ebaff6fe1b36"
-      "932927733":
-        name: "local-operator-ui-setup-0.80.14-x64.exe"
-        size: 159676688
-        sha256pre: "9443183a2a333f24"
-      "932928127":
-        name: "local-operator-ui-setup-0.80.14-x64.exe.blockmap"
-        size: 167109
-        sha256pre: "ac63c75c87515e3a"
-      "932928193":
-        name: "local-operator-ui-setup-0.80.14.exe"
-        size: 313073632
-        sha256pre: "e633db0edf5f3125"
-      "932930014":
-        name: "local-operator-ui-setup-0.80.14.exe.blockmap"
-        size: 328171
-        sha256pre: "2767ec205e4b92aa"
-      "932930135":
-        name: "latest-linux.yml"
-        size: 739
-        sha256pre: "f6e18480357432ce"
-      "932930224":
-        name: "local-operator-ui-0.80.14-amd64.deb"
-        size: 139423808
-        sha256pre: "6aefdbd5dd8635c5"
-      "932930762":
-        name: "local-operator-ui-0.80.14-x86_64.AppImage"
-        size: 172954231
-        sha256pre: "c385ed5e529eb4d7"
-      "932931345":
-        name: "local-operator-ui-0.80.14-x86_64.AppImage.zsync"
-        size: 295836
-        sha256pre: "cdae3cfccfc94353"
-      "932931447":
-        name: "local-operator-ui-0.80.14-x86_64.rpm"
-        size: 122607017
-        sha256pre: "7b566367b1a808c5"
-  "496463980":
-    tag: "v0.80.15"
-    title: "0.80.15: Processing waveform motif, stuck-verifying recovery, and parallel speech queuing"
-    published_at: "2026-12-24T18:16:49Z"
-    prerelease: false
-    assets:
-      "936146084":
-        name: "latest-mac.yml"
-        size: 859
-        sha256pre: "9393e9312ac23ce5"
-      "936146136":
-        name: "local-operator-ui-0.80.15-arm64.dmg"
-        size: 190389701
-        sha256pre: "fdb89b6de5fb24dc"
-      "936147772":
-        name: "local-operator-ui-0.80.15-arm64.dmg.blockmap"
-        size: 197731
-        sha256pre: "7c36ec3106613c35"
-      "936147857":
-        name: "local-operator-ui-0.80.15-arm64.zip"
-        size: 184663122
-        sha256pre: "0db0e84daeffa2fc"
-      "936148424":
-        name: "local-operator-ui-0.80.15-arm64.zip.blockmap"
-        size: 190583
-        sha256pre: "512a17114145d588"
-      "936148499":
-        name: "local-operator-ui-0.80.15-x64.dmg"
-        size: 202421576
-        sha256pre: "e1316650401d223d"
-      "936150183":
-        name: "local-operator-ui-0.80.15-x64.dmg.blockmap"
-        size: 212675
-        sha256pre: "8a9965d92e423f8a"
-      "936150274":
-        name: "local-operator-ui-0.80.15-x64.zip"
-        size: 196491016
-        sha256pre: "1bac01bd04e5845e"
-      "936152041":
-        name: "local-operator-ui-0.80.15-x64.zip.blockmap"
-        size: 206153
-        sha256pre: "d4f99c2dbf0b2877"
-      "936152152":
-        name: "latest.yml"
-        size: 711
-        sha256pre: "d89caff9efe3708d"
-      "936152235":
-        name: "local-operator-ui-setup-0.80.15-arm64.exe"
-        size: 154017216
-        sha256pre: "fcb4df36f4257cd1"
-      "936152700":
-        name: "local-operator-ui-setup-0.80.15-arm64.exe.blockmap"
-        size: 162782
-        sha256pre: "e64086fe465c9340"
-      "936152834":
-        name: "local-operator-ui-setup-0.80.15-x64.exe"
-        size: 159673280
-        sha256pre: "c72202d5366d6cf1"
-      "936154468":
-        name: "local-operator-ui-setup-0.80.15-x64.exe.blockmap"
-        size: 166820
-        sha256pre: "a95d7053d81117e5"
-      "936154546":
-        name: "local-operator-ui-setup-0.80.15.exe"
-        size: 313070776
-        sha256pre: "eada1231878fce6d"
-      "936156750":
-        name: "local-operator-ui-setup-0.80.15.exe.blockmap"
-        size: 327792
-        sha256pre: "b0eea61fe493ed8a"
-      "936156859":
-        name: "latest-linux.yml"
-        size: 739
-        sha256pre: "f559caf2ce712b2d"
-      "936156940":
-        name: "local-operator-ui-0.80.15-amd64.deb"
-        size: 139424568
-        sha256pre: "65274fbb71e88690"
-      "936158503":
-        name: "local-operator-ui-0.80.15-x86_64.AppImage"
-        size: 172962251
-        sha256pre: "5bca3d40c982c298"
-      "936159801":
-        name: "local-operator-ui-0.80.15-x86_64.AppImage.zsync"
-        size: 295850
-        sha256pre: "3f92d2ec4beea6f6"
-      "936159875":
-        name: "local-operator-ui-0.80.15-x86_64.rpm"
-        size: 122610593
-        sha256pre: "c4e1f896160540cb"
-  "496500454":
-    tag: "v0.80.16"
-    title: "0.80.16: Windows server updates from the app with automatic rollback"
-    published_at: "2026-12-24T18:56:29Z"
-    prerelease: true
-    assets: {}
+        size: 734
+        sha256pre: "c1064ca849791099"
+      "947484478":
+        name: "local-operator-ui-0.81.3-amd64.deb"
+        size: 140246484
+        sha256pre: "6afc60f9190417e1"
+      "947485669":
+        name: "local-operator-ui-0.81.3-x86_64.AppImage"
+        size: 175487421
+        sha256pre: "a46dcbdc152975a0"
+      "947487117":
+        name: "local-operator-ui-0.81.3-x86_64.AppImage.zsync"
+        size: 300160
+        sha256pre: "79b349e27eb6044e"
+      "947487213":
+        name: "local-operator-ui-0.81.3-x86_64.rpm"
+        size: 124451468
+        sha256pre: "bdfce61428e62913"
