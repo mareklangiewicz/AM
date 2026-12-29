@@ -4,127 +4,264 @@ repository: "Quad4-Software/MeshChatX"
 observation: "apps"
 history_complete: true
 releases:
-  "460091902":
-    tag: "nightly-2026.11.27-7a5b9e19"
-    published_at: "2026-11-27T02:23:49Z"
+  "431414021":
+    tag: "v4.11.0"
+    published_at: "2026-11-08T18:42:32Z"
     prerelease: true
     assets:
-      "798600872":
-        name: "meshchatx-frontend.zip"
-        size: 48605992
-        sha256pre: "3baa308fa4dfa413"
-      "798600991":
+      "701621774":
+        name: "ReticulumMeshChatX-v4.11.0-linux-arm64.AppImage"
+        size: 212574792
+        sha256pre: "eb29bfa5f7a2971f"
+      "701622065":
+        name: "meshchatx-py315-linux-arm64.pyz"
+        size: 65066992
+        sha256pre: "ce65595ee58eb3df"
+      "701622158":
+        name: "meshchatx-android-flatpak-v4.11.0.intoto.jsonl"
+        size: 22310
+        sha256pre: "c2274e6434a5bcc5"
+      "701622216":
+        name: "MeshChatX-v4.11.0.torrent"
+        size: 15241
+        sha256pre: "ea38aac51e4c27e1"
+      "701622264":
+        name: "meshchatx-desktop-v4.11.0.intoto.jsonl"
+        size: 23734
+        sha256pre: "fd8294daf7737445"
+      "701622299":
+        name: "ReticulumMeshChatX-v4.11.0-mac-x64.dmg.cosign.bundle"
+        size: 2562
+        sha256pre: "e2998819fa632e83"
+      "701622344":
+        name: "ReticulumMeshChatX-v4.11.0-win-installer.exe.cosign.bundle"
+        size: 2566
+        sha256pre: "9b4da497f7f30aa6"
+      "701622394":
+        name: "meshchatx-linux-v4.11.0.intoto.jsonl"
+        size: 24194
+        sha256pre: "9c91a7206430810b"
+      "701622445":
         name: "sbom.cyclonedx.json"
-        size: 637524
-        sha256pre: "242e1594a7882387"
-      "798601059":
-        name: "ReticulumMeshChatX-v4.12.1-mac-universal.dmg.cosign.bundle"
-        size: 2594
-        sha256pre: "55f33bf27e09ca33"
-      "798601122":
-        name: "reticulum-meshchatx-testing.flatpak"
-        size: 86381240
-        sha256pre: "9fff92d398b50e6a"
-      "798601346":
+        size: 756894
+        sha256pre: "aa96d98ac7375a96"
+      "701622509":
+        name: "ReticulumMeshChatX-v4.11.0-linux-amd64.deb"
+        size: 184007388
+        sha256pre: "95984e81ab4454e1"
+      "701622845":
+        name: "latest.yml.cosign.bundle"
+        size: 2522
+        sha256pre: "fc75810e1fdd8de3"
+      "701622875":
+        name: "ReticulumMeshChatX-v4.11.0-win-portable.exe.cosign.bundle"
+        size: 2562
+        sha256pre: "40ec5e6e061b012c"
+      "701622923":
+        name: "ReticulumMeshChatX-v4.11.0-win-portable.exe"
+        size: 167219362
+        sha256pre: "6edb71ce829cd850"
+      "701623154":
+        name: "meshchatx-frontend.zip"
+        size: 45693454
+        sha256pre: "9b0c10d9b71bfa23"
+      "701623270":
+        name: "MeshChatX-v4.11.0.json"
+        size: 1647
+        sha256pre: "ab1f2547ff9e4013"
+      "701623303":
+        name: "ReticulumMeshChatX-v4.11.0-win-installer.exe.blockmap"
+        size: 199268
+        sha256pre: "ef246aa321b03e86"
+      "701623345":
+        name: "ReticulumMeshChatX-v4.11.0-linux-x86_64.flatpak"
+        size: 177626272
+        sha256pre: "c4b81e788b043532"
+      "701623606":
+        name: "ReticulumMeshChatX-v4.11.0-mac-arm64.dmg"
+        size: 218019689
+        sha256pre: "cafd47d44e56ded4"
+      "701623940":
+        name: "ReticulumMeshChatX-v4.11.0-win-installer.exe"
+        size: 191378674
+        sha256pre: "377e9aef4cce32b3"
+      "701624263":
+        name: "ReticulumMeshChatX-v4.11.0-android-universal.apk"
+        size: 136295376
+        sha256pre: "0ed8bd7d2280c601"
+      "701624482":
+        name: "ReticulumMeshChatX-v4.11.0-linux-alpine-x64.apk"
+        size: 223974713
+        sha256pre: "a3702f9584a0852f"
+      "701624751":
+        name: "meshchatx-py311-linux-arm64.pyz"
+        size: 66393645
+        sha256pre: "c0cd02ea7befb93d"
+      "701624851":
+        name: "ReticulumMeshChatX-v4.11.0-linux-x86_64.rpm"
+        size: 162599397
+        sha256pre: "52e85277b25452b9"
+      "701625029":
+        name: "ReticulumMeshChatX-v4.11.0-linux-x86_64.AppImage"
+        size: 214345497
+        sha256pre: "e08c21f7498ccda5"
+      "701625292":
+        name: "meshchatx-py311-linux-x64.pyz"
+        size: 68483798
+        sha256pre: "062580a776df240c"
+      "701625449":
+        name: "meshchatx-py315-linux-x64.pyz"
+        size: 67275705
+        sha256pre: "3b18d3dc86121d2a"
+      "701625585":
+        name: "ReticulumMeshChatX-v4.11.0-mac-arm64.dmg.cosign.bundle"
+        size: 2558
+        sha256pre: "ed8a04e05370f437"
+      "701625647":
+        name: "latest.yml"
+        size: 386
+        sha256pre: "5da52ecdc0045b22"
+      "701625757":
+        name: "ReticulumMeshChatX-v4.11.0-win-installer.exe.blockmap.cosign.bundle"
+        size: 2578
+        sha256pre: "bd525706d1bb43b0"
+      "701625821":
         name: "openvex.json"
         size: 346
         sha256pre: "d6aa027853ecbc97"
-      "798601424":
-        name: "reticulum_meshchatx-4.12.1-py3-none-any.whl"
-        size: 24500790
-        sha256pre: "81fd2daa483d2335"
-      "798601564":
-        name: "meshchatx-linux-nightly-2026.11.27-7a5b9e19.intoto.jsonl"
-        size: 25523
-        sha256pre: "526bab3c455b73e4"
-      "798601670":
+      "701625894":
+        name: "reticulum_meshchatx-4.11.0-py3-none-any.whl"
+        size: 23533324
+        sha256pre: "ee6369a1fe2750fa"
+      "701626042":
+        name: "ReticulumMeshChatX-v4.11.0-mac-x64.dmg"
+        size: 231139054
+        sha256pre: "eeb9cb4f4df10681"
+      "701626440":
+        name: "ReticulumMeshChatX-v4.11.0-linux-arm64.deb"
+        size: 175625344
+        sha256pre: "e8139a000711d4ad"
+  "453404715":
+    tag: "v4.12.0"
+    published_at: "2026-11-21T03:36:30Z"
+    prerelease: false
+    assets:
+      "774246236":
+        name: "meshchatx-frontend.zip"
+        size: 46271357
+        sha256pre: "78641fc18fe44682"
+      "774246350":
+        name: "ReticulumMeshChatX-v4.12.0-linux-arm64.AppImage"
+        size: 188623368
+        sha256pre: "a7c507b244e91526"
+      "774246540":
+        name: "ReticulumMeshChatX-v4.12.0-mac-x64.dmg.cosign.bundle"
+        size: 2558
+        sha256pre: "1a06511726160253"
+      "774246573":
+        name: "meshchatx-desktop-v4.12.0.intoto.jsonl"
+        size: 23335
+        sha256pre: "2188d621128e1ec9"
+      "774246598":
+        name: "MeshChatX-v4.12.0.torrent"
+        size: 7799
+        sha256pre: "a88e321ac49c3505"
+      "774246621":
+        name: "reticulum_meshchatx-4.12.0-py3-none-any.whl"
+        size: 24109705
+        sha256pre: "1140e58bbcbfc562"
+      "774246683":
+        name: "sbom.cyclonedx.json"
+        size: 637524
+        sha256pre: "21bedfad0825f29b"
+      "774246716":
+        name: "meshchatx-android-flatpak-v4.12.0.intoto.jsonl"
+        size: 23335
+        sha256pre: "249b265dc49dfaf5"
+      "774246750":
+        name: "openvex.json"
+        size: 346
+        sha256pre: "d6aa027853ecbc97"
+      "774246790":
         name: "meshchatx-py311-linux-arm64.pyz"
-        size: 67541461
-        sha256pre: "bc2f4e08376eef3d"
-      "798601847":
-        name: "MeshChatX-nightly-2026.11.27-7a5b9e19.json"
-        size: 1626
-        sha256pre: "6c4d502379b08cf4"
-      "798601913":
-        name: "ReticulumMeshChatX-v4.12.1-mac-x64.dmg"
-        size: 140282786
-        sha256pre: "cad8b6d9f317cebd"
-      "798602171":
-        name: "ReticulumMeshChat-v4.12.1-win32-amd64.zip"
-        size: 103241887
-        sha256pre: "79628624e6753c83"
-      "798602342":
+        size: 67130190
+        sha256pre: "f165188758c64239"
+      "774246879":
+        name: "ReticulumMeshChatX-v4.12.0-mac-x64.dmg"
+        size: 134884495
+        sha256pre: "38a352061d950377"
+      "774247059":
         name: "meshchatx-desktop-x64.deb"
-        size: 5682482
-        sha256pre: "07138f73868f05a4"
-      "798602420":
-        name: "ReticulumMeshChatX-v4.12.1-win32-amd64-installer.exe"
-        size: 105540267
-        sha256pre: "8ddc583885451eac"
-      "798602657":
-        name: "ReticulumMeshChatX-v4.12.1-mac-universal.dmg"
-        size: 156695891
-        sha256pre: "891bd6656bdddcea"
-      "798603030":
+        size: 5683450
+        sha256pre: "9537033a2822d92a"
+      "774247117":
         name: "meshchatx-desktop-arm64.rpm"
-        size: 5228149
-        sha256pre: "602811f97ba059ad"
-      "798603109":
+        size: 5173391
+        sha256pre: "15290cca83ed963e"
+      "774247165":
         name: "meshchatx-desktop-arm64.deb"
-        size: 5151336
-        sha256pre: "31082a7c64358f40"
-      "798603233":
-        name: "meshchatx-desktop-nightly-2026.11.27-7a5b9e19.intoto.jsonl"
-        size: 23979
-        sha256pre: "c366df119ac34c58"
-      "798603313":
+        size: 5143232
+        sha256pre: "ff5c70204cb8d69a"
+      "774247200":
+        name: "ReticulumMeshChatX-v4.12.0-android-universal.apk"
+        size: 137225168
+        sha256pre: "138e81220c739481"
+      "774247408":
         name: "meshchatx-py315-linux-x64.pyz"
-        size: 67343553
-        sha256pre: "0c288fd5d992b074"
-      "798603532":
+        size: 66932203
+        sha256pre: "afcb50e336f861ae"
+      "774247505":
         name: "meshchatx-desktop-x64.rpm"
-        size: 5758822
-        sha256pre: "e6f3bf2d03bcf204"
-      "798603620":
-        name: "ReticulumMeshChatX-v4.12.1-win32-amd64-installer.exe.cosign.bundle"
-        size: 2606
-        sha256pre: "e0c23d0a53cf8316"
-      "798603697":
-        name: "ReticulumMeshChatX-v4.12.1-mac-x64.dmg.cosign.bundle"
-        size: 2586
-        sha256pre: "b63afd8aa1763933"
-      "798604165":
-        name: "ReticulumMeshChatX-v4.12.1-linux-arm64.AppImage"
-        size: 192915976
-        sha256pre: "84968eecea0e2cc7"
-      "798604875":
-        name: "MeshChatX-nightly-2026.11.27-7a5b9e19.torrent"
-        size: 7960
-        sha256pre: "d1aab3060487cc3a"
-      "798604922":
-        name: "ReticulumMeshChatX-v4.12.1-android-universal.apk"
-        size: 140006352
-        sha256pre: "99e5c115e05fc3bb"
-      "798605115":
-        name: "meshchatx-android-flatpak-nightly-2026.11.27-7a5b9e19.intoto.jsonl"
-        size: 23823
-        sha256pre: "5a0f5c1efeb6abaf"
-      "798605175":
-        name: "ReticulumMeshChat-v4.12.1-win32-amd64.zip.cosign.bundle"
-        size: 2586
-        sha256pre: "d4a5bf25b4af9f9d"
-      "798605221":
+        size: 5753211
+        sha256pre: "313caa41557cc688"
+      "774247538":
+        name: "ReticulumMeshChatX-v4.12.0-win32-amd64-installer.exe.cosign.bundle"
+        size: 2574
+        sha256pre: "7bf79c2ac3d4f579"
+      "774247571":
+        name: "ReticulumMeshChatX-v4.12.0-win32-amd64-installer.exe"
+        size: 100587551
+        sha256pre: "5058ff57a2bfcebc"
+      "774247732":
+        name: "ReticulumMeshChat-v4.12.0-win32-amd64.zip.cosign.bundle"
+        size: 2566
+        sha256pre: "9238ff2a55773279"
+      "774247758":
+        name: "reticulum-meshchatx-stable.flatpak"
+        size: 82263248
+        sha256pre: "649a7a13d9b4e5de"
+      "774247922":
+        name: "meshchatx-linux-v4.12.0.intoto.jsonl"
+        size: 25375
+        sha256pre: "bafd1b8bc89c3e71"
+      "774247947":
+        name: "ReticulumMeshChatX-v4.12.0-mac-universal.dmg"
+        size: 139241701
+        sha256pre: "7d3537b05a2c2d86"
+      "774248170":
+        name: "ReticulumMeshChatX-v4.12.0-linux-x64.AppImage"
+        size: 191056376
+        sha256pre: "08098dba07603a29"
+      "774248403":
+        name: "ReticulumMeshChat-v4.12.0-win32-amd64.zip"
+        size: 98285688
+        sha256pre: "83bf5a14bc6a563d"
+      "774248499":
         name: "meshchatx-py311-linux-x64.pyz"
-        size: 69566856
-        sha256pre: "fa302c565b932c34"
-      "798605400":
-        name: "ReticulumMeshChatX-v4.12.1-linux-x64.AppImage"
-        size: 195353080
-        sha256pre: "6ca6087fe83b02c8"
-      "798605840":
+        size: 69155501
+        sha256pre: "4f4a59b9cb0f358a"
+      "774248633":
+        name: "MeshChatX-v4.12.0.json"
+        size: 1566
+        sha256pre: "3ab8bcdf63e12d74"
+      "774248705":
+        name: "ReticulumMeshChatX-v4.12.0-mac-universal.dmg.cosign.bundle"
+        size: 2570
+        sha256pre: "1ac0e39254c7a82a"
+      "774248740":
         name: "meshchatx-py315-linux-arm64.pyz"
-        size: 65800583
-        sha256pre: "ee6f778af87c570d"
+        size: 65389249
+        sha256pre: "501d7c9806653d6a"
   "460151109":
     tag: "v4.12.1"
     published_at: "2026-11-27T04:11:31Z"
@@ -242,127 +379,6 @@ releases:
         name: "meshchatx-py315-linux-arm64.pyz"
         size: 65800590
         sha256pre: "60e4b32ead025970"
-  "460555005":
-    tag: "nightly-2026.11.27-9cfe03c5"
-    published_at: "2026-11-27T12:09:42Z"
-    prerelease: true
-    assets:
-      "800344242":
-        name: "ReticulumMeshChatX-v4.12.2-win32-amd64-installer.exe.cosign.bundle"
-        size: 2602
-        sha256pre: "5b6665171515951f"
-      "800344286":
-        name: "meshchatx-frontend.zip"
-        size: 49017344
-        sha256pre: "a8cce291e8d3dbd9"
-      "800344391":
-        name: "ReticulumMeshChatX-v4.12.2-win32-amd64-installer.exe"
-        size: 105950245
-        sha256pre: "f4e9897f2984fa1c"
-      "800344577":
-        name: "sbom.cyclonedx.json"
-        size: 651019
-        sha256pre: "60148fe2ad11e5ae"
-      "800344658":
-        name: "reticulum-meshchatx-testing.flatpak"
-        size: 86659048
-        sha256pre: "c3e9768b7a89cd4c"
-      "800344838":
-        name: "openvex.json"
-        size: 346
-        sha256pre: "d6aa027853ecbc97"
-      "800344888":
-        name: "ReticulumMeshChatX-v4.12.2-mac-universal.dmg.cosign.bundle"
-        size: 2594
-        sha256pre: "2cc82fee11750f2d"
-      "800344940":
-        name: "ReticulumMeshChatX-v4.12.2-linux-x64.AppImage"
-        size: 195746296
-        sha256pre: "f495aebdfe1c4765"
-      "800345231":
-        name: "meshchatx-py311-linux-arm64.pyz"
-        size: 67540779
-        sha256pre: "980f33dacb63bb14"
-      "800345475":
-        name: "meshchatx-linux-nightly-2026.11.27-9cfe03c5.intoto.jsonl"
-        size: 25799
-        sha256pre: "e22ff29a5f542a4d"
-      "800345532":
-        name: "meshchatx-desktop-x64.deb"
-        size: 5682480
-        sha256pre: "9c2482ee09003516"
-      "800345619":
-        name: "ReticulumMeshChatX-v4.12.2-mac-x64.dmg"
-        size: 141319135
-        sha256pre: "2f1ee8069fc30e51"
-      "800345905":
-        name: "meshchatx-desktop-arm64.rpm"
-        size: 5228378
-        sha256pre: "e5634b4c507b8b1c"
-      "800345980":
-        name: "meshchatx-desktop-arm64.deb"
-        size: 5151336
-        sha256pre: "47f14465e75659dd"
-      "800346076":
-        name: "reticulum_meshchatx-4.12.2-py3-none-any.whl"
-        size: 24500109
-        sha256pre: "8d39818fd5dd1bbe"
-      "800346201":
-        name: "meshchatx-py315-linux-x64.pyz"
-        size: 67342869
-        sha256pre: "764f58e4a5535612"
-      "800346492":
-        name: "meshchatx-desktop-x64.rpm"
-        size: 5758770
-        sha256pre: "976280609bd0c70e"
-      "800346573":
-        name: "ReticulumMeshChat-v4.12.2-win32-amd64.zip"
-        size: 103652909
-        sha256pre: "64b2770a79cfb403"
-      "800346882":
-        name: "ReticulumMeshChatX-v4.12.2-mac-x64.dmg.cosign.bundle"
-        size: 2582
-        sha256pre: "e6f9ecc1331a5bd0"
-      "800346962":
-        name: "ReticulumMeshChat-v4.12.2-win32-amd64.zip.cosign.bundle"
-        size: 2586
-        sha256pre: "f648e5202bf706e2"
-      "800347044":
-        name: "MeshChatX-nightly-2026.11.27-9cfe03c5.json"
-        size: 1626
-        sha256pre: "811cf5c8a257e991"
-      "800347101":
-        name: "ReticulumMeshChatX-v4.12.2-mac-universal.dmg"
-        size: 155453741
-        sha256pre: "dba0f8fd6b7eac5f"
-      "800347493":
-        name: "MeshChatX-nightly-2026.11.27-9cfe03c5.torrent"
-        size: 7960
-        sha256pre: "e575a6d3acd7dc55"
-      "800347549":
-        name: "meshchatx-desktop-nightly-2026.11.27-9cfe03c5.intoto.jsonl"
-        size: 24063
-        sha256pre: "1f74abcef2511ea7"
-      "800347598":
-        name: "meshchatx-android-flatpak-nightly-2026.11.27-9cfe03c5.intoto.jsonl"
-        size: 23675
-        sha256pre: "a70f9ef9317f8fb8"
-      "800347666":
-        name: "meshchatx-py311-linux-x64.pyz"
-        size: 69566172
-        sha256pre: "a25de4192d45f720"
-      "800347878":
-        name: "ReticulumMeshChatX-v4.12.2-linux-arm64.AppImage"
-        size: 193309192
-        sha256pre: "df46762f93f0606c"
-      "800348320":
-        name: "ReticulumMeshChatX-v4.12.2-android-universal.apk"
-        size: 140424144
-        sha256pre: "8eff3f03c63bc6fa"
-      "800348573":
-        name: "meshchatx-py315-linux-arm64.pyz"
-        size: 65799900
-        sha256pre: "4d8a158c9b064a59"
   "460596384":
     tag: "v4.12.2"
     published_at: "2026-11-27T20:10:23Z"
@@ -480,127 +496,6 @@ releases:
         name: "meshchatx-py315-linux-arm64.pyz"
         size: 65799914
         sha256pre: "f0e9a21e42bc035d"
-  "471626699":
-    tag: "nightly-2026.12.06-b1b43786"
-    published_at: "2026-12-06T23:28:51Z"
-    prerelease: true
-    assets:
-      "843004682":
-        name: "meshchatx-frontend.zip"
-        size: 49040889
-        sha256pre: "c276ad77e7d80bb6"
-      "843004825":
-        name: "ReticulumMeshChatX-v4.13.0-android-universal.apk"
-        size: 140522448
-        sha256pre: "bca0e9c4e0c852ef"
-      "843005206":
-        name: "ReticulumMeshChatX-v4.13.0-mac-universal.dmg"
-        size: 154859086
-        sha256pre: "ccd5c8079ba21234"
-      "843005662":
-        name: "ReticulumMeshChatX-v4.13.0-mac-universal.dmg.cosign.bundle"
-        size: 2594
-        sha256pre: "1755567a04ee1a8b"
-      "843005773":
-        name: "ReticulumMeshChatX-v4.13.0-win32-amd64-installer.exe.cosign.bundle"
-        size: 2606
-        sha256pre: "79f30a6cb7f3bb42"
-      "843005864":
-        name: "meshchatx-desktop-nightly-2026.12.06-b1b43786.intoto.jsonl"
-        size: 24311
-        sha256pre: "04c408193b8de59b"
-      "843005952":
-        name: "sbom.cyclonedx.json"
-        size: 650960
-        sha256pre: "baef9c3e013807e7"
-      "843006034":
-        name: "reticulum-meshchatx-testing.flatpak"
-        size: 86284952
-        sha256pre: "a512b9d46714da87"
-      "843006289":
-        name: "openvex.json"
-        size: 346
-        sha256pre: "d6aa027853ecbc97"
-      "843006371":
-        name: "ReticulumMeshChatX-v4.13.0-mac-x64.dmg"
-        size: 141263056
-        sha256pre: "1f39107975f13c03"
-      "843006744":
-        name: "meshchatx-py311-linux-arm64.pyz"
-        size: 67565957
-        sha256pre: "70cd295095e04f3c"
-      "843006922":
-        name: "ReticulumMeshChatX-v4.13.0-linux-x64.AppImage"
-        size: 194845176
-        sha256pre: "8d6dfd3d5e6a46ea"
-      "843007229":
-        name: "meshchatx-desktop-x64.deb"
-        size: 5699420
-        sha256pre: "5558feacf758297d"
-      "843007298":
-        name: "ReticulumMeshChatX-v4.13.0-linux-arm64.AppImage"
-        size: 192915976
-        sha256pre: "65d58759196e4f66"
-      "843007734":
-        name: "meshchatx-desktop-arm64.rpm"
-        size: 5231507
-        sha256pre: "d305661b4945f22b"
-      "843007829":
-        name: "meshchatx-desktop-arm64.deb"
-        size: 5153276
-        sha256pre: "05e38d7ce32f6c22"
-      "843007933":
-        name: "ReticulumMeshChatX-v4.13.0-win32-amd64-installer.exe"
-        size: 106161622
-        sha256pre: "77e843483a3c8b60"
-      "843008235":
-        name: "meshchatx-py315-linux-x64.pyz"
-        size: 67357923
-        sha256pre: "811c3fdb7d6d094a"
-      "843008463":
-        name: "reticulum_meshchatx-4.13.0-py3-none-any.whl"
-        size: 24531676
-        sha256pre: "47d405826a46f936"
-      "843008646":
-        name: "meshchatx-desktop-x64.rpm"
-        size: 5762404
-        sha256pre: "a6f47d422f4b735d"
-      "843008721":
-        name: "ReticulumMeshChatX-v4.13.0-mac-x64.dmg.cosign.bundle"
-        size: 2582
-        sha256pre: "cc8062ad5ac54977"
-      "843008795":
-        name: "ReticulumMeshChat-v4.13.0-win32-amd64.zip.cosign.bundle"
-        size: 2590
-        sha256pre: "9521fdf5a9110043"
-      "843008884":
-        name: "meshchatx-android-flatpak-nightly-2026.12.06-b1b43786.intoto.jsonl"
-        size: 23811
-        sha256pre: "f5c376f3b38fc657"
-      "843008981":
-        name: "meshchatx-linux-nightly-2026.12.06-b1b43786.intoto.jsonl"
-        size: 25707
-        sha256pre: "0cac78508d3a0150"
-      "843009056":
-        name: "MeshChatX-nightly-2026.12.06-b1b43786.json"
-        size: 1626
-        sha256pre: "333d8cc6396b51e9"
-      "843009128":
-        name: "ReticulumMeshChat-v4.13.0-win32-amd64.zip"
-        size: 103867981
-        sha256pre: "0368e2741b80920d"
-      "843009418":
-        name: "MeshChatX-nightly-2026.12.06-b1b43786.torrent"
-        size: 7940
-        sha256pre: "71043c223297df0c"
-      "843009494":
-        name: "meshchatx-py311-linux-x64.pyz"
-        size: 69588923
-        sha256pre: "f0f6fa496df8cb51"
-      "843009653":
-        name: "meshchatx-py315-linux-arm64.pyz"
-        size: 65817134
-        sha256pre: "4c647052a37ba7d8"
   "471667563":
     tag: "v4.13.0"
     published_at: "2026-12-07T01:36:52Z"
@@ -722,229 +617,366 @@ releases:
         name: "meshchatx-py315-linux-arm64.pyz"
         size: 65817055
         sha256pre: "1920f61846356b95"
-  "474480332":
-    tag: "nightly-2026.12.08-85dcedda"
-    published_at: "2026-12-08T23:45:35Z"
+  "500014323":
+    tag: "nightly-2026.12.27-0ec15e23"
+    published_at: "2026-12-27T21:17:42Z"
     prerelease: true
     assets:
-      "852827885":
-        name: "meshchatx-frontend.zip"
-        size: 49087335
-        sha256pre: "c69746d88ca88393"
-      "852828002":
-        name: "ReticulumMeshChatX-v5.0.0-mac-x64.dmg"
-        size: 141038622
-        sha256pre: "abf43da695892190"
-      "852828241":
-        name: "sbom.cyclonedx.json"
-        size: 650954
-        sha256pre: "5a5135730b389bc8"
-      "852828308":
-        name: "reticulum-meshchatx-testing.flatpak"
-        size: 86246272
-        sha256pre: "bc5102cdcc2a0909"
-      "852828475":
-        name: "ReticulumMeshChatX-v5.0.0-linux-arm64.AppImage"
-        size: 192977416
-        sha256pre: "b44cddd25679f887"
-      "852828832":
-        name: "openvex.json"
-        size: 346
-        sha256pre: "d6aa027853ecbc97"
-      "852828875":
+      "954476164":
+        name: "meshchatx-desktop-arm64.rpm"
+        size: 5232930
+        sha256pre: "39ea1cb9c6986a01"
+      "954476847":
+        name: "meshchatx-linux-nightly-2026.12.27-0ec15e23.intoto.jsonl"
+        size: 25452
+        sha256pre: "ce88479d8598f5ba"
+      "954476935":
+        name: "meshchatx-android-flatpak-nightly-2026.12.27-0ec15e23.intoto.jsonl"
+        size: 23508
+        sha256pre: "106d633556bdc8db"
+      "954476987":
+        name: "meshchatx-desktop-x64.rpm"
+        size: 5797448
+        sha256pre: "1b09cd6e43e045e9"
+      "954477775":
+        name: "meshchatx-py315-linux-x64.pyz"
+        size: 67968908
+        sha256pre: "d354abe3d1bcb03b"
+      "954478152":
+        name: "meshchatx-py315-linux-arm64.pyz"
+        size: 66397378
+        sha256pre: "229d9eb786f7df0f"
+      "954479631":
+        name: "ReticulumMeshChatX-v5.0.0-linux-x64.AppImage"
+        size: 195152376
+        sha256pre: "78eccec9a3872146"
+      "954480291":
         name: "ReticulumMeshChatX-v5.0.0-mac-x64.dmg.cosign.bundle"
         size: 2586
-        sha256pre: "e8251ff124883777"
-      "852828935":
-        name: "ReticulumMeshChatX-v5.0.0-mac-universal.dmg"
-        size: 156781194
-        sha256pre: "bca5bbb7af9a51dd"
-      "852829213":
-        name: "meshchatx-py311-linux-arm64.pyz"
-        size: 67584030
-        sha256pre: "ed91b5dc1612a9d0"
-      "852829444":
-        name: "MeshChatX-nightly-2026.12.08-85dcedda.json"
-        size: 1623
-        sha256pre: "d18d9930cf6e6357"
-      "852829538":
+        sha256pre: "7c4033c9d12f832e"
+      "954480393":
         name: "meshchatx-desktop-x64.deb"
-        size: 5700098
-        sha256pre: "cc8eae566efb8fe5"
-      "852829606":
-        name: "meshchatx-desktop-arm64.rpm"
-        size: 5231506
-        sha256pre: "3bbe74188116536c"
-      "852829668":
+        size: 5729134
+        sha256pre: "f69eb709f77328e2"
+      "954481236":
+        name: "meshchatx-frontend.zip"
+        size: 49385253
+        sha256pre: "61e12cde7ddc6d93"
+      "954482673":
         name: "meshchatx-desktop-arm64.deb"
-        size: 5153836
-        sha256pre: "0cb7b8a55e878931"
-      "852829738":
+        size: 5171234
+        sha256pre: "b859692f5e73ac94"
+      "954483393":
+        name: "ReticulumMeshChat-v5.0.0-win32-amd64.zip"
+        size: 104413402
+        sha256pre: "ed33126d3387e132"
+      "954483785":
+        name: "ReticulumMeshChatX-v5.0.0-win32-amd64-installer.exe"
+        size: 106672713
+        sha256pre: "2065100ea8fbfa45"
+      "954485417":
+        name: "reticulum_meshchatx-5.0.0-py3-none-any.whl"
+        size: 24938513
+        sha256pre: "e4d2b67e30276387"
+      "954485682":
+        name: "sbom.cyclonedx.json"
+        size: 641645
+        sha256pre: "3e69d4214211f8b2"
+      "954485798":
+        name: "meshchatx-py311-linux-x64.pyz"
+        size: 70192256
+        sha256pre: "b0fd137cee5d4856"
+      "954486120":
         name: "ReticulumMeshChatX-v5.0.0-win32-amd64-installer.exe.cosign.bundle"
         size: 2606
-        sha256pre: "886ad9a5a3598add"
-      "852829833":
-        name: "meshchatx-py315-linux-x64.pyz"
-        size: 67375987
-        sha256pre: "9a645592dc7463aa"
-      "852830021":
-        name: "ReticulumMeshChatX-v5.0.0-android-universal.apk"
-        size: 140604368
-        sha256pre: "ae657e3e9c1a6519"
-      "852830249":
-        name: "ReticulumMeshChat-v5.0.0-win32-amd64.zip"
-        size: 103915495
-        sha256pre: "dc150b9ec49e73d1"
-      "852830401":
-        name: "meshchatx-desktop-x64.rpm"
-        size: 5760162
-        sha256pre: "849ac238c053f273"
-      "852830471":
-        name: "ReticulumMeshChatX-v5.0.0-mac-universal.dmg.cosign.bundle"
-        size: 2590
-        sha256pre: "366b0c4abaf1c1be"
-      "852830545":
-        name: "reticulum_meshchatx-5.0.0-py3-none-any.whl"
-        size: 24549729
-        sha256pre: "9632fd2411ed265b"
-      "852830863":
-        name: "ReticulumMeshChat-v5.0.0-win32-amd64.zip.cosign.bundle"
-        size: 2590
-        sha256pre: "b7d451d83a998a63"
-      "852830935":
-        name: "MeshChatX-nightly-2026.12.08-85dcedda.torrent"
-        size: 7957
-        sha256pre: "51139b67de2e8ad4"
-      "852830987":
-        name: "meshchatx-linux-nightly-2026.12.08-85dcedda.intoto.jsonl"
-        size: 25735
-        sha256pre: "b69b82888f3aa3c9"
-      "852831032":
-        name: "meshchatx-android-flatpak-nightly-2026.12.08-85dcedda.intoto.jsonl"
-        size: 23795
-        sha256pre: "70dd69bbf4b0b494"
-      "852831077":
-        name: "ReticulumMeshChatX-v5.0.0-win32-amd64-installer.exe"
-        size: 106214607
-        sha256pre: "090c84eaf11bb63d"
-      "852831322":
-        name: "meshchatx-desktop-nightly-2026.12.08-85dcedda.intoto.jsonl"
-        size: 24275
-        sha256pre: "9d4bc76c640e63ae"
-      "852831385":
-        name: "meshchatx-py311-linux-x64.pyz"
-        size: 69606989
-        sha256pre: "37dfb822886bbc24"
-      "852831609":
-        name: "ReticulumMeshChatX-v5.0.0-linux-x64.AppImage"
-        size: 194910712
-        sha256pre: "a2cd4ac68f3d2463"
-      "852831928":
-        name: "meshchatx-py315-linux-arm64.pyz"
-        size: 65835206
-        sha256pre: "44b6cee77786deee"
-  "492021392":
-    tag: "nightly-2026.12.21-3b1890eb"
-    published_at: "2026-12-21T23:47:34Z"
-    prerelease: true
-    assets:
-      "918503077":
-        name: "meshchatx-desktop-arm64.rpm"
-        size: 5232934
-        sha256pre: "e904d0003a26e3f2"
-      "918503224":
-        name: "meshchatx-linux-nightly-2026.12.21-3b1890eb.intoto.jsonl"
-        size: 25684
-        sha256pre: "04a44fe556938bc2"
-      "918503292":
-        name: "meshchatx-desktop-x64.rpm"
-        size: 5797452
-        sha256pre: "050ac82ed7ab2a6a"
-      "918503414":
-        name: "meshchatx-py315-linux-x64.pyz"
-        size: 67793590
-        sha256pre: "5a06773fbf05f7db"
-      "918503673":
-        name: "meshchatx-py315-linux-arm64.pyz"
-        size: 66222052
-        sha256pre: "4871386e25e4499a"
-      "918503896":
-        name: "ReticulumMeshChatX-v5.0.0-linux-x64.AppImage"
-        size: 194988536
-        sha256pre: "9c5735a54dba84f9"
-      "918504363":
-        name: "ReticulumMeshChatX-v5.0.0-mac-x64.dmg.cosign.bundle"
-        size: 2582
-        sha256pre: "5d54ac273207e471"
-      "918504448":
-        name: "meshchatx-desktop-x64.deb"
-        size: 5729132
-        sha256pre: "0b8179c1e0187c68"
-      "918504581":
-        name: "meshchatx-frontend.zip"
-        size: 49240663
-        sha256pre: "44da533fbda4d436"
-      "918504854":
-        name: "meshchatx-desktop-arm64.deb"
-        size: 5171238
-        sha256pre: "9d8b36e0f0e0393c"
-      "918505006":
-        name: "MeshChatX-nightly-2026.12.21-3b1890eb.json"
-        size: 1623
-        sha256pre: "66fbaeacbc4ad69f"
-      "918505112":
-        name: "reticulum_meshchatx-5.0.0-py3-none-any.whl"
-        size: 24766943
-        sha256pre: "6bf0c0d03ae46c42"
-      "918505260":
-        name: "sbom.cyclonedx.json"
-        size: 638857
-        sha256pre: "4ad70c13f8edf263"
-      "918505392":
-        name: "meshchatx-py311-linux-x64.pyz"
-        size: 70016936
-        sha256pre: "9aafdcff3aad79c7"
-      "918505602":
+        sha256pre: "5a63f185ddb786bf"
+      "954486211":
         name: "meshchatx-py311-linux-arm64.pyz"
-        size: 67954490
-        sha256pre: "9b31f2735574ac4f"
-      "918505793":
+        size: 68129818
+        sha256pre: "89cd5feacd5c9f49"
+      "954487503":
         name: "ReticulumMeshChatX-v5.0.0-linux-arm64.AppImage"
-        size: 193079816
-        sha256pre: "488d05a4dc7e004a"
-      "918506291":
+        size: 193243656
+        sha256pre: "843b886ea4713c99"
+      "954487993":
         name: "ReticulumMeshChatX-v5.0.0-mac-universal.dmg.cosign.bundle"
         size: 2590
-        sha256pre: "e63e5d74e18d073a"
-      "918506388":
+        sha256pre: "bd9c5d4455731112"
+      "954488089":
+        name: "meshchatx-desktop-nightly-2026.12.27-0ec15e23.intoto.jsonl"
+        size: 24004
+        sha256pre: "1fffb2a72d06e6b8"
+      "954488275":
         name: "ReticulumMeshChatX-v5.0.0-mac-x64.dmg"
-        size: 137540086
-        sha256pre: "faec3877c1494ade"
-      "918507159":
-        name: "meshchatx-desktop-nightly-2026.12.21-3b1890eb.intoto.jsonl"
-        size: 23972
-        sha256pre: "c332c3c41461d01d"
-      "918507262":
+        size: 138305030
+        sha256pre: "27f3b7ebe0bb1800"
+      "954489737":
+        name: "MeshChatX-nightly-2026.12.27-0ec15e23.json"
+        size: 1623
+        sha256pre: "bcd00c5c9970d451"
+      "954489842":
         name: "reticulum-meshchatx-testing.flatpak"
-        size: 86040256
-        sha256pre: "c69c805384c45ddd"
-      "918507603":
+        size: 86259336
+        sha256pre: "f66bb5b4c9bdc6e0"
+      "954490238":
         name: "ReticulumMeshChatX-v5.0.0-android-universal.apk"
-        size: 141861622
-        sha256pre: "4ca1d1aea059d012"
-      "918507903":
-        name: "MeshChatX-nightly-2026.12.21-3b1890eb.torrent"
-        size: 7977
-        sha256pre: "112760221769bf96"
-      "918507986":
-        name: "meshchatx-android-flatpak-nightly-2026.12.21-3b1890eb.intoto.jsonl"
-        size: 23748
-        sha256pre: "936f9f04a7840c6d"
-      "918508065":
+        size: 142058230
+        sha256pre: "fb1439334021fa77"
+      "954490908":
+        name: "ReticulumMeshChat-v5.0.0-win32-amd64.zip.cosign.bundle"
+        size: 2586
+        sha256pre: "eab549e119f4b1cc"
+      "954491019":
         name: "openvex.json"
         size: 346
         sha256pre: "d6aa027853ecbc97"
-      "918508161":
+      "954491093":
         name: "ReticulumMeshChatX-v5.0.0-mac-universal.dmg"
-        size: 153523389
-        sha256pre: "40e0da82402ee838"
+        size: 157037476
+        sha256pre: "0cec167ea2caf06a"
+      "954491591":
+        name: "MeshChatX-nightly-2026.12.27-0ec15e23.torrent"
+        size: 7977
+        sha256pre: "f5a75fba6de7a577"
+  "500240428":
+    tag: "nightly-2026.12.28-9fad1bf6"
+    published_at: "2026-12-28T02:09:41Z"
+    prerelease: true
+    assets:
+      "955632135":
+        name: "meshchatx-desktop-arm64.rpm"
+        size: 5231394
+        sha256pre: "6d485cee8ab66440"
+      "955632358":
+        name: "meshchatx-desktop-x64.rpm"
+        size: 5774522
+        sha256pre: "310e15ba4b2064e2"
+      "955632620":
+        name: "meshchatx-py315-linux-x64.pyz"
+        size: 67996137
+        sha256pre: "a79a239c27d05250"
+      "955632949":
+        name: "meshchatx-py315-linux-arm64.pyz"
+        size: 66424600
+        sha256pre: "aef25d485e793c11"
+      "955633555":
+        name: "ReticulumMeshChatX-v5.0.0-linux-x64.AppImage"
+        size: 195160568
+        sha256pre: "020de537b62f7bb8"
+      "955634174":
+        name: "ReticulumMeshChatX-v5.0.0-mac-x64.dmg.cosign.bundle"
+        size: 2586
+        sha256pre: "b1eca84ebb948c4b"
+      "955634301":
+        name: "meshchatx-desktop-x64.deb"
+        size: 5727874
+        sha256pre: "7d475515f2c0dd8e"
+      "955634968":
+        name: "meshchatx-linux-nightly-2026.12.28-9fad1bf6.intoto.jsonl"
+        size: 25660
+        sha256pre: "903ee79b2ff38f3a"
+      "955635099":
+        name: "meshchatx-frontend.zip"
+        size: 49405302
+        sha256pre: "44dd7be428f0cc91"
+      "955635369":
+        name: "meshchatx-desktop-arm64.deb"
+        size: 5170290
+        sha256pre: "c60df276071b545a"
+      "955638088":
+        name: "ReticulumMeshChat-v5.0.0-win32-amd64.zip"
+        size: 104454272
+        sha256pre: "46caea672f277bee"
+      "955639087":
+        name: "meshchatx-android-flatpak-nightly-2026.12.28-9fad1bf6.intoto.jsonl"
+        size: 23524
+        sha256pre: "076b13eb8ae12c4f"
+      "955639223":
+        name: "ReticulumMeshChatX-v5.0.0-win32-amd64-installer.exe"
+        size: 106706197
+        sha256pre: "3638d5fa3a5d167b"
+      "955640725":
+        name: "reticulum_meshchatx-5.0.0-py3-none-any.whl"
+        size: 24965480
+        sha256pre: "4ad67f8448a2ed5c"
+      "955640943":
+        name: "sbom.cyclonedx.json"
+        size: 641645
+        sha256pre: "63b8d98362fddb64"
+      "955641074":
+        name: "meshchatx-py311-linux-x64.pyz"
+        size: 70219487
+        sha256pre: "f376c132e7a1499a"
+      "955641430":
+        name: "ReticulumMeshChatX-v5.0.0-win32-amd64-installer.exe.cosign.bundle"
+        size: 2602
+        sha256pre: "be72a00259989efb"
+      "955641537":
+        name: "meshchatx-py311-linux-arm64.pyz"
+        size: 68157044
+        sha256pre: "d81b13aa599fade5"
+      "955642624":
+        name: "ReticulumMeshChatX-v5.0.0-linux-arm64.AppImage"
+        size: 193255944
+        sha256pre: "ee1ebc689ec90eb8"
+      "955643220":
+        name: "ReticulumMeshChatX-v5.0.0-mac-universal.dmg.cosign.bundle"
+        size: 2594
+        sha256pre: "3b32dca7f062fe82"
+      "955643297":
+        name: "meshchatx-desktop-nightly-2026.12.28-9fad1bf6.intoto.jsonl"
+        size: 24304
+        sha256pre: "364334a783fc2473"
+      "955643391":
+        name: "ReticulumMeshChatX-v5.0.0-mac-x64.dmg"
+        size: 139781869
+        sha256pre: "33e941a7a4002aad"
+      "955643877":
+        name: "MeshChatX-nightly-2026.12.28-9fad1bf6.json"
+        size: 1623
+        sha256pre: "646b980e7e3e8599"
+      "955643950":
+        name: "reticulum-meshchatx-testing.flatpak"
+        size: 86450208
+        sha256pre: "69d092b02fac1a0e"
+      "955644259":
+        name: "ReticulumMeshChatX-v5.0.0-android-universal.apk"
+        size: 142177014
+        sha256pre: "4c3ad4b0b0ee87b4"
+      "955644670":
+        name: "ReticulumMeshChat-v5.0.0-win32-amd64.zip.cosign.bundle"
+        size: 2586
+        sha256pre: "cb1a9d2c272b9081"
+      "955644787":
+        name: "openvex.json"
+        size: 346
+        sha256pre: "d6aa027853ecbc97"
+      "955644881":
+        name: "ReticulumMeshChatX-v5.0.0-mac-universal.dmg"
+        size: 157562682
+        sha256pre: "86645f5407a8f046"
+      "955646123":
+        name: "MeshChatX-nightly-2026.12.28-9fad1bf6.torrent"
+        size: 7977
+        sha256pre: "cd412e20dab46aa3"
+  "501326269":
+    tag: "nightly-2026.12.28-b24da35b"
+    published_at: "2026-12-28T18:59:10Z"
+    prerelease: true
+    assets:
+      "960288110":
+        name: "meshchatx-desktop-arm64.rpm"
+        size: 5231394
+        sha256pre: "aefb6d1ece1416a8"
+      "960288239":
+        name: "meshchatx-desktop-x64.rpm"
+        size: 5774573
+        sha256pre: "62fd9268ddd519a8"
+      "960288451":
+        name: "meshchatx-py315-linux-x64.pyz"
+        size: 67998677
+        sha256pre: "46403d2ee937b6bf"
+      "960288813":
+        name: "meshchatx-py315-linux-arm64.pyz"
+        size: 66427143
+        sha256pre: "eaeafb0dd43f7c3b"
+      "960290110":
+        name: "meshchatx-android-flatpak-nightly-2026.12.28-b24da35b.intoto.jsonl"
+        size: 23860
+        sha256pre: "897fbe87b5d52ae2"
+      "960290224":
+        name: "ReticulumMeshChatX-v5.0.0-linux-x64.AppImage"
+        size: 195164664
+        sha256pre: "2b75e45b66122ce8"
+      "960291477":
+        name: "ReticulumMeshChatX-v5.0.0-mac-x64.dmg.cosign.bundle"
+        size: 2586
+        sha256pre: "266c677b8ae8a108"
+      "960291586":
+        name: "meshchatx-desktop-x64.deb"
+        size: 5727872
+        sha256pre: "47922c14f44a7b69"
+      "960291697":
+        name: "meshchatx-frontend.zip"
+        size: 49405363
+        sha256pre: "8ff300b9e695de75"
+      "960291950":
+        name: "meshchatx-desktop-arm64.deb"
+        size: 5170304
+        sha256pre: "5e3b29d78ce16946"
+      "960292070":
+        name: "ReticulumMeshChat-v5.0.0-win32-amd64.zip"
+        size: 104458922
+        sha256pre: "1a1d1f0fbe467b37"
+      "960293507":
+        name: "MeshChatX-nightly-2026.12.28-b24da35b.torrent"
+        size: 7977
+        sha256pre: "777ada7bad115b6b"
+      "960293603":
+        name: "meshchatx-linux-nightly-2026.12.28-b24da35b.intoto.jsonl"
+        size: 25552
+        sha256pre: "657aa20cfe86149f"
+      "960293697":
+        name: "ReticulumMeshChatX-v5.0.0-win32-amd64-installer.exe"
+        size: 106710999
+        sha256pre: "96c2123fd980beee"
+      "960294969":
+        name: "reticulum_meshchatx-5.0.0-py3-none-any.whl"
+        size: 24968002
+        sha256pre: "f6197e4da926351b"
+      "960295918":
+        name: "sbom.cyclonedx.json"
+        size: 641645
+        sha256pre: "65fc76fe95fa35d7"
+      "960296138":
+        name: "meshchatx-py311-linux-x64.pyz"
+        size: 70222026
+        sha256pre: "3f47027c65b7bd63"
+      "960297219":
+        name: "ReticulumMeshChatX-v5.0.0-win32-amd64-installer.exe.cosign.bundle"
+        size: 2602
+        sha256pre: "873c71c84190aadb"
+      "960297319":
+        name: "meshchatx-py311-linux-arm64.pyz"
+        size: 68159583
+        sha256pre: "816612c23acfcacc"
+      "960297582":
+        name: "ReticulumMeshChatX-v5.0.0-linux-arm64.AppImage"
+        size: 193260040
+        sha256pre: "ad40647b6762daf8"
+      "960298229":
+        name: "ReticulumMeshChatX-v5.0.0-mac-universal.dmg.cosign.bundle"
+        size: 2594
+        sha256pre: "83fcc104d203594b"
+      "960298381":
+        name: "MeshChatX-nightly-2026.12.28-b24da35b.json"
+        size: 1623
+        sha256pre: "80ff5827c792b3ba"
+      "960298461":
+        name: "ReticulumMeshChatX-v5.0.0-mac-x64.dmg"
+        size: 138501449
+        sha256pre: "bd91c3a2a468bcf1"
+      "960299932":
+        name: "meshchatx-desktop-nightly-2026.12.28-b24da35b.intoto.jsonl"
+        size: 23868
+        sha256pre: "41625b0642bc3dc0"
+      "960300055":
+        name: "reticulum-meshchatx-testing.flatpak"
+        size: 86255976
+        sha256pre: "a4bf2508107171b7"
+      "960300349":
+        name: "ReticulumMeshChatX-v5.0.0-android-universal.apk"
+        size: 133100278
+        sha256pre: "705a1076e262099e"
+      "960304510":
+        name: "ReticulumMeshChat-v5.0.0-win32-amd64.zip.cosign.bundle"
+        size: 2586
+        sha256pre: "02ac2a42356036a8"
+      "960304661":
+        name: "openvex.json"
+        size: 346
+        sha256pre: "d6aa027853ecbc97"
+      "960304787":
+        name: "ReticulumMeshChatX-v5.0.0-mac-universal.dmg"
+        size: 158466908
+        sha256pre: "5664a0884328e9b4"
