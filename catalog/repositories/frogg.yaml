@@ -4,989 +4,387 @@ repository: "frogg-app/frogg"
 observation: "apps"
 history_complete: false
 releases:
-  "483793107":
-    tag: "v1.7.3"
-    title: "frogg 1.7.3"
-    published_at: "2026-12-15T21:36:00Z"
+  "505410936":
+    tag: "worker-feed"
+    title: "Frogg Worker feed"
+    published_at: "2026-12-31T13:42:49Z"
     prerelease: false
     assets:
-      "886846630":
-        name: "install.sh"
-        size: 39906
-        sha256pre: "c1e880b874fa53ac"
-      "886846708":
-        name: "uninstall.sh"
-        size: 5001
-        sha256pre: "e837ab1f1ec490a9"
-      "886846800":
-        name: "install-docker.sh"
-        size: 9488
-        sha256pre: "592a861109a75aae"
-      "886846877":
-        name: "uninstall-docker.sh"
-        size: 1439
-        sha256pre: "5977b3d6e7c3cdef"
-      "886882683":
-        name: "frogg-daemon-1.7.3-linux-arm64.tar.gz.sha256"
-        size: 104
-        sha256pre: "1b813e71cd150840"
-      "886882792":
-        name: "frogg-1.7.3-linux-arm64-daemon.tar.gz"
-        size: 202295760
-        sha256pre: "dd6e13c13d5681f0"
-      "886882827":
-        name: "frogg-daemon-1.7.3-win-x64.zip.sha256"
-        size: 97
-        sha256pre: "217fbbafd533095e"
-      "886882921":
-        name: "frogg-1.7.3-win-x64-daemon.zip"
-        size: 205776545
-        sha256pre: "d6372a3fb6e726e1"
-      "886883388":
-        name: "frogg-daemon-1.7.3-linux-x64.tar.gz.sha256"
-        size: 102
-        sha256pre: "89f5eb9037f2ff56"
-      "886883476":
-        name: "frogg-daemon-1.7.3-linux-arm64.tar.gz"
-        size: 202295760
-        sha256pre: "dd6e13c13d5681f0"
-      "886883506":
-        name: "frogg-1.7.3-linux-x86_64-daemon.tar.gz.sha256"
-        size: 105
-        sha256pre: "a60616088c7d7628"
-      "886883630":
-        name: "frogg-1.7.3-linux-x86_64-daemon.tar.gz"
-        size: 200933096
-        sha256pre: "879b28b76f050bf6"
-      "886883722":
-        name: "frogg-1.7.3-win-x64-daemon.zip.sha256"
-        size: 97
-        sha256pre: "c2c36c102cff42c7"
-      "886883820":
-        name: "frogg-daemon-1.7.3-win-x64.zip"
-        size: 205776545
-        sha256pre: "d6372a3fb6e726e1"
-      "886884080":
-        name: "frogg-1.7.3-linux-arm64-daemon.tar.gz.sha256"
-        size: 104
-        sha256pre: "ea0d0a8b174cdeef"
-      "886884293":
-        name: "frogg-daemon-1.7.3-linux-x64.tar.gz"
-        size: 200933096
-        sha256pre: "879b28b76f050bf6"
-      "886884836":
-        name: "frogg-1.7.3-linux-amd64.deb"
-        size: 108356600
-        sha256pre: "adbdb28ad139ad61"
-      "886884874":
-        name: "frogg-daemon-1.7.3-win-arm64.zip"
-        size: 187375382
-        sha256pre: "3163f97e5dbfba77"
-      "886885311":
-        name: "frogg-1.7.3-linux-x64.tar.gz"
-        size: 129081666
-        sha256pre: "0aad99213382dd35"
-      "886885415":
-        name: "frogg-1.7.3-win-arm64-daemon.zip.sha256"
-        size: 99
-        sha256pre: "0cff021d3a7abd19"
-      "886885511":
-        name: "frogg-1.7.3-win-arm64-daemon.zip"
-        size: 187375382
-        sha256pre: "3163f97e5dbfba77"
-      "886885685":
-        name: "frogg-1.7.3-linux-x86_64.AppImage"
-        size: 135310428
-        sha256pre: "297dcc77fa6e3689"
-      "886886135":
-        name: "frogg-daemon-1.7.3-win-arm64.zip.sha256"
-        size: 99
-        sha256pre: "2634c88398333afa"
-      "886886243":
-        name: "frogg-1.7.3-mac-arm64.dmg"
-        size: 140195031
-        sha256pre: "24d8f5e28c60c2d2"
-      "886886749":
-        name: "frogg-1.7.3-mac-arm64.dmg.blockmap"
-        size: 146446
-        sha256pre: "69e33307be2d8d53"
-      "886886867":
-        name: "frogg-1.7.3-mac-arm64.zip"
-        size: 134806638
-        sha256pre: "b40ac134b0831c0b"
-      "886887395":
-        name: "frogg-1.7.3-mac-arm64.zip.blockmap"
-        size: 141299
-        sha256pre: "d556e3ef871e804a"
-      "886891191":
-        name: "frogg-1.7.3-win-x64-installer.zip"
-        size: 123299411
-        sha256pre: "ca0aed1e8e89d771"
-      "886891668":
-        name: "frogg-1.7.3-win-x64.exe"
-        size: 123363276
-        sha256pre: "6944e6c5cfcf9aef"
-      "886892046":
-        name: "frogg-1.7.3-win-x64.exe.blockmap"
-        size: 128341
-        sha256pre: "b8acd8a7d5422bc0"
-      "886892201":
-        name: "frogg-1.7.3-win-x64.zip"
-        size: 163515954
-        sha256pre: "f4e0e6be33831d08"
-      "886905217":
-        name: "frogg-1.7.3-mac-x64.dmg"
-        size: 144356041
-        sha256pre: "5b1bc072acfca97e"
-      "886906084":
-        name: "frogg-daemon-1.7.3-darwin-arm64.tar.gz"
-        size: 181974731
-        sha256pre: "0e142a6276e14f92"
-      "886906199":
-        name: "frogg-1.7.3-mac-x64.dmg.blockmap"
-        size: 150695
-        sha256pre: "92121d6b0a8e4d46"
-      "886906379":
-        name: "frogg-1.7.3-mac-x64.zip"
-        size: 139018775
-        sha256pre: "3f253858bb05c6e2"
-      "886906765":
-        name: "frogg-daemon-1.7.3-darwin-arm64.tar.gz.sha256"
-        size: 105
-        sha256pre: "b59a6a07e7358c8c"
-      "886906945":
-        name: "frogg-1.7.3-mac-x64.zip.blockmap"
-        size: 146486
-        sha256pre: "1b1849b789b20abe"
-      "886906989":
-        name: "frogg-1.7.3-mac-arm64-daemon.tar.gz"
-        size: 181974731
-        sha256pre: "0e142a6276e14f92"
-      "886909170":
-        name: "frogg-1.7.3-mac-arm64-daemon.tar.gz.sha256"
-        size: 102
-        sha256pre: "e06dc48b19004a9a"
-      "886919992":
-        name: "electron-latest-linux.yml"
-        size: 517
-        sha256pre: "d8a416369e80bc20"
-      "886919995":
-        name: "electron-latest-mac.yml"
-        size: 770
-        sha256pre: "ad85311259dd5bd7"
-      "886919996":
-        name: "electron-latest.yml"
-        size: 497
-        sha256pre: "9a2d22814aae86e0"
-      "886919997":
-        name: "release.json"
-        size: 2042
-        sha256pre: "8e17f3fd59f5b959"
-      "886919998":
-        name: "SHA256SUMS-desktop"
-        size: 1432
-        sha256pre: "98668530bf7ce2d9"
-      "887214879":
-        name: "frogg-1.7.3-android-arm64-v8a-unsigned.apk"
-        size: 134737764
-        sha256pre: "1d726f0361a1f91d"
-      "887254170":
-        name: "frogg-daemon-1.7.3-darwin-x64.tar.gz.sha256"
-        size: 103
-        sha256pre: "a9b6bf6383fc2cfd"
-      "887254279":
-        name: "frogg-1.7.3-mac-x86_64-daemon.tar.gz.sha256"
-        size: 103
-        sha256pre: "cb256c30d1ed3d79"
-      "887254390":
-        name: "frogg-1.7.3-mac-x86_64-daemon.tar.gz"
-        size: 189863705
-        sha256pre: "e075289f8e144bb9"
-      "887254926":
-        name: "frogg-daemon-1.7.3-darwin-x64.tar.gz"
-        size: 189863705
-        sha256pre: "e075289f8e144bb9"
-  "500714190":
-    tag: "v1.8.0-next.43"
-    title: "Frogg Next 1.8.0-next.43"
-    published_at: "2026-12-28T10:51:54Z"
+      "979460881":
+        name: "frogg-worker.json"
+        size: 1551
+        sha256pre: "b0c20f4b8cc6e86b"
+      "979461001":
+        name: "frogg-worker.json.sig"
+        size: 404
+        sha256pre: "4326ada9a6155cb2"
+  "505488838":
+    tag: "worker-v0.8.6"
+    title: "Frogg Worker 0.8.6"
+    published_at: "2026-12-31T14:54:40Z"
+    prerelease: false
+    assets:
+      "978613976":
+        name: "Frogg-Worker-0.8.6-linux-x64.zip"
+        size: 441154972
+        sha256pre: "b3f530060d58e6b0"
+      "978613977":
+        name: "Frogg-Worker-0.8.6-linux-x64.zip.sig"
+        size: 424
+        sha256pre: "c97b4bfe6f8bf318"
+      "978613979":
+        name: "Frogg-Worker-0.8.6-windows-x64.zip"
+        size: 582592226
+        sha256pre: "177e086c36fa2b3d"
+      "978613980":
+        name: "Frogg-Worker-0.8.6-windows-x64.zip.sig"
+        size: 428
+        sha256pre: "b7fdb07747867887"
+  "505508874":
+    tag: "worker-v0.8.7"
+    title: "Frogg Worker 0.8.7"
+    published_at: "2026-12-31T15:13:20Z"
+    prerelease: false
+    assets:
+      "978699582":
+        name: "Frogg-Worker-0.8.7-linux-x64.zip"
+        size: 441595235
+        sha256pre: "64460346e5985691"
+      "978699584":
+        name: "Frogg-Worker-0.8.7-windows-x64.zip.sig"
+        size: 428
+        sha256pre: "365d859e9e3a96d1"
+      "978699587":
+        name: "Frogg-Worker-0.8.7-windows-x64.zip"
+        size: 582592450
+        sha256pre: "2f6e95a143965934"
+      "978699592":
+        name: "Frogg-Worker-0.8.7-linux-x64.zip.sig"
+        size: 424
+        sha256pre: "1e1609e6dfbb1d97"
+  "505513788":
+    tag: "v1.8.0-next.58"
+    title: "Frogg Next 1.8.0-next.58"
+    published_at: "2026-12-31T15:20:17Z"
     prerelease: true
     assets:
-      "957865391":
+      "978721546":
         name: "install.sh"
-        size: 32971
-        sha256pre: "f5f28cb3961ad05b"
-      "957865498":
+        size: 34089
+        sha256pre: "08fd013e8a0d2714"
+      "978721626":
         name: "uninstall.sh"
         size: 5138
         sha256pre: "6e4c67fef770a00a"
-      "957865647":
+      "978721701":
         name: "install-docker.sh"
         size: 9466
         sha256pre: "e337d2991a04a924"
-      "957865773":
+      "978721766":
         name: "uninstall-docker.sh"
         size: 1429
         sha256pre: "2fd261398ffe76ea"
-      "957868170":
-        name: "Frogg-Next-1.8.0-next.43-linux-x64.AppImage"
-        size: 88394232
-        sha256pre: "d7ef655992b56581"
-      "957868626":
-        name: "frogg-next-daemon-1.8.0-next.43-linux-x64.tar.gz"
-        size: 225640327
-        sha256pre: "2533b2cae7da528b"
-      "957869139":
-        name: "frogg-next-daemon-1.8.0-next.43-linux-x64.tar.gz.sha256"
-        size: 115
-        sha256pre: "d63040af0eb0d67d"
-      "957869176":
-        name: "Frogg-Next-1.8.0-next.43-linux-x86_64.deb"
-        size: 10163966
-        sha256pre: "332a25f3c0514344"
-      "957869300":
-        name: "Frogg-Next-1.8.0-next.43-linux-x64.AppImage.sig"
+      "978724378":
+        name: "frogg-next-daemon-1.8.0-next.58-linux-arm64.tar.gz"
+        size: 226899912
+        sha256pre: "e3b3ccacc7bdc9e5"
+      "978725247":
+        name: "frogg-next-daemon-1.8.0-next.58-linux-arm64.tar.gz.sha256"
+        size: 117
+        sha256pre: "f9039383b046d21a"
+      "978725324":
+        name: "frogg-next-daemon-1.8.0-next.58-linux-x64.tar.gz"
+        size: 226768106
+        sha256pre: "2c63061473ada6a4"
+      "978725698":
+        name: "Frogg-Next-1.8.0-next.58-linux-x64.AppImage"
+        size: 88676856
+        sha256pre: "645b55ef64bcd458"
+      "978725977":
+        name: "Frogg-Next-1.8.0-next.58-linux-x86_64.deb"
+        size: 10473764
+        sha256pre: "44380d6151918f52"
+      "978726150":
+        name: "Frogg-Next-1.8.0-next.58-linux-x64.AppImage.sig"
         size: 464
-        sha256pre: "bd504df3944a7ee5"
-      "957869375":
+        sha256pre: "e89227b7e7d7126b"
+      "978726263":
         name: "frogg-next-latest-linux.yml"
         size: 390
-        sha256pre: "39c322b209d5eff5"
-      "957869620":
-        name: "frogg-next-daemon-1.8.0-next.43-linux-arm64.tar.gz"
-        size: 225816068
-        sha256pre: "775ed62b2bca3fe5"
-      "957870426":
-        name: "frogg-next-daemon-1.8.0-next.43-linux-arm64.tar.gz.sha256"
-        size: 117
-        sha256pre: "dafda92000aaaa32"
-      "957874137":
-        name: "Frogg-Next-1.8.0-next.43-android-universal.apk"
-        size: 75919028
-        sha256pre: "1ce1849c5f1492f5"
-      "957874296":
-        name: "Frogg-Next-1.8.0-next.43-windows-x64.exe"
-        size: 7902707
-        sha256pre: "9929574503e87b42"
-      "957874298":
-        name: "Frogg-Next-1.8.0-next.43-mac-arm64.dmg"
-        size: 10118305
-        sha256pre: "b50295f7f22e417d"
-      "957874492":
-        name: "Frogg-Next-1.8.0-next.43-windows-x64.exe.sig"
+        sha256pre: "4bc24aa69e622a5d"
+      "978728864":
+        name: "frogg-next-daemon-1.8.0-next.58-linux-x64.tar.gz.sha256"
+        size: 115
+        sha256pre: "a0f65320db5d0e20"
+      "978730468":
+        name: "Frogg-Next-1.8.0-next.58-windows-x64.exe"
+        size: 8160416
+        sha256pre: "6f35049ed60ec58f"
+      "978730788":
+        name: "Frogg-Next-1.8.0-next.58-windows-x64.exe.sig"
         size: 460
-        sha256pre: "74a069f7701122b2"
-      "957874505":
-        name: "Frogg-Next-1.8.0-next.43-macos-arm64.app.tar.gz"
-        size: 9506401
-        sha256pre: "56647d9909775b1c"
-      "957874633":
+        sha256pre: "8c37538a94dd3c08"
+      "978730891":
+        name: "Frogg-Next-1.8.0-next.58-android-universal.apk"
+        size: 76836532
+        sha256pre: "eac1e45581e52e7e"
+      "978730903":
         name: "frogg-next-latest.yml"
         size: 383
-        sha256pre: "243036f447d3ce99"
-      "957874681":
-        name: "Frogg-Next-1.8.0-next.43-macos-arm64.app.tar.gz.sig"
+        sha256pre: "89d43f49fffddb3c"
+      "978731463":
+        name: "Frogg-Next-1.8.0-next.58-mac-arm64.dmg"
+        size: 10268035
+        sha256pre: "a31289df05579e2d"
+      "978731751":
+        name: "Frogg-Next-1.8.0-next.58-macos-arm64.app.tar.gz"
+        size: 9697239
+        sha256pre: "87d28224653aafe5"
+      "978732023":
+        name: "Frogg-Next-1.8.0-next.58-macos-arm64.app.tar.gz.sig"
         size: 440
-        sha256pre: "dae7bb21be2c9ad9"
-      "957874823":
+        sha256pre: "9bd701a8a003edd6"
+      "978732107":
         name: "frogg-next-latest-mac.yml"
         size: 380
-        sha256pre: "e2e73a176384a68e"
-      "957875818":
-        name: "Frogg-Next-1.8.0-next.43-SHA256SUMS"
-        size: 1000
-        sha256pre: "f575086097728d48"
-      "957876571":
+        sha256pre: "0a9ab51005680d9a"
+      "978732131":
         name: "release.json"
         size: 793
-        sha256pre: "4e3b6373cb622653"
-      "957877801":
+        sha256pre: "fe02148d1c8dcc80"
+      "978735069":
+        name: "Frogg-Next-1.8.0-next.58-SHA256SUMS"
+        size: 1000
+        sha256pre: "00cd5fefa387288d"
+      "978737103":
         name: "frogg-next-latest.json"
         size: 4029
-        sha256pre: "3ff0d441a8b47ede"
-  "501508804":
-    tag: "v1.8.0-next.44"
-    title: "Frogg Next 1.8.0-next.44"
-    published_at: "2026-12-28T21:41:58Z"
+        sha256pre: "fc6e5719821e56ba"
+  "505542157":
+    tag: "worker-v0.8.8"
+    title: "Frogg Worker 0.8.8"
+    published_at: "2026-12-31T15:44:42Z"
+    prerelease: false
+    assets:
+      "978850181":
+        name: "Frogg-Worker-0.8.8-windows-x64.zip.sig"
+        size: 428
+        sha256pre: "435d2fa77cc7356a"
+      "978850182":
+        name: "Frogg-Worker-0.8.8-linux-x64.zip.sig"
+        size: 424
+        sha256pre: "fe37f864c303a711"
+      "978850183":
+        name: "Frogg-Worker-0.8.8-linux-x64.zip"
+        size: 441637966
+        sha256pre: "451eb3adf9280030"
+      "978850184":
+        name: "Frogg-Worker-0.8.8-windows-x64.zip"
+        size: 582624848
+        sha256pre: "1754369d34fc70e7"
+  "505580206":
+    tag: "v1.8.0-next.59"
+    title: "Frogg Next 1.8.0-next.59"
+    published_at: "2026-12-31T16:22:01Z"
     prerelease: true
     assets:
-      "961031763":
+      "979007387":
         name: "install.sh"
-        size: 32971
-        sha256pre: "f5f28cb3961ad05b"
-      "961031870":
+        size: 34089
+        sha256pre: "08fd013e8a0d2714"
+      "979007489":
         name: "uninstall.sh"
         size: 5138
         sha256pre: "6e4c67fef770a00a"
-      "961031986":
+      "979007593":
         name: "install-docker.sh"
         size: 9466
         sha256pre: "e337d2991a04a924"
-      "961032063":
+      "979007685":
         name: "uninstall-docker.sh"
         size: 1429
         sha256pre: "2fd261398ffe76ea"
-      "961033487":
-        name: "frogg-next-daemon-1.8.0-next.44-linux-x64.tar.gz"
-        size: 225635833
-        sha256pre: "c24e88a173c0bf60"
-      "961033545":
-        name: "frogg-next-daemon-1.8.0-next.44-linux-arm64.tar.gz"
-        size: 225816244
-        sha256pre: "56e042a351dddd28"
-      "961033780":
-        name: "Frogg-Next-1.8.0-next.44-linux-x64.AppImage"
-        size: 88390136
-        sha256pre: "4df2c63b9e187af8"
-      "961034038":
-        name: "Frogg-Next-1.8.0-next.44-linux-x86_64.deb"
-        size: 10163720
-        sha256pre: "237bfa8db173a463"
-      "961034050":
-        name: "frogg-next-daemon-1.8.0-next.44-linux-arm64.tar.gz.sha256"
-        size: 117
-        sha256pre: "456d0adeb06767f4"
-      "961034721":
-        name: "frogg-next-daemon-1.8.0-next.44-linux-x64.tar.gz.sha256"
+      "979009765":
+        name: "Frogg-Next-1.8.0-next.59-linux-x64.AppImage"
+        size: 88672760
+        sha256pre: "42dc7e285b085391"
+      "979009840":
+        name: "frogg-next-daemon-1.8.0-next.59-linux-x64.tar.gz"
+        size: 226750667
+        sha256pre: "9825701aa4bc8b1d"
+      "979010609":
+        name: "frogg-next-daemon-1.8.0-next.59-linux-x64.tar.gz.sha256"
         size: 115
-        sha256pre: "46b8157c3c699c78"
-      "961035067":
-        name: "Frogg-Next-1.8.0-next.44-linux-x64.AppImage.sig"
+        sha256pre: "3b27b5c63a6ad047"
+      "979010791":
+        name: "frogg-next-daemon-1.8.0-next.59-linux-arm64.tar.gz"
+        size: 226901730
+        sha256pre: "5c5d11ace99d09f6"
+      "979011179":
+        name: "Frogg-Next-1.8.0-next.59-linux-x86_64.deb"
+        size: 10473534
+        sha256pre: "4b289e0529bdef60"
+      "979011440":
+        name: "frogg-next-daemon-1.8.0-next.59-linux-arm64.tar.gz.sha256"
+        size: 117
+        sha256pre: "204b1562e9b95a0d"
+      "979012303":
+        name: "Frogg-Next-1.8.0-next.59-linux-x64.AppImage.sig"
         size: 464
-        sha256pre: "56cb7cfbf508ca3f"
-      "961035180":
+        sha256pre: "10540b0346451523"
+      "979012398":
         name: "frogg-next-latest-linux.yml"
         size: 390
-        sha256pre: "f160a58e9188a053"
-      "961039410":
-        name: "Frogg-Next-1.8.0-next.44-windows-x64.exe"
-        size: 7898834
-        sha256pre: "2bd5b35f7f3f2e0b"
-      "961039569":
-        name: "Frogg-Next-1.8.0-next.44-windows-x64.exe.sig"
+        sha256pre: "f43cff56a8b5684d"
+      "979016500":
+        name: "Frogg-Next-1.8.0-next.59-windows-x64.exe"
+        size: 8153757
+        sha256pre: "83cff3f5cd74bac4"
+      "979016668":
+        name: "Frogg-Next-1.8.0-next.59-windows-x64.exe.sig"
         size: 460
-        sha256pre: "bdeaff92314d78f8"
-      "961039629":
+        sha256pre: "0a7170524068ea5a"
+      "979016787":
         name: "frogg-next-latest.yml"
         size: 383
-        sha256pre: "332eb30e93ea429e"
-      "961042021":
+        sha256pre: "1e43ad66a5a4e078"
+      "979016840":
+        name: "Frogg-Next-1.8.0-next.59-android-universal.apk"
+        size: 76836532
+        sha256pre: "301aabc24553665e"
+      "979019198":
         name: "release.json"
         size: 793
-        sha256pre: "1d1cfc83460d6b58"
-      "961064694":
-        name: "Frogg-Next-1.8.0-next.44-android-universal.apk"
-        size: 75919028
-        sha256pre: "9400aedfc189bc6c"
-      "961065562":
-        name: "Frogg-Next-1.8.0-next.44-SHA256SUMS"
+        sha256pre: "f2451c38179aaafb"
+      "979020637":
+        name: "Frogg-Next-1.8.0-next.59-SHA256SUMS"
         size: 663
-        sha256pre: "528107405b6816c3"
-      "961066356":
+        sha256pre: "064346c1c76804ad"
+      "979021336":
         name: "frogg-next-latest.json"
         size: 2775
-        sha256pre: "68cd63eaed9ebc0c"
-  "501833149":
-    tag: "v1.8.0-next.45"
-    title: "Frogg Next 1.8.0-next.45"
-    published_at: "2026-12-29T03:53:02Z"
+        sha256pre: "13940ffebe1ec31c"
+  "505611280":
+    tag: "v1.8.0-next.60"
+    title: "Frogg Next 1.8.0-next.60"
+    published_at: "2026-12-31T16:51:51Z"
     prerelease: true
     assets:
-      "962619644":
+      "979145518":
         name: "install.sh"
-        size: 32971
-        sha256pre: "f5f28cb3961ad05b"
-      "962619740":
+        size: 34089
+        sha256pre: "08fd013e8a0d2714"
+      "979145630":
         name: "uninstall.sh"
         size: 5138
         sha256pre: "6e4c67fef770a00a"
-      "962619847":
+      "979145735":
         name: "install-docker.sh"
         size: 9466
         sha256pre: "e337d2991a04a924"
-      "962619954":
+      "979145836":
         name: "uninstall-docker.sh"
         size: 1429
         sha256pre: "2fd261398ffe76ea"
-      "962621769":
-        name: "frogg-next-daemon-1.8.0-next.45-linux-arm64.tar.gz"
-        size: 225823203
-        sha256pre: "3378ff8762f720df"
-      "962622028":
-        name: "frogg-next-daemon-1.8.0-next.45-linux-x64.tar.gz"
-        size: 225643071
-        sha256pre: "9518d7251af67512"
-      "962622183":
-        name: "Frogg-Next-1.8.0-next.45-linux-x64.AppImage"
-        size: 88394232
-        sha256pre: "bb4796c40918730c"
-      "962622274":
-        name: "frogg-next-daemon-1.8.0-next.45-linux-arm64.tar.gz.sha256"
-        size: 117
-        sha256pre: "b74cae3faf58c68b"
-      "962622464":
-        name: "Frogg-Next-1.8.0-next.45-linux-x86_64.deb"
-        size: 10164830
-        sha256pre: "dfd1018393ae8311"
-      "962622819":
-        name: "Frogg-Next-1.8.0-next.45-linux-x64.AppImage.sig"
+      "979147125":
+        name: "frogg-next-daemon-1.8.0-next.60-linux-x64.tar.gz"
+        size: 226774891
+        sha256pre: "709fa90beda0b882"
+      "979147464":
+        name: "Frogg-Next-1.8.0-next.60-linux-x64.AppImage"
+        size: 88672760
+        sha256pre: "ff9e0fc9203890f3"
+      "979147589":
+        name: "frogg-next-daemon-1.8.0-next.60-linux-arm64.tar.gz"
+        size: 226889243
+        sha256pre: "42606d616da4494c"
+      "979147737":
+        name: "Frogg-Next-1.8.0-next.60-linux-x86_64.deb"
+        size: 10478850
+        sha256pre: "af8fc904a4c08a72"
+      "979147892":
+        name: "Frogg-Next-1.8.0-next.60-linux-x64.AppImage.sig"
         size: 464
-        sha256pre: "656b05e810e39b8a"
-      "962622941":
+        sha256pre: "d455390d29e6ff19"
+      "979147987":
+        name: "Frogg-Next-1.8.0-next.60-linux-x86_64.deb.sig"
+        size: 456
+        sha256pre: "15284a171c6cfee5"
+      "979148090":
         name: "frogg-next-latest-linux.yml"
         size: 390
-        sha256pre: "e2040bd6d90adcc3"
-      "962623451":
-        name: "frogg-next-daemon-1.8.0-next.45-linux-x64.tar.gz.sha256"
-        size: 115
-        sha256pre: "a410daa656cc0662"
-      "962627532":
-        name: "Frogg-Next-1.8.0-next.45-windows-x64.exe"
-        size: 7894645
-        sha256pre: "3da970c9208f24a4"
-      "962627678":
-        name: "Frogg-Next-1.8.0-next.45-windows-x64.exe.sig"
+        sha256pre: "d5e2a2d513bfb885"
+      "979152079":
+        name: "Frogg-Next-1.8.0-next.60-windows-x64.exe"
+        size: 8161720
+        sha256pre: "88146518b3526a1c"
+      "979152197":
+        name: "Frogg-Next-1.8.0-next.60-windows-x64.exe.sig"
         size: 460
-        sha256pre: "0b53eb63beb50269"
-      "962627792":
+        sha256pre: "424c4d2631a4a12b"
+      "979152288":
         name: "frogg-next-latest.yml"
         size: 383
-        sha256pre: "5b0c97abbe7a01da"
-      "962627964":
-        name: "Frogg-Next-1.8.0-next.45-mac-arm64.dmg"
-        size: 10118735
-        sha256pre: "b54645d70a2e1397"
-      "962628134":
-        name: "Frogg-Next-1.8.0-next.45-macos-arm64.app.tar.gz"
-        size: 9507060
-        sha256pre: "3e3906126647bde4"
-      "962628381":
-        name: "Frogg-Next-1.8.0-next.45-macos-arm64.app.tar.gz.sig"
-        size: 440
-        sha256pre: "bf256d45a0c6ef50"
-      "962628479":
-        name: "frogg-next-latest-mac.yml"
-        size: 380
-        sha256pre: "3ea8e725f496b557"
-      "962629304":
+        sha256pre: "1bb9ac9214761c28"
+      "979152394":
+        name: "Frogg-Next-1.8.0-next.60-mac-arm64.dmg"
+        size: 10272413
+        sha256pre: "100413b5c6ae5a98"
+      "979152937":
+        name: "Frogg-Next-1.8.0-next.60-macos-arm64.app.tar.gz"
+        size: 9702942
+        sha256pre: "b13234aef5826896"
+      "979153900":
+        name: "Frogg-Next-1.8.0-next.60-android-universal.apk"
+        size: 76836532
+        sha256pre: "6bfce1a5518a8d27"
+      "979154154":
         name: "release.json"
         size: 793
-        sha256pre: "1d26080dcebfd9bc"
-      "962631543":
-        name: "Frogg-Next-1.8.0-next.45-android-universal.apk"
-        size: 75919028
-        sha256pre: "f6c34ab3bc87475b"
-      "962632540":
-        name: "Frogg-Next-1.8.0-next.45-SHA256SUMS"
-        size: 1000
-        sha256pre: "dcc1a7ea28c93b50"
-      "962633896":
+        sha256pre: "de9c4ec2111db6a8"
+      "979154573":
+        name: "Frogg-Next-1.8.0-next.60-macos-arm64.app.tar.gz.sig"
+        size: 440
+        sha256pre: "25e8082e97b79058"
+      "979154701":
+        name: "frogg-next-latest-mac.yml"
+        size: 380
+        sha256pre: "d475c5bd0cca2979"
+      "979156247":
+        name: "frogg-next-daemon-1.8.0-next.60-linux-x64.tar.gz.sha256"
+        size: 115
+        sha256pre: "932ed4287dc228d5"
+      "979157897":
+        name: "frogg-next-daemon-1.8.0-next.60-linux-arm64.tar.gz.sha256"
+        size: 117
+        sha256pre: "b21ab36c6128f5fa"
+      "979158386":
+        name: "Frogg-Next-1.8.0-next.60-SHA256SUMS"
+        size: 1112
+        sha256pre: "900a4fe3d65798aa"
+      "979160254":
         name: "frogg-next-latest.json"
-        size: 4029
-        sha256pre: "7723c5f875b42cd3"
-  "501904991":
-    tag: "v1.8.0-next.46"
-    title: "Frogg Next 1.8.0-next.46"
-    published_at: "2026-12-29T05:21:54Z"
-    prerelease: true
+        size: 4666
+        sha256pre: "b53a27a41f417e33"
+  "505679436":
+    tag: "worker-v0.8.9"
+    title: "Frogg Worker 0.8.9"
+    published_at: "2026-12-31T18:00:01Z"
+    prerelease: false
     assets:
-      "962991251":
-        name: "install.sh"
-        size: 32971
-        sha256pre: "f5f28cb3961ad05b"
-      "962991352":
-        name: "uninstall.sh"
-        size: 5138
-        sha256pre: "6e4c67fef770a00a"
-      "962991442":
-        name: "install-docker.sh"
-        size: 9466
-        sha256pre: "e337d2991a04a924"
-      "962991546":
-        name: "uninstall-docker.sh"
-        size: 1429
-        sha256pre: "2fd261398ffe76ea"
-      "962993233":
-        name: "frogg-next-daemon-1.8.0-next.46-linux-x64.tar.gz"
-        size: 225791613
-        sha256pre: "2704692b9535ca2b"
-      "962993297":
-        name: "frogg-next-daemon-1.8.0-next.46-linux-arm64.tar.gz"
-        size: 225943340
-        sha256pre: "e2579afdeea48115"
-      "962993488":
-        name: "Frogg-Next-1.8.0-next.46-linux-x64.AppImage"
-        size: 88398328
-        sha256pre: "ba03bc8deb02cee1"
-      "962993688":
-        name: "frogg-next-daemon-1.8.0-next.46-linux-x64.tar.gz.sha256"
-        size: 115
-        sha256pre: "e71a942be65a5dd8"
-      "962993738":
-        name: "Frogg-Next-1.8.0-next.46-linux-x86_64.deb"
-        size: 10184976
-        sha256pre: "bfc1ef5ea8d61d29"
-      "962993953":
-        name: "frogg-next-daemon-1.8.0-next.46-linux-arm64.tar.gz.sha256"
-        size: 117
-        sha256pre: "cb4ed632fc131438"
-      "962994965":
-        name: "Frogg-Next-1.8.0-next.46-linux-x64.AppImage.sig"
-        size: 464
-        sha256pre: "2254b44deeae12f2"
-      "962995066":
-        name: "frogg-next-latest-linux.yml"
-        size: 390
-        sha256pre: "70910bb67ef5ce43"
-      "962999288":
-        name: "Frogg-Next-1.8.0-next.46-mac-arm64.dmg"
-        size: 10127308
-        sha256pre: "15a149a1a3e25ff8"
-      "962999472":
-        name: "Frogg-Next-1.8.0-next.46-macos-arm64.app.tar.gz"
-        size: 9526994
-        sha256pre: "30a039c689d62b50"
-      "962999546":
-        name: "Frogg-Next-1.8.0-next.46-windows-x64.exe"
-        size: 7917212
-        sha256pre: "d5bb40cc66a96f30"
-      "962999591":
-        name: "Frogg-Next-1.8.0-next.46-macos-arm64.app.tar.gz.sig"
-        size: 440
-        sha256pre: "b1b39879a2645f89"
-      "962999657":
-        name: "frogg-next-latest-mac.yml"
-        size: 380
-        sha256pre: "3bd902e4ca0f60de"
-      "962999689":
-        name: "Frogg-Next-1.8.0-next.46-windows-x64.exe.sig"
-        size: 460
-        sha256pre: "5630d2b0ed5f3f6e"
-      "962999781":
-        name: "frogg-next-latest.yml"
-        size: 383
-        sha256pre: "f436bcba77d21195"
-      "963002408":
-        name: "release.json"
-        size: 793
-        sha256pre: "39dbdcec5a2c7237"
-      "963015691":
-        name: "Frogg-Next-1.8.0-next.46-android-universal.apk"
-        size: 76000948
-        sha256pre: "e7d3f02a45122c4e"
-      "963017108":
-        name: "Frogg-Next-1.8.0-next.46-SHA256SUMS"
-        size: 1000
-        sha256pre: "0aca25fe7066e47c"
-      "963017798":
-        name: "frogg-next-latest.json"
-        size: 4029
-        sha256pre: "ea84743ad27aea52"
-  "502083284":
-    tag: "v1.8.0-next.47"
-    title: "Frogg Next 1.8.0-next.47"
-    published_at: "2026-12-29T08:32:15Z"
-    prerelease: true
-    assets:
-      "963835696":
-        name: "install.sh"
-        size: 32971
-        sha256pre: "f5f28cb3961ad05b"
-      "963835807":
-        name: "uninstall.sh"
-        size: 5138
-        sha256pre: "6e4c67fef770a00a"
-      "963835921":
-        name: "install-docker.sh"
-        size: 9466
-        sha256pre: "e337d2991a04a924"
-      "963836018":
-        name: "uninstall-docker.sh"
-        size: 1429
-        sha256pre: "2fd261398ffe76ea"
-      "963837794":
-        name: "frogg-next-daemon-1.8.0-next.47-linux-x64.tar.gz"
-        size: 225779456
-        sha256pre: "a3bbb712c5c4ab2a"
-      "963837843":
-        name: "frogg-next-daemon-1.8.0-next.47-linux-arm64.tar.gz"
-        size: 225952417
-        sha256pre: "220378e52d7f0aa6"
-      "963838061":
-        name: "Frogg-Next-1.8.0-next.47-linux-x64.AppImage"
-        size: 88414712
-        sha256pre: "cc08e7427857fdf3"
-      "963838448":
-        name: "frogg-next-daemon-1.8.0-next.47-linux-x64.tar.gz.sha256"
-        size: 115
-        sha256pre: "9b93d882a5b9bb59"
-      "963838594":
-        name: "Frogg-Next-1.8.0-next.47-linux-x86_64.deb"
-        size: 10201102
-        sha256pre: "030af10dac33e1e3"
-      "963838776":
-        name: "Frogg-Next-1.8.0-next.47-linux-x64.AppImage.sig"
-        size: 464
-        sha256pre: "1de3ae9c9195a448"
-      "963838965":
-        name: "frogg-next-latest-linux.yml"
-        size: 390
-        sha256pre: "fbf1b8d2f0d08821"
-      "963839861":
-        name: "frogg-next-daemon-1.8.0-next.47-linux-arm64.tar.gz.sha256"
-        size: 117
-        sha256pre: "cf3c284af08487bb"
-      "963844121":
-        name: "Frogg-Next-1.8.0-next.47-windows-x64.exe"
-        size: 7934983
-        sha256pre: "079e5dae04bde4f5"
-      "963844313":
-        name: "Frogg-Next-1.8.0-next.47-android-universal.apk"
-        size: 76279476
-        sha256pre: "1caa29f8386aa52b"
-      "963845212":
-        name: "Frogg-Next-1.8.0-next.47-windows-x64.exe.sig"
-        size: 460
-        sha256pre: "97bd48f40bc6b2a3"
-      "963845318":
-        name: "frogg-next-latest.yml"
-        size: 383
-        sha256pre: "0bc4fdeddbca3445"
-      "963845942":
-        name: "release.json"
-        size: 793
-        sha256pre: "49895c1012da22a9"
-      "963858965":
-        name: "Frogg-Next-1.8.0-next.47-mac-arm64.dmg"
-        size: 10134782
-        sha256pre: "8d3baa5e203d6f63"
-      "963859105":
-        name: "Frogg-Next-1.8.0-next.47-macos-arm64.app.tar.gz"
-        size: 9544571
-        sha256pre: "a172c909f8b44f2b"
-      "963859264":
-        name: "Frogg-Next-1.8.0-next.47-macos-arm64.app.tar.gz.sig"
-        size: 440
-        sha256pre: "3c33dfb57cf4a4df"
-      "963859340":
-        name: "frogg-next-latest-mac.yml"
-        size: 380
-        sha256pre: "5d294c4cb3752888"
-      "963860153":
-        name: "Frogg-Next-1.8.0-next.47-SHA256SUMS"
-        size: 1000
-        sha256pre: "c9f2d1b36979b5a2"
-      "963860733":
-        name: "frogg-next-latest.json"
-        size: 4029
-        sha256pre: "79a8687032f9bb53"
-  "502143759":
-    tag: "v1.8.0-next.48"
-    title: "Frogg Next 1.8.0-next.48"
-    published_at: "2026-12-29T09:27:11Z"
-    prerelease: true
-    assets:
-      "964094351":
-        name: "install.sh"
-        size: 32971
-        sha256pre: "f5f28cb3961ad05b"
-      "964094444":
-        name: "uninstall.sh"
-        size: 5138
-        sha256pre: "6e4c67fef770a00a"
-      "964094544":
-        name: "install-docker.sh"
-        size: 9466
-        sha256pre: "e337d2991a04a924"
-      "964094629":
-        name: "uninstall-docker.sh"
-        size: 1429
-        sha256pre: "2fd261398ffe76ea"
-      "964096571":
-        name: "frogg-next-daemon-1.8.0-next.48-linux-arm64.tar.gz"
-        size: 225956949
-        sha256pre: "fca64bdcae115832"
-      "964096990":
-        name: "Frogg-Next-1.8.0-next.48-linux-x64.AppImage"
-        size: 88414712
-        sha256pre: "af513f97e87077fa"
-      "964097451":
-        name: "Frogg-Next-1.8.0-next.48-linux-x86_64.deb"
-        size: 10203712
-        sha256pre: "53a0cf07e2d84ebf"
-      "964097466":
-        name: "frogg-next-daemon-1.8.0-next.48-linux-x64.tar.gz"
-        size: 225778558
-        sha256pre: "fda54298a0b15f2b"
-      "964097828":
-        name: "Frogg-Next-1.8.0-next.48-linux-x64.AppImage.sig"
-        size: 464
-        sha256pre: "f8c0b2d3e90c6bc0"
-      "964097984":
-        name: "frogg-next-latest-linux.yml"
-        size: 390
-        sha256pre: "0aab55654e44b39d"
-      "964098451":
-        name: "frogg-next-daemon-1.8.0-next.48-linux-arm64.tar.gz.sha256"
-        size: 117
-        sha256pre: "3d038f715f06a080"
-      "964099176":
-        name: "frogg-next-daemon-1.8.0-next.48-linux-x64.tar.gz.sha256"
-        size: 115
-        sha256pre: "a50175a0b140fea4"
-      "964102429":
-        name: "Frogg-Next-1.8.0-next.48-android-universal.apk"
-        size: 76295860
-        sha256pre: "bf36100c57d94273"
-      "964102444":
-        name: "Frogg-Next-1.8.0-next.48-mac-arm64.dmg"
-        size: 10136085
-        sha256pre: "ba3e203bf16b609b"
-      "964102633":
-        name: "Frogg-Next-1.8.0-next.48-macos-arm64.app.tar.gz"
-        size: 9546396
-        sha256pre: "c658da7304e10641"
-      "964102840":
-        name: "Frogg-Next-1.8.0-next.48-macos-arm64.app.tar.gz.sig"
-        size: 440
-        sha256pre: "daad15c6257a305a"
-      "964102942":
-        name: "frogg-next-latest-mac.yml"
-        size: 380
-        sha256pre: "7051b24e3ff980c7"
-      "964103610":
-        name: "Frogg-Next-1.8.0-next.48-windows-x64.exe"
-        size: 7943442
-        sha256pre: "af87de3910d0db84"
-      "964104406":
-        name: "release.json"
-        size: 793
-        sha256pre: "f4003baa9fda244e"
-      "964104654":
-        name: "Frogg-Next-1.8.0-next.48-windows-x64.exe.sig"
-        size: 460
-        sha256pre: "f512853cecb2863b"
-      "964104803":
-        name: "frogg-next-latest.yml"
-        size: 383
-        sha256pre: "b1e6e1986368f17e"
-      "964107142":
-        name: "Frogg-Next-1.8.0-next.48-SHA256SUMS"
-        size: 1000
-        sha256pre: "20b4433d5acf988c"
-      "964108899":
-        name: "frogg-next-latest.json"
-        size: 4029
-        sha256pre: "05885b29fcaeaad7"
-  "502366173":
-    tag: "v1.8.0-next.49"
-    title: "Frogg Next 1.8.0-next.49"
-    published_at: "2026-12-29T12:39:05Z"
-    prerelease: true
-    assets:
-      "965012473":
-        name: "install.sh"
-        size: 32971
-        sha256pre: "f5f28cb3961ad05b"
-      "965012605":
-        name: "uninstall.sh"
-        size: 5138
-        sha256pre: "6e4c67fef770a00a"
-      "965012768":
-        name: "install-docker.sh"
-        size: 9466
-        sha256pre: "e337d2991a04a924"
-      "965012873":
-        name: "uninstall-docker.sh"
-        size: 1429
-        sha256pre: "2fd261398ffe76ea"
-      "965014813":
-        name: "frogg-next-daemon-1.8.0-next.49-linux-arm64.tar.gz"
-        size: 226049831
-        sha256pre: "49f4c01d60a31ab8"
-      "965015080":
-        name: "Frogg-Next-1.8.0-next.49-linux-x64.AppImage"
-        size: 88480248
-        sha256pre: "aa3e8976f0b0dcc2"
-      "965015847":
-        name: "frogg-next-daemon-1.8.0-next.49-linux-x64.tar.gz"
-        size: 225905512
-        sha256pre: "0dadad7a78fa1e5d"
-      "965017331":
-        name: "Frogg-Next-1.8.0-next.49-linux-x86_64.deb"
-        size: 10240304
-        sha256pre: "2aacdd1caa7cdd5f"
-      "965017564":
-        name: "Frogg-Next-1.8.0-next.49-linux-x64.AppImage.sig"
-        size: 464
-        sha256pre: "65a6036cb33480e4"
-      "965017576":
-        name: "frogg-next-daemon-1.8.0-next.49-linux-x64.tar.gz.sha256"
-        size: 115
-        sha256pre: "9e46e5f282f11dc4"
-      "965017762":
-        name: "frogg-next-latest-linux.yml"
-        size: 390
-        sha256pre: "42201a7e4c8fe5ab"
-      "965018133":
-        name: "frogg-next-daemon-1.8.0-next.49-linux-arm64.tar.gz.sha256"
-        size: 117
-        sha256pre: "81350974c70b1d8a"
-      "965022290":
-        name: "Frogg-Next-1.8.0-next.49-android-universal.apk"
-        size: 76394164
-        sha256pre: "e2d2e6c4f2380db4"
-      "965022531":
-        name: "Frogg-Next-1.8.0-next.49-windows-x64.exe"
-        size: 8019931
-        sha256pre: "0eab33e3f205123f"
-      "965022719":
-        name: "Frogg-Next-1.8.0-next.49-windows-x64.exe.sig"
-        size: 460
-        sha256pre: "d01487581b20ee36"
-      "965022844":
-        name: "frogg-next-latest.yml"
-        size: 383
-        sha256pre: "1e86ba6a11d2cac5"
-      "965023568":
-        name: "release.json"
-        size: 793
-        sha256pre: "f2b8b2f7f89baeab"
-      "965028960":
-        name: "Frogg-Worker-1.8.0-next.49-windows-x64.zip"
-        size: 581801312
-        sha256pre: "ab7dc97254771789"
-      "965030856":
-        name: "Frogg-Worker-1.8.0-next.49-windows-x64.zip.sig"
-        size: 436
-        sha256pre: "39224ceefb09bfe8"
-      "965064726":
-        name: "Frogg-Next-1.8.0-next.49-mac-arm64.dmg"
-        size: 10176477
-        sha256pre: "30e9f3f1acb19ffe"
-      "965064909":
-        name: "Frogg-Next-1.8.0-next.49-macos-arm64.app.tar.gz"
-        size: 9582605
-        sha256pre: "4c7cfcbb52eabda2"
-      "965065053":
-        name: "Frogg-Next-1.8.0-next.49-macos-arm64.app.tar.gz.sig"
-        size: 440
-        sha256pre: "18ccf157851df3bd"
-      "965065215":
-        name: "frogg-next-latest-mac.yml"
-        size: 380
-        sha256pre: "893daf0d61dc2bec"
-      "965066288":
-        name: "Frogg-Next-1.8.0-next.49-SHA256SUMS"
-        size: 1000
-        sha256pre: "26ab2639ce44c5f9"
-      "965067003":
-        name: "frogg-next-latest.json"
-        size: 4029
-        sha256pre: "2850ed05674484b9"
-  "502689310":
-    tag: "v1.8.0-next.50"
-    title: "Frogg Next 1.8.0-next.50"
-    published_at: "2026-12-29T16:39:43Z"
-    prerelease: true
-    assets:
-      "966216741":
-        name: "install.sh"
-        size: 32971
-        sha256pre: "f5f28cb3961ad05b"
-      "966216892":
-        name: "uninstall.sh"
-        size: 5138
-        sha256pre: "6e4c67fef770a00a"
-      "966217040":
-        name: "install-docker.sh"
-        size: 9466
-        sha256pre: "e337d2991a04a924"
-      "966217152":
-        name: "uninstall-docker.sh"
-        size: 1429
-        sha256pre: "2fd261398ffe76ea"
-      "966219167":
-        name: "frogg-next-daemon-1.8.0-next.50-linux-x64.tar.gz"
-        size: 225947958
-        sha256pre: "0fb4c085071f19c6"
-      "966219198":
-        name: "frogg-next-daemon-1.8.0-next.50-linux-arm64.tar.gz"
-        size: 226111502
-        sha256pre: "c90484e6e6b0fe33"
-      "966219573":
-        name: "Frogg-Next-1.8.0-next.50-linux-x64.AppImage"
-        size: 88484344
-        sha256pre: "935a85d28257f5d6"
-      "966219909":
-        name: "frogg-next-daemon-1.8.0-next.50-linux-x64.tar.gz.sha256"
-        size: 115
-        sha256pre: "d52e5ee5d95273a0"
-      "966219932":
-        name: "frogg-next-daemon-1.8.0-next.50-linux-arm64.tar.gz.sha256"
-        size: 117
-        sha256pre: "77aab29d49e9fe63"
-      "966219956":
-        name: "Frogg-Next-1.8.0-next.50-linux-x86_64.deb"
-        size: 10253754
-        sha256pre: "f8942195eae9b00f"
-      "966220148":
-        name: "Frogg-Next-1.8.0-next.50-linux-x64.AppImage.sig"
-        size: 464
-        sha256pre: "50de30a78bf3b1b8"
-      "966220288":
-        name: "frogg-next-latest-linux.yml"
-        size: 390
-        sha256pre: "454143c8c42b0cd6"
-      "966225609":
-        name: "Frogg-Next-1.8.0-next.50-mac-arm64.dmg"
-        size: 10186783
-        sha256pre: "41d260cdbb25a50c"
-      "966225644":
-        name: "Frogg-Next-1.8.0-next.50-windows-x64.exe"
-        size: 8032574
-        sha256pre: "4252aea94a84b7cb"
-      "966225830":
-        name: "Frogg-Next-1.8.0-next.50-windows-x64.exe.sig"
-        size: 460
-        sha256pre: "f717207670a81a44"
-      "966225928":
-        name: "frogg-next-latest.yml"
-        size: 383
-        sha256pre: "c25c735de9b8adc0"
-      "966226549":
-        name: "Frogg-Worker-1.8.0-next.50-windows-x64.zip"
-        size: 581808191
-        sha256pre: "7d992dd228edf0dc"
-      "966227030":
-        name: "Frogg-Next-1.8.0-next.50-macos-arm64.app.tar.gz"
-        size: 9595646
-        sha256pre: "2d51f315826ffd47"
-      "966227204":
-        name: "Frogg-Next-1.8.0-next.50-macos-arm64.app.tar.gz.sig"
-        size: 440
-        sha256pre: "95c224ffe148f668"
-      "966227314":
-        name: "frogg-next-latest-mac.yml"
-        size: 380
-        sha256pre: "9c447d5cc5609280"
-      "966228251":
-        name: "release.json"
-        size: 793
-        sha256pre: "e84b404e184ffe22"
-      "966228819":
-        name: "Frogg-Worker-1.8.0-next.50-windows-x64.zip.sig"
-        size: 436
-        sha256pre: "0b770f3ce3a301c3"
-      "966242615":
-        name: "Frogg-Next-1.8.0-next.50-android-universal.apk"
-        size: 76459700
-        sha256pre: "5f54c4c5157ac4b1"
-      "966244395":
-        name: "Frogg-Next-1.8.0-next.50-SHA256SUMS"
-        size: 1000
-        sha256pre: "24b3629116f160f9"
-      "966245022":
-        name: "frogg-next-latest.json"
-        size: 4029
-        sha256pre: "1e09f265b2249402"
+      "979458929":
+        name: "Frogg-Worker-0.8.9-windows-x64.zip.sig"
+        size: 428
+        sha256pre: "de9e960c993a3a3f"
+      "979458934":
+        name: "Frogg-Worker-0.8.9-linux-x64.zip.sig"
+        size: 424
+        sha256pre: "fdd8e9e7e6b2704d"
+      "979458936":
+        name: "Frogg-Worker-0.8.9-windows-x64.zip"
+        size: 582626230
+        sha256pre: "afcbb9fa19fab01f"
+      "979458938":
+        name: "Frogg-Worker-0.8.9-linux-x64.zip"
+        size: 441639049
+        sha256pre: "122dc808e4942037"
